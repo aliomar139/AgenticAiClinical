@@ -4,13 +4,13 @@ year: "2025"
 doi: "10.1101/2025.08.22.25334232doi:"
 first_author: "Gorenshtein"
 study_type: "Systematic Review"
-source_pdf: "../../consensus/reviews/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.pdf"
+source_pdf: "../../papers/selected_reviews/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.pdf"
 total_pages: 42
 ---
 
 # AI Agents in Clinical Medicine: A Systematic Review
 
-[Source PDF](../../consensus/reviews/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.pdf)
+[Source PDF](../../papers/selected_reviews/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.pdf)
 
 Working text generated from the specified PDF for this restart. PDF viewer page anchors preserve source locations; extraction/column-order artifacts may remain.
 

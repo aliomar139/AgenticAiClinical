@@ -4,13 +4,13 @@ year: "2026"
 doi: null
 first_author: "Alotaibi"
 study_type: "Narrative/Comprehensive Review"
-source_pdf: "../../consensus/reviews/Alotaibi_2026_Agentic_AI_in_Healthcare_Current_Applications.pdf"
+source_pdf: "../../papers/selected_reviews/Alotaibi_2026_Agentic_AI_in_Healthcare_Current_Applications.pdf"
 total_pages: 23
 ---
 
 # Agentic AI in Healthcare: Current Applications, Challenges, and Future Directions
 
-[Source PDF](../../consensus/reviews/Alotaibi_2026_Agentic_AI_in_Healthcare_Current_Applications.pdf)
+[Source PDF](../../papers/selected_reviews/Alotaibi_2026_Agentic_AI_in_Healthcare_Current_Applications.pdf)
 
 Working text generated from the specified PDF for this restart. PDF viewer page anchors preserve source locations; extraction/column-order artifacts may remain.
 

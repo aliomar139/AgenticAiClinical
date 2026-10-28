@@ -4,13 +4,13 @@ year: "2025"
 doi: null
 first_author: "Suenghataiphorn"
 study_type: "Review (earlier source record)"
-source_pdf: "../../papers/selected_reviews/04_fairness/R31_Suenghataiphorn_2025.pdf"
+source_pdf: "../../papers/selected_reviews/R31_Suenghataiphorn_2025.pdf"
 total_pages: 31
 ---
 
 # Bias in large language models across clinical applications: a systematic review
 
-[Source PDF](../../papers/selected_reviews/04_fairness/R31_Suenghataiphorn_2025.pdf)
+[Source PDF](../../papers/selected_reviews/R31_Suenghataiphorn_2025.pdf)
 
 Working text generated from the specified PDF for this restart. PDF viewer page anchors preserve source locations; extraction/column-order artifacts may remain.
 

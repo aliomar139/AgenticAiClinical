@@ -4,13 +4,13 @@ year: "2026"
 doi: "10.62411/jcta.16171"
 first_author: "Prakash"
 study_type: "Systematic Review"
-source_pdf: "../../consensus/reviews/Prakash_2026_A_Systematic_Review_of_Agentic_AI.pdf"
+source_pdf: "../../papers/selected_reviews/Prakash_2026_A_Systematic_Review_of_Agentic_AI.pdf"
 total_pages: 31
 ---
 
 # A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework
 
-[Source PDF](../../consensus/reviews/Prakash_2026_A_Systematic_Review_of_Agentic_AI.pdf)
+[Source PDF](../../papers/selected_reviews/Prakash_2026_A_Systematic_Review_of_Agentic_AI.pdf)
 
 Working text generated from the specified PDF for this restart. PDF viewer page anchors preserve source locations; extraction/column-order artifacts may remain.
 

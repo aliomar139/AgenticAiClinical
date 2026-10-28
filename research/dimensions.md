@@ -216,8 +216,8 @@ Other implementation attributes, such as model size, sampling settings, preproce
 
 This form has 89 comparison rows across 9 comparison dimensions, plus the twelve paper-information fields. Several rows are alternative categories or conditional questions. The total is the size of the extraction form, not a count of universally shared capabilities.
 
-The [evidence file](evidence/reviews/review_feature_extractions.json), under professor_aligned_framework, records the reference workbook cells, source-paper examples, review evidence parents, definitions, and the disposition of every earlier candidate. The full original 95-field map and the earlier 59-question proposal remain intact there.
+The [evidence file](evidence/framework.json), in the current dictionary, records the reference workbook cells, source-paper examples, review evidence parents, definitions, and the disposition of every earlier candidate. The current file retains review observations and the correspondence to earlier candidates. Complete older extractions and the seven-paper pilot remain in the local archive.
 
 The reference corpus contains 128 Markdown files and 129 PDFs. We inspected its workbook structure and selected examples, not every paper. One inspected professor Markdown file contains little beyond page footers and was not used for source confirmation. The newer workbook in the supplied folder differs from the older root copy; both remain unchanged.
 
-**Next:** apply these revised definitions to the 77 supplied non-review Markdown files after screening publication type, clinical scope and duplicate versions. Their metadata labels alone do not establish eligibility. No new paper-by-feature checks have been filled in this refinement step.
+**Next:** apply these revised definitions to the 76 supplied candidate-paper Markdown files after screening publication type, clinical scope and duplicate versions. Their metadata labels alone do not establish eligibility. No new paper-by-feature checks have been filled in this refinement step.

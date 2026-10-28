@@ -4,13 +4,13 @@ year: "2026"
 doi: "10.1145/3809164"
 first_author: "Gridach"
 study_type: "Comprehensive Survey / Review"
-source_pdf: "../../consensus/reviews/Gridach_2026_Agentic_AI_in_Healthcare_Opportunities_Challenges.pdf"
+source_pdf: "../../papers/selected_reviews/Gridach_2026_Agentic_AI_in_Healthcare_Opportunities_Challenges.pdf"
 total_pages: 30
 ---
 
 # Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions
 
-[Source PDF](../../consensus/reviews/Gridach_2026_Agentic_AI_in_Healthcare_Opportunities_Challenges.pdf)
+[Source PDF](../../papers/selected_reviews/Gridach_2026_Agentic_AI_in_Healthcare_Opportunities_Challenges.pdf)
 
 Working text generated from the specified PDF for this restart. PDF viewer page anchors preserve source locations; extraction/column-order artifacts may remain.
 

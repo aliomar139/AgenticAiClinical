@@ -1,53 +1,55 @@
-# Baseline review selection
+# Working review set
 
-The researcher has authorized restarting feature extraction around the larger review pool. These twelve papers remain baseline evidence rather than a fixed closed selection. [The expanded collection register](../../research/review_collection.md) links their families to incoming copies and retains the four reviews absent from consensus/reviews. Keep citations version-specific: some incoming copies have different pagination or publication versions.
+These 49 families are the clinical and focused-review candidates used in the current mapping pass. Their inclusion and quality status remain provisional. PDFs in this directory use the canonical versions recorded in the source registry and are tracked in Git for team access.
 
-Selected on 26 October 2026 for the shared-feature extraction pass. That first pass now covers all 12 papers: start with the [comparison](../../archive/2026-10-27/research_simplification/research/shared_features.md), [R04 record](../../research/evidence/reviews/R04_extraction.md) and [remaining 11 records](../../research/evidence/reviews/selected_review_extractions.md). These are reviews and surveys used to discover features and primary-study leads, not a single pool of clinical-effectiveness evidence.
-
-The set combines broad maps, detailed agent features, clinical LLM evaluation, and fairness. It is selected for complementary coverage, not to guarantee that the current dimensions will appear shared. [The assessment](../../archive/2026-10-27/research_simplification/research/background/review_assessment.md) gives strengths, limitations, and page references for every previously assessed local review.
-
-Current framework: [feature guide](../../research/dimensions.md). Review source extractions and targeted verification remain linked above. The older 39-feature review workbook is now [archived](../../archive/2026-10-27/repository_cleanup/legacy_review_checklist/shared_feature_checklist.xlsx); it records historical review coverage, not the current pilot framework. Keep R31 supplemental when using the original review recurrence counts.
-
-## Group A: overall field
-
-| ID | Paper | Contribution |
-| --- | --- | --- |
-| R04 | [A comprehensive survey of AI agents in healthcare](01_field_overview/R04_Xu_2026.pdf) | Broad organizing anchor: architecture, capabilities, applications, and evaluation. |
-| R22 | [Agentic AI in Healthcare: Current Applications, Challenges, and Future Directions](01_field_overview/R22_Alotaibi_2026.pdf) | Architecture, clinical uses, and evidence maturity. |
-| R29 | [AI agent in healthcare: applications, evaluations, and future directions](01_field_overview/R29_Zhao_2026.pdf) | Agent components, clinical applications, and evaluation categories. |
-| R34 | [LLMs, RAG, and agentic workflow in clinical decision support systems: bibliometric and systematic analysis](01_field_overview/R34_Kara_2026.pdf) | Clinical comparison of ordinary LLMs, RAG, and agentic workflows. |
-
-## Group B: detailed agent features
-
-| ID | Paper | Contribution |
-| --- | --- | --- |
-| R05 | [LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals](02_agent_features/R05_Yao_2026.pdf) | Clinical workflows, handoffs, shared state, and coordination. |
-| R18 | [Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions](02_agent_features/R18_Gridach_2026.pdf) | Autonomy, memory, frameworks, and deployment. |
-| R08 | [A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework](02_agent_features/R08_Prakash_2026.pdf) | Capabilities, oversight, safety, and governance; distinguish literature analyses from system evaluations. |
-| R01 | [AI Agents in Clinical Medicine: A Systematic Review](02_agent_features/R01_Gorenshtein_2025.pdf) | Implemented agents, mechanisms, and comparators; numerical flow counts need checking. |
-
-## Group C: clinical LLM comparisons
-
-| ID | Paper | Contribution |
-| --- | --- | --- |
-| R09 | [Large language models in real-world clinical workflows: a systematic review of applications and implementation](03_clinical_llm/R09_Artsi_2025.pdf) | Clinical workflow integration and implementation. |
-| R10 | [A systematic review of large language model (LLM) evaluations in clinical medicine](03_clinical_llm/R10_Shool_2025.pdf) | Clinical tasks, metrics, and evaluation methods. |
-| R40 | [Transformer-Based Language Models for Clinical Decision Support Using Clinical Notes: A Scoping Review](03_clinical_llm/R40_Hong_2026.pdf) | Clinical-note systems, data, validation, and integration; includes non-generative transformers. |
-
-## Group D: fairness
-
-| ID | Paper | Contribution |
-| --- | --- | --- |
-| R31 | [Bias in large language models across clinical applications: a systematic review](04_fairness/R31_Suenghataiphorn_2025.pdf) | Focused clinical fairness taxonomy; downloaded version is a preprint. |
-
-## How to compare shared features
-
-Extract the review's actual terms, definitions, examples, PDF pages, and primary-study citations before merging equivalent features. Separate brief mentions from substantive discussion or organized comparison. For each feature, distinguish author proposals from features observed in cited systems.
-
-- Groups A and B form the eight-paper agentic comparison. A working descriptive threshold for recurring coverage is substantive coverage in at least five of eight.
-- Group C forms the three-paper clinical comparison. The corresponding threshold is at least two of three. Call a feature recurring across both groups only when it meets both thresholds. Agent-specific mechanisms can be not applicable in ordinary LLM systems.
-- Group D adds fairness detail and research leads. Keep it outside the general-coverage denominators because of its narrow scope.
-
-Always report counts and supporting evidence. These thresholds do not establish field-wide consensus. Keep useful specialized features even if they fall below them. Neither review silence nor missing primary reporting establishes feature absence.
-
-The [13 dimension groups and five possible additions](../../research/dimensions.md) remain provisional. The [first comparison](../../archive/2026-10-27/research_simplification/research/shared_features.md) checks 39 specific feature questions using source pages: 18 meet both thresholds, 19 recur only in the agentic group, and two remain below the agentic threshold. Narrower categories are retained without claiming complete child-by-child recurrence. R31 stays outside the general denominators. Other reviews remain in the [archive](../../archive/README.md), with their reasons retained in the assessment and catalog. Record any later selection changes and recompute counts.
+| Review | Group | Source text | PDF |
+| --- | --- | --- | --- |
+| Ahn (2026): Are artificial intelligence (AI) agents ready for medicine and biomedical research? A narrative review | Clinical agents | [Markdown](../../reviews_md/Ahn_2026_Are_artificial_intelligence_AI_agents_ready.md) | [PDF](Ahn_2026_Are_artificial_intelligence_AI_agents_ready.pdf) |
+| Alotaibi (2026): Agentic AI in Healthcare: Current Applications, Challenges, and Future Directions | Clinical agents | [Markdown](../../reviews_md/baseline/R22_Alotaibi_2026.md) | [PDF](Alotaibi_2026_Agentic_AI_in_Healthcare_Current_Applications.pdf) |
+| Artsi (2025): Large language models in real-world clinical workflows: a systematic review of applications and implementation | Clinical LLM applications | [Markdown](../../reviews_md/baseline/R09_Artsi_2025.md) | [PDF](Artsi_2025_Large_language_models_in_real-world_clinical.pdf) |
+| Aydin (2024): Large language models in patient education: a scoping review of applications in medicine | Clinical LLM applications | [Markdown](../../reviews_md/Aydin_2024_Large_language_models_in_patient_education.md) | [PDF](Aydin_2024_Large_language_models_in_patient_education.pdf) |
+| Biswas (2026): Agentic AI and Multi-Agent Collaboration in Healthcare: A Comprehensive Survey of Architectures, Clinical Safety, and Future Directions | Clinical agents | [Markdown](../../reviews_md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) | [PDF](Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.pdf) |
+| Bracken (2025): Artificial Intelligence (AI) – Powered Documentation Systems in Healthcare: A Systematic Review | Clinical LLM applications | [Markdown](../../reviews_md/Bracken_2025_Artificial_Intelligence_AI__Powered_Documentation.md) | [PDF](Bracken_2025_Artificial_Intelligence_AI__Powered_Documentation.pdf) |
+| Chen (2026): From assistance to autonomy: AI agent systems in cardiovascular medicine—a review of paradigms, architectures, and clinical translation | Clinical agents | [Markdown](../../reviews_md/Chen_2026_From_assistance_to_autonomy_AI_agent.md) | [PDF](Chen_2026_From_assistance_to_autonomy_AI_agent.pdf) |
+| Chen (2026): LLM-assisted systematic review of large language models in clinical medicine | Clinical LLM applications | [Markdown](../../reviews_md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) | [PDF](Chen_2026_LLM-assisted_systematic_review_of_large_language.pdf) |
+| Collaco (2026): Explainable Agentic Artificial Intelligence in Healthcare: A Scoping Review | Clinical agents | [Markdown](../../reviews_md/Collaco_2026_Explainable_Agentic_Artificial_Intelligence_in_Healthcare.md) | [PDF](Collaco_2026_Explainable_Agentic_Artificial_Intelligence_in_Healthcare.pdf) |
+| Collaço (2026): The role of agentic artificial intelligence in healthcare: a scoping review | Clinical agents | [Markdown](../../reviews_md/Collao_2026_The_role_of_agentic_artificial_intelligence.md) | [PDF](Collao_2026_The_role_of_agentic_artificial_intelligence.pdf) |
+| Filali Ansary (2025): Clinical decision support using large language models in otolaryngology: a systematic review | Clinical LLM applications | [Markdown](../../reviews_md/FilaliAnsary_2025_Clinical_decision_support_using_large_language.md) | [PDF](FilaliAnsary_2025_Clinical_decision_support_using_large_language.pdf) |
+| Ghnemat (2026): Large language models for clinical artificial intelligence in healthcare a systematic review | Clinical LLM applications | [Markdown](../../reviews_md/Ghnemat_2026_Large_language_models_for_clinical_artificial.md) | [PDF](Ghnemat_2026_Large_language_models_for_clinical_artificial.pdf) |
+| Gibson (2026): The Role of Agentic AI in Musculoskeletal Radiology: A Scoping Review | Clinical agents | [Markdown](../../reviews_md/Gibson_2026_The_Role_of_Agentic_AI_in.md) | [PDF](Gibson_2026_The_Role_of_Agentic_AI_in.pdf) |
+| Gorenshtein (2025): AI Agents in Clinical Medicine: A Systematic Review | Clinical agents | [Markdown](../../reviews_md/baseline/R01_Gorenshtein_2025.md) | [PDF](Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.pdf) |
+| Gridach (2026): Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions | Clinical agents | [Markdown](../../reviews_md/baseline/R18_Gridach_2026.md) | [PDF](Gridach_2026_Agentic_AI_in_Healthcare_Opportunities_Challenges.pdf) |
+| Hao (2025): Large language model integrations in cancer decision-making: a systematic review and meta-analysis | Clinical LLM applications | [Markdown](../../reviews_md/Hao_2025_Large_language_model_integrations_in_cancer.md) | [PDF](Hao_2025_Large_language_model_integrations_in_cancer.pdf) |
+| Hassan (2025): Clinical Implementation of Artificial Intelligence Scribes in Health Care: A Systematic Review | Clinical LLM applications | [Markdown](../../reviews_md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) | [PDF](Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.pdf) |
+| Ho (2024): Qualitative metrics from the biomedical literature for evaluating large language models in clinical decision-making: a narrative review | Clinical LLM applications | [Markdown](../../reviews_md/Ho_2024_Qualitative_metrics_from_the_biomedical_literature.md) | [PDF](Ho_2024_Qualitative_metrics_from_the_biomedical_literature.pdf) |
+| Iqbal (2025): Impact of large language model (ChatGPT) in healthcare: an umbrella review and evidence synthesis | Clinical LLM applications | [Markdown](../../reviews_md/Iqbal_2025_Impact_of_large_language_model_ChatGPT.md) | [PDF](Iqbal_2025_Impact_of_large_language_model_ChatGPT.pdf) |
+| Kim (2026): From nonagentic large language models to multiagent systems in emergency medicine: a scoping review | Clinical agents | [Markdown](../../reviews_md/Kim_2026_From_nonagentic_large_language_models_to.md) | [PDF](Kim_2026_From_nonagentic_large_language_models_to.pdf) |
+| Lin (2025): Roles and potential of Large language models in healthcare: A comprehensive review | Clinical LLM applications | [Markdown](../../reviews_md/Lin_2025_Roles_and_potential_of_Large_language.md) | [PDF](Lin_2025_Roles_and_potential_of_Large_language.pdf) |
+| Mugambiwa (2026): Multi-Agent Retrieval Augmented Generation for Clinical Decision Support: A Systematic Review | Clinical agents | [Markdown](../../reviews_md/Mugambiwa_2026_Multi-Agent_Retrieval_Augmented_Generation_for_Clinical.md) | [PDF](Mugambiwa_2026_Multi-Agent_Retrieval_Augmented_Generation_for_Clinical.pdf) |
+| Muqoddam (2026): Governing Agentic AI in Healthcare: A Systematic Review of Autonomous Decision-Making, Clinical Safety, and Public Accountability | Governance and fairness | [Markdown](../../reviews_md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) | [PDF](Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.pdf) |
+| Njei (2026): Artificial intelligence agents in healthcare research: A scoping review | Clinical agents | [Markdown](../../reviews_md/Njei_2026_Artificial_intelligence_agents_in_healthcare_research.md) | [PDF](Njei_2026_Artificial_intelligence_agents_in_healthcare_research.pdf) |
+| Omar (2024): Large language models in medicine: A review of current clinical trials across healthcare applications | Clinical LLM applications | [Markdown](../../reviews_md/Omar_2024_Large_language_models_in_medicine_A.md) | [PDF](Omar_2024_Large_language_models_in_medicine_A.pdf) |
+| Park (2024): Assessing the research landscape and clinical utility of large language models: a scoping review | Clinical LLM applications | [Markdown](../../reviews_md/Park_2024_Assessing_the_research_landscape_and_clinical.md) | [PDF](Park_2024_Assessing_the_research_landscape_and_clinical.pdf) |
+| Patel (2026): Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Adaptation of Language Models for Clinical Decision-Making in Health Care: Systematic Review | Clinical LLM applications | [Markdown](../../reviews_md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) | [PDF](Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.pdf) |
+| Paulino (2026): Large Language Models and Responsible AI in Clinical Decision Support Systems: A Systematic Literature Review | Clinical LLM applications | [Markdown](../../reviews_md/Paulino_2026_Large_Language_Models_and_Responsible_AI.md) | [PDF](Paulino_2026_Large_Language_Models_and_Responsible_AI.pdf) |
+| Prakash (2026): A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework | Clinical agents | [Markdown](../../reviews_md/baseline/R08_Prakash_2026.md) | [PDF](Prakash_2026_A_Systematic_Review_of_Agentic_AI.pdf) |
+| Pressman (2024): Clinical and Surgical Applications of Large Language Models: A Systematic Review | Clinical LLM applications | [Markdown](../../reviews_md/Pressman_2024_Clinical_and_Surgical_Applications_of_Large.md) | [PDF](Pressman_2024_Clinical_and_Surgical_Applications_of_Large.pdf) |
+| Razaghi (2026): Transforming clinical documentation with ambient artificial intelligence (AI) scribes: a narrative review of technology, impact, and implementation | Clinical LLM applications | [Markdown](../../reviews_md/Razaghi_2026_Transforming_clinical_documentation_with_ambient_artificial.md) | [PDF](Razaghi_2026_Transforming_clinical_documentation_with_ambient_artificial.pdf) |
+| Shan (2025): Comparing Diagnostic Accuracy of Clinical Professionals and Large Language Models: Systematic Review and Meta-Analysis | Clinical LLM applications | [Markdown](../../reviews_md/Shan_2025_Comparing_Diagnostic_Accuracy_of_Clinical_Professionals.md) | [PDF](Shan_2025_Comparing_Diagnostic_Accuracy_of_Clinical_Professionals.pdf) |
+| Shool (2025): A systematic review of large language model (LLM) evaluations in clinical medicine | Clinical LLM applications | [Markdown](../../reviews_md/baseline/R10_Shool_2025.md) | [PDF](Shool_2025_A_systematic_review_of_large_language.pdf) |
+| Spieser (2026): A Review of Multi-Agent AI Systems for Biological and Clinical Data Analysis | Clinical agents | [Markdown](../../reviews_md/Spieser_2026_A_Review_of_Multi-Agent_AI_Systems.md) | [PDF](Spieser_2026_A_Review_of_Multi-Agent_AI_Systems.pdf) |
+| Tian (2026): Large Language Models in Colorectal Cancer Care and Clinical Decision Support: Systematic Review | Clinical LLM applications | [Markdown](../../reviews_md/Tian_2026_Large_Language_Models_in_Colorectal_Cancer.md) | [PDF](Tian_2026_Large_Language_Models_in_Colorectal_Cancer.pdf) |
+| Tong (2026): Agentic AI in medicine: architectures, applications, evaluation, and challenges for clinical translation | Clinical agents | [Markdown](../../reviews_md/Tong_2026_Agentic_AI_in_medicine_architectures_applications.md) | [PDF](Tong_2026_Agentic_AI_in_medicine_architectures_applications.pdf) |
+| Vrdoljak (2025): A Review of Large Language Models in Medical Education, Clinical Decision Support, and Healthcare Administration | Clinical LLM applications | [Markdown](../../reviews_md/Vrdoljak_2025_A_Review_of_Large_Language_Models.md) | [PDF](Vrdoljak_2025_A_Review_of_Large_Language_Models.pdf) |
+| Wang (2025): Accuracy of Large Language Models When Answering Clinical Research Questions: Systematic Review and Network Meta-Analysis | Clinical LLM applications | [Markdown](../../reviews_md/Wang_2025_Accuracy_of_Large_Language_Models_When.md) | [PDF](Wang_2025_Accuracy_of_Large_Language_Models_When.pdf) |
+| Woo (2026): The use of large language models in clinical documentation: A scoping review | Clinical LLM applications | [Markdown](../../reviews_md/Woo_2026_The_use_of_large_language_models.md) | [PDF](Woo_2026_The_use_of_large_language_models.pdf) |
+| Xie (2026): Ethical issues in multi-agent AI systems for healthcare: a narrative review | Governance and fairness | [Markdown](../../reviews_md/Xie_2026_Ethical_issues_in_multi-agent_AI_systems.md) | [PDF](Xie_2026_Ethical_issues_in_multi-agent_AI_systems.pdf) |
+| Xu (2026): A Comprehensive Survey of AI Agents in Healthcare | Clinical agents | [Markdown](../../reviews_md/baseline/R04_Xu_2026.md) | [PDF](R04_Xu_2026.pdf) |
+| Xu (2025): Large Language Model Agents for Biomedicine: A Comprehensive Review of Methods, Evaluations, Challenges, and Future Directions | Clinical agents | [Markdown](../../reviews_md/Xu_2025_Large_Language_Model_Agents_for_Biomedicine.md) | [PDF](Xu_2025_Large_Language_Model_Agents_for_Biomedicine.pdf) |
+| Yao (2026): LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals | Clinical agents | [Markdown](../../reviews_md/baseline/R05_Yao_2026.md) | [PDF](Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows.pdf) |
+| Yu (2026): Multimodal artificial intelligence agents in healthcare: a scoping review | Clinical agents | [Markdown](../../reviews_md/Yu_2026_Multimodal_artificial_intelligence_agents_in_healthcare.md) | [PDF](Yu_2026_Multimodal_artificial_intelligence_agents_in_healthcare.pdf) |
+| Zheng (2025): Large language model-driven agents in nursing practice: A scoping review | Clinical agents | [Markdown](../../reviews_md/Zheng_2025_Large_language_model-driven_agents_in_nursing.md) | [PDF](Zheng_2025_Large_language_model-driven_agents_in_nursing.pdf) |
+| Zhao (2026): AI agent in healthcare: applications, evaluations, and future directions | Clinical agents | [Markdown](../../reviews_md/baseline/R29_Zhao_2026.md) | [PDF](R29_Zhao_2026.pdf) |
+| Kara (2026): LLMs, RAG, and agentic workflow in clinical decision support systems: bibliometric and systematic analysis | Clinical agents | [Markdown](../../reviews_md/baseline/R34_Kara_2026.md) | [PDF](R34_Kara_2026.pdf) |
+| Hong (2026): Transformer-Based Language Models for Clinical Decision Support Using Clinical Notes: A Scoping Review | Clinical LLM applications | [Markdown](../../reviews_md/baseline/R40_Hong_2026.md) | [PDF](R40_Hong_2026.pdf) |
+| Suenghataiphorn (2025): Bias in large language models across clinical applications: a systematic review | Governance and fairness | [Markdown](../../reviews_md/baseline/R31_Suenghataiphorn_2025.md) | [PDF](R31_Suenghataiphorn_2025.pdf) |
