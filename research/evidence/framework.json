@@ -1,7 +1,7 @@
 {
-  "version": "permitted-review-additions-2026-10-28-v4",
+  "version": "clinical-pilot-eight-field-recheck-2026-10-28-v6",
   "date": "2026-10-28",
-  "status": "Permitted misfiled reviews relocated and feature alignment recorded; original-study full extraction remains unfinished",
+  "status": "Eight sparse fields rechecked across 46 supplied texts; all remain optional. Main selection75 unchanged; broader individual-cell audit remains incomplete.",
   "reference": {
     "folder": "papers/reference/professor/Health Systematic Review_O",
     "workbook": "papers/reference/professor/Health Systematic Review_O/Systematic_ReviewO.xlsx",
@@ -472,9 +472,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-001",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Clinical specialty",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 46,
+        "unresolved": 0,
+        "action": "Keep common question",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Care setting",
@@ -500,9 +507,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-002",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Care setting",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 41,
+        "unresolved": 5,
+        "action": "Keep common question",
+        "fresh_cells": 28
+      }
     },
     {
       "feature": "Intended users",
@@ -529,9 +543,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-003",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Intended users",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 42,
+        "unresolved": 4,
+        "action": "Keep common question",
+        "fresh_cells": 20
+      }
     },
     {
       "feature": "Patient population",
@@ -565,9 +586,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-004",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Patient population",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 42,
+        "unresolved": 4,
+        "action": "Keep common question",
+        "fresh_cells": 10
+      }
     },
     {
       "feature": "Diagnosis or assessment",
@@ -609,9 +637,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-005",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Diagnosis or assessment",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 28,
+        "unresolved": 17,
+        "action": "Keep relevant category",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Treatment planning",
@@ -655,9 +690,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-006",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Treatment planning",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 16,
+        "unresolved": 29,
+        "action": "Keep relevant category",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Medication safety",
@@ -698,9 +740,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-007",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Medication safety",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 6,
+        "unresolved": 40,
+        "action": "Keep relevant category",
+        "fresh_cells": 3
+      }
     },
     {
       "feature": "Clinical documentation",
@@ -745,9 +794,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-008",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Clinical documentation",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 20,
+        "unresolved": 26,
+        "action": "Keep relevant category",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Patient education or communication",
@@ -783,9 +839,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-009",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Patient education or communication",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 44,
+        "action": "Keep relevant category",
+        "fresh_cells": 1
+      }
     },
     {
       "feature": "Follow-up or monitoring",
@@ -831,9 +894,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-010",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Follow-up or monitoring",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 1,
+        "unresolved": 44,
+        "action": "Keep relevant category",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Other clinical task",
@@ -861,12 +931,20 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Merged detail",
+      "selected_for_main_framework": false,
       "stable_id": "feature-011",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Record other tasks in the clinical-purpose section rather than using a separate comparison feature.",
       "previous_feature_name": "Other clinical task",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "merged_into_stable_id": "feature-005",
+      "clinical_audit_20261028": {
+        "confirmed": 1,
+        "unresolved": 45,
+        "action": "Merge into existing field",
+        "fresh_cells": 1
+      }
     },
     {
       "feature": "Stages of care covered",
@@ -889,12 +967,20 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Merged detail",
+      "selected_for_main_framework": false,
       "stable_id": "feature-012",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Record connected care stages within Fit with clinical work; avoid a duplicate workflow row.",
       "previous_feature_name": "Stages of care covered",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "merged_into_stable_id": "feature-047",
+      "clinical_audit_20261028": {
+        "confirmed": 3,
+        "unresolved": 43,
+        "action": "Merge into existing field",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Free-text input",
@@ -934,9 +1020,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-013",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Free-text input",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 43,
+        "unresolved": 3,
+        "action": "Keep relevant category",
+        "fresh_cells": 10
+      }
     },
     {
       "feature": "Structured patient data",
@@ -974,9 +1067,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-014",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Structured patient data",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 12,
+        "unresolved": 33,
+        "action": "Keep relevant category",
+        "fresh_cells": 7
+      }
     },
     {
       "feature": "Medical images",
@@ -1016,9 +1116,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-015",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Medical images",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 7,
+        "unresolved": 36,
+        "action": "Keep relevant category",
+        "fresh_cells": 7
+      }
     },
     {
       "feature": "Physiological signals",
@@ -1057,9 +1164,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-016",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Physiological signals",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 1,
+        "unresolved": 45,
+        "action": "Keep relevant category",
+        "fresh_cells": 1
+      }
     },
     {
       "feature": "Audio input",
@@ -1101,9 +1215,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-017",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Audio input",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 8,
+        "unresolved": 38,
+        "action": "Keep relevant category",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Genetic data",
@@ -1139,9 +1260,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-018",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Genetic data",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 3,
+        "unresolved": 43,
+        "action": "Keep relevant category",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Source of data or cases",
@@ -1171,9 +1299,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-019",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Source of data or cases",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 44,
+        "unresolved": 2,
+        "action": "Keep common question",
+        "fresh_cells": 15
+      }
     },
     {
       "feature": "Tested languages",
@@ -1197,9 +1332,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-020",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Tested languages",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 8,
+        "unresolved": 38,
+        "action": "Keep common question",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Text response",
@@ -1223,9 +1365,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-021",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Text response",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 43,
+        "unresolved": 3,
+        "action": "Keep relevant category",
+        "fresh_cells": 11
+      }
     },
     {
       "feature": "Clinical document output",
@@ -1260,9 +1409,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-022",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Clinical document output",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 23,
+        "unresolved": 23,
+        "action": "Keep relevant category",
+        "fresh_cells": 12
+      }
     },
     {
       "feature": "Structured output",
@@ -1285,9 +1441,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-023",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Task, input or output option. Alternatives need not appear in most studies; compare within the appropriate category.",
       "previous_feature_name": "Structured output",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 14,
+        "unresolved": 32,
+        "action": "Keep relevant category",
+        "fresh_cells": 11
+      }
     },
     {
       "feature": "Spoken output",
@@ -1305,12 +1468,19 @@
       "support_basis": "Professor-template detail with new independent permitted-review support; selection remains optional",
       "new_definition_test_status": "Optional template detail; retained without claiming review recurrence",
       "review_frequency": null,
-      "selection": "Optional detail",
+      "selection": "Optional",
       "selected_for_main_framework": false,
       "stable_id": "feature-024",
-      "selection_reason": "Retained as optional; independent review support now exists, but no automatic promotion or feature-count change was made.",
+      "selection_reason": "Previously optional template detail; no promotion from this pilot.",
       "previous_feature_name": "Spoken output",
-      "source_type_check": "Permitted review support added; optional selection unchanged"
+      "source_type_check": "Permitted review support added; optional selection unchanged",
+      "selection_before_46_paper_audit": "Optional detail",
+      "clinical_audit_20261028": {
+        "confirmed": 0,
+        "unresolved": 46,
+        "action": "Keep optional",
+        "fresh_cells": 0
+      }
     },
     {
       "feature": "Delivery channel",
@@ -1333,12 +1503,19 @@
       "support_basis": "Professor-template detail with new independent permitted-review support; selection remains optional",
       "new_definition_test_status": "Optional template detail; retained without claiming review recurrence",
       "review_frequency": null,
-      "selection": "Optional detail",
+      "selection": "Optional",
       "selected_for_main_framework": false,
       "stable_id": "feature-025",
-      "selection_reason": "Retained as optional; independent review support now exists, but no automatic promotion or feature-count change was made.",
+      "selection_reason": "Previously optional template detail; no promotion from this pilot.",
       "previous_feature_name": "Delivery channel",
-      "source_type_check": "Permitted review support added; optional selection unchanged"
+      "source_type_check": "Permitted review support added; optional selection unchanged",
+      "selection_before_46_paper_audit": "Optional detail",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 41,
+        "action": "Keep optional",
+        "fresh_cells": 3
+      }
     },
     {
       "feature": "Dialogue format",
@@ -1362,9 +1539,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-026",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Dialogue format",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 6,
+        "unresolved": 40,
+        "action": "Keep when applicable",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Model or product name and version",
@@ -1400,9 +1584,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-027",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Model or product name and version",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 43,
+        "unresolved": 3,
+        "action": "Keep common question",
+        "fresh_cells": 36
+      }
     },
     {
       "feature": "Model openness",
@@ -1424,9 +1615,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-028",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Model openness",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 9,
+        "unresolved": 37,
+        "action": "Keep common question",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Prompt instructions and examples",
@@ -1452,9 +1650,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-029",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Prompt instructions and examples",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 32,
+        "unresolved": 14,
+        "action": "Keep common question",
+        "fresh_cells": 24
+      }
     },
     {
       "feature": "Model training or fine-tuning",
@@ -1476,9 +1681,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-030",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Model training or fine-tuning",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 4,
+        "unresolved": 41,
+        "action": "Keep when applicable",
+        "fresh_cells": 5
+      }
     },
     {
       "feature": "Retrieval of external information",
@@ -1503,9 +1715,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-031",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Retrieval of external information",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 13,
+        "unresolved": 32,
+        "action": "Keep when applicable",
+        "fresh_cells": 8
+      }
     },
     {
       "feature": "Knowledge sources",
@@ -1527,9 +1746,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-032",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Knowledge sources",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 17,
+        "unresolved": 29,
+        "action": "Keep when applicable",
+        "fresh_cells": 12
+      }
     },
     {
       "feature": "System structure",
@@ -1555,9 +1781,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-033",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "System structure",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 46,
+        "unresolved": 0,
+        "action": "Keep common question",
+        "fresh_cells": 17
+      }
     },
     {
       "feature": "Agent framework",
@@ -1580,9 +1813,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-034",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Agent framework",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 7,
+        "unresolved": 39,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 7
+      }
     },
     {
       "feature": "Number of agents",
@@ -1603,9 +1843,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-035",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Number of agents",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 15,
+        "unresolved": 6,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 8
+      }
     },
     {
       "feature": "Agent roles and assigned tasks",
@@ -1626,9 +1873,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-036",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Agent roles and assigned tasks",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 20,
+        "unresolved": 1,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 7
+      }
     },
     {
       "feature": "How agents work together",
@@ -1653,9 +1907,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-037",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "How agents work together",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 18,
+        "unresolved": 1,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Actions and required approval",
@@ -1682,9 +1943,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-038",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Allowed actions and independence",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 13,
+        "unresolved": 33,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 8
+      }
     },
     {
       "feature": "Task steps and planning",
@@ -1707,9 +1975,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-039",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Planning and task steps",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 23,
+        "unresolved": 23,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 11
+      }
     },
     {
       "feature": "Memory and how long it lasts",
@@ -1733,9 +2008,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-040",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Memory",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 14,
+        "unresolved": 32,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 9
+      }
     },
     {
       "feature": "Use of external tools",
@@ -1764,9 +2046,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-041",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Use of external tools",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 11,
+        "unresolved": 35,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Specialist clinical tools",
@@ -1788,9 +2077,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-042",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Specialist clinical tools",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 6,
+        "unresolved": 40,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 3
+      }
     },
     {
       "feature": "Code execution",
@@ -1808,12 +2104,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-043",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 1 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Code execution",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 1,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 0,
+        "not_reported": 44
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 1,
+        "not_reported": 44,
+        "not_applicable": 0,
+        "context_only": 1,
+        "proposed_only": 0,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "Correction during system use",
@@ -1834,9 +2147,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-044",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Feedback and correction",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 14,
+        "unresolved": 28,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 12
+      }
     },
     {
       "feature": "Reading or changing patient records",
@@ -1859,9 +2179,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-045",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Patient-record interaction",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 41,
+        "action": "Keep when applicable",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Integration with the clinical record system",
@@ -1883,9 +2210,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-046",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Connection to the clinical record system",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 9,
+        "unresolved": 36,
+        "action": "Keep when applicable",
+        "fresh_cells": 9
+      }
     },
     {
       "feature": "Fit with clinical work",
@@ -1909,9 +2243,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-047",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Fit with clinical work",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 17,
+        "unresolved": 29,
+        "action": "Keep common question",
+        "fresh_cells": 9
+      }
     },
     {
       "feature": "Encounter type",
@@ -1934,9 +2275,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-048",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Encounter type",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 8,
+        "unresolved": 38,
+        "action": "Keep when applicable",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Consent for system use or recording",
@@ -1957,9 +2305,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-049",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Patient consent",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 41,
+        "action": "Keep when applicable",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "Duration of use",
@@ -1982,9 +2337,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-050",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Duration of use",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 6,
+        "unresolved": 40,
+        "action": "Keep when applicable",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Frequency of use",
@@ -2000,12 +2362,19 @@
       "support_basis": "Professor-template adaptation; clinical LLM review-specific support not established in this pass",
       "new_definition_test_status": "Optional template detail; retained without claiming review recurrence",
       "review_frequency": null,
-      "selection": "Optional detail",
+      "selection": "Optional",
       "selected_for_main_framework": false,
       "stable_id": "feature-051",
-      "selection_reason": "Template-derived detail without mapped review observations in this extraction. Retain for optional use; do not describe as an established recurring review feature.",
+      "selection_reason": "Previously optional template detail; no promotion from this pilot.",
       "previous_feature_name": "Frequency of use",
-      "source_type_check": "Professor-template detail; not counted as review-derived"
+      "source_type_check": "Professor-template detail; not counted as review-derived",
+      "selection_before_46_paper_audit": "Optional detail",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 44,
+        "action": "Keep optional",
+        "fresh_cells": 1
+      }
     },
     {
       "feature": "Duration of each interaction",
@@ -2021,12 +2390,19 @@
       "support_basis": "Professor-template adaptation; clinical LLM review-specific support not established in this pass",
       "new_definition_test_status": "Optional template detail; retained without claiming review recurrence",
       "review_frequency": null,
-      "selection": "Optional detail",
+      "selection": "Optional",
       "selected_for_main_framework": false,
       "stable_id": "feature-052",
-      "selection_reason": "Template-derived detail without mapped review observations in this extraction. Retain for optional use; do not describe as an established recurring review feature.",
+      "selection_reason": "Previously optional template detail; no promotion from this pilot.",
       "previous_feature_name": "Duration of each interaction",
-      "source_type_check": "Professor-template detail; not counted as review-derived"
+      "source_type_check": "Professor-template detail; not counted as review-derived",
+      "selection_before_46_paper_audit": "Optional detail",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 44,
+        "action": "Keep optional",
+        "fresh_cells": 0
+      }
     },
     {
       "feature": "Use and adoption",
@@ -2049,9 +2425,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-053",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Use and adoption",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 41,
+        "action": "Keep when applicable",
+        "fresh_cells": 3
+      }
     },
     {
       "feature": "Implementation barriers",
@@ -2076,9 +2459,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-054",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Implementation barriers",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 9,
+        "unresolved": 37,
+        "action": "Keep common question",
+        "fresh_cells": 3
+      }
     },
     {
       "feature": "Study design",
@@ -2113,9 +2503,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-055",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Study design",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 46,
+        "unresolved": 0,
+        "action": "Keep common question",
+        "fresh_cells": 7
+      }
     },
     {
       "feature": "Evaluation sample",
@@ -2141,9 +2538,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-056",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Evaluation sample",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 44,
+        "unresolved": 2,
+        "action": "Keep common question",
+        "fresh_cells": 32
+      }
     },
     {
       "feature": "Where and how testing occurred",
@@ -2168,9 +2572,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-057",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Testing context",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 46,
+        "unresolved": 0,
+        "action": "Keep common question",
+        "fresh_cells": 13
+      }
     },
     {
       "feature": "Comparison condition",
@@ -2198,9 +2609,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-058",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Comparison condition",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 36,
+        "unresolved": 10,
+        "action": "Keep common question",
+        "fresh_cells": 7
+      }
     },
     {
       "feature": "Reference standard",
@@ -2223,9 +2641,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-059",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Reference standard",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 34,
+        "unresolved": 12,
+        "action": "Keep common question",
+        "fresh_cells": 18
+      }
     },
     {
       "feature": "Evaluation method",
@@ -2261,9 +2686,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-060",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Evaluation method",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 45,
+        "unresolved": 1,
+        "action": "Keep common question",
+        "fresh_cells": 14
+      }
     },
     {
       "feature": "Testing on new data or at another site",
@@ -2285,9 +2717,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-061",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Testing on independent data",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 41,
+        "action": "Keep common question",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Correctness",
@@ -2310,9 +2749,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-062",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Correctness",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 39,
+        "unresolved": 7,
+        "action": "Keep when applicable",
+        "fresh_cells": 18
+      }
     },
     {
       "feature": "Clinical suitability",
@@ -2333,9 +2779,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-063",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Clinical suitability",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 11,
+        "unresolved": 35,
+        "action": "Keep when applicable",
+        "fresh_cells": 8
+      }
     },
     {
       "feature": "Completeness",
@@ -2357,9 +2810,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-064",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Completeness",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 17,
+        "unresolved": 29,
+        "action": "Keep when applicable",
+        "fresh_cells": 11
+      }
     },
     {
       "feature": "Consistency of generated answers",
@@ -2381,9 +2841,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-065",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Output consistency",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 7,
+        "unresolved": 39,
+        "action": "Keep when applicable",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Reasoning quality",
@@ -2405,9 +2872,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-066",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Reasoning quality",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 4,
+        "unresolved": 42,
+        "action": "Keep when applicable",
+        "fresh_cells": 3
+      }
     },
     {
       "feature": "Readability",
@@ -2429,9 +2903,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-067",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Readability",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 7,
+        "unresolved": 39,
+        "action": "Keep when applicable",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Communication quality",
@@ -2452,12 +2933,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-068",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 4 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Communication quality",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 4,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 3,
+        "not_reported": 38
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 4,
+        "not_reported": 38,
+        "not_applicable": 0,
+        "context_only": 4,
+        "proposed_only": 0,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "Correct use of tools",
@@ -2479,9 +2977,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-069",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Correct use of tools",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 3,
+        "unresolved": 43,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 1
+      }
     },
     {
       "feature": "Task completion",
@@ -2503,9 +3008,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-070",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Task completion",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 44,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 1
+      }
     },
     {
       "feature": "Clinician time and workload",
@@ -2534,9 +3046,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-071",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Clinician time and workload",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 10,
+        "unresolved": 36,
+        "action": "Keep when applicable",
+        "fresh_cells": 8
+      }
     },
     {
       "feature": "Usability",
@@ -2560,9 +3079,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-072",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Usability",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 3,
+        "unresolved": 43,
+        "action": "Keep when applicable",
+        "fresh_cells": 2
+      }
     },
     {
       "feature": "User experience",
@@ -2586,9 +3112,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-073",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "User experience",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 10,
+        "unresolved": 36,
+        "action": "Keep when applicable",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Patient experience",
@@ -2610,12 +3143,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-074",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 1 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Patient experience",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 1,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 1,
+        "not_reported": 8
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 1,
+        "not_reported": 8,
+        "not_applicable": 34,
+        "context_only": 2,
+        "proposed_only": 1,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "Patient health outcomes",
@@ -2635,12 +3185,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-075",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 1 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Patient health outcomes",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 1,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 0,
+        "not_reported": 5
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 1,
+        "not_reported": 5,
+        "not_applicable": 25,
+        "context_only": 5,
+        "proposed_only": 10,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "Clinician wellbeing",
@@ -2661,12 +3228,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-076",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 2 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Clinician wellbeing",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 2,
+        "not_reported": 27
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 2,
+        "not_reported": 27,
+        "not_applicable": 0,
+        "context_only": 16,
+        "proposed_only": 1,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "System response time",
@@ -2690,9 +3274,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-077",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "System response time",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 7,
+        "unresolved": 39,
+        "action": "Keep when applicable",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Cost",
@@ -2715,12 +3306,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-078",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 5 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Cost",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 1,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 3,
+        "not_reported": 15
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 5,
+        "not_reported": 15,
+        "not_applicable": 0,
+        "context_only": 25,
+        "proposed_only": 0,
+        "not_established": 1,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "Human review and control",
@@ -2747,9 +3355,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-079",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Human review and control",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 12,
+        "unresolved": 33,
+        "action": "Keep common question",
+        "fresh_cells": 12
+      }
     },
     {
       "feature": "Stopping or asking for clinical help",
@@ -2773,9 +3388,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-080",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Stopping or asking for help",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 40,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Safety checks and observed errors",
@@ -2803,9 +3425,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-081",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Safety checks and errors",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 16,
+        "unresolved": 30,
+        "action": "Keep common question",
+        "fresh_cells": 6
+      }
     },
     {
       "feature": "Failure recovery",
@@ -2827,9 +3456,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-082",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Failure recovery",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 6,
+        "unresolved": 40,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 5
+      }
     },
     {
       "feature": "Privacy",
@@ -2851,9 +3487,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-083",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Privacy",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 19,
+        "unresolved": 27,
+        "action": "Keep common question",
+        "fresh_cells": 13
+      }
     },
     {
       "feature": "Security",
@@ -2872,12 +3515,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-084",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 2 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Security",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 2,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 2,
+        "not_reported": 43
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 2,
+        "not_reported": 43,
+        "not_applicable": 0,
+        "context_only": 1,
+        "proposed_only": 0,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     },
     {
       "feature": "Fairness and access",
@@ -2902,9 +3562,16 @@
       "selection": "Standard comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-085",
-      "selection_reason": "Common comparison question about clinical purpose, system, study or oversight. Apply the question to each paper; a reported value is not required for eligibility.",
+      "selection_reason": "Describes the clinical application or its evaluation. Ask across papers; missing reporting is a gap, not a failed capability test.",
       "previous_feature_name": "Bias, fairness and access",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Standard comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 40,
+        "action": "Keep common question",
+        "fresh_cells": 4
+      }
     },
     {
       "feature": "Links to supporting evidence",
@@ -2927,9 +3594,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-086",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "Links to supporting evidence",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 11,
+        "unresolved": 35,
+        "action": "Keep when applicable",
+        "fresh_cells": 9
+      }
     },
     {
       "feature": "How decisions are explained",
@@ -2951,9 +3625,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-087",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Useful comparison within its clinical task, implementation or evaluation setting; not a universal requirement.",
       "previous_feature_name": "How decisions are explained",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 7,
+        "unresolved": 39,
+        "action": "Keep when applicable",
+        "fresh_cells": 5
+      }
     },
     {
       "feature": "Record of actions",
@@ -2976,9 +3657,16 @@
       "selection": "Conditional comparison",
       "selected_for_main_framework": true,
       "stable_id": "feature-088",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Use within agent/tool/workflow examples as applicable. Do not use all 46 papers as the denominator for an agent-only capability.",
       "previous_feature_name": "Record of actions",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 10,
+        "unresolved": 36,
+        "action": "Keep for relevant systems",
+        "fresh_cells": 8
+      }
     },
     {
       "feature": "Accountability",
@@ -2998,12 +3686,29 @@
       "support_basis": "Review-derived field or unpacked category; professor-template structure adapted to clinical LLMs",
       "new_definition_test_status": "Included in targeted usability retest; see current retest provenance and unresolved checks",
       "review_frequency": null,
-      "selection": "Conditional comparison",
-      "selected_for_main_framework": true,
+      "selection": "Optional",
+      "selected_for_main_framework": false,
       "stable_id": "feature-089",
-      "selection_reason": "Distinct review-linked task, modality, mechanism or outcome. Fill when relevant to the application; uncommon reporting alone is not a reason to remove it.",
+      "selection_reason": "Targeted eight-field recheck found 5 qualifying examples. Useful when reported, but too sparse/setting-specific for the routine common comparison form. Retain source evidence; do not turn nonreporting into absence.",
       "previous_feature_name": "Accountability",
-      "source_type_check": "Only allowed source types in active mappings"
+      "source_type_check": "Only allowed source types in active mappings",
+      "selection_before_46_paper_audit": "Conditional comparison",
+      "clinical_audit_20261028": {
+        "confirmed": 5,
+        "unresolved": 0,
+        "action": "Keep optional after recheck",
+        "fresh_cells": 4,
+        "not_reported": 21
+      },
+      "optional_recheck_20261028": {
+        "confirmed": 5,
+        "not_reported": 21,
+        "not_applicable": 0,
+        "context_only": 18,
+        "proposed_only": 2,
+        "not_established": 0,
+        "decision": "Keep optional after recheck"
+      }
     }
   ],
   "basic_information": [
@@ -3118,17 +3823,18 @@
     "paper_information": 12,
     "comparison_fields": 89,
     "comparison_dimensions": 9,
-    "selected_comparison_fields": 85,
-    "optional_details": 4,
+    "selected_comparison_fields": 75,
+    "optional_details": 12,
     "standard_comparison_fields": 23,
-    "conditional_comparison_fields": 62
+    "conditional_comparison_fields": 52,
+    "merged_details": 2
   },
   "coding": {
     "Category": "Yes, Explicitly no, Not reported or Not applicable, plus page evidence. Several category rows may be Yes in one paper.",
     "Value": "Actual value or description, or Not reported / Not applicable.",
     "Outcome": "Evaluated or Not evaluated, with the metric, result, units and page. Not reported when evaluation status cannot be established."
   },
-  "counting_note": "Review frequencies are not recomputed from broad-parent observation links. Source counts are not systematic recurrence estimates. Primary-study pilot counts remain unchanged by this source-type restriction.",
+  "counting_note": "Confirmed means described or evaluated in checked evidence; these are minimum confirmed reporting counts. Unresolved cells are not negative votes. Category options and conditional features are not universal requirements.",
   "new_nonreview_testing_performed": true,
   "scope_note": "Clinical LLM/agent framework using only eligible review types. Broader-AI records remain context only; the original-study pilot is provisional and independent of review-type eligibility.",
   "review_observations": [
@@ -9740,22 +10446,7 @@
     }
   ],
   "source_note": "Only permitted-source observations remain active. Older review evidence, indices, correspondence and excluded sources are preserved in the ignored archive.",
-  "selection_policy": {
-    "review_collection": "Use the existing review collection as the basis; do not collect more reviews for this refinement. Final review eligibility and quality appraisal remain separate unresolved work.",
-    "goal": "Select clear, distinct, clinically relevant comparison fields before searching and selecting original studies.",
-    "decision_basis": [
-      "Existing review observation links or explicitly identified professor-template provenance",
-      "Clear meaning and distinct information",
-      "Explicit applicability to clinical LLM or agent applications",
-      "Pilot evidence used to clarify definitions, not to impose a universal frequency threshold"
-    ],
-    "tiers": {
-      "Standard comparison": "Ask of every clinical application; Not reported or Not applicable can be valid answers.",
-      "Conditional comparison": "Use for the relevant clinical task, input, agent design, deployment or outcome.",
-      "Optional detail": "Template-derived fields retained without treating them as established recurring review-derived features."
-    },
-    "research_selection_rule": "Papers must fit the clinical topic and agreed study eligibility rules; they need not contain every selected feature."
-  },
+  "selection_policy": "75 working main fields: 23 standard questions and 52 conditional fields; 12 optional fields; two former standalone rows folded into task/workflow descriptions. Decisions are reversible pilot refinements, not validation or PRISMA eligibility rules.",
   "refinement": {
     "source_type_restriction": true,
     "previous_version": "selection-refined-2026-10-28-v2",
@@ -9968,5 +10659,187 @@
     "new_clinical_source_observations": 65
   },
   "library_manifest": "papers/library_manifest.json",
-  "library_layout_note": "Source paths reorganized without changing feature definitions, selected fields or scientific results."
+  "library_layout_note": "Source paths reorganized without changing feature definitions, selected fields or scientific results.",
+  "clinical_audit": {
+    "file": "research/evidence/clinical_feature_test.json",
+    "papers": 46,
+    "source_cell_additions_or_rechecks": 658,
+    "scope": "Targeted source review across all 46 papers; carried evidence retained; not exhaustive negative extraction or independent double coding."
+  },
+  "optional_recheck": {
+    "date": "2026-10-28",
+    "features": 8,
+    "papers": 46,
+    "cells": 368,
+    "scope": "Single-reader targeted recheck of the eight optional moves only. Other framework cells were not newly re-extracted. Main-text reporting judgments do not prove system absence; external supplementary material not fetched.",
+    "decisions": [
+      {
+        "field": 42,
+        "feature": "Code execution",
+        "previous_confirmed": 1,
+        "total": 46,
+        "confirmed": 1,
+        "described": 1,
+        "evaluated": 0,
+        "not_established": 0,
+        "not_reported": 44,
+        "not_applicable": 0,
+        "explicitly_no": 0,
+        "context_only": 1,
+        "proposed_only": 0,
+        "source_ids": [
+          15
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 67,
+        "feature": "Communication quality",
+        "previous_confirmed": 2,
+        "total": 46,
+        "confirmed": 4,
+        "described": 0,
+        "evaluated": 4,
+        "not_established": 0,
+        "not_reported": 38,
+        "not_applicable": 0,
+        "explicitly_no": 0,
+        "context_only": 4,
+        "proposed_only": 0,
+        "source_ids": [
+          12,
+          44,
+          67,
+          72
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 73,
+        "feature": "Patient experience",
+        "previous_confirmed": 1,
+        "total": 46,
+        "confirmed": 1,
+        "described": 0,
+        "evaluated": 1,
+        "not_established": 0,
+        "not_reported": 8,
+        "not_applicable": 34,
+        "explicitly_no": 0,
+        "context_only": 2,
+        "proposed_only": 1,
+        "source_ids": [
+          67
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 74,
+        "feature": "Patient health outcomes",
+        "previous_confirmed": 1,
+        "total": 46,
+        "confirmed": 1,
+        "described": 0,
+        "evaluated": 1,
+        "not_established": 0,
+        "not_reported": 5,
+        "not_applicable": 25,
+        "explicitly_no": 0,
+        "context_only": 5,
+        "proposed_only": 10,
+        "source_ids": [
+          35
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 75,
+        "feature": "Clinician wellbeing",
+        "previous_confirmed": 2,
+        "total": 46,
+        "confirmed": 2,
+        "described": 0,
+        "evaluated": 2,
+        "not_established": 0,
+        "not_reported": 27,
+        "not_applicable": 0,
+        "explicitly_no": 0,
+        "context_only": 16,
+        "proposed_only": 1,
+        "source_ids": [
+          8,
+          19
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 77,
+        "feature": "Cost",
+        "previous_confirmed": 3,
+        "total": 46,
+        "confirmed": 5,
+        "described": 0,
+        "evaluated": 5,
+        "not_established": 1,
+        "not_reported": 15,
+        "not_applicable": 0,
+        "explicitly_no": 0,
+        "context_only": 25,
+        "proposed_only": 0,
+        "source_ids": [
+          17,
+          28,
+          59,
+          66,
+          70
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 83,
+        "feature": "Security",
+        "previous_confirmed": 2,
+        "total": 46,
+        "confirmed": 2,
+        "described": 2,
+        "evaluated": 0,
+        "not_established": 0,
+        "not_reported": 43,
+        "not_applicable": 0,
+        "explicitly_no": 0,
+        "context_only": 1,
+        "proposed_only": 0,
+        "source_ids": [
+          16,
+          66
+        ],
+        "decision": "Keep optional after recheck"
+      },
+      {
+        "field": 88,
+        "feature": "Accountability",
+        "previous_confirmed": 4,
+        "total": 46,
+        "confirmed": 5,
+        "described": 5,
+        "evaluated": 0,
+        "not_established": 0,
+        "not_reported": 21,
+        "not_applicable": 0,
+        "explicitly_no": 0,
+        "context_only": 18,
+        "proposed_only": 2,
+        "source_ids": [
+          3,
+          16,
+          23,
+          25,
+          35
+        ],
+        "decision": "Keep optional after recheck"
+      }
+    ],
+    "main_selection_unchanged": 75,
+    "independent_second_reader": false
+  }
 }
