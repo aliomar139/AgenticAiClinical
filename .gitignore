@@ -1,14 +1,29 @@
-# Local reference collections and historical work
+# Local history and reference material
 /archive/
-/consensus/
-/systematic-review-health/
-/systematic-review-healtch care/
-/Health Systematic Review_O/
-/sources/
-/Systematic_ReviewO.xlsx
+/papers/reference/*
+!/papers/reference/README.md
 /HANDOFF.md
+/sources/
+/Health Systematic Review_O/
+/systematic-review-healtch care/
 
-# Curated PDFs under papers/ are tracked; raw batches above stay local.
+# Non-selected and non-clinical source PDFs remain local-only
+/papers/reviews/not_selected/pdf/
+/papers/reviews/not_selected/md/*
+/papers/non_reviews/other/pdf/
+/papers/non_reviews/other/source/
+!/papers/reviews/not_selected/md/Alshehri_2023_A_Precise_Survey_on_Multi-agent_in.md
+!/papers/reviews/not_selected/md/Dorri_2018_Multi-Agent_Systems_A_Survey.md
+!/papers/reviews/not_selected/md/Eguia_2024_Clinical_Decision_Support_and_Natural_Language.md
+!/papers/reviews/not_selected/md/Khan_2024_Frameworks_for_procurement_integration_monitoring_and.md
+!/papers/reviews/not_selected/md/Lam_2022_Randomized_Controlled_Trials_of_Artificial_Intelligence.md
+!/papers/reviews/not_selected/md/Ng_2025_Evaluating_the_performance_of_artificial_intelligence-based.md
+!/papers/reviews/not_selected/md/Nweke_2025_Multi-Agent_AI_Systems_in_Healthcare_A.md
+!/papers/reviews/not_selected/md/Perkins_2024_Improving_Clinical_Documentation_with_Artificial_Intelligence.md
+!/papers/reviews/not_selected/md/Wang_2023_Human-Centered_Design_and_Evaluation_of_AI-Empowered.md
+!/papers/reviews/not_selected/md/Yim_2024_Preliminary_Evidence_of_the_Use_of.md
+!/papers/reviews/not_selected/md/Yin_2021_Role_of_Artificial_Intelligence_Applications_in.md
+!/papers/reviews/not_selected/md/Yusuf_2025_A_Systematic_Review_of_Multi-Agent_Systems.md
 
 # Local agent, editor and environment settings
 /.agents/
@@ -37,67 +52,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 [Dd]esktop.ini
-
-# Excluded review types retained in their original folders for local reference
-/papers/selected_reviews/Ahn_2026_Are_artificial_intelligence_AI_agents_ready.pdf
-/papers/selected_reviews/Alotaibi_2026_Agentic_AI_in_Healthcare_Current_Applications.pdf
-/papers/selected_reviews/Aydin_2024_Large_language_models_in_patient_education.pdf
-/papers/selected_reviews/Chen_2026_From_assistance_to_autonomy_AI_agent.pdf
-/papers/selected_reviews/Collaco_2026_Explainable_Agentic_Artificial_Intelligence_in_Healthcare.pdf
-/papers/selected_reviews/Collao_2026_The_role_of_agentic_artificial_intelligence.pdf
-/papers/selected_reviews/Gibson_2026_The_Role_of_Agentic_AI_in.pdf
-/papers/selected_reviews/Ho_2024_Qualitative_metrics_from_the_biomedical_literature.pdf
-/papers/selected_reviews/Iqbal_2025_Impact_of_large_language_model_ChatGPT.pdf
-/papers/selected_reviews/Kim_2026_From_nonagentic_large_language_models_to.pdf
-/papers/selected_reviews/Lin_2025_Roles_and_potential_of_Large_language.pdf
-/papers/selected_reviews/Njei_2026_Artificial_intelligence_agents_in_healthcare_research.pdf
-/papers/selected_reviews/Omar_2024_Large_language_models_in_medicine_A.pdf
-/papers/selected_reviews/Park_2024_Assessing_the_research_landscape_and_clinical.pdf
-/papers/selected_reviews/R29_Zhao_2026.pdf
-/papers/selected_reviews/R40_Hong_2026.pdf
-/papers/selected_reviews/Razaghi_2026_Transforming_clinical_documentation_with_ambient_artificial.pdf
-/papers/selected_reviews/Spieser_2026_A_Review_of_Multi-Agent_AI_Systems.pdf
-/papers/selected_reviews/Tong_2026_Agentic_AI_in_medicine_architectures_applications.pdf
-/papers/selected_reviews/Vrdoljak_2025_A_Review_of_Large_Language_Models.pdf
-/papers/selected_reviews/Woo_2026_The_use_of_large_language_models.pdf
-/papers/selected_reviews/Xie_2026_Ethical_issues_in_multi-agent_AI_systems.pdf
-/papers/selected_reviews/Xu_2025_Large_Language_Model_Agents_for_Biomedicine.pdf
-/papers/selected_reviews/Yu_2026_Multimodal_artificial_intelligence_agents_in_healthcare.pdf
-/papers/selected_reviews/Zheng_2025_Large_language_model-driven_agents_in_nursing.pdf
-/reviews_md/Ahn_2026_Are_artificial_intelligence_AI_agents_ready.md
-/reviews_md/Anisha_2024_Evaluating_the_Potential_and_Pitfalls_of.md
-/reviews_md/Aydin_2024_Large_language_models_in_patient_education.md
-/reviews_md/Cabello_2025_Critical_Appraisal_Tools_for_Evaluating_Artificial.md
-/reviews_md/Chen_2026_From_assistance_to_autonomy_AI_agent.md
-/reviews_md/Collaco_2026_Explainable_Agentic_Artificial_Intelligence_in_Healthcare.md
-/reviews_md/Collao_2026_The_role_of_agentic_artificial_intelligence.md
-/reviews_md/GarciaSanchez_2026_Use_of_ambient_AI_scribe_in.md
-/reviews_md/Gibson_2026_The_Role_of_Agentic_AI_in.md
-/reviews_md/Han_2024_Randomised_controlled_trials_evaluating_artificial_intelligence.md
-/reviews_md/Ho_2024_Qualitative_metrics_from_the_biomedical_literature.md
-/reviews_md/Iqbal_2025_Impact_of_large_language_model_ChatGPT.md
-/reviews_md/Khalid_2025_Agentic_AI_A_Review_Applications_and.md
-/reviews_md/Kim_2026_From_nonagentic_large_language_models_to.md
-/reviews_md/Lee_2024_Evaluating_the_Impact_of_Artificial_Intelligence.md
-/reviews_md/Lin_2025_Roles_and_potential_of_Large_language.md
-/reviews_md/Liu_2026_How_to_design_digital_health_interventions.md
-/reviews_md/Njei_2026_Artificial_intelligence_agents_in_healthcare_research.md
-/reviews_md/Omar_2024_Large_language_models_in_medicine_A.md
-/reviews_md/Park_2024_Assessing_the_research_landscape_and_clinical.md
-/reviews_md/Rahimi_2022_Application_of_Artificial_Intelligence_in_Shared.md
-/reviews_md/Razaghi_2026_Transforming_clinical_documentation_with_ambient_artificial.md
-/reviews_md/Ren_2026_Systematic_Literature_Reviews_With_Two_Multi-Agentic.md
-/reviews_md/Sharma_2022_Artificial_Intelligence_Applications_in_Health_Care.md
-/reviews_md/Spieser_2026_A_Review_of_Multi-Agent_AI_Systems.md
-/reviews_md/Tong_2026_Agentic_AI_in_medicine_architectures_applications.md
-/reviews_md/Tricco_2018_PRISMA_Extension_for_Scoping_Reviews_PRISMA-ScR.md
-/reviews_md/Vrdoljak_2025_A_Review_of_Large_Language_Models.md
-/reviews_md/Woo_2026_The_use_of_large_language_models.md
-/reviews_md/Xie_2026_Ethical_issues_in_multi-agent_AI_systems.md
-/reviews_md/Xu_2025_Large_Language_Model_Agents_for_Biomedicine.md
-/reviews_md/Yu_2026_Multimodal_artificial_intelligence_agents_in_healthcare.md
-/reviews_md/Zheng_2025_Large_language_model-driven_agents_in_nursing.md
-/reviews_md/baseline/R22_Alotaibi_2026.md
-/reviews_md/baseline/R29_Zhao_2026.md
-/reviews_md/baseline/R40_Hong_2026.md
-/reviews_md/deCock_2020_Effectiveness_of_Conversational_Agents_Virtual_Assistants.md

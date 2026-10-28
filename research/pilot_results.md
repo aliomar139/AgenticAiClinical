@@ -4,9 +4,24 @@
 
 This is a targeted usability check using existing provisional papers, before the original-study search and PRISMA selection. It does not show that all 85 fields recur in most papers. Some are common questions; others apply to particular tasks or systems.
 
+## Reviews recovered from the non-review batch
+
+Ten review files were relocated: Chen, Kaur and Li are now selected clinical-review candidates; Salem is a selected historical MAS survey. The other six are in the ignored general-review folder. Li is classified by its systematic methods and PRISMA reporting, not its generic title. The selected folder has 28 PDFs: 27 clinical-review candidates and one historical survey.
+
+| Review | Type / scope | Existing selected fields matched | Optional fields matched | Finding |
+| --- | --- | ---: | ---: | --- |
+| Chen | Systematic review / clinical | 24 | 0 | Strong alignment with evaluation methods, correctness, completeness, reasoning, tool-use quality and task completion. |
+| Kaur | Systematic review / clinical | 24 | 1 | Strong alignment with EHR integration, clinical workflow, workload, usability, oversight and evidence links. |
+| Li | Systematic review / clinical | 15 | 1 | Aligns with clinical stages/tasks, modalities, model identity/access, prompting, adaptation and resource details. |
+| Salem | Survey / historical context | 7 | 1 | Architecture and interaction overlap only; classical non-LLM context, not clinical LLM recurrence evidence. |
+
+These are targeted confirmed alignments, not exhaustive coverage scores. Unmatched fields are not marked absent. No main feature was added: the 85 selected fields remain. Spoken output and delivery channel now have permitted-review support but remain optional. Kaur’s interface ideas fit existing evidence-link, usability and oversight fields; Li’s model-size and compute descriptors fit existing supporting details.
+
+See [the page-level alignment data](evidence/additional_review_matches.json). The 46-example original-study extraction is still unfinished.
+
 ## Review-source restriction
 
-The active framework now uses only systematic reviews, meta-analyses and surveys. The main collection is 24 permitted-type candidates; 25 former candidates were removed. All 184 observations from excluded sources were removed from the active review evidence. Fourteen affected features were independently re-grounded in permitted sources already downloaded, so the 85-field selection remains. This changes review provenance, not the clinical-pilot counts below. See the [current collection](review_collection.md).
+The active framework now uses only systematic reviews, meta-analyses and surveys. The earlier restriction retained 24 candidates and removed 25 former candidates. The later additions above bring the clinical candidates to 27, plus one selected historical survey. All 184 observations from excluded sources were removed from the active review evidence. Fourteen affected features were independently re-grounded in permitted sources already downloaded, so the 85-field selection remains. This changes review provenance, not the clinical-pilot counts below. See the [current collection](review_collection.md).
 
 ## What was done
 
@@ -14,12 +29,12 @@ Six varied studies were used to check whether the revised questions distinguish 
 
 | Study | Why it was useful | What the retest clarified |
 | --- | --- | --- |
-| [Korom: AI-based Clinical Decision Support for Primary Care: A Real-World Study](../non_reviews_md/Korom_2025_AI-based_Clinical_Decision_Support_for_Primary.md) | LLM decision support | Live primary-care support: record access and integration are implemented; clinicians retain decisions. Developer feedback is not within-case self-correction. |
-| [Ong: Large language model as clinical decision support system augments medication safety in 16 clinical specialties](../non_reviews_md/Ong_2025_Large_language_model_as_clinical_decision.md) | LLM decision support | Medication-review simulation: fixed task decomposition differs from adaptive planning; triplicate answer similarity is a repeated-output assessment. |
-| [Ferber: Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology](../non_reviews_md/Ferber_2025_Development_and_validation_of_an_autonomous.md) | Agent/workflow | Single tool-using oncology agent: record one central agent and its role; imaging models remain tools. Fixed retrieval and model-chosen tool use coexist. |
-| [Zhao: An agentic system for rare disease diagnosis with traceable reasoning](../non_reviews_md/Zhao_2026_An_agentic_system_for_rare_disease.md) | Agent/workflow | Rare-disease agent system: distinguish host and server components, within-case memory, external cohort testing and traceable evidence. |
-| [Palm: Assessing the quality of AI-generated clinical notes: validated evaluation of a large language model ambient scribe](../non_reviews_md/Palm_2025_Assessing_the_quality_of_AI-generated_clinical.md) | Documentation | Ambient notes: internal note coherence and prejudicial wording are assessed; product integration is described, while the experiment is retrospective. |
-| [Fuster-Casanovas: Evaluating Patient and Professional Satisfaction and Documentation Time Reduction Through AI-Driven Automatic Clinical Note Generation in Primary Care: Proof-of-Concept Study](../non_reviews_md/VidalAlaball_2025_Assessing_Patient-Reported_Satisfaction_With_Care_and.md) | Documentation | Primary-care documentation: application/recording consent and clinician approval are explicit. Time was measured, but missing control times prevent a time-saving comparison. |
+| [Korom: AI-based Clinical Decision Support for Primary Care: A Real-World Study](../papers/non_reviews/clinical/md/Korom_2025_AI-based_Clinical_Decision_Support_for_Primary.md) | LLM decision support | Live primary-care support: record access and integration are implemented; clinicians retain decisions. Developer feedback is not within-case self-correction. |
+| [Ong: Large language model as clinical decision support system augments medication safety in 16 clinical specialties](../papers/non_reviews/clinical/md/Ong_2025_Large_language_model_as_clinical_decision.md) | LLM decision support | Medication-review simulation: fixed task decomposition differs from adaptive planning; triplicate answer similarity is a repeated-output assessment. |
+| [Ferber: Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology](../papers/non_reviews/clinical/md/Ferber_2025_Development_and_validation_of_an_autonomous.md) | Agent/workflow | Single tool-using oncology agent: record one central agent and its role; imaging models remain tools. Fixed retrieval and model-chosen tool use coexist. |
+| [Zhao: An agentic system for rare disease diagnosis with traceable reasoning](../papers/non_reviews/clinical/md/Zhao_2026_An_agentic_system_for_rare_disease.md) | Agent/workflow | Rare-disease agent system: distinguish host and server components, within-case memory, external cohort testing and traceable evidence. |
+| [Palm: Assessing the quality of AI-generated clinical notes: validated evaluation of a large language model ambient scribe](../papers/non_reviews/clinical/md/Palm_2025_Assessing_the_quality_of_AI-generated_clinical.md) | Documentation | Ambient notes: internal note coherence and prejudicial wording are assessed; product integration is described, while the experiment is retrospective. |
+| [Fuster-Casanovas: Evaluating Patient and Professional Satisfaction and Documentation Time Reduction Through AI-Driven Automatic Clinical Note Generation in Primary Care: Proof-of-Concept Study](../papers/non_reviews/clinical/md/VidalAlaball_2025_Assessing_Patient-Reported_Satisfaction_With_Care_and.md) | Documentation | Primary-care documentation: application/recording consent and clinician approval are explicit. Time was measured, but missing control times prevent a time-saving comparison. |
 
 ## Decisions about the selection
 

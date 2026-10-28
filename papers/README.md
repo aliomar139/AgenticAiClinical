@@ -1,7 +1,33 @@
 # Paper library
 
-[The working review set](selected_reviews/README.md) lists the 24 review candidates meeting the systematic review, meta-analysis or survey rule. Git tracks their canonical PDFs, the register and source Markdown for team access. Excluded review PDFs are kept in the ignored local archive, outside selected_reviews. Their Markdown texts remain in their original folders as ignored, untracked references and no longer contribute evidence. These are working candidates, not final quality-approved inclusions.
+All current paper sources and local reference collections are grouped here. PDF and Markdown files are separated within each group.
 
-Original-study candidates are in [non_reviews_md](../non_reviews_md/INDEX.md). The folder contains 76 paper texts plus its index. The [provisional feature pilot](../research/pilot_results.md) separates source roles and compares 46 clinical examples using the current definitions. These are practice examples, not final included studies or PRISMA decisions. Other database searches will provide the later research-paper pool. Raw PDFs remain in the local consensus/non_reviews folder, so no final original-study selection is implied here.
+```text
+papers/
+  reviews/
+    selected/       pdf/  md/
+    not_selected/   pdf/  md/
+  non_reviews/
+    clinical/       pdf/  md/
+    other/          pdf/  md/  source/
+  reference/
+    professor/
+    legacy/
+    earlier_studies/
+    duplicates/
+    versions/
+    imports/
+```
 
-The old twelve-review folders, seven pilot PDFs and background publications remain in the ignored local archive. Use [the project README](../README.md) for the current goal and progress.
+| Group | Records | Meaning |
+| --- | ---: | --- |
+| [Selected reviews](reviews/selected/README.md) | 28 | 27 clinical-review candidates plus one historical non-LLM survey. |
+| [Reviews not selected](reviews/not_selected/README.md) | 55 | Reference/context only; excluded review types do not contribute evidence. |
+| [Clinical research examples](non_reviews/clinical/README.md) | 46 | Provisional examples used for feature testing; extraction is unfinished. |
+| [Other candidates](non_reviews/other/README.md) | 20 | Other study types, methods and boundary cases; one HTML-only source. |
+
+Clinical/other placement is not final PRISMA inclusion or exclusion. Reviews and original studies have different roles: reviews support feature selection; original studies test whether the questions can be filled consistently.
+
+Git tracks selected review source pairs, the clinical-example source pairs, and the previously shared candidate/context Markdown texts. Non-selected review PDFs, excluded review texts, other-candidate PDFs/HTML and reference downloads remain local-only. Folder guides and [the machine-readable manifest](library_manifest.json) explain the complete local library.
+
+See [project progress](../README.md), [feature definitions](../research/dimensions.md), [review collection](../research/review_collection.md) and [pilot results](../research/pilot_results.md).
