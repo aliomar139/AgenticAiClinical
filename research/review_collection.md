@@ -28,11 +28,19 @@ De Cock and Garcia-Sanchez are protocols; Tricco is reporting guidance; Ren test
 
 The first targeted comparison pass covers **all 49 currently relevant candidate families**: 22 clinical-agent, 24 clinical-LLM and 3 focused sources. Yim also has a background-only source observation. **This completes breadth of mapping, not exhaustive full-text extraction or quality appraisal.**
 
-The structured file retains 425 source observations, including broad terms and observations excluded from counting. These are bookkeeping entries, not a feature count or quality score. [The grouped dictionary](dimensions.md) defines 95 provisional comparison fields and twelve basic information fields, with separate clinical-category counts and proposal-only support.
+The structured file retains 425 source observations, including broad terms and observations excluded from counting. These are bookkeeping entries, not a feature count or quality score. The earlier source dictionary retains 95 provisional comparison fields and twelve basic information fields, with separate clinical-category counts and proposal-only support.
 
 Support is counted once per source family per feature. A taxonomy, reviewed example, proposed control and measured outcome remain distinct evidence kinds. Missing mappings are not evidence of absence. The dictionary reports targeted mapped support rather than claiming an exhaustive collection-wide prevalence census.
 
-## Shorter proposed checklist ? 28 October 2026
+## Current framework: professor-aligned refinement
+
+The supplied professor corpus is under systematic-review-health/Health Systematic Review_O. Both workbook sheets and selected entries from three accompanying papers were inspected. [The current framework](dimensions.md) follows the template's dimensions, specific categories, explanations and mixed response types. The professor's older intervention papers are structural examples, not added clinical LLM review evidence.
+
+The refined form has 89 comparison rows in nine comparison dimensions, plus twelve paper-information fields. Task/input categories are unpacked; every row has a definition, response type and applicability rule. New coding options and template adaptations are not assigned inherited support counts. All 95 earlier candidates and their support are preserved, with a correspondence entry for each one under `professor_aligned_framework` in the evidence file.
+
+New definitions require actual recoding. No new feature testing of the 77 non-review Markdown files was performed during this refinement. Publication type, clinical scope and duplicate versions must be checked from content before testing.
+
+## Earlier 59-question proposal (superseded)
 
 [The proposed checklist](dimensions.md) now presents 36 general questions, twelve agent-specific questions and eleven clinical-use-specific questions, alongside twelve paper-information fields. The remaining 36 candidates are retained as details under relevant questions. All 95 original candidates, definitions, evidence and placement reasons remain in the structured evidence file under `proposed_checklist`.
 

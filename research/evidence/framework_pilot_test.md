@@ -1,5 +1,7 @@
 # Results of applying the proposed checklist
 
+**Earlier framework version:** this report applies the previous 59-question proposal. The user subsequently requested refinement against the professor's supplied workbook and papers. [The current definitions](../dimensions.md) have not yet been tested; the marks and counts below must not be transferred to the revised categories.
+
 **The checklist works as a comparison form. The strongest shared questions describe the clinical task, model, data and evaluation. Routine clinic-use questions need different examples before we can judge their consistency.**
 
 28 October 2026. Applied the [current checklist](../dimensions.md) to the seven established pilot originals. All 59 main questions were considered for each paper. The twelve information fields were carried forward with their earlier source locations. The 36 retained detail items were not systematically retested.
