@@ -1,6 +1,8 @@
 # Other research-paper candidates
 
-20 files outside the current main clinical comparison: methods, mixed benchmarks, education, perspectives, proposals and other boundary cases. These are provisional roles, not final PRISMA exclusions. One source is HTML rather than a PDF.
+Use this list for the 20 records outside the main clinical pilot. They include methods papers, mixed benchmarks, education studies, perspectives and proposals. One source is HTML instead of PDF.
+
+Their current folder does not decide final PRISMA exclusion.
 
 | Paper | Role / type | PDF | Markdown |
 | --- | --- | --- | --- |

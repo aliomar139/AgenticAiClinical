@@ -1,6 +1,8 @@
-# Provisional clinical research examples
+# Clinical research examples
 
-46 clinical examples used for feature testing. These include simulations, retrospective evaluations and care-workflow studies; they are not final PRISMA inclusions. Full 85-field extraction remains unfinished.
+Use this list to open the 46 pilot papers. They include simulations, tests on existing data and studies of clinical use. We used them to test how well the features describe research papers.
+
+Full extraction remains unfinished. These are provisional examples, not the final PRISMA-included studies.
 
 | Paper | Role / type | PDF | Markdown |
 | --- | --- | --- | --- |

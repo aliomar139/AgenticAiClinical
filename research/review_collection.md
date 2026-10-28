@@ -1,10 +1,10 @@
 # Review collection
 
-**Permitted types: systematic reviews, meta-analyses and surveys.** Scoping reviews, rapid reviews, narrative/conceptual reviews and unconfirmed general-review types stay outside the active framework. Type eligibility is separate from quality appraisal.
+Use systematic reviews, meta-analyses and surveys as review evidence. Keep scoping, rapid, narrative and conceptual reviews, and reviews with an unconfirmed type, outside the active framework. Check review quality separately from review type.
 
-The selected folder contains **28 PDFs: 27 clinical-review candidates and one historical non-LLM survey**. The registry also retains twelve permitted-type context records outside this selected folder.
+The selected folder contains 28 PDFs: 27 clinical-review candidates and one historical survey from before current LLM agents. The registry also keeps 12 eligible-type context records outside the selected folder.
 
-The earlier type restriction retained 24 of 49 main candidates and excluded 25. Three clinical reviews discovered in the non-review batch?Chen, Kaur and Li?were added. Salem was added as historical context only. No new downloads were needed. The six other misfiled reviews were moved to the ignored [general reviews folder](../papers/reviews/not_selected/README.md).
+The review-type check kept 24 of 49 main candidates and excluded 25. We added Chen, Kaur and Li after finding them in the research-paper batch. Salem provides historical context only. We used existing files, without new downloads. Six other reviews moved to the local [reviews not selected folder](../papers/reviews/not_selected/README.md).
 
 ## Selected clinical-review candidates
 
@@ -40,11 +40,11 @@ The earlier type restriction retained 24 of 49 main candidates and excluded 25. 
 
 ## Selected historical survey
 
-Salem (2015) is a permitted survey of classical multi-agent medical decision support. Its architecture and interface comparisons are relevant history, but it predates current LLM agents and does not contribute clinical LLM recurrence evidence. [Markdown](../papers/reviews/selected/md/Salem_2015_A_Survey_of_Multi-Agent_based_Intelligent.md) / [PDF](../papers/reviews/selected/pdf/Salem_2015_A_Survey_of_Multi-Agent_based_Intelligent.pdf).
+Salem (2015) is a permitted survey of classical multi-agent medical decision support. Its system and interface comparisons provide historical context. Do not count it as evidence of how often clinical LLM features appear. [Markdown](../papers/reviews/selected/md/Salem_2015_A_Survey_of_Multi-Agent_based_Intelligent.md) / [PDF](../papers/reviews/selected/pdf/Salem_2015_A_Survey_of_Multi-Agent_based_Intelligent.pdf).
 
 ## Other permitted-type context records
 
-These have not been promoted into the main clinical collection.
+Keep these as context; they are outside the main selected clinical collection.
 
 | Review | Type | Text |
 | --- | --- | --- |
@@ -63,10 +63,10 @@ These have not been promoted into the main clinical collection.
 
 ## Classification and source rules
 
-Chen and Kaur explicitly describe systematic-review methods. Li is classified from its database searches, explicit eligibility rules, screening, independently checked extraction and PRISMA reporting; its generic title does not itself establish the type. Its journal-citation selection threshold and best-model reporting require appraisal. Salem is context-only. Rapid reviews remain a separate type and were not silently admitted as systematic reviews.
+Chen and Kaur describe systematic-review methods. Li reports database searches, eligibility rules, screening, extraction checked by a separate reader and PRISMA reporting. We used these methods to classify it, rather than relying on its title. Its journal-citation cutoff and choice to report the best model results still need quality checks. Salem stays context only. Rapid reviews remain outside the eligible types.
 
-Tong explicitly identifies a scoping review and remains excluded. Paulino identifies a systematic literature review; Gridach identifies a survey. Yim remains context: systematic review with narrative synthesis, which differs from an unsystematic narrative review. Searching databases alone does not establish systematic status.
+Tong calls itself a scoping review and remains excluded. Paulino is a systematic literature review; Gridach is a survey. Yim stays as context: it uses systematic methods with narrative synthesis. That differs from a narrative review without systematic methods. A database search alone does not make a review systematic.
 
-The fourteen source gaps found during the earlier restriction were independently supported by permitted reviews; excluded-source work was not retained as evidence. New comparisons of Chen, Kaur and Li add 65 targeted clinical-source mappings to existing fields, without adding a main feature. See [the page-level alignment](evidence/additional_review_matches.json) and [results](pilot_results.md). These are targeted mappings, not exhaustive review coverage scores.
+Other eligible reviews supported the 14 source gaps found during the earlier type check. We did not keep excluded-source work as active evidence. Targeted checks of Chen, Kaur and Li added 65 links to existing features without adding a main feature. See [the page-level matches](evidence/additional_review_matches.json) and [pilot results](pilot_results.md). These checks do not measure complete coverage of each review.
 
-All 55 non-selected review records now live under papers/reviews/not_selected, with separate pdf/ and md/ folders. Excluded-source texts and all non-selected PDFs remain local-only; twelve previously shared permitted context texts remain tracked for existing source citations. The six reclassified general reviews belong to this reference group. No excluded review contributes to the active framework.
+All 55 non-selected review records are under `papers/reviews/not_selected`, in separate PDF and text folders. Non-selected PDFs and excluded review texts stay local. Twelve eligible context texts remain shared through Git for existing citations. The six reclassified general reviews are in this reference group. Excluded reviews do not supply active framework evidence.

@@ -1,6 +1,8 @@
 # Reviews not selected
 
-55 review records kept locally for reference/context. Not all are excluded by type: twelve are permitted-type context records outside the selected set. Excluded reviews do not contribute to the active evidence. Some permitted context texts remain tracked for existing citations; PDFs and excluded texts remain local-only.
+Use this list for reference papers outside the selected collection. There are 55 records, including 12 eligible-type reviews kept for context. Reviews of excluded types do not supply active framework evidence.
+
+Some eligible context texts remain shared through Git because existing citations use them. PDFs and excluded texts stay local.
 
 | Paper | Role / type | PDF | Markdown |
 | --- | --- | --- | --- |

@@ -1,32 +1,51 @@
 # Clinical LLMs and agents
 
-This project builds a framework for comparing LLM and agent applications in clinical healthcare, especially clinics, consultations and clinical workflows. It follows the professor?s extraction approach: dimensions group specific features, each feature has a definition, and original studies supply the comparison values.
+**Open [Working_V1.xlsx](outputs/Working_V1.xlsx). Start with Feature results.** This is the main framework and extraction workbook.
 
-## Current progress
+## How to use the framework
 
-Updated 28 October 2026.
+For each paper, fill in the common features and the features relevant to its topic. A paper may need more than one topic section.
 
-- Review evidence is restricted to systematic reviews, meta-analyses and surveys. The selected library has 27 clinical-review candidates and one historical non-LLM survey. Other reviews remain reference/context only.
-- The working framework now has 75 main comparison fields across nine dimensions, twelve paper-information fields and twelve optional details. Two former standalone rows are folded into task/workflow descriptions.
-- All 46 provisional clinical examples received a targeted source audit. It combines fresh checks with earlier evidence; many individual cells remain unresolved. Counts show confirmed reporting, not confirmed absence in the other papers.
-- The eight moves to optional have now received a 368-cell targeted recheck across 46 papers; all remain optional, with revised counts. Independent verification and broader unresolved cells remain. Later database searches and PRISMA selection are separate work.
-
-## Working files
-
-| File | Purpose |
+| Section | When to use it |
 | --- | --- |
-| [Paper library](papers/README.md) | All source PDFs, Markdown texts, selection groups and local references. |
-| [Feature definitions](research/dimensions.md) | Current dimensions, fields and applicability rules. |
-| [Review collection](research/review_collection.md) | Permitted source types, selected reviews and context records. |
-| [Pilot results](research/pilot_results.md) | Current feature counts, keep/optional/merge decisions and limitations. |
-| [Excel checklist](outputs/clinical_feature_test_20261028/feature_checklist.xlsx) | Ranked results, paper-by-feature marks, definitions and source evidence. |
-| [Clinical feature audit](research/evidence/clinical_feature_test.json) | Source values, page evidence, corrections and paper-level audit notes. |
-| [Framework evidence](research/evidence/framework.json) | Allowed review observations and source mappings. |
-| [Review registry](research/evidence/review_registry.json) | Review identities, current paths, types and scope. |
-| [Library manifest](papers/library_manifest.json) | Current locations and group membership for all library records. |
+| Shared core | Every paper. Record its clinical purpose, users, data, system and study methods. |
+| LLM design and interaction | Record model training, outside knowledge, languages, conversation and explanations when relevant. |
+| Agents, tools and actions | Record agents, tools, steps, memory and actions. A fixed sequence of steps can also use tools. |
+| Clinical workflow and deployment | Record how the system fits into care, including consent, adoption, security, responsibility and resources. |
+| Output and task evaluation | Record how the paper measures answer quality or task performance. |
+| User and patient effects | Record effects on clinicians, users or patients, such as workload, wellbeing and health outcomes. |
 
-## Paper groups
+Version 1 has 61 comparison rows across nine dimensions: 23 common and 38 specialized. Some rows group related features or possible values, so 61 is not a count of individual features. Record each part of a grouped row separately. Two extra details, frequency of use and length of each interaction, remain supplementary because we have not established their links to the eligible reviews.
 
-Reviews are split into selected and not selected. Research-paper candidates are split into provisional clinical examples and other candidates. Each group has pdf/ and md/ folders. These original-study groups do not constitute final PRISMA inclusion or exclusion.
+Keep a useful specialized feature even if few papers report it. Reporting counts help describe the pilot; they do not decide which features stay. If a paper does not measure something, that alone does not make it Not applicable.
 
-The [library guide](papers/README.md) explains what Git tracks. Selected source pairs and clinical-example source pairs are shared with the team. Excluded/local reference material stays on disk and is ignored. The professor?s collection, earlier study PDFs, duplicate downloads and original import records are under papers/reference. Historical work stays under archive. HANDOFF.md is local-only.
+## Current standing
+
+1. We drew candidate features from the selected review library: 27 clinical-review candidates and one historical survey used only for context.
+2. We tested how well the features describe 46 clinical research papers. Some source readings and missing values still need checking.
+3. The Version 1 feature design is finalized. All 89 original candidates have a decision and reason; 87 appear in the main framework and two remain supplementary.
+4. Formal searching, eligibility rules and PRISMA screening come next. The 46 pilot papers are a practice set, not the final included studies. A separate reader still needs to check the evidence.
+
+To use the workbook:
+
+1. Read Feature results for the final features, groups and recording rules.
+2. Use Extraction form for each paper and system setup. Enter each component's value, evidence status and source page separately.
+3. Open Candidate audit, columns S and T, to see why each original candidate was kept, grouped or made supplementary.
+
+The form is manual. Filling it does not update the existing pilot matrix.
+
+## Supporting files
+
+The updated [taxonomy and dimension matrix](docs/dimension_matrix.docx), [review values](docs/step3_review_values_table.xlsx) and [review comparability](docs/review_comparability.xlsx) keep the supplied originals' layouts. They describe the review library. The original templates are in `docs/reference/`; [docs/README.md](docs/README.md) explains which copies to use.
+
+| Location | Purpose |
+| --- | --- |
+| [research/dimensions.md](research/dimensions.md) | Feature definitions and instructions for filling the form. |
+| [research/pilot_results.md](research/pilot_results.md) | Candidate decisions, reporting counts and limits of the pilot. |
+| [research/evidence/](research/evidence/README.md) | Underlying data, source evidence and CSV files. |
+| [papers/](papers/README.md) | Source papers and protected reference files. |
+| `archive/` | Local backups, checks and older versions. |
+
+We kept all original IDs and evidence. Version 1 is ready to use as a working design, but full extraction and independent checking remain unfinished. Future papers may need new values or justified changes; record those changes as you work.
+
+Next: draft the search strategy and eligibility rules for PRISMA. The local HANDOFF.md contains the restart notes. Changes remain uncommitted; cleanup did not commit or push anything.

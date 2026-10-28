@@ -1,7 +1,7 @@
 # Research-paper candidates
 
-[Clinical](clinical/README.md): 46 provisional clinical examples used for the feature pilot.
+Open [Clinical](clinical/README.md) for the 46 papers used in the feature pilot. Open [Other](other/README.md) for the 20 remaining candidates.
 
-[Other](other/README.md): 20 remaining candidates and boundary examples.
+Each group separates PDFs from Markdown text; the HTML source is in `other/source/`. Ten reviews were moved out of the imported 76-file batch, leaving 66 records here. We kept the pilot IDs.
 
-Each group has pdf/ and md/ folders; the one HTML-only source is under other/source/. Ten reviews were moved out of the original 76-file batch, leaving 66 records here. Pilot IDs are preserved. These are practice candidates, not final PRISMA inclusions/exclusions, and full feature extraction remains unfinished.
+These folders do not decide final PRISMA inclusion or exclusion. Full feature extraction remains unfinished.

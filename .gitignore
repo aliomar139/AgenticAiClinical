@@ -52,3 +52,13 @@ __pycache__/
 .DS_Store
 Thumbs.db
 [Dd]esktop.ini
+
+# Generated dependencies, inspection output and tool caches
+node_modules/
+.artifact-tool/
+.ruff_cache/
+.mypy_cache/
+*.inspect.ndjson
+
+# Keep final artifacts and docs/reference templates trackable.
+# Put render previews and superseded outputs under the ignored /archive/.

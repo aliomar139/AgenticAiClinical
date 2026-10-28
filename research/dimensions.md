@@ -1,24 +1,176 @@
-# Clinical LLM and agent feature framework
+# Working Version 1: common and topic-specific features
 
-**Current working selection: 75 main features in nine dimensions, plus 12 paper-information fields.**
+**Open [Working_V1.xlsx](../outputs/Working_V1.xlsx). Fill in Shared core, then the topic sections that apply to the paper.**
 
-The 46-paper pilot moved eight sparse fields to optional and folded two duplicate rows into task/workflow descriptions. Twelve optional fields remain available, including the four previously optional details. The original 89 stable feature records and review references are preserved in the structured data.
+There are 61 comparison rows: 23 common and 38 specialized, across nine dimensions. Some rows group related features or possible values. The five topic sections help you find the relevant rows; a paper may need several sections. The form also has 12 paper-information fields and two supplementary details about use.
 
-Dimensions group similar features. A feature can be a question with an actual answer, a clinical task/input option, or a measured outcome. It is not a capability that every paper must have.
+## What the terms mean
 
-## How to use it
+A dimension is a broad group of features. A feature is something we record about a paper or system, and a value is what the paper reports. For example, System and agent design is a dimension, Memory is a feature, and Within-case memory is a value.
 
-- Ask the 23 standard questions across papers; use the 52 conditional fields where relevant.
-- Record the actual value and source page. For outcomes, record the measure and result; evaluated does not mean improved.
-- Keep unclear reporting separate from explicit absence. Most unconfirmed cells still need checking; they are not X marks.
-- Agent and documentation sections use the relevant papers, not all 46 as universal requirements.
-- Framework provenance still uses only systematic reviews, meta-analyses and surveys.
+All 89 original candidates remain in the records. The main framework covers 87 as features or options; two remain supplementary because their links to eligible reviews are not established. Candidate audit columns S and T explain every decision. Keep separate values, evidence statuses and source pages for each part of a grouped row.
 
-See [pilot results](pilot_results.md) for every feature count and decision. The [structured audit](evidence/clinical_feature_test.json) preserves source values, pages, corrections and unresolved cells.
+## How to decide what applies
+
+1. Check all common features. A common feature is something to record, not a capability every system must have.
+2. Choose topic sections based on the system's tasks, behavior and users. A fixed sequence can use tools; several sections can apply to one paper.
+3. Check each feature in those sections. Use Not applicable only when it falls outside the study's scope, and explain why. Missing measurement alone is not a reason.
+4. Keep useful specialized features even when rare. A clear meaning, review support and a clear recording rule matter more than the number of pilot papers reporting it.
+5. Record the actual result, including no improvement. Keep unreported information, explicit absence and unfinished checks separate.
+
+The review library contains 27 clinical-review candidates and one historical survey used only for context. The 46 research papers test how well the features describe papers. Their counts show what we have confirmed so far. Agent and documentation groups overlap and do not cover every relevant paper, so do not add their totals or invent rates for other groups.
+
+The earlier frequency cutoffs no longer decide inclusion. Old cutoff indicators remain only as history. Frequency of use and length of each interaction are supplementary because review links are unestablished, not because they are rare. Their evidence is still available.
+
+The Version 1 design is finalized. Full extraction, checking by a separate reader, formal searching and PRISMA screening remain unfinished. Record any justified changes when using the framework on new papers.
+
+## Sections and features
+
+Each count shows how many pilot papers have at least one confirmed part of that row. It does not show that every part is confirmed, or how common the feature is in all research. Keep rare features when useful. The linked reviews give examples of source support; framework.json holds all recorded links.
+
+### Shared core
+
+Check every paper. State when information is missing or unclear.
+
+| Feature / feature group | Dimension | Definition and filling rule | Named components / options | When applicable | Confirmed / 46 | Review provenance (example) |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Clinical specialty | Clinical purpose and users | Record the clinical specialty or condition. | Clinical specialty | Every paper. Record missing or unclear information. | 46 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Care setting | Clinical purpose and users | Record where the system is meant to be used and where it was used. Label simulations. | Care setting | Every paper. Record missing or unclear information. | 41 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
+| Intended users | Clinical purpose and users | Record who operates the system or receives its output. | Intended users | Every paper. Record missing or unclear information. | 42 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Patient population | Clinical purpose and users | Describe the patients or cases in the study. | Patient population | Every paper. Record missing or unclear information. | 42 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+| Clinical purpose and tasks | Clinical purpose and users | State the clinical purpose and select all reported tasks, including other tasks. | Diagnosis or assessment; Treatment planning; Medication safety; Clinical documentation; Patient education or communication; Follow-up or monitoring; Other clinical task | Every paper. Record missing or unclear information. | 46 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
+| Clinical input | Clinical input data | Record each type of data the system actually receives, its format and its source. | Free-text input; Structured patient data; Medical images; Physiological signals; Audio input; Genetic data | Every paper. Record missing or unclear information. | 46 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Source of data or cases | Clinical input data | Name the datasets or sites. State whether cases are real or synthetic, with the country and study period when reported. | Source of data or cases | Every paper. Record missing or unclear information. | 44 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
+| Clinical output | Outputs and interaction | Record the output content, document type and format separately. Include spoken output when used. | Text response; Clinical document output; Structured output; Spoken output | Every paper. Record missing or unclear information. | 44 | [Tian, p. 4](../papers/reviews/selected/md/Tian_2026_Large_Language_Models_in_Colorectal_Cancer.md) |
+| Model or clinical product | LLM model and knowledge | Record the product, model and tested version or setup separately. Also record whether access is restricted, model weights are open, or another access arrangement is stated. | Model or product name and version; Model openness | Every paper. Record missing or unclear information. | 43 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Prompting approach | LLM model and knowledge | Record instructions, role prompts, templates and examples. | Prompt instructions and examples | Every paper. Record missing or unclear information. | 32 | [Ghnemat, p. 14](../papers/reviews/selected/md/Ghnemat_2026_Large_language_models_for_clinical_artificial.md) |
+| System structure | System and agent design | Use the described behavior to identify a standalone model, fixed sequence, single agent, agent team or mixed system. | System structure | Every paper. Record missing or unclear information. | 46 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
+| Actions and human oversight | System and agent design | Record which actions the system suggests and which it carries out. State who reviews them during use and who can approve, stop or change them. | Actions and required approval; Human review and control | Every paper. Record missing or unclear information. | 17 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+| Place in clinical workflow | Clinical integration and use | Describe where the system enters care, the encounter type, care stages, handoffs and interface. Separate planned use from observed use. | Fit with clinical work; Encounter type; Stages of care covered; Delivery channel | Every paper. Record missing or unclear information. | 19 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Study design | Study and evaluation design | Record the authors' study design and how people or cases entered each group. Keep any uncertainty about the design visible. | Study design | Every paper. Record missing or unclear information. | 46 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
+| Evaluation sample | Study and evaluation design | Record sample sizes and what was counted in each group or task. Note repeated observations and shared patients or cases. | Evaluation sample | Every paper. Record missing or unclear information. | 44 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Testing conditions | Study and evaluation design | State whether testing used stored data, simulations, past records, silent testing during care, or outputs used in patient care. | Where and how testing occurred | Every paper. Record missing or unclear information. | 46 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
+| Comparison condition | Study and evaluation design | Name what the system was compared with and describe each tested group. State when there was no comparison. | Comparison condition | Every paper. Record missing or unclear information. | 36 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
+| Reference standard | Study and evaluation design | Record where the expected answers came from, how experts judged them and how disagreements were resolved, when relevant. | Reference standard | Every paper. Record missing or unclear information. | 34 | [Shool, p. 3](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| Evaluation method | Study and evaluation design | Record the measures or instruments, who assessed results and their expertise, whether they knew the study group, and whether the study used numbers, interviews or both. | Evaluation method | Every paper. Record missing or unclear information. | 45 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
+| Independent-data or site testing | Study and evaluation design | Record whether test data were separate from development data. Keep testing on held-out data separate from testing at a new institution or on a new patient group. | Testing on new data or at another site | Every paper. Record missing or unclear information. | 5 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
+| Safety checks and observed errors | Safety and oversight | Record safety measures actually used, measured errors or unsafe outputs, and proposed protections separately. Include the number of cases tested. | Safety checks and observed errors | Every paper. Record missing or unclear information. | 16 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+| Privacy and data handling | Safety and oversight | Describe how confidential data were handled and protected. State whether this concerned research or actual clinical use. | Privacy | Every paper. Record missing or unclear information. | 19 | [Xu, p. 28](../papers/reviews/selected/md/R04_Xu_2026.md) |
+| Fairness and access | Safety and oversight | Record differences between groups or in access, how they were assessed, and steps taken to reduce them. State when reporting is unclear. | Fairness and access | Every paper. Record missing or unclear information. | 5 | [Hassan, p. 4](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+
+### LLM design and interaction
+
+Check the features relevant to how the LLM was trained, what knowledge it uses and how it interacts or explains answers.
+
+| Feature / feature group | Dimension | Definition and filling rule | Named components / options | When applicable | Confirmed / 46 | Review provenance (example) |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Tested languages | Clinical input data | Record languages actually processed or evaluated. | Tested languages | Systems processing clinical-language input or output.  | 8 | [Shool, p. 3](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| External knowledge and retrieval | LLM model and knowledge | Name outside knowledge sources. Separately record whether and how the system retrieves information during use. | Retrieval of external information; Knowledge sources | Check whether outside knowledge is used. | 18 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
+| Links to supporting evidence | Safety and oversight | Record links or citations to identifiable sources and whether anyone checked them. | Links to supporting evidence | Evidence-based clinical outputs. | 11 | [Yao, p. 4](../papers/reviews/selected/md/Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows.md) |
+| Explanation of decisions | Safety and oversight | Describe how the system explains decisions and any assessment of those explanations. | How decisions are explained | Systems presenting explanations. | 7 | [Prakash, p. 8](../papers/reviews/selected/md/Prakash_2026_A_Systematic_Review_of_Agentic_AI.md) |
+| Dialogue and interaction | Outputs and interaction | Record whether the system gives one response, supports a conversation or uses another format. State who can ask clarifying questions. | Dialogue format | Systems producing responses or supporting interaction. | 6 | [Xu, p. 6](../papers/reviews/selected/md/R04_Xu_2026.md) |
+| Model training or fine-tuning | LLM model and knowledge | Record any extra training for this application, including the component trained, data and method. Keep training separate from prompting and retrieval. Training a router does not establish that the LLM was trained. | Model training or fine-tuning | LLM applications where application-specific model adaptation is relevant. | 4 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
+
+### Agents, tools and actions
+
+Use this section for systems with agents, several steps, tools, actions or stored information. A fixed sequence or single model can also use tools. Team features apply only to agent teams.
+
+| Feature / feature group | Dimension | Definition and filling rule | Named components / options | When applicable | Confirmed / 46 | Review provenance (example) |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Agent configuration | System and agent design | Record the software agent count, each agent role and the framework separately. | Agent framework; Number of agents; Agent roles and assigned tasks | Single agents and agent teams. | 21 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
+| Agent collaboration | System and agent design | For teams, describe communication, handoffs and how agents handle disagreement or reach agreement. | How agents work together | Agent teams. | 18 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
+| Task steps and planning | System and agent design | List the steps. State whether a fixed rule, the model or both choose the next step. | Task steps and planning | Multi-step systems. | 23 | [Prakash, p. 8](../papers/reviews/selected/md/Prakash_2026_A_Systematic_Review_of_Agentic_AI.md) |
+| Memory and retained state | System and agent design | Describe what information is kept, where it is stored and how long it lasts. Separate memory within one case from memory across visits. | Memory and how long it lasts | Stateful or multi-step systems. | 14 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
+| External and clinical tools | System and agent design | Name the tools actually called and what they do. State whether fixed rules or the model select them. For code execution, record the language, function, restrictions and protected execution environment. A restricted calculator does not establish unrestricted code generation. | Use of external tools; Specialist clinical tools; Code execution | Systems using tools; Systems using specialist tools; Systems executing code. | 12 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
+| Correction during use | System and agent design | Describe feedback received during use, what triggers it and how it changes an answer or action. | Correction during system use | Systems with a feedback loop. | 14 | [Prakash, p. 8](../papers/reviews/selected/md/Prakash_2026_A_Systematic_Review_of_Agentic_AI.md) |
+| Failure recovery | Safety and oversight | Describe what triggers error recovery and the built-in fallback or return to an earlier state. | Failure recovery | Action/tool systems. | 6 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+| Record of actions | Safety and oversight | Describe saved tool calls, decisions and handoffs that allow a reader to follow what the system did. | Record of actions | Multi-step or action systems. | 10 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+| Correct use of tools | Evaluation outcomes | Record how tool choice, input arguments and execution were checked, with the results. Keep this separate from whether the final answer was correct. | Correct use of tools | Systems invoking tools. | 3 | [Xu, p. 27](../papers/reviews/selected/md/R04_Xu_2026.md) |
+| Task completion | Evaluation outcomes | State the intended end point, success rule, number of tasks tested and result. Completing a task and giving a correct answer are separate outcomes. | Task completion | Multi-step or action-based systems. | 2 | [Xu, p. 27](../papers/reviews/selected/md/R04_Xu_2026.md) |
+| Stopping or asking for clinical help | Safety and oversight | Record when the system declines to decide, asks for missing clinical information or refers to a clinician. State the trigger and who receives the request. Stopping an agent discussion only to save computing work does not count as clinical referral. | Stopping or asking for clinical help | Systems making decisions or taking actions. | 2 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+
+### Clinical workflow and deployment
+
+Use this section when a system is intended for or used in clinical work, connects to records, records encounters, or is studied during introduction into care. Label planned and actual use separately.
+
+| Feature / feature group | Dimension | Definition and filling rule | Named components / options | When applicable | Confirmed / 46 | Review provenance (example) |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Clinical record connection and operations | Clinical integration and use | Record the technical connection to the electronic health record separately from searching, reading, writing or updating records. State whether use was offline, simulated or live. | Reading or changing patient records; Integration with the clinical record system | Record-interacting systems; Systems intended for EHR integration. | 9 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Duration of observed use | Clinical integration and use | Record how long people actually used the system, who used it and where. | Duration of use | Observed-use studies. | 6 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Implementation barriers | Clinical integration and use | Record practical obstacles. Separate observed findings from obstacles discussed without testing. | Implementation barriers | All. | 9 | [Hao, p. 12](../papers/reviews/selected/md/Hao_2025_Large_language_model_integrations_in_cancer.md) |
+| Consent for system use or recording | Clinical integration and use | Record what patients agreed to, such as using the application or recording the encounter, and how consent was obtained. Consent to research or an ethics waiver alone does not establish consent to application use or recording. | Consent for system use or recording | Patient-facing, recording or deployed applications. | 2 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Use and adoption | Clinical integration and use | Record starting use, continued use, engagement or stopping use. Include how many people were eligible and the period observed. | Use and adoption | Studies with actual intended-user use/exposure. | 5 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Cost or resource use | Evaluation outcomes | Record the amount, units and what the cost covers. Keep model costs separate from care costs, and money separate from tokens, calls or simulated resources. | Cost | Applications consuming monetary, API/token or other resources; identify units and simulated versus measured scope. | 5 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
+| Specific security controls | Safety and oversight | Name access controls, permissions or attacks used in testing. State whether each control was described, implemented or tested. General privacy claims alone do not establish a security control. | Security | Action/data systems. | 2 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+| Accountability and clinical responsibility | Safety and oversight | State who is responsible for checking actions or clinical decisions. Separate intended responsibility from responsibility assigned during use, and keep it separate from the technical power to stop or change the system. | Accountability | Clinical-use/action systems. | 5 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
+
+### Output and task evaluation
+
+Use this section for systems producing answers or documents, showing reasoning, communicating or carrying out tasks. Choose outcomes that match the task, even if the paper did not measure them.
+
+| Feature / feature group | Dimension | Definition and filling rule | Named components / options | When applicable | Confirmed / 46 | Review provenance (example) |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Correctness | Evaluation outcomes | Record the measure, expected-answer source, number tested, study group and result. | Correctness | Correctness evaluations. | 39 | [FilaliAnsary, p. 2](../papers/reviews/selected/md/FilaliAnsary_2025_Clinical_decision_support_using_large_language.md) |
+| Clinical suitability | Evaluation outcomes | Record how clinical suitability was judged, who judged it and the result. | Clinical suitability | Clinical-output evaluations. | 11 | [Shool, p. 8](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| Completeness | Evaluation outcomes | Record what information or actions were required, what was missing, how it was scored and the result. | Completeness | Output or action evaluations. | 17 | [Shool, p. 7](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| Readability | Evaluation outcomes | Record how reading level or clarity was measured and the result. | Readability | Text or patient-facing output evaluations. | 7 | [Shool, p. 7](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| Consistency of generated answers | Evaluation outcomes | Separate stability across repeated runs or changed conditions from consistency within one answer or note. Record the type, measure and result for each. A result for one does not establish the other. | Consistency of generated answers | Systems generating answers or notes, where repeated-run stability or within-output coherence is relevant. | 7 | [Shool, p. 6](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| Reasoning quality | Evaluation outcomes | Record how reasoning was judged, who judged it and the result. Showing reasoning does not prove it is good or that it explains how the model reached the answer. | Reasoning quality | Systems producing clinical reasoning or reasoned recommendations. | 4 | [Shool, p. 7](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
+| Communication quality | Evaluation outcomes | Record what was rated, such as empathy, tone or communication quality. State whether this concerned dialogue, a report or clinician communication, who rated it, the instrument and the result. | Communication quality | Systems supporting dialogue, reports or patient-clinician communication. | 4 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
+| System response time | Evaluation outcomes | Record measured runtime or response delay, units, hardware, test conditions and result. Keep it separate from consultation length and clinician time saved. | System response time | Applications where system runtime/latency is relevant. | 7 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
+
+### User and patient effects
+
+Use this section when relevant users or patients experienced the system. Check outcomes relevant to those people even if unmeasured. Keep actors, actual users and patients receiving care separate.
+
+| Feature / feature group | Dimension | Definition and filling rule | Named components / options | When applicable | Confirmed / 46 | Review provenance (example) |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Clinician time and workload | Evaluation outcomes | Record the staff time or workload measure, units, comparison and result. | Clinician time and workload | User/workflow studies. | 10 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| User evaluation | Evaluation outcomes | Record ease of use separately from satisfaction or experience. Name each measure and who answered it. | Usability; User experience | User studies. | 12 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Patient experience | Evaluation outcomes | Record actual patients' experience of care or system use, what they experienced, the instrument and the result. Keep feedback from actors separate. | Patient experience | Actual patient exposure to system use or AI-assisted care; actor-only feedback is separate. | 1 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+| Patient health outcomes | Evaluation outcomes | Record actual health, function, harm or other clinical outcomes, follow-up, comparison and result. Include nonsignificant results. Benchmark scores and expert judgments of usefulness do not establish patient outcomes. | Patient health outcomes | Actual patient clinical exposure to system use or AI-assisted care; offline prediction scores are separate. | 1 | [Artsi, p. 8](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
+| Clinician wellbeing | Evaluation outcomes | Record wellbeing or burnout measures, or the interview method and findings. Workload or satisfaction alone does not establish wellbeing or burnout. | Clinician wellbeing | Clinicians exposed to system use, including relevant qualitative use studies. | 2 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
+
+## Supplementary descriptors
+
+We have not established eligible-review links for these two details. Record them as extra information when reported. We kept their pilot evidence; their extra status does not depend on how often they appear.
+
+| Detail | Definition | Filling rule |
+| --- | --- | --- |
+| Frequency of use | Number of visits/interactions per day, week or another reported interval. | Record interactions/visits per stated interval and population. |
+| Duration of each interaction | Time spent in one session or consultation. Separate it from model response time. | Record session/consultation length and units; exclude model latency. |
+
+## Filling the form
+
+1. Fill in Paper information and Shared core.
+2. Check the five topic sections. Choose those that match the system's tasks, behavior and people who used it.
+3. Check each relevant feature. Explain any Not applicable entry. Use the evidence statuses below when information is missing or unclear.
+4. Enter a separate value, status and page for each part of a grouped row. Use Mixed / see components if their statuses differ. For outcomes, record the measure, who rated it, units, sample size, study group, result and period covered.
+5. Add the supplementary use details when reported. Log new concepts or changes, and leave independent checking pending until a separate reader checks the source and value.
+
+The form is manual and does not change the pilot matrix. New papers may need justified changes to the framework.
+
+### Reporting states
+
+| State | Meaning |
+| --- | --- |
+| Described | The paper describes the feature or value. This does not prove it works well. |
+| Evaluated | The paper reports a measure and result. The result need not show improvement. |
+| Explicitly no | The paper explicitly says it was absent, unused or not evaluated. Record which. |
+| Not reported | A targeted check of the supplied text found no qualifying report. This does not prove the system lacks it. |
+| Not applicable | The feature falls outside this study or system setup. Explain why. |
+| Not established | Unclear or not yet checked. Do not treat it as absent. |
+| Context only | Background or a general claim, without evidence about the tested system. |
+| Proposed only | A planned feature or use. We have not established that it was implemented. |
+| Mixed / see components | Parts of the group have different statuses. Record each part separately. |
+
+Blank cells mean unfinished work. A capability being present is different from its quality being evaluated. Evaluated does not imply improvement. Actual patient experience/health effects require real patient exposure; actor feedback and offline prediction are separate.
 
 ## Paper information
 
-| Field | What to record |
+Record these details separately. They do not count as features.
+
+| Field | Definition |
 | --- | --- |
 | Paper ID | Local study-family identifier. |
 | Paper title | Full title. |
@@ -32,151 +184,3 @@ See [pilot results](pilot_results.md) for every feature count and decision. The 
 | Country | Country of that institution; separate from study/data country. |
 | Funding | Reported funding or support. |
 | Study aim | Brief purpose of the study. |
-
-## Main comparison features
-
-### Clinical purpose and users
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Clinical specialty | Medical specialty or condition addressed. | Standard | 46 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Care setting | Intended or observed clinic, hospital, emergency, home or other setting. State when it is only simulated. | Standard | 41 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
-| Intended users | Who operates or directly uses the system, such as clinicians, nurses or patients. | Standard | 42 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Patient population | Patients or case subjects represented, including age, condition and selection criteria. Label synthetic cases clearly. | Standard | 42 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Diagnosis or assessment | Assesses symptoms, triage urgency, disease status or a possible diagnosis. Name the task. | Conditional | 28 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
-| Treatment planning | Recommends or compares clinical treatments. Recommendations do not establish treatment execution. | Conditional | 16 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
-| Medication safety | Checks medicines, dosing, interactions or prescribing problems. | Conditional | 6 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
-| Clinical documentation | Creates, summarizes or structures notes, reports or handovers for clinical work. | Conditional | 20 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
-| Patient education or communication | Explains health information or care instructions to patients or supports patient-clinician communication. | Conditional | 2 | [Artsi, p. 3](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
-| Follow-up or monitoring | Supports repeated assessment or follow-up. Distinguish real follow-up from a simulated sequence. | Conditional | 1 | [Artsi, p. 5](../papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md) |
-
-### Clinical input data
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Free-text input | Accepts patient messages, case narratives, notes or other unstructured clinical text. | Conditional | 43 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Structured patient data | Uses organized patient fields, tables, codes or measurements. EHR provenance alone does not establish a structured format. | Conditional | 12 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Medical images | Uses actual clinical images. Text descriptions of images do not count as image input. | Conditional | 7 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Physiological signals | Uses ECG, waveforms, wearable streams or other clinical time-series signals. | Conditional | 1 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Audio input | Accepts recorded or live speech/audio. Describe capture/transcription; distinguish speech from written transcripts. | Conditional | 8 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Genetic data | Uses patient genetic variants or genomic test results for a clinical task. Separate biomedical discovery. | Conditional | 3 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Source of data or cases | Name datasets, institutions and case sources. Record real/synthetic data, country and institutional scope where reported. | Standard | 44 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Tested languages | Languages actually processed or tested by the system; separate from the publication language. | Standard | 8 | [Shool, p. 3](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-
-### Outputs and interaction
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Text response | Produces natural-language answers or recommendations. A generated note can also count here. | Conditional | 43 | [Tian, p. 4](../papers/reviews/selected/md/Tian_2026_Large_Language_Models_in_Colorectal_Cancer.md) |
-| Clinical document output | Produces a clinical note, report, summary, discharge document or handover. Record the document type. | Conditional | 23 | [Tian, p. 4](../papers/reviews/selected/md/Tian_2026_Large_Language_Models_in_Colorectal_Cancer.md) |
-| Structured output | Produces explicitly organized fields, labels, tables or a structured response format. Describe the format. | Conditional | 14 | [Tian, p. 4](../papers/reviews/selected/md/Tian_2026_Large_Language_Models_in_Colorectal_Cancer.md) |
-| Dialogue format | Single response, multi-turn conversation, clarifying questions or another stated interaction format. | Conditional | 6 | [Xu, p. 6](../papers/reviews/selected/md/R04_Xu_2026.md) |
-
-### LLM model and knowledge
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Model or product name and version | Name the clinical product and underlying model/version separately when available. | Standard | 43 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Model openness | Record proprietary access, open weights or another explicitly stated access arrangement. | Standard | 9 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
-| Prompt instructions and examples | Instructions, role prompts, templates or example answers supplied to the model. | Standard | 32 | [Ghnemat, p. 14](../papers/reviews/selected/md/Ghnemat_2026_Large_language_models_for_clinical_artificial.md) |
-| Model training or fine-tuning | Additional training performed for this application; distinguish it from prompting or retrieval. | Conditional | 4 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
-| Retrieval of external information | Looks up external information during answering or reasoning. Preserve differences between tested arms. | Conditional | 13 | [Patel, p. 4](../papers/reviews/selected/md/Patel_2026_Fine-Tuning_Retrieval-Augmented_Generation_and_Hybrid_Adaptation.md) |
-| Knowledge sources | Guidelines, literature, drug databases or other sources used. Record sources even when access is not dynamic retrieval. | Conditional | 17 | [Mugambiwa, p. 2](../papers/reviews/selected/md/Mugambiwa_2026_Multi-Agent_Retrieval_Augmented_Generation_for_Clinical.md) |
-
-### System and agent design
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| System structure | Standalone model, fixed pipeline, single agent, agent team or hybrid. Classify actual behavior rather than the title alone. | Standard | 46 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
-| Agent framework | Named orchestration framework or custom implementation. Framework availability does not prove each capability was used. | Conditional | 7 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
-| Number of agents | Record the number of software agents in each tested configuration, including a single-agent configuration. Separate agents from tools, human assessors and comparison models. | Conditional | 15 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
-| Agent roles and assigned tasks | Record responsibilities of the agent or each team member. Distinguish software roles from clinical users, patient actors and human evaluators. | Conditional | 20 | [Mugambiwa, p. 2](../papers/reviews/selected/md/Mugambiwa_2026_Multi-Agent_Retrieval_Augmented_Generation_for_Clinical.md) |
-| How agents work together | Communication, handoffs, disagreement resolution or agreement between agents. | Conditional | 18 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
-| Actions and required approval | List what the system may do, whether actions are suggested or executed, and where human approval is required. Do not infer independence from the word agent. | Conditional | 13 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Task steps and planning | Record the sequence of steps and who chooses the next step. Classify fixed sequence, model-selected/adaptive steps, or mixed. Multi-step processing alone does not establish adaptive planning. | Conditional | 23 | [Prakash, p. 8](../papers/reviews/selected/md/Prakash_2026_A_Systematic_Review_of_Agentic_AI.md) |
-| Memory and how long it lasts | Record information retained during one case, stored for later use, or carried across patient visits, plus its storage and duration. Retrieved general literature alone does not establish retained patient state. | Conditional | 14 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
-| Use of external tools | Tools actually invoked, including preprocessing or clinical functions. Record whether selection is fixed or model-directed. | Conditional | 11 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
-| Specialist clinical tools | Clinical calculators, image models or other domain-specific tools used. Several models do not automatically form an agent team. | Conditional | 6 | [Xu, p. 14](../papers/reviews/selected/md/R04_Xu_2026.md) |
-| Correction during system use | Record whether the running system revises an answer or action after tool results, agent criticism or user feedback. Separate this from developers changing prompts between experiments; repeated generation without feedback is not correction. | Conditional | 14 | [Prakash, p. 8](../papers/reviews/selected/md/Prakash_2026_A_Systematic_Review_of_Agentic_AI.md) |
-
-### Clinical integration and use
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Reading or changing patient records | Record system searches, reads, writes or updates to a record store, and whether access is offline, simulated or live. Merely supplying exported patient records as model input belongs under data source; it does not establish interactive record access. | Conditional | 5 | [Gridach, p. 9](../papers/reviews/selected/md/Gridach_2026_Agentic_AI_in_Healthcare_Opportunities_Challenges.md) |
-| Integration with the clinical record system | Record an implemented technical connection to the EHR used for care. Distinguish research/sandbox connections, live clinical connections, manual transfer and proposed integration. An EHR-derived dataset alone does not establish integration. | Conditional | 9 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Fit with clinical work | Where the system enters clinical work and how staff tasks or handoffs change. State proposed versus observed use. | Standard | 17 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Encounter type | Initial visit, follow-up, inpatient review, remote consultation or other encounter type. | Conditional | 8 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Consent for system use or recording | Record patient consent for using the application or recording encounters. State the activity covered and consent process. Research participation consent or an ethics waiver alone does not establish application-use or recording consent. | Conditional | 2 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Duration of use | Length of exposure or deployment, such as weeks of observed use. Not model runtime or merely the follow-up assessment window. | Conditional | 6 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Use and adoption | Uptake, engagement, continuing use or abandonment by intended users. | Conditional | 5 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Implementation barriers | Practical limitations or obstacles to clinical implementation, with observed findings separated from discussion. | Standard | 9 | [Hao, p. 12](../papers/reviews/selected/md/Hao_2025_Large_language_model_integrations_in_cancer.md) |
-
-### Study and evaluation design
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Study design | Authors' design, such as benchmark, retrospective study, simulation, prospective study or trial. | Standard | 46 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
-| Evaluation sample | Number and unit: patients, cases, encounters, users, questions or outputs. Keep different units separate. | Standard | 44 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Where and how testing occurred | Record offline benchmark, simulated encounter/workflow, retrospective clinical-data assessment, prospective silent use, or use during patient care. These describe testing conditions; record the methodological study design separately. | Standard | 46 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
-| Comparison condition | Other models, usual care, clinicians or another comparator. | Standard | 36 | [Chen, p. 10](../papers/reviews/selected/md/Chen_2026_LLM-assisted_systematic_review_of_large_language.md) |
-| Reference standard | How expected correct answers or clinical judgments were established. | Standard | 34 | [Shool, p. 3](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-| Evaluation method | Automatic scores, expert review, user testing, clinical endpoints or other methods. Record assessors and blinding where reported. | Standard | 45 | [Biswas, p. 8](../papers/reviews/selected/md/Biswas_2026_Agentic_AI_and_Multi-Agent_Collaboration_in.md) |
-| Testing on new data or at another site | Record testing on data or sites independent of application development, specifying the separation. Distinguish held-out data from a new institution or external clinical cohort. Independent assessors alone do not establish independent-data testing; record them under evaluation method. | Standard | 5 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
-
-### Evaluation outcomes
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Correctness | Whether answers or predictions match the reference. Preserve the actual metric and denominator. | Conditional | 39 | [Filali Ansary, p. 2](../papers/reviews/selected/md/FilaliAnsary_2025_Clinical_decision_support_using_large_language.md) |
-| Clinical suitability | Whether the recommendation is appropriate for the particular clinical situation. | Conditional | 11 | [Shool, p. 8](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-| Completeness | Required information or actions included without important omissions. | Conditional | 17 | [Shool, p. 7](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-| Consistency of generated answers | Record consistency only when assessed, with subtype: stability across repeated runs/changed conditions, or coherence and lack of contradictions within an answer or note. Keep subtype, metric and result separate; a result for one subtype does not establish the other. | Conditional | 7 | [Shool, p. 6](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-| Reasoning quality | Quality of reasoning as actually assessed. Displayed reasoning alone does not establish quality or faithfulness. | Conditional | 4 | [Shool, p. 7](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-| Readability | Clarity or reading level. This does not establish actual patient understanding. | Conditional | 7 | [Shool, p. 7](../papers/reviews/selected/md/Shool_2025_A_systematic_review_of_large_language.md) |
-| Correct use of tools | Correct tool choice, arguments and execution; separate from the final answer. | Conditional | 3 | [Xu, p. 27](../papers/reviews/selected/md/R04_Xu_2026.md) |
-| Task completion | Whether the execution reaches the intended end state, separately from answer correctness. | Conditional | 2 | [Xu, p. 27](../papers/reviews/selected/md/R04_Xu_2026.md) |
-| Clinician time and workload | Measured staff time or workload. A claim of convenience or a task time limit is not a workload result. | Conditional | 10 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Usability | Ease of using the system assessed by a stated method. Keep it separate from satisfaction. | Conditional | 3 | [Bracken, p. 3](../papers/reviews/selected/md/Bracken_2025_Artificial_Intelligence_AI__Powered_Documentation.md) |
-| User experience | Clinician or other user experience and satisfaction, identifying the respondent. | Conditional | 10 | [Hassan, p. 3](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| System response time | Measured runtime or latency; separate from session length and clinician time saved. | Conditional | 7 | [Gorenshtein, p. 8](../papers/reviews/selected/md/Gorenshtein_2025_AI_Agents_in_Clinical_Medicine_A.md) |
-
-### Safety and oversight
-
-| Feature | Brief definition | Use | Confirmed / 46 | Permitted review source |
-| --- | --- | --- | ---: | --- |
-| Human review and control | Who can review, approve, stop or override system actions, and when. Evaluators are not automatically operational approvers. | Standard | 12 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Stopping or asking for clinical help | Record clinical abstention, requests for missing clinical information or escalation to a clinician, including the trigger. Stopping an agent discussion to save compute alone is not clinical escalation. | Conditional | 2 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Safety checks and observed errors | Record implemented safeguards, evaluated unsafe outputs/errors and proposed safeguards as separate subfields. State test conditions and denominators; a recommendation alone does not establish an implemented check. | Standard | 16 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Failure recovery | Fallback, rollback or safe behavior after an error; researcher restarts are not necessarily built-in recovery. | Conditional | 6 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-| Privacy | Protection and handling of confidential patient information. Research de-identification is not complete deployment privacy validation. | Standard | 19 | [Xu, p. 28](../papers/reviews/selected/md/R04_Xu_2026.md) |
-| Fairness and access | Record assessed differences or mitigation relating to patient groups, language or access, identifying the groups and measures. Demographic tables or cognitive-bias experiments alone do not establish fairness evaluation. | Standard | 5 | [Hassan, p. 4](../papers/reviews/selected/md/Hassan_2025_Clinical_Implementation_of_Artificial_Intelligence_Scribes.md) |
-| Links to supporting evidence | Whether claims/actions can be linked to identifiable sources and whether those links were checked. | Conditional | 11 | [Yao, p. 4](../papers/reviews/selected/md/Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows.md) |
-| How decisions are explained | Explanation mechanism and any assessment. Citations alone do not demonstrate faithful explanations. | Conditional | 7 | [Prakash, p. 8](../papers/reviews/selected/md/Prakash_2026_A_Systematic_Review_of_Agentic_AI.md) |
-| Record of actions | Retained tool calls, decisions or handoffs that allow execution to be reconstructed. Memory or final prose alone is insufficient. | Conditional | 10 | [Muqoddam, p. 12](../papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md) |
-
-## Optional fields
-
-These leave the routine comparison form; preserve them when a paper reports useful evidence. The eight moved fields received a targeted 46-paper recheck and remain optional. Low confirmed counts are not proof that the feature is absent from the other papers.
-
-| Feature | Confirmed / 46 | Decision |
-| --- | ---: | --- |
-| Spoken output | 0 | Keep optional |
-| Delivery channel | 5 | Keep optional |
-| Code execution | 1 | Keep optional after recheck |
-| Frequency of use | 2 | Keep optional |
-| Duration of each interaction | 2 | Keep optional |
-| Communication quality | 4 | Keep optional after recheck |
-| Patient experience | 1 | Keep optional after recheck |
-| Patient health outcomes | 1 | Keep optional after recheck |
-| Clinician wellbeing | 2 | Keep optional after recheck |
-| Cost | 5 | Keep optional after recheck |
-| Security | 2 | Keep optional after recheck |
-| Accountability | 5 | Keep optional after recheck |
-
-## Details folded into existing questions
-
-| Former standalone field | Where to record it |
-| --- | --- |
-| Other clinical task | Clinical-purpose/task description; name any additional task. |
-| Stages of care covered | Fit with clinical work; list connected stages explicitly. |

@@ -1,6 +1,6 @@
 # Paper library
 
-All current paper sources and local reference collections are grouped here. PDF and Markdown files are separated within each group.
+Choose a group below to find a source paper. Each group separates PDFs from Markdown text.
 
 ```text
 papers/
@@ -26,8 +26,8 @@ papers/
 | [Clinical research examples](non_reviews/clinical/README.md) | 46 | Provisional examples used for feature testing; extraction is unfinished. |
 | [Other candidates](non_reviews/other/README.md) | 20 | Other study types, methods and boundary cases; one HTML-only source. |
 
-Clinical/other placement is not final PRISMA inclusion or exclusion. Reviews and original studies have different roles: reviews support feature selection; original studies test whether the questions can be filled consistently.
+Reviews help us choose features. Research papers help us test how well those features describe each study. A paper's current folder does not decide its final PRISMA inclusion or exclusion.
 
-Git tracks selected review source pairs, the clinical-example source pairs, and the previously shared candidate/context Markdown texts. Non-selected review PDFs, excluded review texts, other-candidate PDFs/HTML and reference downloads remain local-only. Folder guides and [the machine-readable manifest](library_manifest.json) explain the complete local library.
+Git shares the selected review and clinical-example PDF/text pairs, plus the candidate and context texts already shared. Other review PDFs, excluded review texts, other-candidate PDFs/HTML and reference downloads stay local. The folder guides and [library list](library_manifest.json) describe the full local collection.
 
 See [project progress](../README.md), [feature definitions](../research/dimensions.md), [review collection](../research/review_collection.md) and [pilot results](../research/pilot_results.md).

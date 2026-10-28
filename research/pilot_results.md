@@ -1,196 +1,131 @@
-# Clinical feature pilot results
+# What the 46-paper pilot tells us
 
-**Working recommendation: use 75 main features instead of 85. Keep eight sparse fields as optional, and combine two duplicate questions with existing task/workflow descriptions.**
+**Open Feature results in [Working_V1.xlsx](../outputs/Working_V1.xlsx) for the final feature list.** Use this page for the decisions and the limits of the evidence.
 
-All 46 provisional clinical papers received a targeted source audit. This added or rechecked 658 feature entries (650 distinct cells). Earlier checked evidence was also retained. No new papers were downloaded.
+## Research sequence
 
-## What these counts mean
+We drew candidate features from 27 clinical-review candidates. One historical survey provides context only. We then tested how well the features describe 46 clinical research papers. These papers are a practice set; formal searching and PRISMA screening will determine the final included studies.
 
-A confirmed example has source evidence describing the feature or evaluating that outcome. These are minimum confirmed reporting counts, not estimates of prevalence. An evaluated outcome can have a negative or nonsignificant result.
+## Current selection decision
 
-The matrix contains 1320 confirmed cells and 2328 unresolved cells across 89 available records and 46 papers. **This is not a completed exhaustive positive/negative extraction.** Every paper was checked, but many individual features remain unclear; none was automatically marked absent because a keyword was missing. A follow-up negative audit could change some counts and decisions.
+Version 1 has 23 common and 38 specialized comparison rows, across nine dimensions. Five topic sections help you choose which specialized features apply. Keep useful specialized features even when few papers report them. The earlier reporting cutoffs no longer decide inclusion.
 
-The 21 agent/workflow examples and 17 documentation examples overlap the 46 papers. Task/input options, including rare genetic or signal inputs, stay available because alternatives are not supposed to occur in every paper.
+All 89 original candidates remain: 50 individual features, 37 grouped as separately recorded features or options, and two supplementary details about use. The two are supplementary because their links to eligible reviews are unestablished. Each grouped part keeps its own meaning, value, evidence status and source page. Confirming one part does not confirm the whole row.
 
-## Strongest recurring comparison questions
+Counts show the minimum confirmed reporting in the pilot, not how common a feature is across all research. The agent and documentation groups overlap and are not complete lists of relevant papers. Do not add their totals or calculate new rates without first checking which papers belong in the group.
 
-| Feature | Confirmed / 46 |
-| --- | ---: |
-| Clinical specialty | 46 |
-| System structure | 46 |
-| Study design | 46 |
-| Where and how testing occurred | 46 |
-| Evaluation method | 45 |
-| Source of data or cases | 44 |
-| Evaluation sample | 44 |
-| Free-text input | 43 |
-| Text response | 43 |
-| Model or product name and version | 43 |
-| Intended users | 42 |
-| Patient population | 42 |
-| Care setting | 41 |
-| Correctness | 39 |
-| Comparison condition | 36 |
-| Reference standard | 34 |
-| Prompt instructions and examples | 32 |
-| Diagnosis or assessment | 28 |
-| Clinical document output | 23 |
-| Task steps and planning | 23 |
+## Final decision for every candidate
 
-## Fields removed from the main form
+The table keeps the decision and reason for each original candidate. No candidate was removed for being rare. These design decisions did not change the recorded evidence or resolve unfinished source checks.
 
-| Feature | Confirmed / 46 | Action |
-| --- | ---: | --- |
-| Code execution | 1 | Optional; retain evidence and collect when reported. |
-| Communication quality | 4 | Optional; retain evidence and collect when reported. |
-| Patient experience | 1 | Optional; retain evidence and collect when reported. |
-| Patient health outcomes | 1 | Optional; retain evidence and collect when reported. |
-| Clinician wellbeing | 2 | Optional; retain evidence and collect when reported. |
-| Cost | 5 | Optional; retain evidence and collect when reported. |
-| Security | 2 | Optional; retain evidence and collect when reported. |
-| Accountability | 5 | Optional; retain evidence and collect when reported. |
-| Other clinical task | 1 | Fold into clinical-purpose/task description. |
-| Stages of care covered | 3 | Fold into Fit with clinical work. |
+| Candidate | Confirmed / 46 | Decision | Section | Destination | Reason |
+| --- | ---: | --- | --- | --- | --- |
+| Clinical specialty | 46 | Keep as an individual feature | Shared core | Clinical specialty | Defines clinical scope and permits comparison between applications. |
+| Care setting | 41 | Keep as an individual feature | Shared core | Care setting | Distinguishes outpatient, inpatient, emergency, home and simulated settings. |
+| Intended users | 42 | Keep as an individual feature | Shared core | Intended users | Separates clinicians, patients and other users from research assessors. |
+| Patient population | 42 | Keep as an individual feature | Shared core | Patient population | Describes population and transferability; synthetic subjects stay explicit. |
+| Diagnosis or assessment | 28 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Diagnosis or assessment under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Treatment planning | 16 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Treatment planning under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Medication safety | 6 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Medication safety under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Clinical documentation | 20 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Clinical documentation under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Patient education or communication | 2 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Patient education or communication under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Follow-up or monitoring | 1 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Follow-up or monitoring under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Other clinical task | 1 | Group as a named option or detail | Shared core | Clinical purpose and tasks | Record Other clinical task under Clinical purpose and tasks. Keep its own value, status and source page. One multi-select task feature replaces separate task-category features. Rare tasks remain alternatives, not universal requirements. |
+| Stages of care covered | 3 | Combine as a separately valued feature | Shared core | Place in clinical workflow | Record Stages of care covered under Place in clinical workflow. Keep its own value, status and source page. Combines workflow location and its encounter/stage/interface descriptors. Delivery channel recurs within documentation studies and is retained here. This is independent of evaluation setting. |
+| Free-text input | 43 | Group as a named option or detail | Shared core | Clinical input | Record Free-text input under Clinical input. Keep its own value, status and source page. One input feature retains text, structured data, images, signals, audio and genetic data as alternatives. Rare modalities are not deleted. |
+| Structured patient data | 12 | Group as a named option or detail | Shared core | Clinical input | Record Structured patient data under Clinical input. Keep its own value, status and source page. One input feature retains text, structured data, images, signals, audio and genetic data as alternatives. Rare modalities are not deleted. |
+| Medical images | 7 | Group as a named option or detail | Shared core | Clinical input | Record Medical images under Clinical input. Keep its own value, status and source page. One input feature retains text, structured data, images, signals, audio and genetic data as alternatives. Rare modalities are not deleted. |
+| Physiological signals | 1 | Group as a named option or detail | Shared core | Clinical input | Record Physiological signals under Clinical input. Keep its own value, status and source page. One input feature retains text, structured data, images, signals, audio and genetic data as alternatives. Rare modalities are not deleted. |
+| Audio input | 8 | Group as a named option or detail | Shared core | Clinical input | Record Audio input under Clinical input. Keep its own value, status and source page. One input feature retains text, structured data, images, signals, audio and genetic data as alternatives. Rare modalities are not deleted. |
+| Genetic data | 3 | Group as a named option or detail | Shared core | Clinical input | Record Genetic data under Clinical input. Keep its own value, status and source page. One input feature retains text, structured data, images, signals, audio and genetic data as alternatives. Rare modalities are not deleted. |
+| Source of data or cases | 44 | Keep as an individual feature | Shared core | Source of data or cases | Separates data provenance from input format and EHR integration. |
+| Tested languages | 8 | Keep as an individual feature | LLM design and interaction | Tested languages | Recurs in documentation studies and permits language-specific comparison. Article language is separate. |
+| Text response | 43 | Group as a named option or detail | Shared core | Clinical output | Record Text response under Clinical output. Keep its own value, status and source page. One output feature permits coexisting formats; a structured note can also be text. It does not merge the meanings of the attributes. Spoken output is a separately labelled attribute; low overall frequency does not exclude it. |
+| Clinical document output | 23 | Group as a named option or detail | Shared core | Clinical output | Record Clinical document output under Clinical output. Keep its own value, status and source page. One output feature permits coexisting formats; a structured note can also be text. It does not merge the meanings of the attributes. Spoken output is a separately labelled attribute; low overall frequency does not exclude it. |
+| Structured output | 14 | Group as a named option or detail | Shared core | Clinical output | Record Structured output under Clinical output. Keep its own value, status and source page. One output feature permits coexisting formats; a structured note can also be text. It does not merge the meanings of the attributes. Spoken output is a separately labelled attribute; low overall frequency does not exclude it. |
+| Spoken output | 0 | Group as a named option or detail | Shared core | Clinical output | Record Spoken output under Clinical output. Keep its own value, status and source page. One output feature permits coexisting formats; a structured note can also be text. It does not merge the meanings of the attributes. Spoken output is a separately labelled attribute; low overall frequency does not exclude it. |
+| Delivery channel | 5 | Combine as a separately valued feature | Shared core | Place in clinical workflow | Record Delivery channel under Place in clinical workflow. Keep its own value, status and source page. Combines workflow location and its encounter/stage/interface descriptors. Delivery channel recurs within documentation studies and is retained here. This is independent of evaluation setting. |
+| Dialogue format | 6 | Keep as an individual feature | LLM design and interaction | Dialogue and interaction | Retained for all. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Model or product name and version | 43 | Combine as a separately valued feature | Shared core | Model or clinical product | Record Model or product name and version under Model or clinical product. Keep its own value, status and source page. Essential system identity for reproducible comparison. Model openness is a separately labelled attribute; low overall frequency does not exclude it. |
+| Model openness | 9 | Combine as a separately valued feature | Shared core | Model or clinical product | Record Model openness under Model or clinical product. Keep its own value, status and source page. Essential system identity for reproducible comparison. Model openness is a separately labelled attribute; low overall frequency does not exclude it. |
+| Prompt instructions and examples | 32 | Keep as an individual feature | Shared core | Prompting approach | Frequently described implementation choice; distinct from additional training. |
+| Model training or fine-tuning | 4 | Keep as an individual feature | LLM design and interaction | Model training or fine-tuning | Retained for when study-specific training is relevant. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Retrieval of external information | 13 | Combine as a separately valued feature | LLM design and interaction | External knowledge and retrieval | Record Retrieval of external information under External knowledge and retrieval. Keep its own value, status and source page. Collects related knowledge-source and access attributes together without treating a fixed prompt source as dynamic retrieval. |
+| Knowledge sources | 17 | Combine as a separately valued feature | LLM design and interaction | External knowledge and retrieval | Record Knowledge sources under External knowledge and retrieval. Keep its own value, status and source page. Collects related knowledge-source and access attributes together without treating a fixed prompt source as dynamic retrieval. |
+| System structure | 46 | Keep as an individual feature | Shared core | System structure | Key distinction for the review scope; authors calling a system an agent is insufficient. |
+| Agent framework | 7 | Combine as a separately valued feature | Agents, tools and actions | Agent configuration | Record Agent framework under Agent configuration. Keep its own value, status and source page. Recurrent architecture descriptors within agent studies; tools and graders are not counted as agents. |
+| Number of agents | 15 | Combine as a separately valued feature | Agents, tools and actions | Agent configuration | Record Number of agents under Agent configuration. Keep its own value, status and source page. Recurrent architecture descriptors within agent studies; tools and graders are not counted as agents. |
+| Agent roles and assigned tasks | 20 | Combine as a separately valued feature | Agents, tools and actions | Agent configuration | Record Agent roles and assigned tasks under Agent configuration. Keep its own value, status and source page. Recurrent architecture descriptors within agent studies; tools and graders are not counted as agents. |
+| How agents work together | 18 | Keep as an individual feature | Agents, tools and actions | Agent collaboration | Frequently described within the agent subgroup; not required of single-model studies. |
+| Actions and required approval | 13 | Combine as a separately valued feature | Shared core | Actions and human oversight | Record Actions and required approval under Actions and human oversight. Keep its own value, status and source page. One oversight feature keeps action-specific permissions and overall human control as separate attributes. Human grading does not establish operational review. |
+| Task steps and planning | 23 | Keep as an individual feature | Agents, tools and actions | Task steps and planning | Frequently reported across papers and agent systems; multiple steps alone do not establish adaptive planning. |
+| Memory and how long it lasts | 14 | Keep as an individual feature | Agents, tools and actions | Memory and retained state | Recurs in agent studies; retrieved literature is not longitudinal patient memory. |
+| Use of external tools | 11 | Combine as a separately valued feature | Agents, tools and actions | External and clinical tools | Record Use of external tools under External and clinical tools. Keep its own value, status and source page. Specialist clinical tools become a subtype of the tool feature; tool use does not imply correct use. Code execution is a separately labelled attribute; low overall frequency does not exclude it. |
+| Specialist clinical tools | 6 | Combine as a separately valued feature | Agents, tools and actions | External and clinical tools | Record Specialist clinical tools under External and clinical tools. Keep its own value, status and source page. Specialist clinical tools become a subtype of the tool feature; tool use does not imply correct use. Code execution is a separately labelled attribute; low overall frequency does not exclude it. |
+| Code execution | 1 | Combine as a separately valued feature | Agents, tools and actions | External and clinical tools | Record Code execution under External and clinical tools. Keep its own value, status and source page. Specialist clinical tools become a subtype of the tool feature; tool use does not imply correct use. Code execution is a separately labelled attribute; low overall frequency does not exclude it. |
+| Correction during system use | 14 | Keep as an individual feature | Agents, tools and actions | Correction during use | Recurrent agent mechanism; excludes developers editing prompts between experiments. |
+| Reading or changing patient records | 5 | Combine as a separately valued feature | Clinical workflow and deployment | Clinical record connection and operations | Record Reading or changing patient records under Clinical record connection and operations. Keep its own value, status and source page. Related record-interaction attributes share one feature. EHR-derived data alone establishes neither integration nor operations. |
+| Integration with the clinical record system | 9 | Combine as a separately valued feature | Clinical workflow and deployment | Clinical record connection and operations | Record Integration with the clinical record system under Clinical record connection and operations. Keep its own value, status and source page. Related record-interaction attributes share one feature. EHR-derived data alone establishes neither integration nor operations. |
+| Fit with clinical work | 17 | Combine as a separately valued feature | Shared core | Place in clinical workflow | Record Fit with clinical work under Place in clinical workflow. Keep its own value, status and source page. Combines workflow location and its encounter/stage/interface descriptors. Delivery channel recurs within documentation studies and is retained here. This is independent of evaluation setting. |
+| Encounter type | 8 | Combine as a separately valued feature | Shared core | Place in clinical workflow | Record Encounter type under Place in clinical workflow. Keep its own value, status and source page. Combines workflow location and its encounter/stage/interface descriptors. Delivery channel recurs within documentation studies and is retained here. This is independent of evaluation setting. |
+| Consent for system use or recording | 2 | Keep as an individual feature | Clinical workflow and deployment | Consent for system use or recording | Retained for patient-facing, recording or deployed applications. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Duration of use | 6 | Keep as an individual feature | Clinical workflow and deployment | Duration of observed use | Recurrent within documentation studies; differs from runtime, session length and follow-up assessment. |
+| Frequency of use | 2 | Keep supplementary; main-framework provenance not established | Supplementary descriptors | Supplementary descriptors | We have not established a link to an eligible review. Keep the pilot values and record this as extra information when reported. It is supplementary because its review link is unestablished, not because it is rare. |
+| Duration of each interaction | 2 | Keep supplementary; main-framework provenance not established | Supplementary descriptors | Supplementary descriptors | We have not established a link to an eligible review. Keep the pilot values and record this as extra information when reported. It is supplementary because its review link is unestablished, not because it is rare. |
+| Use and adoption | 5 | Keep as an individual feature | Clinical workflow and deployment | Use and adoption | Retained for observed-use studies. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Implementation barriers | 9 | Keep as an individual feature | Clinical workflow and deployment | Implementation barriers | Recurrent in documentation studies; missing reporting is not evidence of no barriers. |
+| Study design | 46 | Keep as an individual feature | Shared core | Study design | Essential for interpreting original-study evidence. |
+| Evaluation sample | 44 | Keep as an individual feature | Shared core | Evaluation sample | Essential denominator and study-size descriptor. |
+| Where and how testing occurred | 46 | Keep as an individual feature | Shared core | Testing conditions | Frequently reported evidence context; separate from methodological design. |
+| Comparison condition | 36 | Keep as an individual feature | Shared core | Comparison condition | Essential context for interpreting claimed benefits. |
+| Reference standard | 34 | Keep as an individual feature | Shared core | Reference standard | Frequently reported basis of correctness; comparator and reference are different. |
+| Evaluation method | 45 | Keep as an individual feature | Shared core | Evaluation method | Essential for comparing how outcomes were established. |
+| Testing on new data or at another site | 5 | Keep as an individual feature | Shared core | Independent-data or site testing | Retained because it changes interpretation of generalizability. Independent graders alone do not qualify. |
+| Correctness | 39 | Keep as an individual feature | Output and task evaluation | Correctness | Most recurrent evaluated outcome; correctness does not establish clinical benefit. |
+| Clinical suitability | 11 | Keep as an individual feature | Output and task evaluation | Clinical suitability | Repeated clinical quality outcome, conceptually distinct from reference-answer accuracy. |
+| Completeness | 17 | Keep as an individual feature | Output and task evaluation | Completeness | Repeated outcome, particularly for documentation; separate from correctness. |
+| Consistency of generated answers | 7 | Keep as an individual feature | Output and task evaluation | Consistency of generated answers | Retained for studies assessing repeated-answer stability or within-answer/note coherence. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Reasoning quality | 4 | Keep as an individual feature | Output and task evaluation | Reasoning quality | Retained for reasoning evaluations. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Readability | 7 | Keep as an individual feature | Output and task evaluation | Readability | Recurrent within documentation studies; does not establish patient understanding. |
+| Communication quality | 4 | Keep as an individual feature | Output and task evaluation | Communication quality | Retained for communication evaluations. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Correct use of tools | 3 | Keep as an individual feature | Agents, tools and actions | Correct use of tools | Retained for tool-using systems. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Task completion | 2 | Keep as an individual feature | Agents, tools and actions | Task completion | Retained for multi-step or action-based systems. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Clinician time and workload | 10 | Keep as an individual feature | User and patient effects | Clinician time and workload | Recurrent documentation/workflow outcome; convenience claims are insufficient. |
+| Usability | 3 | Combine as a separately valued feature | User and patient effects | User evaluation | Record Usability under User evaluation. Keep its own value, status and source page. One user-evaluation feature retains distinct constructs and instruments. Satisfaction does not establish usability. |
+| User experience | 10 | Combine as a separately valued feature | User and patient effects | User evaluation | Record User experience under User evaluation. Keep its own value, status and source page. One user-evaluation feature retains distinct constructs and instruments. Satisfaction does not establish usability. |
+| Patient experience | 1 | Keep as an individual feature | User and patient effects | Patient experience | Retained for patient-facing studies. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Patient health outcomes | 1 | Keep as an individual feature | User and patient effects | Patient health outcomes | Retained for clinical-effect studies. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Clinician wellbeing | 2 | Keep as an individual feature | User and patient effects | Clinician wellbeing | Retained for clinician-use studies. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| System response time | 7 | Keep as an individual feature | Output and task evaluation | System response time | Retained for performance/workflow studies. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Cost | 5 | Keep as an individual feature | Clinical workflow and deployment | Cost or resource use | Retained for resource evaluations. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Human review and control | 12 | Combine as a separately valued feature | Shared core | Actions and human oversight | Record Human review and control under Actions and human oversight. Keep its own value, status and source page. One oversight feature keeps action-specific permissions and overall human control as separate attributes. Human grading does not establish operational review. |
+| Stopping or asking for clinical help | 2 | Keep as an individual feature | Agents, tools and actions | Stopping or asking for clinical help | Retained for systems making decisions or taking actions. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Safety checks and observed errors | 16 | Keep as an individual feature | Shared core | Safety checks and observed errors | Recurrent and clinically important; proposals are not implemented protections. |
+| Failure recovery | 6 | Keep as an individual feature | Agents, tools and actions | Failure recovery | Recurrent in the agent subgroup; research restarts are not necessarily system recovery. |
+| Privacy | 19 | Keep as an individual feature | Shared core | Privacy and data handling | Recurrent clinically important descriptor; de-identification is not complete privacy validation. |
+| Security | 2 | Keep as an individual feature | Clinical workflow and deployment | Specific security controls | Retained for action/data systems. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
+| Fairness and access | 5 | Keep as an individual feature | Shared core | Fairness and access | Retained to capture equity limitations. Demographics alone do not establish fairness testing. |
+| Links to supporting evidence | 11 | Keep as an individual feature | LLM design and interaction | Links to supporting evidence | Recurrent traceability property; source presence alone does not establish a faithful explanation. |
+| How decisions are explained | 7 | Keep as an individual feature | LLM design and interaction | Explanation of decisions | Recurrent within the agent subgroup; separate from citations and assessed reasoning quality. |
+| Record of actions | 10 | Keep as an individual feature | Agents, tools and actions | Record of actions | Recurrent agent/workflow property; retained memory or final prose alone is insufficient. |
+| Accountability | 5 | Keep as an individual feature | Clinical workflow and deployment | Accountability and clinical responsibility | Retained for clinical-use/action systems. It records a separate system feature, outcome or condition of use. Keep it when relevant, even if few pilot papers report it. |
 
-Specific security controls and accountability remain important reporting gaps. Their optional placement reduces the routine form; it does not claim they are unimportant or unnecessary for clinical use.
+## Evidence limits and earlier recheck
 
-## Eight-field recheck completed
+The pilot has 4,094 entries across 46 papers and 89 candidates. Of these, 1,320 are confirmed and 2,328 are Not established. Other entries include Not reported, Not applicable, Context only and Proposed only. All papers received targeted checks, but we have not completed full extraction of every feature.
 
-The eight proposed optional fields were rechecked across all 46 supplied texts: 368 paper-feature judgments. This was a targeted repeat check by the same assistant, not independent double coding. The main selection stays at 75.
+An earlier check of eight features produced 368 judgments, kept in [the supporting CSV](evidence/exports/optional_feature_recheck.csv) and the Eight-field recheck sheet. The same assistant repeated that check; a separate reader has not verified it. Finalizing the feature design did not add new source extraction.
 
-| Feature | Previously confirmed | Confirmed after recheck | Decision |
-| --- | ---: | ---: | --- |
-| Code execution | 1 | 1 | Keep optional |
-| Communication quality | 2 | 4 | Keep optional |
-| Patient experience | 1 | 1 | Keep optional |
-| Patient health outcomes | 1 | 1 | Keep optional |
-| Clinician wellbeing | 2 | 2 | Keep optional |
-| Cost | 3 | 5 | Keep optional |
-| Security | 2 | 2 | Keep optional |
-| Accountability | 4 | 5 | Keep optional |
+Read the findings with these limits:
 
-What changed:
+- Communication measures cover simulated dialogue, report communication and patient ratings of clinician communication. Keep these types separate.
+- Only Ge and Trejo establish money spent on generation in this check. Other papers report tokens, calls or simulated resources. Do not label them all monetary costs.
+- Patient experience needs actual patient respondents. Actor feedback is separate. Patient health effects need clinical follow-up; benchmark scores do not qualify. Korom did not establish a significant health-status improvement.
+- Clinician wellbeing includes interview findings and a validated burnout measure. Workload or satisfaction alone does not establish burnout. Described security controls do not prove protection works, and responsibility statements do not prove legal governance works.
+- Fuster-Casanovas measured documentation time only for the intervention, so comparative time savings are unestablished. People grading outputs are not automatically people approving the system during care. Text derived from an image is not raw image input.
 
-- Communication quality now has four examples: automated simulated-dialogue ratings in Cheng and Yu, physician-rated MDT report communication in EvoMDT, and patient-rated clinician communication in Fuster-Casanovas. These subtypes must not be treated as interchangeable.
-- Cost now has five examples: Ge reports dollar/token costs; Ibrahim reports tokens/tool calls; Lu reports API calls; Trejo reports EUR generation prices; Xiang reports simulated resource cost. Only Ge and Trejo establish monetary model-generation costs here.
-- Accountability now has five explicit examples after adding Heilmeyer. Two describe implemented review/decision responsibility; three state intended or professional responsibility. This does not establish tested legal-governance mechanisms.
-- Patient experience remains one real-patient study; actor feedback is excluded. Patient health outcomes remain one study; prediction accuracy and rated potential harm do not count.
-- Clinician wellbeing remains two: one qualitative interview study and one validated burnout instrument. Security remains two described mechanisms; HIPAA/privacy statements alone do not qualify.
+One Yuan cost discussion remains unresolved. We did not fetch outside supplementary material for this check. Matching file hashes, formulas and page references confirms consistency of the records; it does not establish scientific validity or agreement between readers.
 
-The sparse fields remain available as optional details; none is permanently deleted. Code execution is restricted calculation in the single example, not unrestricted model-generated coding. Safety, privacy and human review remain in the main checklist.
+## Next research work
 
-Not reported means no qualifying evidence was located in this targeted supplied-text check. It does not mean the system lacks the feature. Not applicable is used for patient-experience/health-effect measurement in offline evaluations without real-patient system exposure; related proxy claims remain separately identified. One cost discussion in Yuan remains unclear because numerical results with units were not established. Other framework cells were not resolved by this limited recheck.
-
-The [recheck CSV](../outputs/clinical_feature_test_20261028/optional_feature_recheck.csv) lists all 368 judgments and source-page context. The workbook includes the same recheck.
-
-Next: use the75-field form as a working version, preserve optional details, and independently verify sensitive/ambiguous judgments before calling the instrument validated. Formal database searching and PRISMA selection remain separate.
-
-## Every feature and decision
-
-Rows are sorted by confirmed reporting across the 46 papers. Agent and documentation counts use the existing relevant groups; membership is provisional. Unresolved is shown separately.
-
-| Feature | All 46 | Agent21 | Documentation17 | Unresolved /46 | Decision |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Clinical specialty | 46 | 21 | 17 | 0 | Keep common question |
-| System structure | 46 | 21 | 17 | 0 | Keep common question |
-| Study design | 46 | 21 | 17 | 0 | Keep common question |
-| Where and how testing occurred | 46 | 21 | 17 | 0 | Keep common question |
-| Evaluation method | 45 | 20 | 17 | 1 | Keep common question |
-| Source of data or cases | 44 | 20 | 16 | 2 | Keep common question |
-| Evaluation sample | 44 | 19 | 17 | 2 | Keep common question |
-| Free-text input | 43 | 21 | 15 | 3 | Keep relevant category |
-| Text response | 43 | 19 | 17 | 3 | Keep relevant category |
-| Model or product name and version | 43 | 18 | 17 | 3 | Keep common question |
-| Intended users | 42 | 19 | 17 | 4 | Keep common question |
-| Patient population | 42 | 20 | 14 | 4 | Keep common question |
-| Care setting | 41 | 17 | 17 | 5 | Keep common question |
-| Correctness | 39 | 17 | 14 | 7 | Keep when applicable |
-| Comparison condition | 36 | 15 | 12 | 10 | Keep common question |
-| Reference standard | 34 | 19 | 8 | 12 | Keep common question |
-| Prompt instructions and examples | 32 | 15 | 11 | 14 | Keep common question |
-| Diagnosis or assessment | 28 | 20 | 1 | 17 | Keep relevant category |
-| Clinical document output | 23 | 6 | 17 | 23 | Keep relevant category |
-| Task steps and planning | 23 | 20 | 2 | 23 | Keep for relevant systems |
-| Clinical documentation | 20 | 4 | 17 | 26 | Keep relevant category |
-| Agent roles and assigned tasks | 20 | 20 | 0 | 1 | Keep for relevant systems |
-| Privacy | 19 | 7 | 11 | 27 | Keep common question |
-| How agents work together | 18 | 18 | 0 | 1 | Keep for relevant systems |
-| Knowledge sources | 17 | 12 | 1 | 29 | Keep when applicable |
-| Fit with clinical work | 17 | 5 | 12 | 29 | Keep common question |
-| Completeness | 17 | 5 | 12 | 29 | Keep when applicable |
-| Treatment planning | 16 | 9 | 0 | 29 | Keep relevant category |
-| Safety checks and observed errors | 16 | 9 | 6 | 30 | Keep common question |
-| Number of agents | 15 | 15 | 0 | 6 | Keep for relevant systems |
-| Structured output | 14 | 7 | 6 | 32 | Keep relevant category |
-| Memory and how long it lasts | 14 | 13 | 1 | 32 | Keep for relevant systems |
-| Correction during system use | 14 | 13 | 1 | 28 | Keep for relevant systems |
-| Retrieval of external information | 13 | 9 | 1 | 32 | Keep when applicable |
-| Actions and required approval | 13 | 6 | 7 | 33 | Keep for relevant systems |
-| Structured patient data | 12 | 8 | 1 | 33 | Keep relevant category |
-| Human review and control | 12 | 1 | 10 | 33 | Keep common question |
-| Use of external tools | 11 | 8 | 3 | 35 | Keep for relevant systems |
-| Clinical suitability | 11 | 5 | 3 | 35 | Keep when applicable |
-| Links to supporting evidence | 11 | 8 | 2 | 35 | Keep when applicable |
-| Clinician time and workload | 10 | 1 | 10 | 36 | Keep when applicable |
-| User experience | 10 | 1 | 8 | 36 | Keep when applicable |
-| Record of actions | 10 | 8 | 1 | 36 | Keep for relevant systems |
-| Model openness | 9 | 5 | 1 | 37 | Keep common question |
-| Integration with the clinical record system | 9 | 1 | 8 | 36 | Keep when applicable |
-| Implementation barriers | 9 | 1 | 7 | 37 | Keep common question |
-| Audio input | 8 | 0 | 8 | 38 | Keep relevant category |
-| Tested languages | 8 | 2 | 5 | 38 | Keep common question |
-| Encounter type | 8 | 2 | 7 | 38 | Keep when applicable |
-| Medical images | 7 | 4 | 2 | 36 | Keep relevant category |
-| Agent framework | 7 | 7 | 1 | 39 | Keep for relevant systems |
-| Consistency of generated answers | 7 | 2 | 2 | 39 | Keep when applicable |
-| Readability | 7 | 2 | 5 | 39 | Keep when applicable |
-| System response time | 7 | 4 | 2 | 39 | Keep when applicable |
-| How decisions are explained | 7 | 6 | 0 | 39 | Keep when applicable |
-| Medication safety | 6 | 4 | 0 | 40 | Keep relevant category |
-| Dialogue format | 6 | 3 | 2 | 40 | Keep when applicable |
-| Specialist clinical tools | 6 | 6 | 0 | 40 | Keep for relevant systems |
-| Duration of use | 6 | 1 | 5 | 40 | Keep when applicable |
-| Failure recovery | 6 | 6 | 0 | 40 | Keep for relevant systems |
-| Delivery channel | 5 | 1 | 5 | 41 | Keep optional |
-| Reading or changing patient records | 5 | 1 | 4 | 41 | Keep when applicable |
-| Use and adoption | 5 | 1 | 4 | 41 | Keep when applicable |
-| Testing on new data or at another site | 5 | 4 | 1 | 41 | Keep common question |
-| Cost | 5 | 4 | 1 | 1 | Keep optional after recheck |
-| Fairness and access | 5 | 1 | 3 | 40 | Keep common question |
-| Accountability | 5 | 1 | 2 | 0 | Keep optional after recheck |
-| Model training or fine-tuning | 4 | 1 | 3 | 41 | Keep when applicable |
-| Reasoning quality | 4 | 4 | 0 | 42 | Keep when applicable |
-| Communication quality | 4 | 3 | 1 | 0 | Keep optional after recheck |
-| Stages of care covered | 3 | 2 | 0 | 43 | Merge into existing field |
-| Genetic data | 3 | 2 | 0 | 43 | Keep relevant category |
-| Correct use of tools | 3 | 3 | 0 | 43 | Keep for relevant systems |
-| Usability | 3 | 1 | 2 | 43 | Keep when applicable |
-| Patient education or communication | 2 | 1 | 1 | 44 | Keep relevant category |
-| Consent for system use or recording | 2 | 0 | 2 | 41 | Keep when applicable |
-| Frequency of use | 2 | 1 | 2 | 44 | Keep optional |
-| Duration of each interaction | 2 | 0 | 2 | 44 | Keep optional |
-| Task completion | 2 | 2 | 0 | 44 | Keep for relevant systems |
-| Clinician wellbeing | 2 | 1 | 2 | 0 | Keep optional after recheck |
-| Stopping or asking for clinical help | 2 | 2 | 0 | 40 | Keep for relevant systems |
-| Security | 2 | 0 | 1 | 0 | Keep optional after recheck |
-| Follow-up or monitoring | 1 | 1 | 0 | 44 | Keep relevant category |
-| Other clinical task | 1 | 1 | 0 | 45 | Merge into existing field |
-| Physiological signals | 1 | 1 | 0 | 45 | Keep relevant category |
-| Code execution | 1 | 1 | 0 | 0 | Keep optional after recheck |
-| Patient experience | 1 | 0 | 1 | 0 | Keep optional after recheck |
-| Patient health outcomes | 1 | 0 | 0 | 0 | Keep optional after recheck |
-| Spoken output | 0 | 0 | 0 | 46 | Keep optional |
-
-## Corrections that matter
-
-- Mortality/length-of-stay prediction is a clinical prediction task, not measured improvement in patient health.
-- Clinicians scoring answers are assessors, not automatically part of operational approval.
-- Report text or student checklists derived from images do not prove the LLM received raw images.
-- Consensus stopping is different from clinical refusal or escalation; router training is different from LLM fine-tuning.
-- In Fuster-Casanovas, documentation time was measured only for the intervention group; comparative time savings cannot be established.
-
-## Files and next action
-
-Open [the current workbook](../outputs/clinical_feature_test_20261028/feature_checklist.xlsx). It contains ranked feature decisions, paper-by-feature cells, definitions and page-level evidence. CSV versions sit alongside it. The [current definitions](dimensions.md) reflect the reduced main form. Earlier pilot files remain historical.
-
-The eight optional moves now have a targeted repeat check. Independent second-reader verification and the wider unresolved cells remain outstanding before claiming validation. No additional review collection is needed for this step. The later database search and PRISMA process remain separate; these 46 examples are not final included studies.
+Draft the formal search strategy and eligibility rules for PRISMA. A separate reader still needs to check the feature selection and unresolved source readings. Use Version 1 for papers included after screening, recording Other values and justified changes when needed. The pilot cannot guarantee that every future paper will fit or establish final reporting rates.

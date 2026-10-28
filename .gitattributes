@@ -1,3 +1,4 @@
 # Preserve source documents byte-for-byte across operating systems.
 *.pdf binary
 *.xlsx binary
+*.docx binary

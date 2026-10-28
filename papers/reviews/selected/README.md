@@ -1,6 +1,8 @@
 # Selected reviews
 
-28 selected PDFs and matching texts: 27 clinical-review candidates and Salem’s historical survey. Only systematic reviews, meta-analyses and surveys. Quality appraisal remains separate.
+Use this list to open the selected review sources. It contains 28 PDF/text pairs: 27 clinical-review candidates and Salem's historical survey. Salem provides context only.
+
+Only systematic reviews, meta-analyses and surveys supply eligible review evidence. Checking a review's type does not establish its quality. See the [review rules](../../../research/review_collection.md) for details.
 
 | Paper | Role / type | PDF | Markdown |
 | --- | --- | --- | --- |
