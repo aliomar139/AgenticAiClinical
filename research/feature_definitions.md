@@ -1,5 +1,7 @@
 # Clinical AI feature definitions
 
+This feature set supports a larger systematic review using review papers and original research. Feature development and the initial paper test are early phases. Later work will compare the selected literature, investigate gaps, propose five additional dimensions and develop the review manuscript. Those five dimensions have not yet been defined or checked for novelty. They are separate from the five topic sections used to navigate this form.
+
 **Open [Feature_framework_and_paper_test.xlsx](../outputs/Feature_framework_and_paper_test.xlsx). Fill in Common features, then the topic sections that apply to the paper.**
 
 There are 61 comparison rows: 23 common and 38 specialized, across nine dimensions. Some rows group related features or possible values. The five topic sections help you find the relevant rows; a paper may need several sections. The form also has 12 paper-information fields and two supplementary details about use.

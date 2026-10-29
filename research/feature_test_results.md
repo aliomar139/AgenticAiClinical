@@ -130,4 +130,8 @@ One Yuan cost discussion remains unresolved. We did not fetch outside supplement
 
 ## Next research work
 
-Draft the formal search strategy and eligibility rules for PRISMA. A separate reader still needs to check the feature selection and unresolved source readings. Use the current feature set for papers included after screening, recording Other values and justified changes when needed. The pilot cannot guarantee that every future paper will fit or establish final reporting rates.
+The initial feature test is one phase of a larger systematic review using reviews and original research. Next, write the review protocol, search strategy and eligibility rules. A separate reader still needs to check the feature selection and unresolved source readings. Use the current feature set to record information from papers included after screening.
+
+The later goal is to compare the findings, identify gaps and propose five additional dimensions with clearly defined features. Check whether those dimensions are already covered in existing work before claiming they are new. They have not yet been developed and are separate from the five topic sections in the current form. After developing this contribution, draft the abstract and continue with the full review manuscript, revising claims as the evidence becomes firm.
+
+The initial test cannot guarantee that every future paper will fit or establish final reporting rates. Keep evidence drawn from reviews distinguishable from evidence drawn directly from original studies.

@@ -1,12 +1,24 @@
-# Features used to describe clinical AI research
+# Systematic review of clinical LLMs and AI agents
 
-This project builds a set of features for comparing research papers about large language models (LLMs) and AI agents in clinical care. An LLM is a language model that processes or generates text. An AI agent is a system that can choose steps or use tools to carry out a task.
+This project aims to produce a systematic review of clinical large language models (LLMs) and AI agents, using review papers and original research papers. We want to compare what the literature covers, identify gaps, propose five additional dimensions, and write the review paper. An LLM is a language model that processes or generates text. An AI agent is a system that can choose steps or use tools to carry out a task.
 
-The framework is this feature set together with the rules for recording what each paper reports.
+Collecting features and filling the comparison tables are phases of this larger project. The framework is the feature set together with the rules for recording what each paper reports. It gives us a consistent way to compare papers and study gaps in their coverage.
 
-We started with review papers because each review brings together findings from many research papers. We extracted features from the reviews, then tested how well those features describe a set of 46 clinical research papers. We will continue using this feature set when we select more papers through a formal search and screening process. If new papers reveal a useful missing feature, we will record and explain the change.
+We started with review papers because each review brings together findings from many research papers. We extracted features from the reviews, then tested how well those features describe a set of 46 clinical research papers. We will use this set to record information from papers selected through a formal search and screening process. We will then compare the findings, investigate missing dimensions, and develop the proposed contribution. The five additional dimensions have not yet been defined or shown to be new; that needs checking against the literature.
 
 **To read the current feature set, open [Feature_framework_and_paper_test.xlsx](outputs/Feature_framework_and_paper_test.xlsx), then Feature results.** After selecting papers, use the separate [Paper_feature_extraction_template.xlsx](outputs/PRISMA/Paper_feature_extraction_template.xlsx) to record their information.
+
+## The phases of the project
+
+| Phase | Purpose and current position |
+| --- | --- |
+| Learn from existing reviews | Identify the dimensions and features already discussed. We have collected the sources and recorded feature evidence; source checks remain unfinished. |
+| Test the feature set | Use 46 research papers to see how well the features describe studies. We have an initial test and an agreed feature set, with unresolved evidence still to check. |
+| Select and examine research papers | Complete the formal search and screening, then fill the extraction table for included papers. This phase remains ahead. |
+| Compare coverage and propose five additional dimensions | Use the review and research-paper findings to identify gaps, define five proposed dimensions and their features, and check how they differ from existing work. This is planned work. |
+| Write the review | Draft the abstract, then develop the full manuscript, including the methods, findings, proposed dimensions and limitations. Update the abstract as the findings become firm. |
+
+The review protocol still needs to state the final scope for review papers and original studies, and how we will compare their evidence. Their records and findings should remain distinguishable, including where a review covers a research paper already in our collection.
 
 ## Dimensions, features and values
 
@@ -27,6 +39,8 @@ The current feature set uses nine dimensions:
 | Study and evaluation design | How researchers tested the system and what they compared it with. |
 | Safety and oversight | Errors, protections and human control. |
 | Evaluation outcomes | The measured results for the system, users or patients. |
+
+These nine dimensions describe the current feature set. The five additional dimensions are a planned contribution, not a completed extension. The five topic sections already used to navigate the extraction form are also separate from that planned contribution.
 
 ## What common, specialized and rare mean here
 
@@ -52,7 +66,7 @@ The selected library has 28 sources: 27 clinical-review candidates and one histo
 
 A systematic review may also include a meta-analysis.
 
-Scoping, rapid, narrative and conceptual reviews, and reviews with an unconfirmed type, do not supply active feature evidence under our current rules. Review type and review quality are separate checks. See [review_selection.md](research/review_selection.md) for the source list and decisions.
+Scoping, rapid, narrative and conceptual reviews, and reviews with an unconfirmed type, do not supply active feature evidence under our current rules. These rules describe the feature-development phase; the final review scope still needs to be written in the protocol. Review type and review quality are separate checks. See [review_selection.md](research/review_selection.md) for the source list and decisions.
 
 ## What we have done
 
@@ -86,11 +100,11 @@ For detailed guidance, read [feature_definitions.md](research/feature_definition
 
 ## What remains
 
-1. Write the formal search strategy and eligibility rules: where to search, what to search for, and which papers qualify.
+1. Write the review protocol, including the review and research-paper scope, search strategy and eligibility rules: where to search, what to search for, and which papers qualify.
 2. Search and screen papers against those rules. PRISMA is the reporting guidance we will use to show how records were found, screened, excluded and included. The 46 initial test papers are not automatically the final included studies.
-3. Extract information from the included papers using the blank template. Extraction means reading a paper and recording what it reports, with a source page or section.
-4. Ask a separate reader to check the feature decisions, recorded values and unclear source readings. This is independent verification; it remains unfinished.
-5. Compare the included papers, record justified additions or changes to the feature set, and report the findings with their limits.
+3. Fill the extraction table for included papers and arrange checking by a separate reader. Extraction means reading a paper and recording what it reports, with a source page or section. A separate reader must also check the existing feature decisions and unresolved source readings; this independent verification remains unfinished.
+4. Compare the evidence and gaps across reviews and research papers. Propose five additional dimensions, define their features, check whether existing work already covers them, and explain why they are useful. Record the evidence and reasoning for any changes.
+5. Draft the abstract and continue with the full review manuscript. Explain the methods, findings, existing dimensions, proposed contribution and limitations. Keep proposed ideas separate from findings established by the included papers.
 
 An evidence status tells us whether information was described, measured, explicitly absent, unreported, unclear or outside the study's scope. A blank means unfinished work. Not reported does not prove absence, and Not applicable needs a reason. The How to fill sheet explains each status. Counts from incomplete checks do not establish how common a feature is across all clinical AI research.
 
