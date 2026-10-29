@@ -1,6 +1,6 @@
 # Other research-paper candidates
 
-Use this list for the 20 records outside the main clinical pilot. They include methods papers, mixed benchmarks, education studies, perspectives and proposals. One source is HTML instead of PDF.
+Use this list for the 20 records outside the main clinical feature test. They include methods papers, mixed benchmarks, education studies, perspectives and proposals. One source is HTML instead of PDF.
 
 Their current folder does not decide final PRISMA exclusion.
 

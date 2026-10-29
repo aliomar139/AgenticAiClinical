@@ -30,4 +30,4 @@ Reviews help us choose features. Research papers help us test how well those fea
 
 Git shares the selected review and clinical-example PDF/text pairs, plus the candidate and context texts already shared. Other review PDFs, excluded review texts, other-candidate PDFs/HTML and reference downloads stay local. The folder guides and [library list](library_manifest.json) describe the full local collection.
 
-See [project progress](../README.md), [feature definitions](../research/dimensions.md), [review collection](../research/review_collection.md) and [pilot results](../research/pilot_results.md).
+See [project progress](../README.md), [feature definitions](../research/feature_definitions.md), [review collection](../research/review_selection.md) and [initial feature test results](../research/feature_test_results.md).

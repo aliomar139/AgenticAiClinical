@@ -1,6 +1,6 @@
 # Clinical research examples
 
-Use this list to open the 46 pilot papers. They include simulations, tests on existing data and studies of clinical use. We used them to test how well the features describe research papers.
+Use this list to open the 46 initial test papers. They include simulations, tests on existing data and studies of clinical use. We used them to test how well the features describe research papers.
 
 Full extraction remains unfinished. These are provisional examples, not the final PRISMA-included studies.
 

@@ -1,34 +1,36 @@
-# Working Version 1: common and topic-specific features
+# Clinical AI feature definitions
 
-**Open [Working_V1.xlsx](../outputs/Working_V1.xlsx). Fill in Shared core, then the topic sections that apply to the paper.**
+**Open [Feature_framework_and_paper_test.xlsx](../outputs/Feature_framework_and_paper_test.xlsx). Fill in Common features, then the topic sections that apply to the paper.**
 
 There are 61 comparison rows: 23 common and 38 specialized, across nine dimensions. Some rows group related features or possible values. The five topic sections help you find the relevant rows; a paper may need several sections. The form also has 12 paper-information fields and two supplementary details about use.
 
 ## What the terms mean
 
-A dimension is a broad group of features. A feature is something we record about a paper or system, and a value is what the paper reports. For example, System and agent design is a dimension, Memory is a feature, and Within-case memory is a value.
+A dimension is a set of related features used to describe what a paper covers. The same features can recur in several papers, allowing comparison. A feature is something we record about a paper or system, and a value is what that paper reports. For example, System and agent design is a dimension, Memory is a feature, and Within-case memory is a value.
 
 All 89 original candidates remain in the records. The main framework covers 87 as features or options; two remain supplementary because their links to eligible reviews are not established. Candidate audit columns S and T explain every decision. Keep separate values, evidence statuses and source pages for each part of a grouped row.
+
+Common features are items we check for every paper. This does not mean they are reported in every paper. Specialized features apply to particular topics or systems. Rare means confirmed in only a few of our initial test papers; it does not mean unimportant. See the [project explanation](../README.md) for the research steps and review types.
 
 ## How to decide what applies
 
 1. Check all common features. A common feature is something to record, not a capability every system must have.
 2. Choose topic sections based on the system's tasks, behavior and users. A fixed sequence can use tools; several sections can apply to one paper.
 3. Check each feature in those sections. Use Not applicable only when it falls outside the study's scope, and explain why. Missing measurement alone is not a reason.
-4. Keep useful specialized features even when rare. A clear meaning, review support and a clear recording rule matter more than the number of pilot papers reporting it.
+4. Keep useful specialized features even when rare. A clear meaning, review support and a clear recording rule matter more than the number of initial test papers reporting it.
 5. Record the actual result, including no improvement. Keep unreported information, explicit absence and unfinished checks separate.
 
 The review library contains 27 clinical-review candidates and one historical survey used only for context. The 46 research papers test how well the features describe papers. Their counts show what we have confirmed so far. Agent and documentation groups overlap and do not cover every relevant paper, so do not add their totals or invent rates for other groups.
 
 The earlier frequency cutoffs no longer decide inclusion. Old cutoff indicators remain only as history. Frequency of use and length of each interaction are supplementary because review links are unestablished, not because they are rare. Their evidence is still available.
 
-The Version 1 design is finalized. Full extraction, checking by a separate reader, formal searching and PRISMA screening remain unfinished. Record any justified changes when using the framework on new papers.
+The current feature set is agreed for use and remains open to justified changes. Full extraction, checking by a separate reader, formal searching and PRISMA screening remain unfinished. Record any justified changes when using the framework on new papers.
 
 ## Sections and features
 
-Each count shows how many pilot papers have at least one confirmed part of that row. It does not show that every part is confirmed, or how common the feature is in all research. Keep rare features when useful. The linked reviews give examples of source support; framework.json holds all recorded links.
+Each count shows how many initial test papers have at least one confirmed part of that row. It does not show that every part is confirmed, or how common the feature is in all research. Keep rare features when useful. The linked reviews give examples of source support; framework.json holds all recorded links.
 
-### Shared core
+### Common features
 
 Check every paper. State when information is missing or unclear.
 
@@ -133,7 +135,7 @@ Use this section when relevant users or patients experienced the system. Check o
 
 ## Supplementary descriptors
 
-We have not established eligible-review links for these two details. Record them as extra information when reported. We kept their pilot evidence; their extra status does not depend on how often they appear.
+We have not established eligible-review links for these two details. Record them as extra information when reported. We kept their initial test evidence; their extra status does not depend on how often they appear.
 
 | Detail | Definition | Filling rule |
 | --- | --- | --- |
@@ -142,13 +144,15 @@ We have not established eligible-review links for these two details. Record them
 
 ## Filling the form
 
-1. Fill in Paper information and Shared core.
+For papers selected through PRISMA, use the blank [extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx). It uses the professor's layout, with papers in columns and features in rows. Each part of a grouped feature has its own row, so the 61 main groups appear as 87 component rows, followed by two supplementary rows. This does not change the agreed feature decisions.
+
+1. Fill in Paper information and Common features.
 2. Check the five topic sections. Choose those that match the system's tasks, behavior and people who used it.
 3. Check each relevant feature. Explain any Not applicable entry. Use the evidence statuses below when information is missing or unclear.
 4. Enter a separate value, status and page for each part of a grouped row. Use Mixed / see components if their statuses differ. For outcomes, record the measure, who rated it, units, sample size, study group, result and period covered.
 5. Add the supplementary use details when reported. Log new concepts or changes, and leave independent checking pending until a separate reader checks the source and value.
 
-The form is manual and does not change the pilot matrix. New papers may need justified changes to the framework.
+The form is manual and does not change the initial test matrix. New papers may need justified changes to the framework.
 
 ### Reporting states
 

@@ -1,14 +1,14 @@
 # Supporting review documents
 
-**Use the updated files in this folder.** For extracting features from research papers, use [Working_V1.xlsx](../outputs/Working_V1.xlsx).
+**Use the updated files in this folder to read the review tables and dimension diagram.** Use the blank [paper extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx) to fill in selected research papers. The [feature framework and paper test](../outputs/Feature_framework_and_paper_test.xlsx) contains the feature decisions and initial test evidence.
 
 | File | What it contains |
 | --- | --- |
-| [dimension_matrix.docx](dimension_matrix.docx) | Review dimension tables and a branching diagram of the dimensions. |
-| [step3_review_values_table.xlsx](step3_review_values_table.xlsx) | Review values and the original Empty skeleton summary sheet. |
-| [review_comparability.xlsx](review_comparability.xlsx) | The original Step 2 sheet with the selected review records. |
+| [Review_dimensions_and_features.docx](Review_dimensions_and_features.docx) | Review dimension tables and a branching diagram of the dimensions. |
+| [Features_reported_in_reviews.xlsx](Features_reported_in_reviews.xlsx) | Review values and the original Empty skeleton summary sheet. |
+| [Review_scope_and_comparability.xlsx](Review_scope_and_comparability.xlsx) | The original Step 2 sheet with the selected review records. |
 
-These copies keep the supplied originals' fonts, colors and table layouts. The Word file has three landscape pages. The full extraction form is in Working_V1.xlsx.
+These copies keep the supplied originals' fonts, colors and table layouts. The Word file has three landscape pages. The full extraction form is in Feature_framework_and_paper_test.xlsx.
 
 The unchanged originals are in `reference/`. Use them as layout templates when editing; the files listed above contain the updated content.
 

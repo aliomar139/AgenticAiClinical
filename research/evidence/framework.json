@@ -11968,7 +11968,7 @@
   },
   "retest": {
     "data": "research/evidence/refined_framework_retest.json",
-    "report": "research/pilot_results.md",
+    "report": "research/feature_test_results.md",
     "workbook": "archive/2026-10-28/output_cleanup/refined_framework_retest_20261028/feature_checklist.xlsx",
     "six_study_examples": [
       35,
