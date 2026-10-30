@@ -1,5 +1,7 @@
 # Paper library
 
+For the current screening recommendations, open the [PRISMA paper groups](PRISMA/README.md): 87 provisional keeps, 25 recommended exclusions and four unclear reports. Each report has PDF and Markdown shortcuts; its original source files remain in the library.
+
 Choose a group below to find a source paper. Each group separates PDFs from Markdown text.
 
 ```text

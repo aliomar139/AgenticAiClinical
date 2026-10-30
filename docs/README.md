@@ -1,19 +1,14 @@
-# Supporting review documents
+# Documents and supporting tables
 
-**Use the updated files in this folder to read the review tables and dimension diagram.** Use the blank [paper extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx) to fill in selected research papers. The [feature framework and paper test](../outputs/Feature_framework_and_paper_test.xlsx) contains the feature decisions and initial test evidence.
+Use [Proposed_comparison_dimensions.docx](Proposed_comparison_dimensions.docx) for the final five additions. Their findings are filled on **Proposed results** in the [framework workbook](../outputs/Feature_framework_and_paper_test.xlsx). Use the [PRISMA extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx) after paper selection.
 
-| File | What it contains |
+| File | Purpose |
 | --- | --- |
-| [Review_dimensions_and_features.docx](Review_dimensions_and_features.docx) | Review dimension tables and a branching diagram of the dimensions. |
-| [Features_reported_in_reviews.xlsx](Features_reported_in_reviews.xlsx) | Review values and the original Empty skeleton summary sheet. |
-| [Review_scope_and_comparability.xlsx](Review_scope_and_comparability.xlsx) | The original Step 2 sheet with the selected review records. |
+| [Proposed_comparison_dimensions.docx](Proposed_comparison_dimensions.docx) | Final five additions, features to record, findings and source pages. |
+| [Review_dimensions_and_features.docx](Review_dimensions_and_features.docx) | Review-derived tables and diagram, followed by the five proposed additions. |
+| [Features_reported_in_reviews.xlsx](Features_reported_in_reviews.xlsx) | Recorded review values, with the five additions listed separately from review-frequency coding. |
+| [Review_scope_and_comparability.xlsx](Review_scope_and_comparability.xlsx) | Selected-review scope and a reference list of the five additions. |
 
-These copies keep the supplied originals' fonts, colors and table layouts. The Word file has three landscape pages. The full extraction form is in Feature_framework_and_paper_test.xlsx.
+The supplied layouts are preserved. Unchanged originals are in `reference/`, including [the original proposal](reference/New_Dimensions_original.docx). Earlier proposals are historical. The current Word guide replaces the old New_Dimensions working copy.
 
-The unchanged originals are in `reference/`. Use them as layout templates when editing; the files listed above contain the updated content.
-
-The review collection has 27 clinical-review candidates and Salem's historical survey. Salem provides context and is excluded from clinical totals. Blank matrix cells mean we have not established a review link. They do not mean the review lacks that topic.
-
-Dimension totals count recorded review links. Additional-topic totals keep the earlier 24-source coding; they do not cover complete extraction of all 27 clinical sources. Layout checks and page previews are stored locally under `archive/`.
-
-Return to the [project README](../README.md) to continue.
+The selected collection has 27 clinical-review candidates and one historical survey used only for context. Blank review links mean unestablished, not absent. The proposed additions do not create new review-frequency counts or establish that their broad subjects were never mentioned.

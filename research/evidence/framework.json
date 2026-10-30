@@ -5224,6 +5224,96 @@
         "feature_group_id": "v1-f61",
         "feature_group": "Accountability and clinical responsibility"
       }
+    },
+    {
+      "stable_id": "AD01",
+      "feature": "Clinical meaning preservation",
+      "dimension": "Clinical meaning preservation",
+      "definition": "Record negation, certainty, timing and attribution lost or changed between source and output; give counts, denominator and page. General hallucination claims alone do not establish this comparison.",
+      "response_type": "Comparison result",
+      "applies_to": "Generated clinical notes, reports or summaries compared with their source.",
+      "original_candidates": [],
+      "review_observation_indices": [],
+      "support_basis": "Final research-led addition; related review coverage is documented separately",
+      "review_frequency": null,
+      "selection": "Final proposed addition",
+      "selected_for_main_framework": true,
+      "form_section": "Proposed additions",
+      "filling_rule": "Record negation, certainty, timing and attribution lost or changed between source and output; give counts, denominator and page. General hallucination claims alone do not establish this comparison.",
+      "source_type": "Research-led proposed comparison",
+      "feature_group_id": "AD01"
+    },
+    {
+      "stable_id": "AD02",
+      "feature": "Human–AI error complementarity",
+      "dimension": "Human–AI error complementarity",
+      "definition": "Record human-only, AI-only and shared errors on the same cases. State the error definition and denominator; error overlap alone does not prove a benefit from combining outputs.",
+      "response_type": "Comparison result",
+      "applies_to": "Matched human and AI outputs evaluated for case-level errors.",
+      "original_candidates": [],
+      "review_observation_indices": [],
+      "support_basis": "Final research-led addition; related review coverage is documented separately",
+      "review_frequency": null,
+      "selection": "Final proposed addition",
+      "selected_for_main_framework": true,
+      "form_section": "Proposed additions",
+      "filling_rule": "Record human-only, AI-only and shared errors on the same cases. State the error definition and denominator; error overlap alone does not prove a benefit from combining outputs.",
+      "source_type": "Research-led proposed comparison",
+      "feature_group_id": "AD02"
+    },
+    {
+      "stable_id": "AD03",
+      "feature": "Model-provider diversity",
+      "dimension": "Model-provider diversity",
+      "definition": "Record provider/model composition, agent count, supervisor, comparator and result for mixed-provider versus single-provider teams. Preserve differences in model capability.",
+      "response_type": "Comparison result",
+      "applies_to": "Multi-agent systems with a tested provider-composition comparison.",
+      "original_candidates": [],
+      "review_observation_indices": [],
+      "support_basis": "Final research-led addition; related review coverage is documented separately",
+      "review_frequency": null,
+      "selection": "Final proposed addition",
+      "selected_for_main_framework": true,
+      "form_section": "Proposed additions",
+      "filling_rule": "Record provider/model composition, agent count, supervisor, comparator and result for mixed-provider versus single-provider teams. Preserve differences in model capability.",
+      "source_type": "Research-led proposed comparison",
+      "feature_group_id": "AD03"
+    },
+    {
+      "stable_id": "AD04",
+      "feature": "Scoring-method dependence",
+      "dimension": "Scoring-method dependence",
+      "definition": "Record scores under each clinical grading method for the same system comparison, and whether the ranking or conclusion changes. A different score is not itself worse model performance.",
+      "response_type": "Comparison result",
+      "applies_to": "Studies grading the same system comparison under different clinical scoring protocols.",
+      "original_candidates": [],
+      "review_observation_indices": [],
+      "support_basis": "Final research-led addition; related review coverage is documented separately",
+      "review_frequency": null,
+      "selection": "Final proposed addition",
+      "selected_for_main_framework": true,
+      "form_section": "Proposed additions",
+      "filling_rule": "Record scores under each clinical grading method for the same system comparison, and whether the ranking or conclusion changes. A different score is not itself worse model performance.",
+      "source_type": "Research-led proposed comparison",
+      "feature_group_id": "AD04"
+    },
+    {
+      "stable_id": "AD05",
+      "feature": "Evaluator-context dependence",
+      "dimension": "Evaluator-context dependence",
+      "definition": "Record evaluator groups, the shared output pool, judged outcome and differences between groups. Ordinary pooled agreement alone is insufficient; do not infer that location causes differences.",
+      "response_type": "Comparison result",
+      "applies_to": "Studies comparing judgments across evaluator groups on shared outputs.",
+      "original_candidates": [],
+      "review_observation_indices": [],
+      "support_basis": "Final research-led addition; related review coverage is documented separately",
+      "review_frequency": null,
+      "selection": "Final proposed addition",
+      "selected_for_main_framework": true,
+      "form_section": "Proposed additions",
+      "filling_rule": "Record evaluator groups, the shared output pool, judged outcome and differences between groups. Ordinary pooled agreement alone is insufficient; do not infer that location causes differences.",
+      "source_type": "Research-led proposed comparison",
+      "feature_group_id": "AD05"
     }
   ],
   "basic_information": [
@@ -12476,22 +12566,25 @@
     "label": "Working Version 1: finalized feature decisions",
     "date": "2026-10-29",
     "purpose": "Select review-derived questions that describe clinical research papers, using the 46-paper pilot, for subsequent extraction after formal searching and screening.",
-    "status": "Version 1 feature design finalized: common plus relevant specialized features. Source extraction remains incomplete; independent verification and instrument validation are outstanding.",
+    "status": "Integrated review-derived framework plus final proposed additions",
     "units": {
-      "candidate_records": 89,
-      "main_questions": 61,
+      "candidate_records": 94,
+      "main_questions": 66,
       "common_questions": 23,
-      "conditional_questions": 38,
-      "candidate_components_in_main_questions": 87,
+      "conditional_questions": 43,
+      "candidate_components_in_main_questions": 92,
       "optional_candidate_details": 2,
       "supplementary_candidate_details": 2,
-      "dimensions": 9,
+      "dimensions": 14,
       "paper_information": 12,
-      "topic_modules": 5,
-      "comparison_rows": 61,
+      "topic_modules": 6,
+      "comparison_rows": 66,
       "common_comparison_rows": 23,
-      "specialized_comparison_rows": 38,
-      "main_candidate_concepts": 87
+      "specialized_comparison_rows": 43,
+      "main_candidate_concepts": 92,
+      "original_candidate_records": 89,
+      "proposed_additions": 5,
+      "original_topic_modules": 5
     },
     "method": [
       "The review library supplies candidate concepts. It contains 27 selected clinical-review candidates plus one historical non-LLM survey used only for context. Active eligible-source mappings are preserved.",
@@ -18761,6 +18854,267 @@
         "recording_format": "Record the specific measure/instrument, subtype, respondent, units, denominator, tested arm, actual result and assessment period. Keep different measures and arms separate; evaluated does not mean improved.",
         "decision_reason": "Retained for clinician-use studies. It captures a distinct mechanism, evaluation outcome or clinical-use condition. Low overall reporting is recorded as an evidence limitation, not used to exclude this applicable feature.",
         "clarity_check": "Definition, scope boundary, recording format and source mapping present."
+      },
+      {
+        "id": "AD01",
+        "feature_group_id": "AD01",
+        "name": "Clinical meaning preservation",
+        "dimension": "Clinical meaning preservation",
+        "use": "Specialized",
+        "module": "Proposed additions",
+        "definition_and_rule": "Record negation, certainty, timing and attribution lost or changed between source and output; give counts, denominator and page. General hallucination claims alone do not establish this comparison.",
+        "candidate_indices": [
+          89
+        ],
+        "candidate_ids": [
+          "AD01"
+        ],
+        "component_names": [
+          "Negation: present versus absent findings",
+          "Diagnostic certainty: suspected versus confirmed",
+          "Timing and attribution: past versus current, and who experienced the finding"
+        ],
+        "selection_basis": "Final research-led addition",
+        "reason": "Reported findings already extracted; complete review novelty is not asserted.",
+        "review_observation_indices": [],
+        "clinical_review_source_keys": [],
+        "applicability_rule": "Generated clinical notes, reports or summaries compared with their source.",
+        "module_rule": "Use when the study reports this comparison; do not assume absence from missing reporting.",
+        "recording_format": "Status; value/result; comparison; denominator; source page.",
+        "decision": "Retain as final proposed addition",
+        "decision_reason": "Final selected proposal set",
+        "all_papers": {
+          "denominator": 46,
+          "any_component_confirmed": 3,
+          "no_confirmed_component_and_unresolved": 43,
+          "paper_ids": [
+            18,
+            19,
+            66
+          ]
+        },
+        "agent_group": {
+          "denominator": 21,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 20,
+          "paper_ids": [
+            19
+          ]
+        },
+        "documentation_group": {
+          "denominator": 17,
+          "any_component_confirmed": 3,
+          "no_confirmed_component_and_unresolved": 14,
+          "paper_ids": [
+            18,
+            19,
+            66
+          ]
+        }
+      },
+      {
+        "id": "AD02",
+        "feature_group_id": "AD02",
+        "name": "Human–AI error complementarity",
+        "dimension": "Human–AI error complementarity",
+        "use": "Specialized",
+        "module": "Proposed additions",
+        "definition_and_rule": "Record human-only, AI-only and shared errors on the same cases. State the error definition and denominator; error overlap alone does not prove a benefit from combining outputs.",
+        "candidate_indices": [
+          90
+        ],
+        "candidate_ids": [
+          "AD02"
+        ],
+        "component_names": [
+          "Human-only errors",
+          "AI-only errors",
+          "Shared errors and the result after combining or correcting outputs"
+        ],
+        "selection_basis": "Final research-led addition",
+        "reason": "Reported findings already extracted; complete review novelty is not asserted.",
+        "review_observation_indices": [],
+        "clinical_review_source_keys": [],
+        "applicability_rule": "Matched human and AI outputs evaluated for case-level errors.",
+        "module_rule": "Use when the study reports this comparison; do not assume absence from missing reporting.",
+        "recording_format": "Status; value/result; comparison; denominator; source page.",
+        "decision": "Retain as final proposed addition",
+        "decision_reason": "Final selected proposal set",
+        "all_papers": {
+          "denominator": 46,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 45,
+          "paper_ids": [
+            64
+          ]
+        },
+        "agent_group": {
+          "denominator": 21,
+          "any_component_confirmed": 0,
+          "no_confirmed_component_and_unresolved": 21,
+          "paper_ids": []
+        },
+        "documentation_group": {
+          "denominator": 17,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 16,
+          "paper_ids": [
+            64
+          ]
+        }
+      },
+      {
+        "id": "AD03",
+        "feature_group_id": "AD03",
+        "name": "Model-provider diversity",
+        "dimension": "Model-provider diversity",
+        "use": "Specialized",
+        "module": "Proposed additions",
+        "definition_and_rule": "Record provider/model composition, agent count, supervisor, comparator and result for mixed-provider versus single-provider teams. Preserve differences in model capability.",
+        "candidate_indices": [
+          91
+        ],
+        "candidate_ids": [
+          "AD03"
+        ],
+        "component_names": [
+          "Provider and model composition",
+          "Single-provider versus mixed-provider team comparison",
+          "Agent count, supervisor and shared-error controls"
+        ],
+        "selection_basis": "Final research-led addition",
+        "reason": "Reported findings already extracted; complete review novelty is not asserted.",
+        "review_observation_indices": [],
+        "clinical_review_source_keys": [],
+        "applicability_rule": "Multi-agent systems with a tested provider-composition comparison.",
+        "module_rule": "Use when the study reports this comparison; do not assume absence from missing reporting.",
+        "recording_format": "Status; value/result; comparison; denominator; source page.",
+        "decision": "Retain as final proposed addition",
+        "decision_reason": "Final selected proposal set",
+        "all_papers": {
+          "denominator": 46,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 45,
+          "paper_ids": [
+            73
+          ]
+        },
+        "agent_group": {
+          "denominator": 21,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 20,
+          "paper_ids": [
+            73
+          ]
+        },
+        "documentation_group": {
+          "denominator": 17,
+          "any_component_confirmed": 0,
+          "no_confirmed_component_and_unresolved": 17,
+          "paper_ids": []
+        }
+      },
+      {
+        "id": "AD04",
+        "feature_group_id": "AD04",
+        "name": "Scoring-method dependence",
+        "dimension": "Scoring-method dependence",
+        "use": "Specialized",
+        "module": "Proposed additions",
+        "definition_and_rule": "Record scores under each clinical grading method for the same system comparison, and whether the ranking or conclusion changes. A different score is not itself worse model performance.",
+        "candidate_indices": [
+          92
+        ],
+        "candidate_ids": [
+          "AD04"
+        ],
+        "component_names": [
+          "Paired scores under different grading methods",
+          "Whether system rankings change",
+          "Whether the main conclusion survives the change"
+        ],
+        "selection_basis": "Final research-led addition",
+        "reason": "Reported findings already extracted; complete review novelty is not asserted.",
+        "review_observation_indices": [],
+        "clinical_review_source_keys": [],
+        "applicability_rule": "Studies grading the same system comparison under different clinical scoring protocols.",
+        "module_rule": "Use when the study reports this comparison; do not assume absence from missing reporting.",
+        "recording_format": "Status; value/result; comparison; denominator; source page.",
+        "decision": "Retain as final proposed addition",
+        "decision_reason": "Final selected proposal set",
+        "all_papers": {
+          "denominator": 46,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 45,
+          "paper_ids": [
+            73
+          ]
+        },
+        "agent_group": {
+          "denominator": 21,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 20,
+          "paper_ids": [
+            73
+          ]
+        },
+        "documentation_group": {
+          "denominator": 17,
+          "any_component_confirmed": 0,
+          "no_confirmed_component_and_unresolved": 17,
+          "paper_ids": []
+        }
+      },
+      {
+        "id": "AD05",
+        "feature_group_id": "AD05",
+        "name": "Evaluator-context dependence",
+        "dimension": "Evaluator-context dependence",
+        "use": "Specialized",
+        "module": "Proposed additions",
+        "definition_and_rule": "Record evaluator groups, the shared output pool, judged outcome and differences between groups. Ordinary pooled agreement alone is insufficient; do not infer that location causes differences.",
+        "candidate_indices": [
+          93
+        ],
+        "candidate_ids": [
+          "AD05"
+        ],
+        "component_names": [
+          "Evaluator location and clinical background",
+          "Between-group judgments of the same outputs",
+          "Differences in preference versus clinically significant error ratings"
+        ],
+        "selection_basis": "Final research-led addition",
+        "reason": "Reported findings already extracted; complete review novelty is not asserted.",
+        "review_observation_indices": [],
+        "clinical_review_source_keys": [],
+        "applicability_rule": "Studies comparing judgments across evaluator groups on shared outputs.",
+        "module_rule": "Use when the study reports this comparison; do not assume absence from missing reporting.",
+        "recording_format": "Status; value/result; comparison; denominator; source page.",
+        "decision": "Retain as final proposed addition",
+        "decision_reason": "Final selected proposal set",
+        "all_papers": {
+          "denominator": 46,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 45,
+          "paper_ids": [
+            64
+          ]
+        },
+        "agent_group": {
+          "denominator": 21,
+          "any_component_confirmed": 0,
+          "no_confirmed_component_and_unresolved": 21,
+          "paper_ids": []
+        },
+        "documentation_group": {
+          "denominator": 17,
+          "any_component_confirmed": 1,
+          "no_confirmed_component_and_unresolved": 16,
+          "paper_ids": [
+            64
+          ]
+        }
       }
     ],
     "candidate_decisions": [
@@ -21315,11 +21669,11 @@
       "legacy_schema_note": "questions and main_questions are historical internal schema names for comparison rows; they are not user-facing terminology. v1-q IDs remain internal aliases; feature_group_id is the display ID."
     },
     "final_decision_summary": {
-      "comparison_rows": 61,
+      "comparison_rows": 66,
       "common_rows": 23,
-      "specialized_rows": 38,
-      "candidate_records": 89,
-      "mapped_main_concepts": 87,
+      "specialized_rows": 43,
+      "candidate_records": 94,
+      "mapped_main_concepts": 92,
       "supplementary_descriptors": 2,
       "excluded_for_rarity": 0,
       "deleted_candidate_records": 0,
@@ -21329,9 +21683,11 @@
         "Combine as a named option/attribute": 17,
         "Combine as a separately valued feature": 20,
         "Keep supplementary; main-framework provenance not established": 2
-      }
+      },
+      "original_candidate_records": 89,
+      "proposed_additions": 5
     },
-    "finalization_note": "The common-plus-specialized content selection is retained. This finalization makes feature/group/value terminology explicit, specifies recording formats, and records a concrete decision and reason for each original candidate. It does not invent a smaller target count or recode evidence.",
+    "finalization_note": "66 comparison rows: 61 review-derived rows plus five final proposed additions AD01–AD05. Original source coding is preserved. Proposed additions have recorded research results but no established claim of complete review novelty.",
     "review_status": {
       "design_decisions": "Finalized for Working Version 1 by this assistant",
       "source_extraction": "Targeted and incomplete",
@@ -21359,15 +21715,546 @@
   },
   "counts": {
     "paper_information": 12,
-    "comparison_dimensions": 9,
-    "main_questions": 61,
+    "comparison_dimensions": 14,
+    "main_questions": 66,
     "common_questions": 23,
-    "conditional_questions": 38,
+    "conditional_questions": 43,
     "supplementary_candidate_details": 2,
     "preserved_candidate_records": 89,
-    "main_candidate_components": 87,
-    "comparison_rows": 61,
+    "main_candidate_components": 92,
+    "comparison_rows": 66,
     "common_comparison_rows": 23,
-    "specialized_comparison_rows": 38
+    "specialized_comparison_rows": 43,
+    "original_review_derived_rows": 61,
+    "review_derived_dimensions": 9,
+    "proposed_comparison_dimensions": 5,
+    "proposed_addition_records": 5,
+    "total_definition_records": 94
+  },
+  "final_proposed_additions": {
+    "file": "research/evidence/final_proposed_additions.json",
+    "ids": [
+      "AD01",
+      "AD02",
+      "AD03",
+      "AD04",
+      "AD05"
+    ],
+    "status": "Integrated; selection fixed",
+    "review_novelty_established": false,
+    "definitions": [
+      {
+        "id": "AD01",
+        "name": "Clinical meaning preservation",
+        "simple_meaning": "Does AI keep the details that change what a clinical statement means?",
+        "features": [
+          "Negation: present versus absent findings",
+          "Diagnostic certainty: suspected versus confirmed",
+          "Timing and attribution: past versus current, and who experienced the finding"
+        ],
+        "research_evidence": [
+          {
+            "paper_id": 18,
+            "author": "Gülegen",
+            "markdown": "papers/non_reviews/clinical/md/Glegen_2026_AI-generated_documentation_of_psychiatric_interviews_a.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Glegen_2026_AI-generated_documentation_of_psychiatric_interviews_a.pdf",
+            "pdf_page": 7,
+            "cue": "absence of psychotherapy",
+            "excerpt": "sertraline to mirtazapine due to gastrointestinal side effects, slight weight gain, improved sleep, absence of psychotherapy, and no prior inpatient treatment. While the human report explicitly integrated all these elements into a coherent longitudinal summary, the AI report selectively emphasized medication changes and side effects but omitted or fragmented contextual information, such as the lack of psychotherapy or inpatient stays. These omissions led to false negatives at the item level, reducing recall and F1 despite largely correct information. In the medical history and medication categories, the excerpts show both the strengths and risks of AI enrichment. Co",
+            "meaning": "AI omits negative history/context that the human report preserved."
+          },
+          {
+            "paper_id": 19,
+            "author": "Grolleau",
+            "markdown": "papers/non_reviews/clinical/md/Grolleau_2026_Physician-Reported_Safety_Outcomes_of_AI-Generated_Hospital.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Grolleau_2026_Physician-Reported_Safety_Outcomes_of_AI-Generated_Hospital.pdf",
+            "pdf_page": 6,
+            "cue": "diagnosticuncertainty",
+            "excerpt": "egories:dischargeplansforstablechronicconditionswith littlechangefrombaseline,incompleteconveyanceofdiagnosticuncertaintyorcompeting Figure 3. Bar Graph of Physician-Reported Safety Assessment of Unedited Artificial Intelligence Summaries Reviews, No. Maximum harm level No harm Mild Moderate Severe Death Likely Unlikely Extremely unlikely Not applicable Extremely likely Likelihood of harm Thefigureshowsthedistributionofmaximumharm severityandlikelihoodratingsacross100physician reviews.Physiciansratedharmseverityusingthe AgencyforHealthcareResearchandQualityCommon FormatHarmScaleandassessedlikelihoodofharm. Table 1. Frequency and Types of Errors Reported in Unedit",
+            "meaning": "Observed summary problems include incomplete conveyance of diagnostic uncertainty."
+          },
+          {
+            "paper_id": 66,
+            "author": "Trejo Omeñaca",
+            "markdown": "papers/non_reviews/clinical/md/TrejoOmeaca_2025_Leave_as_Fast_as_You_Can.md",
+            "pdf": "papers/non_reviews/clinical/pdf/TrejoOmeaca_2025_Leave_as_Fast_as_You_Can.pdf",
+            "pdf_page": 11,
+            "cue": "Admission chronology",
+            "excerpt": "alitative comparison of human- and AI-generated HDRs. HDR Domain Mismatched Cases Patterns Observed Admission chronology 12/27 (44%) Date or level-of-care pathway (e.g., ED vs. ward) wrong or missing in AI report. Examples: Case 4 (01-06 vs. 31-05), Case 5 (04-05 vs. 03-05), Case 6 (three different dates documented). Discharge date 6/27 (22%) AI usually matched; human had the occasional extra day noted (e.g., Case 11). Social/baseline context 14/27 (52%) Human versions added living situation, occupation, or functional status; AI also included some details, but not always the same as the clinician and omitted information (e.g., Case 6 and Case 2), sometimes not f",
+            "meaning": "Reports errors or omissions in admission dates and care pathways."
+          }
+        ],
+        "related_review_evidence": [
+          {
+            "review_key": "Chen_2025_Evaluating_large_language_models_and_agents",
+            "author": "Chen",
+            "markdown": "papers/reviews/selected/md/Chen_2025_Evaluating_large_language_models_and_agents.md",
+            "pdf": "papers/reviews/selected/pdf/Chen_2025_Evaluating_large_language_models_and_agents.pdf",
+            "pdf_page": 7,
+            "cue": "negation-based",
+            "excerpt": "cal VQA. Their findings revealed that models are particularly prone to hallucinations when handling negation-based questions or multi-step reasoning tasks, and they proposed targeted im- provements to mitigate these issues. In terms of reasoning capabilities in medical VQA, Be şler et al [ 26 ] evaluated GPT-4o’s performance in a radiology exam that includes a clinically oriented reasoning part. Their findings highlighted the potential of LLMs to assist radiologists in eval- uating and managing cases, even in zero-shot scenarios. 4.3.4. Others In addition to the application in scenarios such as image classifica- tion, report generation, and VQA, LLMs also ",
+            "meaning": "Discusses negation-related failures in visual question answering."
+          },
+          {
+            "review_key": "Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows",
+            "author": "Yao",
+            "markdown": "papers/reviews/selected/md/Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows.md",
+            "pdf": "papers/reviews/selected/pdf/Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows.pdf",
+            "pdf_page": 20,
+            "cue": "temporal links",
+            "excerpt": "e evidence, or uncited use of retrieved content. Knowledge graphs preserve entities, relations, and temporal links that are hard to keep stable in free text alone (Li et al., 2024d; Yu et al., 2025; Chen et al., 2026). They fit longitudinal or relation-heavy workflows, but can fail through entity drift or incorrect linkage. Medical decision trees turn regulated checks into explicit pathways for triage, contraindication review, or structured diagnosis (Yang et al., 2024; Li et al., 2023). Their main value is predictable control, and their main risk is brittleness when the input state is incomplete or off-distribution. LLM-as-KB uses model-internal knowledge",
+            "meaning": "Discusses preservation of entities, relations and temporal links in knowledge graphs."
+          }
+        ],
+        "proposed_gap": "A focused comparison of which clinical qualifiers survive the transformation from source record or consultation to generated documentation, rather than an overall completeness or hallucination score.",
+        "existing_overlap": [
+          "feature-064",
+          "feature-065",
+          "feature-081",
+          "feature-040"
+        ],
+        "distinct_focus": "Records semantic attributes of the same clinical fact before and after transformation; related existing fields remain relevant.",
+        "limitation": "Negation, temporal links and uncertainty are already discussed individually. Novelty would lie in this specific synthesis, not inventing those concepts.",
+        "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+        "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+        "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+        "confirmed_supporting_paper_ids": [
+          18,
+          19,
+          66
+        ],
+        "filled_results": [
+          {
+            "paper_id": 66,
+            "markdown": "papers/non_reviews/clinical/md/TrejoOmeaca_2025_Leave_as_Fast_as_You_Can.md",
+            "pdf": "papers/non_reviews/clinical/pdf/TrejoOmeaca_2025_Leave_as_Fast_as_You_Can.pdf",
+            "pdf_page": 11,
+            "cue": "Admission chronology 12/27",
+            "excerpt": "comparison of human- and AI-generated HDRs. HDR Domain Mismatched Cases Patterns Observed Admission chronology 12/27 (44%) Date or level-of-care pathway (e.g., ED vs. ward) wrong or missing in AI report. Examples: Case 4 (01-06 vs. 31-05), Case 5 (04-05 vs. 03-05), Case 6 (three different dates documented). Discharge date 6/27 (22%) AI usually matched; human had the occasional extra day noted (e.g., Case 11). Social/baseline context 14/27 (52%) Human versions added living situation, occupation, or functional status; AI also included some details, but not always the same as the clinician and omitted information (e.g., Case 6 and Case 2), sometimes not found in the course documentation. Diagnostic labels 11/27 (41%) Humans frequently added comorbid or situational diagnoses (e.g., SARS-CoV-2, acidosis, and psychiatric history) that AI left out or phrased more broadly (e.g., Cases 3, 14, and 25). Medication and dosage 15/27 (56%) Divergences in dose (amoxicillin 1 g q8h vs. 500 mg q12h), omission of gastro-protection, or additional heparin/NSAIDs only in human report (Cases 4, 7, 10). Investigations 10/",
+            "reported_result": "The qualitative comparison flags admission-chronology discrepancies in 12 of 27 paired discharge reports (44% as rounded by the authors), involving dates or care pathways wrong or missing in the AI report.",
+            "metrics": {
+              "numerator": 12,
+              "denominator": 27,
+              "unit": "paired discharge reports in the qualitative subset",
+              "reported_percent": 44,
+              "outcome": "Admission-chronology discrepancies",
+              "not_established": "All discrepancies causing clinical harm"
+            },
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          },
+          {
+            "paper_id": 18,
+            "markdown": "papers/non_reviews/clinical/md/Glegen_2026_AI-generated_documentation_of_psychiatric_interviews_a.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Glegen_2026_AI-generated_documentation_of_psychiatric_interviews_a.pdf",
+            "pdf_page": 7,
+            "cue": "absence of psychotherapy",
+            "excerpt": " to mirtazapine due to gastrointestinal side effects, slight weight gain, improved sleep, absence of psychotherapy, and no prior inpatient treatment. While the human report explicitly integrated all these elements into a coherent longitudinal summary, the AI report selectively emphasized medication changes and side effects but omitted or fragmented contextual information, such as the lack of psychotherapy or inpatient stays. These omissions led to false negatives at the item level, reducing recall and F1 despite largely correct information. In the medical history and medication categories, the excerpts show both the strengths and risks of AI enrichment. Compared with the human report, the AI sometimes appended additional medication context, such as an assumed indication or duration of treatment, even when the human report listed only the medication names. In interview no. 1, for example, the human report listed hypertension and appendectomy, penicillin and hay fever, and medication with mirtazapine and ramipril. The AI report, in contrast, included additional speci fications, such as stating that ",
+            "reported_result": "The AI report omitted or fragmented negative history/context, including absence of psychotherapy or prior inpatient treatment, which the human report retained. This is a qualitative example, not an incidence estimate.",
+            "metrics": null,
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          },
+          {
+            "paper_id": 19,
+            "markdown": "papers/non_reviews/clinical/md/Grolleau_2026_Physician-Reported_Safety_Outcomes_of_AI-Generated_Hospital.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Grolleau_2026_Physician-Reported_Safety_Outcomes_of_AI-Generated_Hospital.pdf",
+            "pdf_page": 6,
+            "cue": "diagnosticuncertainty",
+            "excerpt": "schargeplansforstablechronicconditionswith littlechangefrombaseline,incompleteconveyanceofdiagnosticuncertaintyorcompeting Figure 3. Bar Graph of Physician-Reported Safety Assessment of Unedited Artificial Intelligence Summaries Reviews, No. Maximum harm level No harm Mild Moderate Severe Death Likely Unlikely Extremely unlikely Not applicable Extremely likely Likelihood of harm Thefigureshowsthedistributionofmaximumharm severityandlikelihoodratingsacross100physician reviews.Physiciansratedharmseverityusingthe AgencyforHealthcareResearchandQualityCommon FormatHarmScaleandassessedlikelihoodofharm. Table 1. Frequency and Types of Errors Reported in Unedited Artificial Intelligence Summaries Error type Reviews, No. (%), (n = 100) a Representative examples Omission 25 (25.0) “Did not mention pulmonary function tests ordered to be done outpatient as an action item” “Omitted smoldering myeloma from one-liner, past medical history, and problem-based summary” “For cirrhosis, key things to know are also whether there is history of esophageal varices (which patient has), as that changes management” Inacc",
+            "reported_result": "The authors identify incomplete conveyance of diagnostic uncertainty among the observed omissions in generated hospital summaries. No separate rate for this subtype is extracted here.",
+            "metrics": null,
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          }
+        ],
+        "confirmed_result_paper_ids": [
+          18,
+          19,
+          66
+        ],
+        "selection_status": "Final selected proposed addition",
+        "proposal_id": "proposed-dimension-01",
+        "definition": "Does AI keep the details that change what a clinical statement means?",
+        "recording_rule": "Record negation, certainty, timing and attribution lost or changed between source and output; give counts, denominator and page. General hallucination claims alone do not establish this comparison.",
+        "applies_to": "Generated clinical notes, reports or summaries compared with their source.",
+        "confirmed_result_count": 3,
+        "source_type": "Final proposed comparison addition; research-led"
+      },
+      {
+        "id": "AD02",
+        "name": "Human–AI error complementarity",
+        "simple_meaning": "Do clinicians and AI make mistakes on different cases?",
+        "features": [
+          "Human-only errors",
+          "AI-only errors",
+          "Shared errors and the result after combining or correcting outputs"
+        ],
+        "research_evidence": [
+          {
+            "paper_id": 64,
+            "author": "Tanno",
+            "markdown": "papers/non_reviews/clinical/md/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.pdf",
+            "pdf_page": 7,
+            "cue": "nonoverlapping",
+            "excerpt": "ed an error in the corresponding report. Large proportions of the clinically significant errors are nonoverlapping (72.7% for MIMIC-CXR and 59.7% for IND1 of total cases with at least one clinically significant error, respectively), suggesting frequent inconsistency in detected issues between the AI-generated reports and the original ones. Notably, in 27.3% and 22.7% of such cases in the MIMIC-CXR and IND1 datasets, clinically significant errors were identified only in the human reports, but not in the corresponding AI-generated reports. Some examples are provided in Extended Data Table 3 illustrating the nuanced nature of these differences. By contrast, t",
+            "meaning": "Reports substantial non-overlap of clinically significant errors between original clinician reports and AI reports."
+          }
+        ],
+        "related_review_evidence": [
+          {
+            "review_key": "Artsi_2025_Large_language_models_in_real-world_clinical",
+            "author": "Artsi",
+            "markdown": "papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md",
+            "pdf": "papers/reviews/selected/pdf/Artsi_2025_Large_language_models_in_real-world_clinical.pdf",
+            "pdf_page": 7,
+            "cue": "automation over-reliance",
+            "excerpt": "anisms and override options are crucial to prevent unintended consequences such as clinical errors, automation over-reliance, data bias, and alert fatigue ( 22). These risks can disrupt work0f_lows and raise ethical concerns about accountability. Human oversight and ongoing monitoring are essential to ensure AI supports, rather than compromises, clinical care ( 19). Ensuring that AI tools are clinically effective requires more than technical performance. This includes interoperability with EHRs, standardized evaluation metrics, and human-centered design features like transparency and clinician oversight. By applying these strategies, AI can move beyond experimental ",
+            "meaning": "Discusses oversight and over-reliance, a broader human–AI safety issue."
+          }
+        ],
+        "proposed_gap": "Compare matched-case error overlap, including human-only errors, rather than comparing overall human and AI accuracy or simply recording human oversight.",
+        "existing_overlap": [
+          "feature-058",
+          "feature-079",
+          "feature-081"
+        ],
+        "distinct_focus": "The relationship between two sets of errors, not either system's error rate alone.",
+        "limitation": "Different errors suggest an opportunity for collaboration; they do not prove that a combined workflow improves outcomes.",
+        "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+        "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+        "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+        "confirmed_supporting_paper_ids": [
+          64
+        ],
+        "filled_results": [
+          {
+            "paper_id": 64,
+            "markdown": "papers/non_reviews/clinical/md/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.pdf",
+            "pdf_page": 7,
+            "cue": "nonoverlapping",
+            "excerpt": "r in the corresponding report. Large proportions of the clinically significant errors are nonoverlapping (72.7% for MIMIC-CXR and 59.7% for IND1 of total cases with at least one clinically significant error, respectively), suggesting frequent inconsistency in detected issues between the AI-generated reports and the original ones. Notably, in 27.3% and 22.7% of such cases in the MIMIC-CXR and IND1 datasets, clinically significant errors were identified only in the human reports, but not in the corresponding AI-generated reports. Some examples are provided in Extended Data Table 3 illustrating the nuanced nature of these differences. By contrast, there are also a considerable number of instances in which the AI-generated reports contain clinically significant errors, but the original reports do not. Examples of such instances are pro - vided in Extended Data Table 4; some of these errors pertain to the limited spatial reasoning and counting capabilities of visual–lan - guage models. The presence of such disparities suggests that there may be potential complementarity between the AI system ",
+            "reported_result": "Among cases with at least one reported clinically significant error, human/AI error-case non-overlap was 72.7% in MIMIC-CXR and 59.7% in IND1. Human-only error cases represented 27.3% and 22.7%, respectively.",
+            "metrics": {
+              "unit": "case with at least one clinically significant error in either original or AI report",
+              "datasets": {
+                "MIMIC-CXR": {
+                  "nonoverlap_percent": 72.7,
+                  "human_only_percent": 27.3
+                },
+                "IND1": {
+                  "nonoverlap_percent": 59.7,
+                  "human_only_percent": 22.7
+                }
+              },
+              "error_rule": "At least one of four raters identifies a clinically significant error",
+              "not_established": "Benefits of combining reports or effects on patient outcomes"
+            },
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          }
+        ],
+        "confirmed_result_paper_ids": [
+          64
+        ],
+        "selection_status": "Final selected proposed addition",
+        "proposal_id": "proposed-dimension-02",
+        "definition": "Do clinicians and AI make mistakes on different cases?",
+        "recording_rule": "Record human-only, AI-only and shared errors on the same cases. State the error definition and denominator; error overlap alone does not prove a benefit from combining outputs.",
+        "applies_to": "Matched human and AI outputs evaluated for case-level errors.",
+        "confirmed_result_count": 1,
+        "source_type": "Final proposed comparison addition; research-led"
+      },
+      {
+        "id": "AD03",
+        "name": "Model-provider diversity",
+        "simple_meaning": "Does a team mixing model providers perform differently from a team using one provider?",
+        "features": [
+          "Provider and model composition",
+          "Single-provider versus mixed-provider team comparison",
+          "Agent count, supervisor and shared-error controls"
+        ],
+        "research_evidence": [
+          {
+            "paper_id": 73,
+            "author": "Yuan",
+            "markdown": "papers/non_reviews/clinical/md/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.pdf",
+            "pdf_page": 3,
+            "cue": "Three cross-vendor models",
+            "excerpt": " (b) Single-Vendor MAC: Three identical models collaborate under a supervisor (c) Mixed-Vendor MAC: Three cross-vendor models collaborate under a supervisor Supervisor Supervisor Example Case Narrative Case information: A 12-year-old female presented with asymptomatic vulvar edema of 1 month's duration that was previously treated with topical antifungals and corticosteroids with no improvement... Physical Examination: Examination revealed swelling, erythema and palpable induration on the labia minora and majora of the vulva. Diagnostic Tests: Slight increase in erythrocyte sedimentation rate, normal angiotensin-converting enzyme levels... 1. Crohn’s Disease (Metastat",
+            "meaning": "Compares single-model, single-vendor three-agent and mixed-vendor three-agent configurations, with a fixed supervisor unless stated otherwise."
+          }
+        ],
+        "related_review_evidence": [
+          {
+            "review_key": "Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A",
+            "author": "Muqoddam",
+            "markdown": "papers/reviews/selected/md/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.md",
+            "pdf": "papers/reviews/selected/pdf/Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A.pdf",
+            "pdf_page": 22,
+            "cue": "correlated error",
+            "excerpt": "moves through downstream agents without correction, and single-agent fixed-pipeline designs exhibit correlated error because the same model processes each stage. The clearest statement of the practical consequence comes from the frailty study, whose authors report that despite the agentic system outperforming a single-model approach, with the highest single-agent failure rate reaching 20.1 per cent for one model configuration, the residual error rates remain too high to support an autonomous approach to classification using electronic health record data, and could result in patient-level misclassification ( Lee et al., 2026 ). The agentic architecture reduce",
+            "meaning": "Already discusses correlated error when the same model processes stages."
+          }
+        ],
+        "proposed_gap": "Compare the empirical effect of provider mixing in clinical teams, rather than treating all multi-agent collaboration or correlated failure as one category.",
+        "existing_overlap": [
+          "feature-027",
+          "feature-033",
+          "feature-035",
+          "feature-037"
+        ],
+        "distinct_focus": "Provider composition as an experimental comparison, not merely the number of agents or their clinical roles.",
+        "limitation": "Changing providers also changes model capabilities. A performance difference alone does not isolate diversity as the cause.",
+        "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+        "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+        "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+        "confirmed_supporting_paper_ids": [
+          73
+        ],
+        "filled_results": [
+          {
+            "paper_id": 73,
+            "markdown": "papers/non_reviews/clinical/md/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.pdf",
+            "pdf_page": 4,
+            "cue": "Table 2: Performance on MME subset (n=40)",
+            "excerpt": "ngle-Vendor MAC (Claude) 33.32 48.06 50.53 57.06 Mixed-Vendor MAC 39.31 49.82 55.05 61.35 Table 2: Performance on MME subset (n=40). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 10.00 22.50 25.00 27.50 Single-LLM (Gemini) 30.00 37.50 42.50 47.50 Single-LLM (Claude) 2.50 22.50 30.00 42.50 Single-Vendor MAC (OpenAI) 15.00 25.00 30.00 35.00 Single-Vendor MAC (Gemini) 35.00 45.00 47.50 47.50 Single-Vendor MAC (Claude) 35.00 45.00 50.00 57.50 Mixed-Vendor MAC 40.00 52.50 60.00 65.00 Table 3: Performance on HMS subset (n=88). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 43.18 57.95 68.18 76.14 Single-LLM (Gemini) 47.73 59.09 64.77 70.45 Single-LLM (Claude) 39.77 56.82 65.91 75.00 Single-Vendor MAC (OpenAI) 47.73 56.82 62.50 77.27 Single-Vendor MAC (Gemini) 43.18 51.14 56.82 59.09 Single-Vendor MAC (Claude) 43.18 56.82 67.05 72.73 Mixed-Vendor MAC 51.14 60.23 68.18 77.27 Table 4: Performance on LIRICAL subset (n=370). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 28.61 36.51 41.14 48.50 Single-LLM (Gemini) 36.",
+            "reported_result": "On the 40-case MME subset, reported Recall@1 was 40.00% for the mixed-provider team versus 35.00% for each of the best single-provider teams. The strongest single-model baseline scored 30.00%.",
+            "metrics": {
+              "metric": "Reported Recall@1",
+              "dataset": "MME subset",
+              "sample_size": 40,
+              "mixed_provider_percent": 40.0,
+              "best_single_provider_percent": 35.0,
+              "best_single_model_percent": 30.0,
+              "calculated_difference_percentage_points": 5.0,
+              "not_established": "Provider diversity independently causes the performance difference"
+            },
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          }
+        ],
+        "confirmed_result_paper_ids": [
+          73
+        ],
+        "selection_status": "Final selected proposed addition",
+        "proposal_id": "proposed-dimension-04",
+        "definition": "Does a team mixing model providers perform differently from a team using one provider?",
+        "recording_rule": "Record provider/model composition, agent count, supervisor, comparator and result for mixed-provider versus single-provider teams. Preserve differences in model capability.",
+        "applies_to": "Multi-agent systems with a tested provider-composition comparison.",
+        "confirmed_result_count": 1,
+        "source_type": "Final proposed comparison addition; research-led"
+      },
+      {
+        "id": "AD04",
+        "name": "Scoring-method dependence",
+        "simple_meaning": "Does the reported score or conclusion change when clinical answers are graded differently?",
+        "features": [
+          "Paired scores under different grading methods",
+          "Whether system rankings change",
+          "Whether the main conclusion survives the change"
+        ],
+        "related_review_evidence": [
+          {
+            "review_key": "Xu_2025_A_Comprehensive_Survey_of_AI_Agents",
+            "author": "Xu",
+            "markdown": "papers/reviews/selected/md/R04_Xu_2026.md",
+            "pdf": "papers/reviews/selected/pdf/R04_Xu_2026.pdf",
+            "pdf_page": 28,
+            "cue": "Meta-evaluation",
+            "excerpt": "s structured extraction (NER-based F1) with an LLM scoring module for completeness and readability. Meta-evaluation of LLM judges. The reliability of LLM judges is a growing concern. Surveys [223,224] identify issues such as prompt sensitivity, bias, and inconsistent scoring, and recommend reporting expert agreement (Spearman or Kendall correlation), prompt robustness, and the use of supporting evidence. To validate, resources such as RadEvalX [225] and ReXrank [226] provide expert annotations and leaderboards to benchmark how well automated metrics, including LLM-based ones, align with human evaluation. Later studies [227] suggest grounding judgments in pr",
+            "meaning": "Discusses evaluator reliability and LLM-judge limitations more broadly."
+          }
+        ],
+        "proposed_gap": "Paired comparison of conclusions under an LLM-based clinical grading protocol and ontology-based diagnosis-name matching, rather than only listing an evaluator or discussing judge reliability.",
+        "existing_overlap": [
+          "feature-059",
+          "feature-060",
+          "feature-062"
+        ],
+        "distinct_focus": "How the evaluation protocol changes the measured effect and conclusion for the same system comparison.",
+        "limitation": "Xu already discusses evaluator reliability, bias and inconsistent scoring. This is a narrower proposed comparison field, not a claim that scoring reliability is an unmentioned topic.",
+        "filled_results": [
+          {
+            "paper_id": 73,
+            "markdown": "papers/non_reviews/clinical/md/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.pdf",
+            "pdf_page": 4,
+            "cue": "Table 2: Performance on MME subset (n=40)",
+            "excerpt": "ngle-Vendor MAC (Claude) 33.32 48.06 50.53 57.06 Mixed-Vendor MAC 39.31 49.82 55.05 61.35 Table 2: Performance on MME subset (n=40). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 10.00 22.50 25.00 27.50 Single-LLM (Gemini) 30.00 37.50 42.50 47.50 Single-LLM (Claude) 2.50 22.50 30.00 42.50 Single-Vendor MAC (OpenAI) 15.00 25.00 30.00 35.00 Single-Vendor MAC (Gemini) 35.00 45.00 47.50 47.50 Single-Vendor MAC (Claude) 35.00 45.00 50.00 57.50 Mixed-Vendor MAC 40.00 52.50 60.00 65.00 Table 3: Performance on HMS subset (n=88). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 43.18 57.95 68.18 76.14 Single-LLM (Gemini) 47.73 59.09 64.77 70.45 Single-LLM (Claude) 39.77 56.82 65.91 75.00 Single-Vendor MAC (OpenAI) 47.73 56.82 62.50 77.27 Single-Vendor MAC (Gemini) 43.18 51.14 56.82 59.09 Single-Vendor MAC (Claude) 43.18 56.82 67.05 72.73 Mixed-Vendor MAC 51.14 60.23 68.18 77.27 Table 4: Performance on LIRICAL subset (n=370). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 28.61 36.51 41.14 48.50 Single-LLM (Gemini) 36.",
+            "reported_result": "Under the original grading protocol, the mixed-provider team scored 40.00% Recall@1 on MME; the best single-provider teams scored 35.00%.",
+            "metrics": {
+              "metric": "Reported Recall@1",
+              "dataset": "MME subset",
+              "sample_size": 40,
+              "protocol": "Original evaluation protocol",
+              "mixed_provider_percent": 40.0,
+              "best_single_provider_percent": 35.0
+            },
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          },
+          {
+            "paper_id": 73,
+            "markdown": "papers/non_reviews/clinical/md/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Yuan_2026_Do_Mixed-Vendor_Multi-Agent_LLMs_Improve_Clinical.pdf",
+            "pdf_page": 8,
+            "cue": "Table 7: BioLORD Evaluation on MME subset (n=40)",
+            "excerpt": "ngle-Vendor MAC (Claude) 18.35 25.81 29.25 32.07 Mixed-Vendor MAC 22.99 27.42 30.45 33.68 Table 7: BioLORD Evaluation on MME subset (n=40). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 5.00 7.50 7.50 7.50 Single-LLM (Gemini) 25.00 35.00 37.50 40.00 Single-LLM (Claude) 2.50 22.50 30.00 35.00 Single-Vendor MAC (OpenAI) 5.00 5.00 5.00 7.50 Single-Vendor MAC (Gemini) 25.00 30.00 32.50 32.50 Single-Vendor MAC (Claude) 27.50 30.00 35.00 37.50 Mixed-Vendor MAC 30.00 35.00 40.00 42.50 Table 8: BioLORD Evaluation on HMS subset (n=88). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 42.53 57.47 67.82 74.71 Single-LLM (Gemini) 47.13 55.17 63.22 68.97 Single-LLM (Claude) 39.08 56.32 64.37 74.71 Single-Vendor MAC (OpenAI) 47.13 56.32 63.22 75.86 Single-Vendor MAC (Gemini) 43.68 50.57 56.32 59.77 Single-Vendor MAC (Claude) 39.08 55.17 64.37 72.41 Mixed-Vendor MAC 48.28 57.47 64.37 72.41 Table 9: BioLORD Evaluation on LIRICAL subset (n=370). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 12.43 16.49 18.65 20.54 Single-LLM (Gemin",
+            "reported_result": "Under BioLORD diagnosis-name matching, the mixed-provider team scored 30.00% Recall@1 on MME; the best single-provider team scored 27.50%. The mixed-team advantage persisted, although the scores and margin differed.",
+            "metrics": {
+              "metric": "Reported Recall@1",
+              "dataset": "MME subset",
+              "sample_size": 40,
+              "protocol": "BioLORD ontology-based matching",
+              "mixed_provider_percent": 30.0,
+              "best_single_provider_percent": 27.5,
+              "calculated_difference_percentage_points": 2.5,
+              "interpretation": "Scores depend on the scoring rule; the mixed-team ranking remains ahead on this subset. This is not deterioration of model performance between runs."
+            },
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          }
+        ],
+        "confirmed_result_paper_ids": [
+          73
+        ],
+        "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+        "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+        "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+        "selection_status": "Final selected proposed addition",
+        "proposal_id": "proposed-dimension-06",
+        "definition": "Does the reported score or conclusion change when clinical answers are graded differently?",
+        "recording_rule": "Record scores under each clinical grading method for the same system comparison, and whether the ranking or conclusion changes. A different score is not itself worse model performance.",
+        "applies_to": "Studies grading the same system comparison under different clinical scoring protocols.",
+        "confirmed_result_count": 1,
+        "source_type": "Final proposed comparison addition; research-led"
+      },
+      {
+        "id": "AD05",
+        "name": "Evaluator-context dependence",
+        "simple_meaning": "Do clinicians from different practice settings judge the same AI output differently?",
+        "features": [
+          "Evaluator location and clinical background",
+          "Between-group judgments of the same outputs",
+          "Differences in preference versus clinically significant error ratings"
+        ],
+        "research_evidence": [
+          {
+            "paper_id": 64,
+            "author": "Tanno",
+            "markdown": "papers/non_reviews/clinical/md/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.pdf",
+            "pdf_page": 3,
+            "cue": "regional inter-rater variation",
+            "excerpt": "are in the United States. Board-certified radiologists are recruited in both countries to study the regional inter-rater variation. Table 1 | Comparison of automatic report generation metrics on the MIMIC-CXR dataset Model Sections Clinical metrics CheXpert F1 (all) CheXpert F1 (top 5) Radiograph F1 CXR-RePaiR11 Findings only 0.281 – 0.091 M2 Transformer12 Findings only – 0.567 0.220 RGRG39 Findings only 0.447 0.547 – Med-PaLM-M22, 12B Findings only 0.514 0.565 0.252 R2Gen10 Findings + Impressions 0.228 0.346 0.134 WCT14 Findings + Impressions 0.294 – 0.143 CvT-21DistillGPT2 (ref. 13) Findings + Impressions 0.384 – 0.154 BioVil-T15 Findings + Impressions 0.317 – – R2GenGP",
+            "meaning": "Recruits raters in India and the United States to examine regional rating variation."
+          },
+          {
+            "paper_id": 64,
+            "author": "Tanno",
+            "markdown": "papers/non_reviews/clinical/md/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.pdf",
+            "pdf_page": 6,
+            "cue": "raters in two locations are incongruent",
+            "excerpt": "to account in part for observed regional variation in rater preferences. We also highlight that the raters in two locations are incongruent on the relative frequency of clinically significant errors for the IND1 dataset; the India-based raters flagged fewer errors in AI-generated reports than in the GT reports, whereas the reverse trend was observed for the US-based raters. Finally, Fig. 4c compares the amount of disagreement between the abnormal and the normal cases. For the abnormal cases of IND1, marginally more clinically significant errors were reported in the human-written GT reports than in the AI-generated reports on average and vice versa for the MIMIC-CXR dataset. T o co",
+            "meaning": "The rater groups differ in their relative assessment of clinically significant errors in AI and original reports on IND1."
+          }
+        ],
+        "related_review_evidence": [
+          {
+            "review_key": "Chen_2025_Evaluating_large_language_models_and_agents",
+            "author": "Chen",
+            "markdown": "papers/reviews/selected/md/Chen_2025_Evaluating_large_language_models_and_agents.md",
+            "pdf": "papers/reviews/selected/pdf/Chen_2025_Evaluating_large_language_models_and_agents.pdf",
+            "pdf_page": 9,
+            "cue": "Indian raters",
+            "excerpt": "icipate in evaluating the LLMs [ 32 , 35 ]. For instance, Singhal et al [ 4 ] engaged 5 non-medical Indian raters to analyze the usefulness and practicality of LLM’s responses to long-form questions. This approach enables the capture of details that may be overlooked when solely relying on expert perspectives. 6. Evaluation dimensions 6.1. Traditional evaluation dimensions Accuracy is the most commonly used dimension, typically measured by the proportion of correct answers relative to the GT in MCQs [ 120 ], or by human scoring based on established guidelines in open-ended ques- tions [ 10 ]. Many studies also use natural language metrics to assess the se",
+            "meaning": "Notes the use of different evaluator populations; this is not itself a matched location-sensitivity analysis."
+          },
+          {
+            "review_key": "Xu_2025_A_Comprehensive_Survey_of_AI_Agents",
+            "author": "Xu",
+            "markdown": "papers/reviews/selected/md/R04_Xu_2026.md",
+            "pdf": "papers/reviews/selected/pdf/R04_Xu_2026.pdf",
+            "pdf_page": 28,
+            "cue": "Meta-evaluation",
+            "excerpt": "s structured extraction (NER-based F1) with an LLM scoring module for completeness and readability. Meta-evaluation of LLM judges. The reliability of LLM judges is a growing concern. Surveys [223,224] identify issues such as prompt sensitivity, bias, and inconsistent scoring, and recommend reporting expert agreement (Spearman or Kendall correlation), prompt robustness, and the use of supporting evidence. To validate, resources such as RadEvalX [225] and ReXrank [226] provide expert annotations and leaderboards to benchmark how well automated metrics, including LLM-based ones, align with human evaluation. Later studies [227] suggest grounding judgments in pr",
+            "meaning": "Discusses evaluator reliability and LLM-judge limitations more broadly."
+          }
+        ],
+        "proposed_gap": "Compare whether the conclusion about the same outputs changes across clinical evaluator groups, rather than only naming assessors or reporting one pooled score.",
+        "existing_overlap": [
+          "feature-060",
+          "feature-063",
+          "feature-073"
+        ],
+        "distinct_focus": "Variation attributable to evaluation context as an object of comparison; ordinary inter-rater agreement alone is not enough.",
+        "limitation": "The observed group difference does not establish location as the cause; training, institutional practices and reporting preferences may contribute.",
+        "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+        "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+        "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+        "confirmed_supporting_paper_ids": [
+          64
+        ],
+        "filled_results": [
+          {
+            "paper_id": 64,
+            "markdown": "papers/non_reviews/clinical/md/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.md",
+            "pdf": "papers/non_reviews/clinical/pdf/Tanno_2024_Collaboration_between_clinicians_and_visionlanguage_models.pdf",
+            "pdf_page": 6,
+            "cue": "raters in two locations are incongruent",
+            "excerpt": " in part for observed regional variation in rater preferences. We also highlight that the raters in two locations are incongruent on the relative frequency of clinically significant errors for the IND1 dataset; the India-based raters flagged fewer errors in AI-generated reports than in the GT reports, whereas the reverse trend was observed for the US-based raters. Finally, Fig. 4c compares the amount of disagreement between the abnormal and the normal cases. For the abnormal cases of IND1, marginally more clinically significant errors were reported in the human-written GT reports than in the AI-generated reports on average and vice versa for the MIMIC-CXR dataset. T o compare the distributions of error types across datasets, we explore the disagreement reasons for the edits made in reports (Extended Data Figs. 4a and 5). For both the model-generated reports and the original ones, the most dominant category of errors across the two datasets is the ‘incorrect finding’ category. The ‘incorrect finding’ category is less specific than the other two categories (‘incorrect severity’ and ‘incorrect location’). For the a",
+            "reported_result": "For IND1, India-based raters reported fewer clinically significant errors in AI reports than in original reports; US-based raters showed the reverse pattern. This is a reported directional result, not a numeric effect estimate extracted from the graph.",
+            "metrics": {
+              "dataset": "IND1",
+              "metric": "Reported relative clinically significant error frequency",
+              "India_group": "AI reports lower than original reports",
+              "US_group": "AI reports higher than original reports",
+              "not_established": "Location itself causes the difference or one group is more correct"
+            },
+            "verification": "Result and page checked in the supplied full text; not independently replicated"
+          }
+        ],
+        "confirmed_result_paper_ids": [
+          64
+        ],
+        "selection_status": "Final selected proposed addition",
+        "proposal_id": "proposed-dimension-05",
+        "definition": "Do clinicians from different practice settings judge the same AI output differently?",
+        "recording_rule": "Record evaluator groups, the shared output pool, judged outcome and differences between groups. Ordinary pooled agreement alone is insufficient; do not infer that location causes differences.",
+        "applies_to": "Studies comparing judgments across evaluator groups on shared outputs.",
+        "confirmed_result_count": 1,
+        "source_type": "Final proposed comparison addition; research-led"
+      }
+    ]
+  },
+  "current_selection": {
+    "comparison_rows": 66,
+    "common_rows": 23,
+    "specialized_rows": 43,
+    "review_derived_rows": 61,
+    "proposed_rows": 5,
+    "original_candidates": 89,
+    "total_definitions": 94,
+    "main_component_rows": 92,
+    "supplementary_rows": 2,
+    "review_derived_dimensions": 9,
+    "proposed_comparison_dimensions": 5
+  },
+  "source_path_aliases": {
+    "papers/non_reviews/clinical/md/Chen_2025_Enhancing_Clinical_Decision-Making_Integrating_Multi-Agent_Systems.md": "papers/non_reviews/clinical/md/R1223_Chen_2025_Enhancing_Clinical_DecisionMaking_Integrating_MultiAgent.md",
+    "papers/non_reviews/clinical/pdf/Chen_2025_Enhancing_Clinical_Decision-Making_Integrating_Multi-Agent_Systems.pdf": "papers/non_reviews/clinical/pdf/R1223_Chen_2025_Enhancing_Clinical_DecisionMaking_Integrating_MultiAgent.pdf",
+    "papers/non_reviews/clinical/md/Chen_2026_MAP_evaluation_and_multi-agent_enhancement_of.md": "papers/non_reviews/clinical/md/R0164_Chen_2026_MAP_evaluation_and_multiagent_enhancement_of.md",
+    "papers/non_reviews/clinical/pdf/Chen_2026_MAP_evaluation_and_multi-agent_enhancement_of.pdf": "papers/non_reviews/clinical/pdf/R0164_Chen_2026_MAP_evaluation_and_multiagent_enhancement_of.pdf",
+    "papers/non_reviews/clinical/md/Ferber_2025_Development_and_validation_of_an_autonomous.md": "papers/non_reviews/clinical/md/R0718_Ferber_2025_Development_and_validation_of_an_autonomous.md",
+    "papers/non_reviews/clinical/pdf/Ferber_2025_Development_and_validation_of_an_autonomous.pdf": "papers/non_reviews/clinical/pdf/R0718_Ferber_2025_Development_and_validation_of_an_autonomous.pdf",
+    "papers/non_reviews/clinical/md/Ke_2024_Mitigating_Cognitive_Biases_in_Clinical_Decision-Making.md": "papers/non_reviews/clinical/md/R0811_Ke_2024_Mitigating_Cognitive_Biases_in_Clinical_DecisionMaking.md",
+    "papers/non_reviews/clinical/pdf/Ke_2024_Mitigating_Cognitive_Biases_in_Clinical_Decision-Making.pdf": "papers/non_reviews/clinical/pdf/R0811_Ke_2024_Mitigating_Cognitive_Biases_in_Clinical_DecisionMaking.pdf",
+    "papers/non_reviews/clinical/md/Liu_2026_EvoMDT_a_self-evolving_multi-agent_system_for.md": "papers/non_reviews/clinical/md/R0507_Liu_2026_EvoMDT_a_selfevolving_multiagent_system_for.md",
+    "papers/non_reviews/clinical/pdf/Liu_2026_EvoMDT_a_self-evolving_multi-agent_system_for.pdf": "papers/non_reviews/clinical/pdf/R0507_Liu_2026_EvoMDT_a_selfevolving_multiagent_system_for.pdf",
+    "papers/non_reviews/clinical/md/Wang_2025_LLM-based_multi-agent_system_for_neuro-ophthalmic_diagnosis.md": "papers/non_reviews/clinical/md/R0602_Wang_2025_LLMbased_multiagent_system_for_neuroophthalmic_diagnosis.md",
+    "papers/non_reviews/clinical/pdf/Wang_2025_LLM-based_multi-agent_system_for_neuro-ophthalmic_diagnosis.pdf": "papers/non_reviews/clinical/pdf/R0602_Wang_2025_LLMbased_multiagent_system_for_neuroophthalmic_diagnosis.pdf",
+    "papers/non_reviews/clinical/md/Wu_2025_Orchestrator_Multi-Agent_Clinical_Decision_Support_System.md": "papers/non_reviews/clinical/md/R0229_Wu_2026_Orchestrator_multiagent_clinical_decision_support_system.md",
+    "papers/non_reviews/clinical/pdf/Wu_2025_Orchestrator_Multi-Agent_Clinical_Decision_Support_System.pdf": "papers/non_reviews/clinical/pdf/R0229_Wu_2026_Orchestrator_multiagent_clinical_decision_support_system.pdf",
+    "papers/non_reviews/clinical/md/Zhao_2026_An_agentic_system_for_rare_disease.md": "papers/non_reviews/clinical/md/R0456_Zhao_2026_An_agentic_system_for_rare_disease.md",
+    "papers/non_reviews/clinical/pdf/Zhao_2026_An_agentic_system_for_rare_disease.pdf": "papers/non_reviews/clinical/pdf/R0456_Zhao_2026_An_agentic_system_for_rare_disease.pdf"
   }
 }

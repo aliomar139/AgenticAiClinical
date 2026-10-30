@@ -1,0 +1,2637 @@
+{
+  "review_scope": "All 116 recorded inclusions plus the existing exclusion R0050; 117 reports total",
+  "method": "Source-level eligibility assessment from local Markdown methods, evaluation and relevant results passages. Not a full independent human screening or a risk-of-bias assessment.",
+  "scope_status": "User confirmed: keep patient-specific clinical support; flag research/data-only tasks. Four agent-definition cases remain unresolved; formal records have not been changed.",
+  "counts": {
+    "Exclude": 25,
+    "Hold": 4,
+    "Retain": 87,
+    "Keep existing exclusion": 1
+  },
+  "formal_decisions_changed": false,
+  "screening_workbook_sha256": "d640654793665b10390322f0d8d7b307b2b8ed85f01b780fc821d35edf89b8b0",
+  "remaining_included_reports_without_targeted_methods_check": 0,
+  "records": [
+    {
+      "rid": "S095",
+      "title": "An agentic framework for intelligent clinical laboratory medicine",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 251,
+      "recommendation": "Exclude",
+      "exclusion_code": "E2",
+      "confidence": "High",
+      "finding": "Article is a Perspective proposing LabARIA. It reports no generated or analysed datasets, rather than an evaluated primary study.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/S095_Yang_2026_An_agentic_framework_for_intelligent_clinical.md",
+      "source_sha256": "00fb8fe7616f20f732401caf550e1889719dac34c539d5d4c3ea56ec2696540a",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "exact_excerpt": "Perspective https://doi.org/10.1038/s44401-026-00163-3 An agentic framework for intelligent clinical laboratory medicine Check for updates He S. Yang 1 , Weishen Pan2, Melissa M. Cushing1, Peter"
+        },
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "No datasets were generated or analysed during the current study. Received: 12 July 2026; Accepted: 3 October 2026; References 1. Forsman, R. W. Why"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0283",
+      "title": "Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 58,
+      "recommendation": "Exclude",
+      "exclusion_code": "E3",
+      "confidence": "High",
+      "finding": "The test instrument is 30 case-based multiple-choice questions adapted from ABIM subspecialty examination banks.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0283_Ucdal_2026_Performance_comparison_of_a_neurosymbolic_large.md",
+      "source_sha256": "2851b9cbb509f7713a0d345b000de1562bc51a8a028395b9f376a8413bb1736e",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Test instrument The evaluation instrument consisted of 30 case-based multiple-choice questions adapted from ABIM gastroen­ terology subspecialty board examination question banks. Each question presented"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0545",
+      "title": "A multi-agent approach to neurological clinical reasoning.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 117,
+      "recommendation": "Exclude",
+      "exclusion_code": "E3",
+      "confidence": "High",
+      "finding": "Evaluation uses 305 Israeli neurology board-certification multiple-choice questions.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0545_Sorka_2025_A_multiagent_approach_to_neurological_clinical.md",
+      "source_sha256": "0e082e2bd8450c9940fbb2dcdae09513f8a3ef3dcc48a67d865dbeb13e5ed514",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "We analyzed 305 multiple-choice questions (MCQs) from Israeli Board Certification Exams in Neurology (June 2023-September 2024). These examinations assess physician’s depth of knowledge, clinical"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S140",
+      "title": "ER-MedRAG: A multi-agent reinforcement learning framework for reliable clinical retrieval-augmented reasoning",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 253,
+      "recommendation": "Exclude",
+      "exclusion_code": "E3",
+      "confidence": "High",
+      "finding": "The evaluated endpoints are medical knowledge/question-answering benchmarks, not patient-care agent performance.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/S140_Shi_2026_ERMedRAG_A_multiagent_reinforcement_learning_framework.md",
+      "source_sha256": "b18ecdaf31fca7ba71958727c2dbb92b0f5f06700b4b4b3296b159fa768182ae",
+      "evidence": [
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "Benchmark datasets To evaluate ER-MedRAG, we employ six datasets organized into three difﬁculty levels. The Nor-mal level includes MedQA (Jin et al. 2021), MedMCQA"
+        },
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "MedQA (USMLE) (Jin et al. 2021), MedMCQA (Pal et al. 2022), and PubMedQA (Jin et al. 2019). We select a total of 15,000 samples"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R1018",
+      "title": "An Adaptive Multi-Agent LLM-Based Clinical Decision Support System Integrating Biomedical RAG and Web Intelligence",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 159,
+      "recommendation": "Exclude",
+      "exclusion_code": "E3",
+      "confidence": "High",
+      "finding": "Main comparative evaluation uses MedQA, PubMedQA and MedBullets. A prototype and illustrative case do not provide a separate evaluated clinical cohort.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R1018_aatay_2025_An_Adaptive_MultiAgent_LLMBased_Clinical_Decision.md",
+      "source_sha256": "e272e1940680a7ae142002b52c333cf2dc6fe9e2d15521956e40cbeae32b0f20",
+      "evidence": [
+        {
+          "pdf_page": 11,
+          "exact_excerpt": "three different biomedical natural language under-standing datasets, well-liked within the literature: MedQA, PubMedQA, and MedBullets, were selected. MedQA is a dataset consisting of multiple-choice"
+        },
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "single case simulation, the total time increases approximately linearly with the number of fetched RAG passages k and the number of crawled web pages"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0296",
+      "title": "An intention-oriented multi-agent dialogue system for patient-centered decision-making.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 61,
+      "recommendation": "Exclude",
+      "exclusion_code": "E4",
+      "confidence": "High",
+      "finding": "The proposed system uses ontology/argument reasoning, Bayesian intent classification and template responses. ChatGPT is a comparator; an LLM in the proposed agent system is not demonstrated.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0296_Liu_2026_An_intentionoriented_multiagent_dialogue_system_for.md",
+      "source_sha256": "723b50dbcf91e562ad9a2791254c1e9f5aea6d4d608403329c69e3d538a2b0ba",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "template-based interaction agents, on the other hand, generate dialogues by guiding or combining data and knowledge through dialogues. To validate the effectiveness of the"
+        },
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "Bayesian algorithm for categorization. The probability formulas for entity cate­ gories and intent types are as follows: displa y -eq-Equa Table 1 Examples of"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0432",
+      "title": "When Agentic LLMs Trust Poisoned Tools: Vulnerability of Clinical LLMs to Adversarial Guidelines.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 87,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "High",
+      "finding": "Models are single-turn with no tools, retrieval, memory or self-correction enabled. They select between supplied excerpts rather than interact with a tool environment.",
+      "limits": "Useful background on source-selection vulnerability; this recommendation concerns the agentic-only eligibility rule.",
+      "markdown": "papers/non_reviews/clinical/md/R0432_Omar_2026_When_Agentic_LLMs_Trust_Poisoned_Tools.md",
+      "source_sha256": "cb56e0976d885e1df3bc8bc810a5b73bb81d412b73e3b50a77d7da4f21dfb859",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "single-turn clinical agents with no tools, retrieval, memory, or self-correction enabled. The system prompt specified the task; the user prompt contained the clinical vignette,"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0031",
+      "title": "RxReduce: a medication deprescribing agent framework leveraging large language models to optimize proton pump inhibitor use.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 11,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "Methods describe sequential clinical-data processing, note summarization/RAG and algorithm-guided recommendation generation. No agent-directed action selection, feedback loop or interacting reasoning agents are demonstrated.",
+      "limits": "Clinically relevant deprescribing study; exclusion follows the recorded rule against RAG-only/fixed pipelines, not a judgment of its clinical importance.",
+      "markdown": "papers/non_reviews/clinical/md/R0031_Michaels_2026_RxReduce_a_medication_deprescribing_agent_framework.md",
+      "source_sha256": "e3f0e92cc8e236ab0d15bbdf069b92c1362d3132e0380171416319c8b0de497d",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Clinical note preprocessing (RAG implementation) Clinical notes often constitute the largest volume of patient data, potentially numbering in the thousands for patients with a"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Recommendation generation The system uses the logged evaluation results, which include rele­ vant patient diagnosis information, to apply the PPI deprescribing algorithm and generate"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0383",
+      "title": "Development and validation of a multimodal AI-agent system for prognosis analysis of bladder urothelial carcinoma.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 75,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "LLMs standardize reports, while predefined imaging/pathology models and MATCH-Net generate the prognosis. The described multi-stage process does not demonstrate an LLM directing agent actions.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0383_He_2026_Development_and_validation_of_a_multimodal.md",
+      "source_sha256": "b78b7b7bdd9f3d9a458d9dbd612dba5054f15f3df74742598f0be39655288a2e",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "Theagentfollowsamulti-stageprocesstoperformitsanalysis.Itbegins by using large language models (LLMs) to read and organize unstructured text from pathology reports into a consistent, structured layout. In the radiology"
+        },
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "MATCH-Net, a multi-modal deep learning framework. This framework integrates textual features from a pretrained ClinicalBERT, radiographic features from CTVisionNet, macroscopicfeaturesfromMacroVisionNet,andmicroscopicfeaturesfrom the UNI self-supervised histopathology"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0676",
+      "title": "Democratizing cost-effective, agentic artificial intelligence to multilingual medical summarization through knowledge distillation.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 131,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "AraSum is a distilled summarization model evaluated with zero-shot summary generation. The stated singular integrated agent is not supported by a demonstrated action/feedback or multi-agent inference workflow.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0676_Lee_2025_Democratizing_costeffective_agentic_artificial_intelligence_to.md",
+      "source_sha256": "0558632f5e823ce4646c4e20dfa61bafe1e89818f9f7f4428c8102db8feb4aac",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "singular integrated AraSum agent: a unified system internally orchestrates various tasks associated with medical note generation and summarization, rather than relying on multiple discrete"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "zero-shot prompting to create summaries of each clinical conversation transcript. To ensure clarity and grammatical accuracy in clinical summaries, the model and tokenizer were"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0819",
+      "title": "GPT-4-based AI agents-the new expert system for detection of antimicrobial resistance mechanisms?",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 144,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "EUCAST-GPT-expert is a customized GPT supplied with guideline documents and standardized prompts. The methods do not establish agent-directed external actions or a feedback workflow.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0819_Giske_2024_GPT4based_AI_agentsthe_new_expert_system.md",
+      "source_sha256": "150e7a2b3c23aec645b9e15a3f816bc6c110f9ee26718233b1133772db7e1d92",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Development and application of the customized GPT-agent We generated a customized GPT-agent named “EUCAST-GPT-expert” using the commercial version of ChatGPT (OpenAI), which is a"
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Standardized Prompting. The GPT-agent was prompted in a structured manner to interpret the provided data (see below for exact prompt). The same prompt was"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0431",
+      "title": "Agent-based large language model system for extracting structured data from breast cancer synoptic reports: a dual-validation study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 86,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "The implemented sequence performs schema loading, regex segmentation, prompt construction and a JSON-producing LLM call. Script modules called subagents do not establish interacting LLM reasoning agents or adaptive action selection.",
+      "limits": "Also sits near the E5 data-task boundary, but the primary recommendation is based on the fixed workflow described in the methods.",
+      "markdown": "papers/non_reviews/clinical/md/R0431_Hart_2026_Agentbased_large_language_model_system_for.md",
+      "source_sha256": "ed1521681c464ea6a67f8e5a17b282e08c2d072627503237d16b8d3f461f8d30",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "Agent-based workflow architecture We designed and implemented a flexible, AI-driven, modular workflow capable of parsing unstructured free-text from syn­ optic reports and mapping it"
+        },
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "callAgent.py tool enables modularity by allowing the main workflow to execute individual tasks as self-contained subagents. Model selection and evaluation We evaluated 7 leading"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0138",
+      "title": "Swin-Qwen3: a three-stage vision-language framework for automated radiology report generation with multi-agent verification.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 29,
+      "recommendation": "Hold",
+      "exclusion_code": null,
+      "confidence": "Unresolved scope boundary",
+      "finding": "The same VLM is reused for draft, verification and refinement prompts in a fixed three-stage sequence. Genuine role-specific checking is present; tool use and adaptive routing are not demonstrated.",
+      "limits": "Do not exclude merely because agents share a model. Decide whether this review admits fixed role-based self-review as multi-agent collaboration; apply the same decision to comparable papers.",
+      "markdown": "papers/non_reviews/clinical/md/R0138_Abdaoui_2026_SwinQwen3_a_threestage_visionlanguage_framework_for.md",
+      "source_sha256": "f79a004e130b517871645e0a9dee2fcc523844a97939d897d6514d1ad1e1a0b1",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "2.7 Three-Stage role-specialised report generation Instead of generating the final report in a single pass, a three-stage inference pipeline was employed in which the"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0092",
+      "title": "A multi-agent GraphRAG framework for pharmacotherapy safety verification in clinical decision support systems.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 22,
+      "recommendation": "Exclude",
+      "exclusion_code": "E5",
+      "confidence": "Moderate",
+      "finding": "Extractor/Critic agents prepare a general knowledge graph; the patient-case evaluation compares GraphRAG with RAG. The established agent component is evidence preparation rather than patient-specific agent support at inference.",
+      "limits": "Apply the user-confirmed patient-specific boundary. Keep the clinical GraphRAG findings as background; clinical usefulness does not make the evidence-preparation agent a patient-care agent.",
+      "markdown": "papers/non_reviews/clinical/md/R0092_Ryzhenko_2026_A_multiagent_GraphRAG_framework_for_pharmacotherapy.md",
+      "source_sha256": "4588a97e9cf60e813ef6ada0e346c26dfbd06ac5f029c7d79df339c58701dcea",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Phase 1: The Extractor Agent. This agent is responsible for the initial analysis of the text and the identification of entities (NER) and relationships"
+        },
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "Clinical Safety QA (7_qa_dataset.json). Size: 30 test cases, 4 categories, 15 biomarkers. This dataset simulates a physician’s queries to a decision support system, consisting"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0324",
+      "title": "OEMA: ontology-enhanced multi-agent collaboration framework for zero-shot clinical named entity recognition.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 65,
+      "recommendation": "Exclude",
+      "exclusion_code": "E5",
+      "confidence": "High",
+      "finding": "OEMA evaluates generic entity-span/type annotation with ontology-based example scoring. The task is clinical NLP/data annotation, without a patient-specific care-support endpoint.",
+      "limits": "Apply the user-confirmed rule excluding research/data-only tasks. Clinical text provenance alone does not establish care support.",
+      "markdown": "papers/non_reviews/clinical/md/R0324_Tao_2026_OEMA_ontologyenhanced_multiagent_collaboration_framework_for.md",
+      "source_sha256": "3ec3c97a731a955c23340dabb918d9c13cc877bbbd8ede3cd44fa021b95da032",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "OEMA framework As shown in Fig. 2, OEMA comprises three core agents: the self-annotator, which constructs a self-annotated corpus from unla­ beled data; the"
+        },
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "2010 i2b2 challenge evaluation script,26 computing precision (P), recall (R), and F1 score (F1) under both exact-match (exact boundary and entity type agreement) and"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0534",
+      "title": "A Multiagent Summarization and Auto-Evaluation Framework for Medical Text: Development and Evaluation Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 116,
+      "recommendation": "Exclude",
+      "exclusion_code": "E5",
+      "confidence": "Moderate",
+      "finding": "The main task is comparing medical summaries and automated summary judgments on question/answer/dialogue datasets, rather than supporting a patient-specific clinical decision or workflow.",
+      "limits": "Apply the user-confirmed patient-specific boundary, consistently with the excluded assurance study R0050.",
+      "markdown": "papers/non_reviews/clinical/md/R0534_Chen_2025_A_Multiagent_Summarization_and_AutoEvaluation_Framework.md",
+      "source_sha256": "3be5a5e6aa67e1957637dd2a86de9b0105ec520edd2168e41ec84eb22de59a6f",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "5 distinct datasets (MEDIQA-QS, MeQSum, MEDIQA-ANS, MEDIQA-MAS, and MedDialog-EN). We also assess some of the newer LLMs, such as Llama 3 (Meta AI), Mixtral-Large"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Summarization Layer The network begins with a summarization layer, where LLM summarizers extract key information from unstructured data sources such as patient inquiries, doctor-patient"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Evaluation Layer Overview The second layer, the evaluation layer, deploys LLM judges to assess the quality of the summaries generated by the summarization layer."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0619",
+      "title": "Optimizing Order Sets With a Large Language Model-Powered Multiagent System.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 125,
+      "recommendation": "Exclude",
+      "exclusion_code": "E5",
+      "confidence": "High",
+      "finding": "Genuine AutoGen agents use search tools, but the evaluated task is maintaining institutional order sets, not supporting a particular patient case.",
+      "limits": "Exclude under the user-confirmed patient-specific rule, not for lack of agency. Preserve as useful clinical-infrastructure background.",
+      "markdown": "papers/non_reviews/clinical/md/R0619_Liu_2025_Optimizing_Order_Sets_With_a_Large.md",
+      "source_sha256": "2f3930a9c9c4cd7d8134b2d414f9ffad7be94f184150e2fe4b106d4b03d2d10c",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "AutoGen; Microsoft).27 To optimize both the prompts and the agent interactions, we developed a refinement process using 45 VUMC order sets that were manually"
+        },
+        {
+          "pdf_page": 1,
+          "exact_excerpt": "735 suggestions for 71 order sets at VUMC were evaluated by 3 physicians. MAIN OUTCOMES AND MEASURES The ratings of accuracy, usefulness, feasibility, and"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S013",
+      "title": "LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 245,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Agents iteratively retrieve and rerank cases for patient-specific queries. Patient-to-patient retrieval supports the user-confirmed clinical information-support scope.",
+      "limits": "Extract patient-case retrieval results separately; TREC-COVID and other general biomedical-literature retrieval outcomes remain outside the patient-specific synthesis. No downstream patient benefit is established.",
+      "markdown": "papers/non_reviews/clinical/md/S013_Deng_2025_LLMaugmented_multiagent_cooperative_framework_for_medical.md",
+      "source_sha256": "b62f4d08f01d3156ca1863cd75fab2db1de0cd1b489d64296c7805ad4de6def0",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "3.1 Task definition and notation We deﬁne medical case retrieval as follows: let D = d1, d2, . . . , d|D| be a"
+        },
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "4.1 Datasets We evaluated on three open-source datasets that cover a spec-trum of medical text retrieval scenarios: • MIMIC-III Case Retrieval (Johnson et al."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0241",
+      "title": "ClinNoteAgents: An LLM Multi-Agent System for Predicting and Interpreting Heart Failure 30-Day Readmission from Clinical Notes.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 50,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Qwen3 agents extract, normalize and summarize individual patient notes; downstream classifiers predict heart-failure readmission. This supports patient-specific clinical risk assessment.",
+      "limits": "Include the readmission-risk support task under the user-confirmed rule. Code the agent roles as bounded preprocessing, the risk predictors as downstream classifiers, and feature-association mining as a separate research output. This is not autonomous care.",
+      "markdown": "papers/non_reviews/clinical/md/R0241_Zhou_2026_ClinNoteAgents_An_LLM_MultiAgent_System_for.md",
+      "source_sha256": "b4a3a3f3c7c149cbf9222438d6bd4d9b3151be2923a1897dc5b3c6083c9198f8",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Proposed LLM-based Multi-agent System We propose ClinNoteAgents, an LLM-based multi-agent system for comprehensive clinical notes analytics. Our system comprises three agents: the Risk Factor"
+        },
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "three classifiers: TF-LDF with logistic regression (LR), ClinicalBERT, and a LoRA-finetuned Qwen3-8B. The 598 ---"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0010",
+      "title": "Planner-Executor Style Multimodal Agentic System to Answer Patient Questions in Lung Cancer Screening CT.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 4,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Planner selects tool invocation or physician deferral; executor invokes imaging tools. Patient-specific CT questions receive physician reader evaluation.",
+      "limits": "Retrospective/simulated patient questions; do not describe as demonstrated benefit in live patient communication.",
+      "markdown": "papers/non_reviews/clinical/md/R0010_Sakiyama_2026_PlannerExecutor_Style_Multimodal_Agentic_System_to.md",
+      "source_sha256": "67506a592cd224aaac1a996ddec9804d8760263b6dc9a065ad46ca3f42ff8980",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Agentic System Architecture Our agentic system is composed of two agents, a planner and executor. The planner receives as input the question and extracted"
+        },
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "reader performance study with a post-graduate year 5 radiologist in-training, two board-certified radiologists (5 and 6 years of post-cardiothoracic fellowship experience respectively), and a"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0100",
+      "title": "PlanningCopilot: An agentic framework integrating ESAPI modules for autonomous treatment planning in lung radiotherapy.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 23,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Planner selects and executes ESAPI actions from plan-quality feedback; 62 retrospective radiotherapy cases are evaluated.",
+      "limits": "Possible cohort overlap with R0101; keep separate report IDs until resolved.",
+      "markdown": "papers/non_reviews/clinical/md/R0100_Guo_2026_PlanningCopilot_An_agentic_framework_integrating_ESAPI.md",
+      "source_sha256": "c8b6fb467afaad0f4313ea875310a14642a3ce5bfc253729fca78355feab178c",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Planner agent determines the next action based on the plan evaluation results and the plan guidelines; and (4) an optional Learner agent synthesizes past"
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "2.2 Study design We retrieved 62 anonymized stage II or IIIA LA-NSCLC cases previously treated between November 2022 and January 2024 at our institution.The"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0101",
+      "title": "Improving portability of knowledge-based planning using an LLM-driven plan refinement framework in lung radiotherapy.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 24,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Closed-loop planner/evaluator/supervisor agents select TPS actions and re-evaluate plans in 62 retrospective patients.",
+      "limits": "Possible cohort overlap with R0100; different initialization experiments do not prove independent patient samples.",
+      "markdown": "papers/non_reviews/clinical/md/R0101_Wang_2026_Improving_portability_of_knowledgebased_planning_using.md",
+      "source_sha256": "981222014e6ea9e8708a5255de1341d0ec51a6d75a5725495d753e9e8d4d28fd",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "iterative optimization loop managed by the PlanningCopilot. At each iteration, the system evaluates current DVH metrics against clinical goals, selects an appropriate optimization action,"
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "2.4 Study dataset We retrospectively evaluated 62 stage II-IIIA LA-NSCLC patients treated at our institution between November 2022 and January 2024. All patients were"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0242",
+      "title": "DynamiCare: A Dynamic Multi-Agent Framework for Interactive and Open-Ended Medical Decision-Making.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 51,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "A central agent dynamically changes the specialist team during sequential patient interaction; main evaluation includes 500 EHR-derived patient simulations.",
+      "limits": "Use the patient-derived simulation results separately from secondary MEDIQ/exam-derived comparisons.",
+      "markdown": "papers/non_reviews/clinical/md/R0242_Shang_2026_DynamiCare_A_Dynamic_MultiAgent_Framework_for.md",
+      "source_sha256": "fd5f15cbfecafb66c01550032eccf52ae71f7f11e043431c01b8583ca2d2929b",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "6. Dynamic Adjustment: The Central Agent re-evaluates the current visit log and the performance of the existing specialist team. Based on new information or"
+        },
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "500 patient records) using GPT-4.1 and GPT-4o-mini. In the single-agent setting, the multi-agent specialist team is disabled, and only one agent performs diagnostics per"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0440",
+      "title": "KERAP: A Knowledge-Enhanced Reasoning Approach for Accurate Zero-shot Diagnosis Prediction Using Multi-agent LLMs.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 89,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Linkage, retrieval and prediction roles integrate EHR data with KG evidence and self-refinement; evaluation predicts disease outcomes on patient EHR datasets.",
+      "limits": "Structured multi-role reasoning with limited autonomy; avoid calling it autonomous clinical deployment.",
+      "markdown": "papers/non_reviews/clinical/md/R0440_Xie_2024_KERAP_A_KnowledgeEnhanced_Reasoning_Approach_for.md",
+      "source_sha256": "dabd262c56510201a244d4b466dcd91aeb259e5885e205e372cb73c3d0e3b12c",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "three key components: the linkage agent, the retrieval agent, and the prediction agent. The linkage agent ALK locates the predicted disease in a biomedical"
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "EHR Datasets. In our experiments, we perform diagnosis prediction tasks for four datasets: Pneumonia (PNA), Chronic Kidney Disease (CKD), Congestive Heart Failure Nonhypertensive (CHF),"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0442",
+      "title": "An LLM-Powered Clinical Calculator Chatbot Backed by Verifiable Clinical Calculators and their Metadata.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 90,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "LLM collects missing parameters, emits a calculator call, receives the executed result and explains it. Evaluation uses simulated clinical-calculation conversations.",
+      "limits": "Tool-call correctness and input interpretation are separate from downstream patient benefit.",
+      "markdown": "papers/non_reviews/clinical/md/R0442_Kumar_2024_An_LLMPowered_Clinical_Calculator_Chatbot_Backed.md",
+      "source_sha256": "fb139e7512a36a2353102353219e2c9c71491141b53d5d829cbc8cb87bd9ddf2",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Calculator Call”, which is a structured request to call the appropriate calculator with the parameter values provided by the user. At Step 2, our"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "four simulated natural language conversation workloads. All study materials, including clinical calculator implementations, prompts, chatbot codebase, and simulated conversations are available at the project’s"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0447",
+      "title": "AKI-Detector: A Multi-Agent Framework by Integrating Machine Learning and Large Language Models for Early Prediction of Acute Kidney Injury in ICU.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 91,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Coordinator compares predictions, raises queries for an evidence agent and synthesizes AKI predictions; a held-out ICU patient cohort is evaluated.",
+      "limits": "",
+      "markdown": "papers/non_reviews/clinical/md/R0447_Shi_2024_AKIDetector_A_MultiAgent_Framework_by_Integrating.md",
+      "source_sha256": "53456232002daa0a35db078c24e4384fa39751dc03137b0b91d7443bd73472d8",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "MedExpertAgent (MEA): Reasoning Coordinator Agent This coordinator agent integrates outputs from MedReviewAgent and ModelDoctorAgents, compares predictions, identifies conflicts, and formulates clinical questions when ambiguity"
+        },
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "300 ICU patients in the validation cohort. This design serves as an implicit ablation study, revealing the incremental benefits of integrating multi-agent components. Table"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0448",
+      "title": "Using LLMs to Interpret Arterial Blood Gases: Comparison of a Novel Math Scratchpad with Different Prompting Methods in a Three-Arm Trial.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 92,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The clinical interpretation pipeline executes Python scratchpad calculations and re-prompts when model interpretation conflicts with calculation results.",
+      "limits": "Constrained tool-assisted feedback, not autonomous tool selection. The curated 50-case trial is a technical evaluation, not a clinical treatment trial; reassess if the protocol requires model-directed tool invocation.",
+      "markdown": "papers/non_reviews/clinical/md/R0448_Meka_2024_Using_LLMs_to_Interpret_Arterial_Blood.md",
+      "source_sha256": "e7f07f27d4db664be235b6366c9a691b50a2ac7b5906791749e4133a03647ad9",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "if the model’s initial interpretation (e.g., diagnosing alkalosis when the pH was low) contradicted the scratchpad’s output, it was prompted to reanalyze the case."
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Python script performed all relevant calculations. This process allowed us to offload the mathematical burden from the LLM, ensuring that the model received structured"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0463",
+      "title": "RareCollab -- An Agentic System Diagnosing Mendelian Disorders with Integrated Phenotypic and Molecular Evidence.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 97,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Domain-specific LLM Labs integrate phenotype, database, computational and RNA evidence with conditional routing and literature curation for patient variant prioritization.",
+      "limits": "Structured multi-module diagnostic evidence synthesis with bounded routing; not unrestricted autonomous diagnosis.",
+      "markdown": "papers/non_reviews/clinical/md/R0463_Qi_2026_RareCollab_An_Agentic_System_Diagnosing_Mendelian.md",
+      "source_sha256": "529f157e472aa9567f16895ce7d480df15aef7ad4802f41c95634cd60d2f5c06",
+      "evidence": [
+        {
+          "pdf_page": 11,
+          "exact_excerpt": "LLM Lab Reasoning After nomination, each candidate was evaluated by four domain-specific modules: Phenotype Lab, Database Lab, In-Silico Lab and RNA Lab. Rather than"
+        },
+        {
+          "pdf_page": 12,
+          "exact_excerpt": "Literature Curator LLM, which retained articles relevant to rare disease gene–phenotype associations and assigned each to one of five study categories: phenotype association, functional"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "890 patients from three cohorts, including 390 solved cases and 500 unsolved cases. We benchmark its performance against one-stop multimodal LLM baselines, phenotype-driven baselines"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0565",
+      "title": "Agentic Generative Artificial Intelligence System for Classification of Pathology-Confirmed Primary Progressive Aphasia Variants.",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 119,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Specialist agents and an attending synthesize patient assessments; an expert board can request revision. Pathology-confirmed PPA cases provide empirical diagnostic evaluation.",
+      "limits": "Selected prototypical cases limit generalizability; no outcome extraction or risk-of-bias rating was performed here.",
+      "markdown": "papers/non_reviews/clinical/md/R0565_Gallingani_2025_Agentic_Generative_Artificial_Intelligence_System_for.md",
+      "source_sha256": "cc88dd48dbc84b02c990641c76fb4aad46cbd292ccba37b7474799b07baa3085",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "2.3.1 Behavioral neurologist, neuropsychologist, and neuroimaging agents The workflow commenced with parallel assessment by three specialist agents – modeled after a behavioral neurologist, a"
+        },
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "2.3.4 Iterative Refinement Process The system incorporated an iterative refinement mechanism allowing up to two revision cycles. When the board status indicated \"Needs Revision,\""
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R1437",
+      "title": "MedFusion-Agent: A Multi-Agent Framework for Conflict-Aware Clinical Pharmacotherapy Planning in Multimorbidity",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 207,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Multi-agent prescribing includes deterministic arbitration and safety-driven regimen repair; evaluated on synthetic boundary cases and retrospective MIMIC-IV data.",
+      "limits": "Separate safety stress-test endpoints from agreement with historical prescriptions; neither alone proves clinical benefit.",
+      "markdown": "papers/non_reviews/clinical/md/R1437_Yang-Yen_2026_MedFusionAgent_A_MultiAgent_Framework_for_ConflictAware.md",
+      "source_sha256": "8f2ea90d60f31aea364e91e06942e8631256fd1b6db1432b165720fa0f4e0dcf",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Closed-loop safety verification and regimen repair mechanism: To reduce medication risk in multimor-bidity prescribing, a Safety Agent-driven closed-loop safety mechanism is introduced. It deterministically"
+        },
+        {
+          "pdf_page": 13,
+          "exact_excerpt": "IV. EXPERIMENTAL SETUP The proposed framework was evaluated in two complemen-tary settings to examine four measurable aspects of the study objectives: regimen-level safety, DDI"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R1524",
+      "title": "Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission",
+      "recorded_decision": "Included",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 217,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Reasoning and decision agents annotate motivational interviewing and predict remission. A separate clinical dataset contains follow-up AUDIT-based remission labels.",
+      "limits": "Keep demonstration-session annotation results separate from clinical remission prediction; the clinical evaluation is small.",
+      "markdown": "papers/non_reviews/clinical/md/R1524_Dinesh_2026_Building_Psychotherapy_Awareness_in_LLM_A.md",
+      "source_sha256": "374b7a40ed793bb786cc7202e9e7f6d06bd1624bf69fbbb330f96b4bd11ff1b5",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "remission decision agent. The reasoning agents operate over the MI-aware summary of the entire transcript and annotation statistics to generate human-interpretable, MITI-consistent reasons for"
+        },
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "C. CLINICAL MI DATASET While AnnoMI provides the ground-truth for utterance annotation, it does not include long-term clinical outcome data, i.e., whether the client"
+        },
+        {
+          "pdf_page": 8,
+          "exact_excerpt": "32 clinical MI transcripts for predicting remission in clients. In total, the dataset contains 13,345 utterances, comprising 6,611 therapist utterances and 6,734 client utterances."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0379",
+      "title": "Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 74,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "LLM selects a cohort-appropriate predictive model; the agent invokes that model to generate patient lung-cancer risk.",
+      "limits": "Fixed outer workflow still contains substantive model/tool selection; a two-stage design alone is not a reason for exclusion.",
+      "markdown": "papers/non_reviews/clinical/md/R0379_Qu_2026_CohortAware_Agents_for_Individualized_Lung_Cancer.md",
+      "source_sha256": "2aa25eda3fb8d87270f53923fd071af1d81eec77f7d2429433a7f9b7da24223e",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "coordinate model selection via tool use. The LLM is prompted with the user-issued task query, the patient’s metadata and imaging-derived features (concatenated as x),"
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "agent then invokes this model and applies it to the patient’s feature vector to generate a risk prediction: yˆ = m* x , (4)"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0361",
+      "title": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 71,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "AgentClinic evaluates sequential diagnostic interaction, information acquisition and clinical tool use, including EHR-derived cases.",
+      "limits": "Extract patient-derived/interactive clinical subsets separately. Do not equate static exam answering with sequential simulated care; exclude exam-only outcomes if E3 applies.",
+      "markdown": "papers/non_reviews/clinical/md/R0361_Schmidgall_2026_AgentClinic_a_multimodal_benchmark_for_toolusing.md",
+      "source_sha256": "b3360e4a61eb7473110e88584944a023e7e1f323878b63b4cba80c6f2b54065b",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "MIMIC-IV)16, and from the New England Journal of Medicine (NEJM) case challenges. These questions are concerned with diagnosing a patient based on a list"
+        },
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Comparing tools from the Agent Toolbox This section evaluates the impact of six agent tools—Zero-Shot Chain-of-Thought (CoT), One-Shot CoT, Reﬂection CoT, Adaptive RAG (Book),"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0457",
+      "title": "Benchmarking large language model-based agent systems for clinical decision tasks.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 95,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Contains tool-using planner/executor agent evaluations in AgentClinic clinical simulations, alongside knowledge/exam benchmarks.",
+      "limits": "Retain report for eligible clinical-simulation results only. MedAgentsBench/HLE outcomes should not be pooled into the clinical patient-care results.",
+      "markdown": "papers/non_reviews/other/md/R0457_Liu_2026_Benchmarking_large_language_modelbased_agent_systems.md",
+      "source_sha256": "e60a0cbf6455836b95dcc3fb39c4569724444e6b146b6ffb050eb92991d0cd99",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "maximum of 20 dialogs; “null” indicates that the model did not provide a diagnosis after reaching this limit. Notably, MedGemma is not suitable for"
+        },
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "MIMIC-IV dataset, where original OpenManus consumed up to 217,425 tokens per scenario, markedly higher than the 14,855 tokens used by Llama-4 (Fig. 2c and"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0409",
+      "title": "DispatchMAS: fusing taxonomy and artificial intelligence agents for emergency medical services.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 82,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Dispatcher and caller agents interact dynamically; responder agents are invoked when needed. Evaluated on clinically assessed simulated dispatch cases.",
+      "limits": "Classify as simulation-based emergency decision support; it is not proof of effectiveness in real emergency calls.",
+      "markdown": "papers/non_reviews/clinical/md/R0409_Li_2026_DispatchMAS_fusing_taxonomy_and_artificial_intelligence.md",
+      "source_sha256": "ed1ce81867b3c4c77894f02fadf4ab4595352da64e89ca74e87db8aea8e263a1",
+      "evidence": [
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "Two core agents, a caller agent and a dispatcher agent, interact dynamically within the AutoGen framework [36] to reproduce the real-world 911 calls. Responder"
+        },
+        {
+          "pdf_page": 1,
+          "exact_excerpt": "100 simulated dispatch cases for “Guidance Efficacy” and “Dispatch Effectiveness” using a structured questionnaire. Automated metrics assessed sentiment, emotion, readability, and politeness of agent-generated"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0505",
+      "title": "An autonomous agentic workflow for clinical detection of cognitive concerns using large language models.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 109,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A specialist agent classifies cognitive concerns while sensitivity/specificity agents refine prompts; an independent patient-note validation dataset is evaluated.",
+      "limits": "Code agent-assisted development separately from clinical inference. Validation does not prove continuous self-optimization in deployed care.",
+      "markdown": "papers/non_reviews/clinical/md/R0505_Tian_2026_An_autonomous_agentic_workflow_for_clinical.md",
+      "source_sha256": "b2e85509795641da6c9d8ed8b724fb4e98bc02a093e9f305f363a728d8e03747",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "Specialist Agent functions as the primary clinical decision-maker, equivalenttoanexpertneurologistspecializingincognitiveassessment.This agent processes clinical notes and prompts instructions to generate binary classiﬁcations (“yes” or “no”) accompanied"
+        },
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "Validation dataset (Dataset 2) was constructed via random sampling, which retained the real-world distribution of cognitive concerns. Crucially, this dataset was not seen during"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0779",
+      "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 139,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Agent writes and executes code, uses feedback and external EHR tools to answer clinical queries on patient databases.",
+      "limits": "Retain patient-specific clinical-query results under the working patient-care-support interpretation. Population/research queries need separate coding; clinical query success is not an improved patient outcome.",
+      "markdown": "papers/non_reviews/clinical/md/R0779_Shi_2024_EHRAgent_Code_Empowers_Large_Language_Models.md",
+      "source_sha256": "5ed2e659423ce1930c9a8039407f9bda0589f4d378ac4da83db440954fbb91a5",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Interactive Coding with Execution Feedback: Shi et al. Page 4 Proc Conf Empir Methods Nat Lang Process. Author manuscript; available in PMC 2025 February"
+        },
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "Tool Sets.—To enable LLMs in complex operations such as calculations and information retrieval, we integrate external tools in EHRAgent during the interaction with EHRs."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0009",
+      "title": "GLLaucoMed: A Secure Large Language Model-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 3,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Medication extraction has validation followed by conditionally triggered revision against the original patient note.",
+      "limits": "Clinical extraction support rather than autonomous prescribing. It differs from generic NER and a simple summary/RAG chain.",
+      "markdown": "papers/non_reviews/clinical/md/R0009_Solages_2026_GLLaucoMed_A_Secure_Large_Language_ModelPowered.md",
+      "source_sha256": "6d22dbc41e8fc668599c21e7c77980273182a93c1252a18928ae111c44c428d3",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "third stage was conditionally triggered only when validation did not pass. If validation passed, the initial output was retained, and the revision stage was"
+        },
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "1250 unique subjects (one note per patient). For patients with multiple eligible encounters, one note was selected at random. A total of 20 BPEI"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0276",
+      "title": "Extraction of Human Phenotype Ontology (HPO) Concepts from Clinical Notes Utilizing Large Language Models (LLM) with Model Context Protocol (MCP).",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 57,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Models use real-time HPO tools through MCP or equivalent tool-calling interfaces on genetics notes containing patient-specific diagnostic information.",
+      "limits": "Only four synthetic notes; thousands of repeated runs are not thousands of independent patients. Retention assumes patient-specific clinical extraction support is in scope.",
+      "markdown": "papers/non_reviews/clinical/md/R0276_Larsen_2026_Extraction_of_Human_Phenotype_Ontology_HPO.md",
+      "source_sha256": "6b937f0f194c6cc8092dbf70375a53acd87ffb28f7753db97d5b73ea413c45d3",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "real-time HPO retrieval delivered through MCP for models with native support and through functionally equivalent native tool-calling interfaces otherwise. Each model performed ≥50 runs"
+        },
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "Four synthetic clinical genetics notes, modeled on real patient encounters, were independently authored by two clinical geneticists. Each note adhered to a standard clinical"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0159",
+      "title": "A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 31,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Multi-agent stroke treatment support is evaluated on multicenter cases, literature cases and prospective physician decisions.",
+      "limits": "Possible cohort overlap with S159; use separate report IDs and do not add participant totals until linkage is resolved.",
+      "markdown": "papers/non_reviews/clinical/md/R0159_Yan_2026_A_Multiagent_Large_Language_Model_Framework.md",
+      "source_sha256": "6eafc1d79766ee3d7b32dcfefbfe2810b608803376d71dd75d09d66ff72ba3a5",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Data Collection We retrospectively screened clinical cases from 2 tertiary care centers: 1228 cases from center A (group A, January 2018-January 2025, tertiary grade"
+        },
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "prospective, blinded physician study at cen-ter A (approval 2024-KY-203) between February and May 2025. Twelve physicians with heterogeneous AIS expertise were recruited across 4"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S159",
+      "title": "A Multi-Agent MLLM Framework for Imaging-Grounded Treatment Recommendation in Acute Ischemic Stroke",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 256,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "High",
+      "finding": "Imaging-grounded multi-agent stroke treatment recommendations are evaluated in 1,658 cases at two centers.",
+      "limits": "Possible cohort overlap with R0159; different modalities and cohort counts do not establish independence.",
+      "markdown": "papers/non_reviews/clinical/md/S159_Yan_2026_A_MultiAgent_MLLM_Framework_for_ImagingGrounded.md",
+      "source_sha256": "924def82cd3d39408bd9a99c039e33fb8038fb8d009bc31cce95f6a9683873f6",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "1,658 cases were included, comprising 1,034 from Center A and 624 from Center B, the detail of exclusion patients were show in Supplementary Fig."
+        },
+        {
+          "pdf_page": 11,
+          "exact_excerpt": "automated tool escalation under uncertainty. This architecture aligns with recent advances in self-reflective and tool-augmented medical AI35,36. This framework also clarifies the role of"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0050",
+      "title": "Multidimensional Assurance of an Electronic Health Record Embedded Generative Artificial Intelligence Summarization Tool.",
+      "recorded_decision": "Excluded",
+      "recorded_check": "Checked on abstract (full-text PDF not readable online)",
+      "screening_row": 16,
+      "recommendation": "Keep existing exclusion",
+      "exclusion_code": "E5",
+      "confidence": "Moderate",
+      "finding": "The paper evaluates a deployed EHR summarizer and uses an agentic hallucination detector as an assurance/evaluation instrument.",
+      "limits": "Keep E5 under the user-confirmed patient-specific clinical-support boundary, consistently with R0534. Clinically important background; do not delete the local paper.",
+      "markdown": "papers/non_reviews/clinical/md/R0050_Bodanki_2026_Multidimensional_Assurance_of_an_Electronic_Health.md",
+      "source_sha256": "65018ed29521b852cf0beb7b95510940d0c3b50caa8b68a597256cd411427803",
+      "evidence": [
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "hallucination detector, validated against physician review, that can be applied at scale to the full volume of summaries generated by the tool. Third, we"
+        },
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "practicing clinicians to assess the correctness, safety, and workflow value of the summaries alongside the underlying charts. Together, these analyses close the gap between"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0018",
+      "title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 8,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Patient-specific maternal triage uses LLM synthesis and AI-assigned priority to route support or clinical escalation in an n8n workflow; evaluation is simulation-based.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0018_Thippa_2026_An_agentic_AI_and_n8n_automationpowered.md",
+      "source_sha256": "e1506d928f7acdc161a05efc6c5f36ac4d75437e83b5046694c62c929027c396",
+      "evidence": [
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "Context-aware triage routing Upon receiving the structured JSON payload from the cognitive layer, the n8n orchestrator activates the actuation phase that is explicitly designed"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0026",
+      "title": "A multi-agent large language model (LLM) platform for structured medical anamnesis in outpatient care.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 9,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A conversation agent collects anamnesis until completeness criteria are met, then a translation agent produces clinician-facing documentation; tested on simulated patient scenarios.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0026_Zaitseva_2026_A_multiagent_large_language_model_LLM.md",
+      "source_sha256": "185ead5b13c1d52c30f4d13e93e2aa3b61bbeca5b89e3d2ed05c469bfea7e039",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "Conversation Agent remains active until framework-specific completeness criteria are satisfied. The resulting structured state is then forwarded to the Translation Agent, which transforms the"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0027",
+      "title": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 10,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A skill-guided clinical agent uses retrieval and clinical reasoning tools for patient-specific longitudinal myeloma synthesis, with expert-adjudicated patient-question evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0027_Moll_2026_Skillguided_agentic_reasoning_enables_longitudinal_synthesis.md",
+      "source_sha256": "440f6cae375e34a990ec48842876df295f0d89338f11fe1d6d7e7c0a565d7804",
+      "evidence": [
+        {
+          "pdf_page": 12,
+          "exact_excerpt": "agentic system implementation (retrieval tools, the clinical skill library, scoring calculators, and a database ingestion pipeline designed for institutional deployment), is available on GitHub"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0047",
+      "title": "Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 14,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Agentic image-reading and audiology reporting workflows are evaluated on patient records. Preserve separate component datasets and agent versus direct-API arms.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0047_Wu_2026_AudiologistGuided_Multimodal_AI_for_PureTone_Audiometry.md",
+      "source_sha256": "4c687626834ea8950c13bbccb0f8e1f470e76ba8238b42a25da8eded542702b7",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Module 1: Image Transcription and Interpretation The audiologist skill was developed by prompt and process engineering, not fine-tuning. Early errors included non-5-dB thresholds, incorrect"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0049",
+      "title": "CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 15,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Role-defined diabetes-care reasoning is evaluated on one patient case with blinded expert ratings. Thirty raters do not constitute thirty independent patient cases.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0049_Zhang_2026_CDTDAgent_a_retrievalaugmented_multiagent_digital_health.md",
+      "source_sha256": "67100f6e5d027cb3f6324869506735d6cc218ad725ac6c3524d95be46f88d6e8",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Single-case experimental design and sample selection We conducted a blinded, controlled, single-case pilot expert-rating evaluation with evaluators recruited from multiple institutions to assess the"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0059",
+      "title": "Comparative Evaluation of a New Autonomous AI Agent Versus Frontier LLMs for AI-Generated Patient Information Sheets on Pediatric Pathologies.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 17,
+      "recommendation": "Exclude",
+      "exclusion_code": "E5",
+      "confidence": "High",
+      "finding": "Generates generic information sheets for 20 disease conditions rather than supporting a patient-specific case. Keep as patient-education background under the confirmed scope.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0059_Khoury_2026_Comparative_Evaluation_of_a_New_Autonomous.md",
+      "source_sha256": "de0e5f71551ef1daaadf564f24bf48c9688504f3bfd513fb696a3527ff20109c",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "20 pediatric oral pathologic conditions, led by a pediatric dental specialist and reviewed by two oral and maxillofacial pathologists. Step 2, the single standardized"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0075",
+      "title": "An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 18,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "AAD-Agent sequentially acquires clinical data to support patient-specific aortic-dissection triage, with multicenter retrospective evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0075_Li_2026_An_LLMenhanced_AI_agent_for_rapid.md",
+      "source_sha256": "3df3e709628a3fdec372de532f80a416fcd3c8a1604cbdaf6f1d16ef932b4a7b",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "three stages (demographics/symptoms→routine blood tests→D-dimer), dynamically updates risk estimates, and provides interpretable outputs. Designed as a rapid pre-imaging triage aid, AAD-Agent aims not to"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0081",
+      "title": "On-premise medical AI agents for reliable clinical decision-making.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 20,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The Physician Agent requests clinical evidence through function calling and submits a diagnosis after multi-turn reasoning; evaluated on patient-derived diagnostic tasks.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0081_Zhang_2026_Onpremise_medical_AI_agents_for_reliable.md",
+      "source_sha256": "9614dd13517b2a9920076b4f2c90e2809f8a0271f804643359ed98f32f40c132",
+      "evidence": [
+        {
+          "pdf_page": 13,
+          "exact_excerpt": "The Physician Agent. The Physician Agent performs diagnostic rea-soning through multi-turn dialogue and tool use, using an on-premise LLM. It can request objective clinical"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0130",
+      "title": "A Multidisciplinary Team-Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 27,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Cardiovascular, anesthesiology and neurology specialist agents and a supervisor reason over patient perioperative risk; internal and prospective clinical cohorts are evaluated.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0130_Li_2026_A_Multidisciplinary_TeamBased_Large_Language_Model.md",
+      "source_sha256": "9f986e3a96fca249771904b9fb437732f64fd6baa53b7bbbcd1fabe449678cb4",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "supervisor agent. Each specialist agent analyzes the case from a distinct perspective: the cardio-vascular surgeon focuses on surgical factors and anatomy, the anesthesiologist evaluates"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0134",
+      "title": "A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 28,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "DeLiriuMAgents integrates clinical specialist reasoning, predictive modeling and evidence for patient-level delirium risk, with internal/external patient-cohort evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0134_Shang_2026_A_large_language_modeldriven_multidisciplinary_AI.md",
+      "source_sha256": "5236e0724b034a8bcd2e9799a268f1d63d4ce7d93942981fcf2d703823980613",
+      "evidence": [
+        {
+          "pdf_page": 16,
+          "exact_excerpt": "DeLiriuMAgents, specifically designed for early prediction of delirium among critically ill patients in the emer­ gency setting. DeLiriuMAgents integrates an ML-based prediction tool trained"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0150",
+      "title": "An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 30,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "AgentEYE dynamically sequences ophthalmic tools and evidence retrieval for patient diagnosis; evaluated on internal/external cases and physician report assessments.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0150_Zhao_2026_An_autonomous_multimodal_AI_agent_for.md",
+      "source_sha256": "d75c3b63a23bf56256d060d46ac591797af1025c100fd09aa10143159e190f3f",
+      "evidence": [
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "302-case trace audit, in which appropriate tool routing, fundus routing, B-scan routing, and expected imaging tool execution Figure 5. External validation and boundary-condition analyses"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0160",
+      "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 32,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "PAUSE-Agents coordinates role-scoped LLM reasoning and safety checks to draft patient-specific ICU-to-ward handoff briefs. Fixed data retrieval does not negate the distinct clinical reasoning roles.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0160_Amagai_2026_PAUSEAgents_A_ClinicianintheLoop_MultiAgent_AI_Pipeline.md",
+      "source_sha256": "94804d7fd6045034c2dad738fed88547d1ea5b7dbc798d1133f1c5884d9a1b23",
+      "evidence": [
+        {
+          "pdf_page": 18,
+          "exact_excerpt": "PAUSE-Agents was implemented as an ordered multi-step workflow with deterministic retrieval, role-scoped LLM agents, deterministic safety tools, and two-stage synthesis. A deterministic retriever assembled"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0161",
+      "title": "Orchestrated multi agents sustain accuracy under clinical-scale workloads compared to a single agent.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 33,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Tool-using orchestrator/worker agents handle a mixed workload including patient-style numeric dosing. Retain dosing-tool results separately from abstract retrieval and generic field extraction; this is a scalability experiment.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0161_Klang_2026_Orchestrated_multi_agents_sustain_accuracy_under.md",
+      "source_sha256": "688f66d4b22e91e2794cbb6f8b7121e2489f962a9bd6056a086c0f1631d47b09",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Experimental protocol and agentic pipelines We tested two agent layouts on three task classes: retrieving oncology abstracts, extracting ﬁelds from discharge notes and solving"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0164",
+      "title": "MAP: evaluation and multi-agent enhancement of large language models for inpatient pathways.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 34,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "MAP coordinates triage, diagnosis and treatment agents on patient-derived inpatient pathways, including external hospital records. Treat benchmark transfer separately from deployed care.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0164_Chen_2026_MAP_evaluation_and_multiagent_enhancement_of.md",
+      "source_sha256": "81c52d581e51bb3e8b4be5056c7dad22efa138da933c7eef201a02c8cc44309e",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "MAP framework. Due to privacy concerns and data agreements (https://physionet.org/about/licenses/physionet-credentialed-health-datalicense-150/https://physionet.org/licenses), the MIMIC-IV database proh i b i t st h eu s eo fi"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0183",
+      "title": "Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 36,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Seven specialized agents iteratively control treatment-planning optimization on retrospective radiotherapy cases; the endpoint is plan performance rather than patient outcome.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0183_Matthew_2026_Autonomous_radiotherapy_planning_via_agentic_orchestration.md",
+      "source_sha256": "da2e02f9a382bd03c590cc57c163fcb37e2b917f06b298f701af52f0f7501ae7",
+      "evidence": [
+        {
+          "pdf_page": 19,
+          "exact_excerpt": "Seven specialized agents navigated the multi-objective optimization landscape through structured clinical reasoning across five fully autonomous iterations per case. Evaluated on 60 retrospective cases"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0202",
+      "title": "RESCUE: An end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 41,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "RESCUE combines patient-level screening and clinical-note review to identify rare-disease genomic-testing candidates; this is clinical screening support, not merely cohort retrieval.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0202_Liu_2026_RESCUE_An_endtoend_multiagent_LLM_system.md",
+      "source_sha256": "b1a3d6b804d94fb12d692f617838d9ff077280e563474b3404104332d075eea0",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "Review Agent evaluates candidates by sampling clinical notes to ensure medical necessity and operational feasibility for genomic testing. Results: Using electronic medical record data"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0203",
+      "title": "PHO-Agents: A Large Language Model-Powered Multi-Agent System for Predicting Health Outcomes.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 42,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Clinical reasoning agents integrate patient summaries, predictive signals and retrieved guidelines to produce individual health-outcome predictions and explanations.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0203_Shi_2026_PHOAgents_A_Large_Language_ModelPowered_MultiAgent.md",
+      "source_sha256": "3cacab1eeb598e8ce4f15ab44e02cb08dc0a652e66293bba7d0b051bd41b4d43",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "System Workflow PHO-Agents is a hybrid clinical decision-support system that combines the EHR-based predictive model with LLM-driven clinical reasoning (Figure 1). By progressively integrating"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0209",
+      "title": "Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 44,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Sofiya coordinates patient calls, clinical data collection, answers and nurse redirection, evaluated during a real pre-procedural implementation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0209_Kini_2026_Conversational_artificial_intelligence_for_preprocedural_patient.md",
+      "source_sha256": "0bc831d523a415944df0de1cb29b191d360b592fbe89a61f5871d3c890857e77",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "agentic AI orchestration module that coordinates the components to create a coherent voice call (Supplementary Figure 1). The new AI-powered workﬂow is shown in"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0221",
+      "title": "Real-World Analysis of Organ Transplantation-Specific Agent Based on Large Language Model in Post-Transplant Self-Management During Off-Hours: A Mixed-Methods Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 46,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The transplant assistant combines specialist reasoning, an intent-recognition agent and risk-sensitive support for individual patient queries; evaluated using real-world interactions and patient feedback.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0221_Zeng_2026_RealWorld_Analysis_of_Organ_TransplantationSpecific_Agent.md",
+      "source_sha256": "75bbf203cb0145f3bbc0d0cf56f2fefe93fcad633a1370064faf179a3a3882cd",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "specialist agent employs a multi-agent collaboration mechanism that simulates multidisciplinary expert consul-tation. Chain-of-thought (CoT) reasoning is used to replicate structured diagnostic and decision-making pathways"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0222",
+      "title": "Clinical decision support in hematological malignancies using a case-grounded AI agent.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 47,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "HemaGuide routes patient cases to clinical reasoning modes and case-memory tools, with blinded hematology decision-support evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0222_Zoller_2026_Clinical_decision_support_in_hematological_malignancies.md",
+      "source_sha256": "3cec6a627c240b7cacb90607118271ba36fd3c584c6c7d3c5b843aa86db23d19",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "tool use and skill based routing Clinical guidelines 2,000+ longitudinal hemato-oncology cases and tumor board decisions Guideline databases clinical SOPs ... Clinical case memory"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0229",
+      "title": "Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 48,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A central orchestrator chooses red-flag specialist agents for patient headache vignettes and records their evidence-grounded outputs.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0229_Wu_2026_Orchestrator_multiagent_clinical_decision_support_system.md",
+      "source_sha256": "17d558a883ee965b2e2f71db85e0238b35c0e9b1af801a6caab885cea0d3bac5",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "central orchestrator agent assesses the vignettes and decides which red flag agents to use. Each agent operates as an autonomous reasoning LLM. The architecture"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0231",
+      "title": "An Agentic LLM Framework for Autonomous Surgical Continuum Monitoring: ReAct-Driven Tool-Use Agents for Presurgical, Intraoperative, and Postsurgical Cardiopulmonary Care.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 49,
+      "recommendation": "Exclude",
+      "exclusion_code": "E6",
+      "confidence": "High",
+      "finding": "The article proposes an architecture; it does not report empirical evaluation of that system. Retrospective simulation and load testing remain planned or estimated.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0231_Pylarinou_2026_An_Agentic_LLM_Framework_for_Autonomous.md",
+      "source_sha256": "382c0c2fd4da1f1143a752f7f8f077eb4824e429923fdfde1ff40ed2683fa551",
+      "evidence": [
+        {
+          "pdf_page": 20,
+          "exact_excerpt": "planned retrospective simulation; in the interim, CFVL independently checks revised traces before the Act step. 8.2. Latency Profile A ReAct cycle with tool invocations"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0244",
+      "title": "End-to-End PET/CT Interpretation and Quantification with an LLM-Orchestrated AI Agent: A Real-World Pilot Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 52,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "An LLM control layer selects and validates PET/CT tools with fallback handling, evaluated on 170 patient examinations.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0244_Choi_2026_EndtoEnd_PETCT_Interpretation_and_Quantification_with.md",
+      "source_sha256": "8d07872e915086ab75a6e37a855ff9e9c14446024e09b0a2861383de80f10aed",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "dynamic tool selection and validation, including fallback strategies when segmentation or metadata-dependent SUV computation failed. This architecture mirrors how human readers adapt to incomplete"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0246",
+      "title": "Towards conversational artificial intelligence for disease management.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 53,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A dialogue agent invokes a management-planning agent as a tool and updates plans across patient visits; evaluation uses simulated clinical encounters.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0246_Livin_2026_Towards_conversational_artificial_intelligence_for_disease.md",
+      "source_sha256": "448d5c348f135d18a784745640f7ff548444b7b74500d84dab396b158fff43a0",
+      "evidence": [
+        {
+          "pdf_page": 9,
+          "exact_excerpt": "Mx agent is invoked as a tool by the dialogue agent, whereas the dialogue agent references the latest man-agement plan delivered by the Mx"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0254",
+      "title": "An autonomous AI agent for knowledge and data cooperation in ED clinical decision support.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 54,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "KnDAgent selects knowledge/data graphs and specialized tools for patient recognition, risk prediction and decision support. Code population-level knowledge mining separately.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0254_Lai_2026_An_autonomous_AI_agent_for_knowledge.md",
+      "source_sha256": "6ba50c1f35ad3e23908d4f2efd922c7e94bf3042fefb801bc4abcb4f56281dc4",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "graph selection tool, which strategically selects the most appropriate graph, i.e., EMKG, DCDG, or a hybrid graph (HG); and (iv) an ED clinical decision"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0271",
+      "title": "Use of AI agents to assess preoperative frailty in cancer patients.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 55,
+      "recommendation": "Hold",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The authors explicitly define the agentic design as a fixed-path pipeline: separate prompts score frailty sections and a function adds them. Requires the same fixed-prompt versus agent criterion as R0138.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0271_Lee_2026_Use_of_AI_agents_to_assess.md",
+      "source_sha256": "15ef92d12f16207fafa8aed9f16aec56fcdec89f9e101e99e9d7ceb5fe512a88",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "ﬁxed-path pipeline to mirror agentic goal-directed behavior. To design the agentic architecture, sepa-rate prompts were created for each section of the RAI survey. LangGraph"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0301",
+      "title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 62,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "DR. INFO decomposes clinical queries, reasons, retrieves and verifies sources, then synthesizes responses. A prospective physician-use study evaluates clinical information support; internal implementation is reported at a high level.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0301_Corga_2026_DR_INFO_at_the_Point_of.md",
+      "source_sha256": "3658a9821427a423a9f862591d4d44f384ddbd13220becc56be1475fd65c0386",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "term agentic refers to a system that executes multi-step clinical information workflows: it decomposes a physician’s query, performs clinical reasoning, retrieves and verifies sources"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0332",
+      "title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 67,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "ReflectOR selects subagents and patient information for operation-specific timelines, error checks and summaries, with prototype expert feedback. Retain patient-case review; team-performance analytics are a separate infrastructure task.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0332_Fumi_2026_ReflectOR_an_LLMbased_Agent_for_PostOperative.md",
+      "source_sha256": "4c9dd0240beac82a497a009f7d8a3f61813790b144d6d1e11a3e389c451c5cc1",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "determines which sub-agent(s) to invoke and whether additional patient information needs to be retrieved from the institutional database (for example, when a clinician requests"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0340",
+      "title": "Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 69,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Two LLMs perform analysis, independent verification and discrepancy-driven refinement on ICU clinical vignettes. Clinical relevance is supported; the reported model snapshot/access chronology needs verification before trusting model-specific claims.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0340_Ekingen_2026_Agentic_GPT50_system_outperforms_standard_large.md",
+      "source_sha256": "94d5bc94aa5c3dfc2b8ad655acba888f266bd45a6114ebd196698ca0b973b79a",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "agentic system’s process metrics was defined a priori as any output modification meeting at least one of the following criteria: (1) identification of a"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0366",
+      "title": "DxDirector: an agentic large language model driving the full-process clinical diagnosis.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 72,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "DxDirector drives sequential diagnostic information acquisition and physician requests from an initial patient complaint; evaluated on diagnostic cases.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0366_Xu_2026_DxDirector_an_agentic_large_language_model.md",
+      "source_sha256": "7e0b53bb1c82113a662197312407a46d8bc6213d57f200eebcbbff097a45d894",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "DxDirector-7B systematically executes complex clinical diagnosis in a stepwise manner, interconnected by a detailed reason-ing process—termed “deep thinking”—that mimics human “slow thinking” cognitive strategy."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0401",
+      "title": "WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 79,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "WiseMind combines diagnostic knowledge retrieval/action planning with an empathetic dialogue agent for patient-specific psychiatric assessment.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0401_Wu_2026_WiseMind_a_knowledgeguided_multiagent_framework_for.md",
+      "source_sha256": "d37cfb6e10c1d014ef449e8c8984070c76b91373178fa2bc5b525480df28eb53",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Reasonable Mind Agent (RA) and the Emotional Mind Agent (EA)—which syn-chronize through a Shared Short-Term Memory module to track con-versation state and symptom evolution."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0403",
+      "title": "Development of a generative AI agent for family support in implementing family-based treatment for children and adolescents with anorexia nervosa.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 80,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "FBT-Agent routes caregiver requests and uses safety checks, conditional regeneration and physician escalation in case-based family-treatment conversations.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0403_Hanzawa_2026_Development_of_a_generative_AI_agent.md",
+      "source_sha256": "c4358a22f83ba205372c4e7a209873c1533ec9e59a99af0b6eca344a9b3af023",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "response is regenerated with appropriate boundaries. An escalation mechanism is triggered if a hospitalization inquiry is detected or if urgency is suggested, and then"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0407",
+      "title": "An agentic AI system enhances clinical detection of immunotherapy toxicities: a multi-phase validation study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 81,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "An agentic toxicity-detection workflow assesses patient notes with prospective validation and human verification. Separate patient safety detection from clinical-trial annotation-efficiency endpoints.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0407_Gallifant_2026_An_agentic_AI_system_enhances_clinical.md",
+      "source_sha256": "3a6c422f53fdb652d1cc9d40d42f52036e5d8dbef345e601e88866fdaffc1286",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "agentic LLM system for the extraction of clinically salient attributes of irAEs from routine oncology documentation with performance that translates from retrospective benchmarking to"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0417",
+      "title": "Performance Comparison of a Neuro-Symbolic Large Language Model System Versus Human Experts in Acute Cholecystitis Management.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 83,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "LangGraph-coordinated neuro-symbolic reasoning is evaluated on expert-validated patient management vignettes. The checked source does not establish a licensing-exam question bank, unlike R0283.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0417_Ekingen_2026_Performance_Comparison_of_a_NeuroSymbolic_Large.md",
+      "source_sha256": "9e4793875d40ec75b6cd25a6edfc0a855d349e7cffc6fb39a69351fe35d20b01",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "30 validated case-based questions encompassing diagnosis, treatment, and complications of acute cholecystitis and related gallbladder diseases. It was hypothesized that the neuro-symbolic system would"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0418",
+      "title": "DILIConsult: A Multi-Agent Large Language Model Framework for Evaluating Drug-Induced Liver Injury in ICU Settings.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 84,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Specialized GPT-4 agents collaborate on patient-level drug-induced liver-injury assessment using clinical histories and LiverTox evidence.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0418_Ho_2026_DILIConsult_A_MultiAgent_Large_Language_Model.md",
+      "source_sha256": "b24373b4739a39f79c0a1585814a34046ce784c9c1f58e95470cb76714ee438f",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Conception of DILIConsult DILIConsult consists of specialized GPT-­4-­driven ‘agents’ col­ laborating to perform DILI evaluation and provide substan­ tiated recommendations. An overview of each"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0433",
+      "title": "Bridging Perception and Reasoning: An Evidence-Based Agentic System for Diagnosis and Treatment Recommendations of Vascular Anomalies.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 88,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "HevaDx is described as a visual classifier followed by a Qwen reasoning module grounded in RAG. The reported two-component design does not demonstrate agent-directed actions, feedback or interacting LLM reasoning agents.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0433_Zhang_2026_Bridging_Perception_and_Reasoning_An_EvidenceBased.md",
+      "source_sha256": "fc567bf5052e1cb9896b301a47662ddd419944314984c5ec40a7a1ebd574ac72",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "HevaDx decouples the clinical workflow into two specialized components: a lightweight visual specialist for precise disease identification and a knowledge-augmented reasoning specialist for evidence-based"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0456",
+      "title": "An agentic system for rare disease diagnosis with traceable reasoning.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 94,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "DeepRare combines a central reasoning controller, specialized clinical agents and diagnostic tools to support patient-specific rare-disease differential diagnosis.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0456_Zhao_2026_An_agentic_system_for_rare_disease.md",
+      "source_sha256": "30e1af86ca4606763458261cbb01614d4ced136be43209381d912b9f84899f64",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "three-tier architecture: a central LLM-powered host with memory coordinates the process, specialized agent servers handle phenotype and genotype analysis, normalization and knowledge retrieval, and"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0468",
+      "title": "Assessing the User Experience of an LLM-Based Conversational Assistant in Diabetes Mellitus Care.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 98,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "MarIA coordinates conversational roles and personalized follow-up for people with diabetes, evaluated over a three-month patient study.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0468_Furtado_2026_Assessing_the_User_Experience_of_an.md",
+      "source_sha256": "0ca0a22f1fa33d6bea549245b3c598c965e8d01130887350ad3a0cbdad187717",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "three-month experiment, that shed light on issues of person-117 123 ---"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0472",
+      "title": "Comparative Performance of agentic AI and Physicians in Taking Clinical History across Leading Large Language Models (LLMs).",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 99,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A goal-directed history-taking system checks completeness and generates targeted follow-up until sufficient detail is collected; evaluated in simulated patient interactions.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0472_Steinbuch_2026_Comparative_Performance_of_agentic_AI_and.md",
+      "source_sha256": "7dd2f633aee62bf53df3d253ec05c4124c9afd2dcb54a6d55d7377a284a1db79",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "targeted follow-up questions until sufficient detail is obtained. 29 We built a patient-facing application and evaluated it using 52 published case reports 30 and"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0473",
+      "title": "An Implantable Device that Converses with Patients and Learns to Co-Manage Epilepsy.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 100,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "An LLM-linked epilepsy monitoring platform communicates patient-specific physiological events and incorporates patient annotations, with prospective patient evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0473_Goldblum_2026_An_Implantable_Device_that_Converses_with.md",
+      "source_sha256": "f1fc4dd41a1da4e717fb26698345dc66eb3c673d6b7e04b47395626507590baf",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "13 patients admitted to the Hospital of the University of Pennsylvania epilepsy monitoring unit (EMU) for continuous video and scalp or iEEG monitoring. Results"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0480",
+      "title": "Impact of Patient Communication Style on Agentic AI-Generated Clinical Advice in E-Medicine.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 102,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Agentic e-visit workflows invoke clinical tools for triage, tests and medications, with simulated and real patient-message evaluation. Sick-leave/administrative outcomes must remain separate.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0480_Omar_2025_Impact_of_Patient_Communication_Style_on.md",
+      "source_sha256": "a2d4cbd94bca8c258ec14c770c0244d226a96bca5df27a47abb7bacf4e61d34d",
+      "evidence": [
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "1,000 synthetic e-visit vignettes representing patient-initiated secure messages in primary care. The vignettes were designed to reflect common reasons for encounter and decision points"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0481",
+      "title": "Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 103,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "SpAgents coordinates diagnostic agents and ToolAgent support for individual axSpA patient cases; retrospective clinical evaluation qualifies.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0481_Ji_2026_Early_diagnosis_of_axial_spondyloarthritis_in.md",
+      "source_sha256": "7fb4e836a6a483022c223a2cc72cf4841bd51b243948122dbc9ba754f23ead69",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "ToolAgent for invoking MRI image analysis models, and the DoctorAgent for analyzing multidimensional information to generate diagnostic recommendations. Through the collaborative working mechanism of"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0487",
+      "title": "LLM-driven collaborative framework for knowledge-enhanced cancer pain assessment and management.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 105,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "OncoPainBot uses clinical extraction, mechanism reasoning, treatment planning and safety roles for patient-specific cancer-pain management, evaluated on retrospective records.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0487_Liu_2026_LLMdriven_collaborative_framework_for_knowledgeenhanced_cancer.md",
+      "source_sha256": "f519c0e467e75ceb5dd7348a8fd5c420095b5615546b297c7d5a0afed45d7467",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "516 retrospective EMRs, we assessed whether the OncoPainBot’s recommended analgesic plans match real clinical prescriptions and safety rules. As shown in Fig. 5a, b,"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0489",
+      "title": "A randomized controlled trial of a WeChat-based artificial intelligence agent for postoperative care in orthopedic patients.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 106,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "The clinically relevant postoperative trial describes text loading, embedding/vector retrieval and an LLM response template. The reported agent arm is a RAG assistant without demonstrated agent action selection or collaborating reasoning roles.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0489_Li_2026_A_randomized_controlled_trial_of_a.md",
+      "source_sha256": "5a1b974e538dab244fa29d6ec5a270e7597e5a0e239d49282d5db52a0d817f7a",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Text embedding and vector similarity search. Step 3: Prompt Template and response from the large language models. b Example patient interaction with the AI"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0495",
+      "title": "KT-LLM: an evidence-grounded and sequence text framework for auditable kidney transplant modeling.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 107,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "KT-LLM provides policy-grounded RAG answers alongside survival prediction, clustering and rule-based policy modules. Calling these modules agents does not establish an LLM agent directing the clinical workflow.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0495_Zheng_2026_KTLLM_an_evidencegrounded_and_sequence_text.md",
+      "source_sha256": "bec5f54457ab5894907d160345df085d242fa2236fae842ebce4c9941207032b",
+      "evidence": [
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "System architecture overview The system adopts a modular design with one primary model and three task-speciﬁc agents, each aligned to a distinct objective. The"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0507",
+      "title": "EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 110,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "EvoMDT coordinates specialist and safety reasoning, resolves conflicting recommendations and updates its reasoning configuration for patient-specific cancer decisions.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0507_Liu_2026_EvoMDT_a_selfevolving_multiagent_system_for.md",
+      "source_sha256": "54220f75c125fb5e91a01b7ed0f50e76645177559264f79bdf7a43903c28aa79",
+      "evidence": [
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "coordinator will integrate the opinions of both the diagnostic and safety agents, considering the patient’s overall condition (such as liver function score, tumor biological"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0512",
+      "title": "A self-correcting Agentic Graph RAG for clinical decision support in hepatology.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 112,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The hepatology agent plans graph queries, evaluates evidence and changes retrieval strategy through a self-correction loop for clinical inquiries.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0512_Hu_2025_A_selfcorrecting_Agentic_Graph_RAG_for.md",
+      "source_sha256": "e5213a321e39ec5093113a4e953e3606e53227402ffde4e6e99aa576fd86ed4d",
+      "evidence": [
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "Design and implementation of the agent workﬂow To eﬀectively address the complexities of clinical inquiries, our framework is centered on an intelligent agent designed"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0514",
+      "title": "A multimodal LLM-agent framework for personalized clinical decision-making in hepatocellular carcinoma.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 113,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Six separate LLM-based decision-support configurations process patient imaging/pathological markers and clinical data, with a reported multi-turn dialogue framework for evolving clinical context. These are model comparisons, not evidence of six cooperating specialist agents.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0514_Wang_2025_A_multimodal_LLMagent_framework_for_personalized.md",
+      "source_sha256": "fb4ccac2ad71d01db6eb5ca75673e08b708543a1dd47933c89b6b87af5399cb9",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "multi-turn dialogue framework to adjust for evolving clinical context. The structured clinical data (e.g., liver function, tumor markers), predicted path­ ological markers (e.g., capsule"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0519",
+      "title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 114,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Includes an agentic workflow comparator evaluated on clinical multiple-myeloma scenarios using blinded clinician ratings. Separate agentic results from plain-LLM and RAG comparators.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0519_Zhai_2025_AI_for_evidencebased_treatment_recommendation_in.md",
+      "source_sha256": "685ed5102d33ad295582cf9691d05e0529e2e2ac2e952da7eb879250b167f48d",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "Agentic workflows (agent) Agentic workflows take the RAG approach a step further by incorporating multi-step reasoning and task execution. Beyond retrieving external data, agents"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0523",
+      "title": "Chatbot To Help Patients Understand Their Health.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 115,
+      "recommendation": "Hold",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Multi-agent educator/patient simulations train and evaluate a patient-note chatbot, but the deployed model is a distilled/fine-tuned conversational model. Establish whether clinical-time agent behavior meets the same criterion as other dialogue agents.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0523_Jang_2025_Chatbot_To_Help_Patients_Understand_Their.md",
+      "source_sha256": "816ab422701c36e5dc987d2aa3289a1b7897539169808fbae3e7a4ed184a827d",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Reinforcement Learning stage Following the supervised fine-tuning stage, we further optimize NoteAid-Chatbot within a Reinforcement Learning (RL) framework. In this stage, we simulate a"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0564",
+      "title": "A Bilingual On-Premises AI Agent for Clinical Drafting: Implementation Report of Seamless Electronic Health Records Integration in the Y-KNOT Project.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 118,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "Y-KNOT uses a single adapted LLM for EHR-triggered drafting and clinician review. Event triggers and UI acceptance do not establish LLM action selection or a multi-agent reasoning workflow.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0564_Kim_2025_A_Bilingual_OnPremises_AI_Agent_for.md",
+      "source_sha256": "7d256faf53988ba1d6ecbdf1269a76c189c0dab9939b347997f8761ebf7c05f1",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "service trigger point definition, and user interaction optimization. First, we screened medical document forms from the EHR system to be used for the actual"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0574",
+      "title": "ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 120,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "ChatMyopia decomposes requests and selects/calls imaging and information tools for individual patient questions; includes a clinical patient evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0574_Wu_2025_ChatMyopia_An_AI_agent_for_myopiarelated.md",
+      "source_sha256": "d4f1c705547e2016f38ee20bfccf3acd9ce2ed2407e20264aba6aac9a27211ea",
+      "evidence": [
+        {
+          "pdf_page": 8,
+          "exact_excerpt": "selects appropriate models by calling external tools based on specific requests. This eliminates the need for users to manually craft prompts or transfer outputs"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0576",
+      "title": "Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 121,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The gastritis agent augments patient-question support with external search and retrieval tools. Retain clinically contextualized consultation/medication questions separately from generic knowledge-only queries.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0576_Wang_2025_Enhancing_Large_Language_Models_With_AI.md",
+      "source_sha256": "710018e12b8e592e71d9cc86bb1599e0e26e6bf47c04e5ea06e9a8c1d03febd4",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "search engine tools to prepare contextual information. The detailed process of RAG and the visualized integration of its components, as well as the prompt"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0602",
+      "title": "LLM-based multi-agent system for neuro-ophthalmic diagnosis and personalized treatment planning.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 122,
+      "recommendation": "Hold",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Evaluated components combine LLM/CNN diagnostic outputs and deterministic fusion; the treatment-planning agent is explicitly conceptual. Confirm implemented agent interactions, and never extract the proposed treatment interface as an evaluated capability.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0602_Wang_2025_LLMbased_multiagent_system_for_neuroophthalmic_diagnosis.md",
+      "source_sha256": "08a6b3f8f32ed8b47269756cf5fdcc46616e6dea9b3be51ee048390e0ec3a23e",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "implementation remains conceptual, the interface is designed to incorporate comorbidities, patient preferences, and resource constraints, facilitating translation to neuro-relevant triage andfollow-up. 3.1.5 Data ﬂow"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0614",
+      "title": "ADAM-1: An AI Reasoning and Bioinformatics Model for Alzheimer's Disease Detection and Microbiome-Clinical Data Integration.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 123,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "ADAM combines computational, summarization and classification roles for patient AD status using clinical/microbiome data. Separate disease classification from exploratory microbiome-discovery results.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0614_Huang_2025_ADAM1_An_AI_Reasoning_and_Bioinformatics.md",
+      "source_sha256": "6d4e12277edaf880df3462c43ff6628ceb4fffec994643ec492432a408686dba",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "classification agent determined the AD status. 1) BASE LLM SELECTION RATIONALE: GPT-4o and its light variant GPT-4o-mini were selected as the base LLM for"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0617",
+      "title": "A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 124,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Barrier-identification and strategy-execution LLM agents provide individualized nutrition coaching for cardiometabolic patients, with user-oriented validation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0617_Yang_2025_A_Behavioral_ScienceInformed_Agentic_Workflow_for.md",
+      "source_sha256": "2ae354d9a6efcbc48d4ef545e6183c6093f1a469a207a6676318d310893406ae",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "Multi-Agent Workflow Description This section details the architecture of the multi-agent LLM coaching workflow, aiming to provide tailored nutrition guidance to cardiometabolic patients by"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0644",
+      "title": "A Proactive Agent Collaborative Framework for Zero-Shot Multimodal Medical Reasoning.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 127,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Collaborating learner/expert agents reason over patient chest-image differences. Medical imaging VQA is a clinical interpretation task; code it separately from static medical licensing QA.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0644_Gu_2025_A_Proactive_Agent_Collaborative_Framework_for.md",
+      "source_sha256": "9bd8c9d205e29ce46662c327174f616a1ac79f899929d709b0e0f38c7eb850d0",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "LLM learner agents with domain-speciﬁc expert models not only leverages the strengths of both approaches but also substantially enhances the system’s reliability and clinical"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0647",
+      "title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 128,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "LLM control agents select scanner API functions with explanation/confirmation for voice-based MRI operations; actual control tasks are evaluated.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0647_Chen_2025_Proof_of_concept_for_voice_based.md",
+      "source_sha256": "bd482a06714564b5d7e81ba29f65dca873b70c32b1a1c58a2575f7a858516c94",
+      "evidence": [
+        {
+          "pdf_page": 8,
+          "exact_excerpt": "main control agent to explain its intended actions (e.g., calling a tool) to the user before execution, ensuring transparency and safety. The main control"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0649",
+      "title": "CARE-AD: a multi-agent large language model framework for Alzheimer's disease prediction using longitudinal clinical notes.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 129,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "CARE-AD coordinates extraction and clinical specialist reasoning over longitudinal individual patient notes for AD risk prediction.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0649_Li_2025_CAREAD_a_multiagent_large_language_model.md",
+      "source_sha256": "af04ec03ce4163a1c2c4f287a7e73329341bfeb4a2eb7b269427e47f8c916dbd",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "exact_excerpt": "specialistagents —including a primary care physician agent for holistic assessment, neu-rologist and psychiatrist agents for neurological and psychiatric evaluation, a geriatrician agent for assessing"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0650",
+      "title": "AI-Based EMG Reporting: A Randomized Controlled Trial.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 130,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "INSPIRE uses role-specific LLM message exchange and dynamic speaker selection to produce patient EMG reports, evaluated in a randomized physician-AI reporting trial.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0650_Gorenshtein_2025_AIBased_EMG_Reporting_A_Randomized_Controlled.md",
+      "source_sha256": "e394254a8cb9f7e370df36e041de50dd48bf0c9e51405db7ad39d96a8e4d0858",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "SelectorGroupChat which imple-ments a team, where participants take turns broadcasting messages to all other members. A generative model (LLM) selects the next speaker based"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0683",
+      "title": "Development and evaluation of an agentic LLM based RAG framework for evidence-based patient education.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 132,
+      "recommendation": "Exclude",
+      "exclusion_code": "E5",
+      "confidence": "High",
+      "finding": "The evaluated task is generating general Arabic education materials for 20 common-topic questions and classifying harmful examples. Patient data integration is described as future work.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0683_AlSammarraie_2025_Development_and_evaluation_of_an_agentic.md",
+      "source_sha256": "0981de27b355f430c9429b1487470ea9d8a29d1c9a6a90a794b606ca25382374",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "future plans for patient data integration, our approach focused on open-­source LLMs deployable locally. This ensures transparency for data privacy and minimises risks associ-ated"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0711",
+      "title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 134,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "ChatRWD supports clinical questions by invoking cohort/data-analysis tools and returning clinician-rated actionable evidence. Retain questions motivated by patient-care decisions; separate generic study-generation outputs.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0711_Low_2025_Answering_realworld_clinical_questions_using_large.md",
+      "source_sha256": "867ad0d447a3dfa33320d370a2455e73d82c5b5540519b00aedac6b5ae05596b",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "ChatRWD. The core of ChatRWD is an advanced cohorting engine for selecting patients and data29 coupled with a cau-sal inference engine for automated statistical"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0718",
+      "title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 135,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "An oncology agent autonomously selects clinical tools and retrieves evidence for multimodal patient cases, with blinded physician evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0718_Ferber_2025_Development_and_validation_of_an_autonomous.md",
+      "source_sha256": "ddf006cb739f402936f601a90aafcd635a59fa2b63ad003761437ed4e9d5aa14",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "autonomously selects and applies relevant tools to derive supplementary insights about the patient’s condition, which is followed by the document retrieval step to base"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0765",
+      "title": "Large language model agents can use tools to perform clinical calculations.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 136,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Clinical calculator agents plan, call code or specialized calculation tools and self-correct on patient-style numerical cases.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0765_Goodell_2025_Large_language_model_agents_can_use.md",
+      "source_sha256": "7ea9d6feb7393955c40ece2c00ef17fdb0e7576eccd163048b58b79e5ed918a1",
+      "evidence": [
+        {
+          "pdf_page": 6,
+          "exact_excerpt": "planning and troubleshooting ability, including self-correction. Each of the agents was then presented with the 1000 unique vignettes, in addition to a custom system/example"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0767",
+      "title": "Enhancing diagnostic capability with multi-agents conversational large language models.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 137,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Doctor and supervisor agents converse over rare-disease patient case histories and reach diagnostic consensus; simulation outcomes are reported separately from real clinical effectiveness.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0767_Chen_2025_Enhancing_diagnostic_capability_with_multiagents_conversational.md",
+      "source_sha256": "2fa1ae451aebb5b4d035a9bb74f637fcd96f34a73660747d8dc804c16a8a1d1d",
+      "evidence": [
+        {
+          "pdf_page": 10,
+          "exact_excerpt": "Multi-agent conversation framework GPT-3.5-turbo and GPT-4 are commonly tested for medical purposes and were selected as the base model for the Multi-Agent Conversation Frame-work"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R0811",
+      "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study.",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (PMC full text)",
+      "screening_row": 142,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Diagnostic agents with explicit roles debate clinical case reports to mitigate reasoning bias. The evaluated patient-case diagnosis task is distinct from medical-exam answering.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R0811_Ke_2024_Mitigating_Cognitive_Biases_in_Clinical_DecisionMaking.md",
+      "source_sha256": "7d3066377b037b546c8023f09a23589ebe9c66ecf294349641be44d8e3ea75fd",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "exact_excerpt": "16th scenario, derived from critical care attending personal clinical experience, was included. The flow diagram can be viewed in Figure 3. Figure 3. Flow"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "R1223",
+      "title": "Enhancing Clinical Decision-Making: Integrating Multi-Agent Systems with Ethical AI Governance",
+      "recorded_decision": "Included",
+      "recorded_check": "Agentic",
+      "screening_row": 180,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Specialized GPT-4o agents share ICU patient analyses and predict outcomes, with single-agent versus multi-agent evaluation on eICU records.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/R1223_Chen_2025_Enhancing_Clinical_DecisionMaking_Integrating_MultiAgent.md",
+      "source_sha256": "8c1b5e86e7aa101e83037c790de4a83e554d8eb413d14634d1c2660669a17552",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "exact_excerpt": "Each agent is implemented using OpenAI GPT-4o [29] and configured via the intelli framework [30], which allows asynchronous agent orchestration with JSON-structured prompts and"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S022",
+      "title": "Multi-Agent Retrieval-Augmented Generation System for Automated Parkinson's Disease Stage Prediction: An Edge-Computing Approach with Explainable AI",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 246,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "Supervisor routing is keyword/session-based state-machine orchestration; a conventional classifier supplies results to an LLM RAG reporter. LLM-directed agent actions are not established by the implemented design.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S022_Tejas_2026_MultiAgent_RetrievalAugmented_Generation_System_for_Automated.md",
+      "source_sha256": "55d79d2ce7147f99e6a21157d503c2f54629e977463e83496baf158d8a81a1ab",
+      "evidence": [
+        {
+          "pdf_page": 8,
+          "exact_excerpt": "keyword matching and session context. ●Workflow Management: Raising the appropriate action flag (PREDICT_PARKINSONS, GENERATE_RE­ PORT, or RAG_QUERY_NEEDED) and shepherding any multi-step sequence through to"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S044",
+      "title": "An agentic AI framework for integrated decision support and surgical planning in intracerebral hemorrhage",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 247,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "A LangGraph controller combines patient CT biomarkers, LLM guideline reasoning and surgical-planning tools, selecting nodes from intermediate state; retrospectively evaluated.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S044_Kochuiev_2026_An_agentic_AI_framework_for_integrated.md",
+      "source_sha256": "a440946b228ac5955ae0a271dcf4be50098bb374952b00777619f7dc42ebc8fb",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "agent architecture The proposed agentic framework consists of three tightly coupled modules: (1) multi-class anatomical segmenta-tion with quantitative biomarker extraction, (2) guideline-driven clinical reasoning,"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S046",
+      "title": "Enhancing patient care with AI agents: integrating advanced chatbot technologies for improved healthcare delivery",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 248,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "The assistant integrates external tools and symptom/knowledge-graph support for patient medical queries. Separate the patient symptom-support task from hospital-review retrieval.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S046_Adla_2026_Enhancing_patient_care_with_AI_agents.md",
+      "source_sha256": "0380ce7795dd78821247f1ef2f86e46d63ec53b28716a9c12baca863fdc5b783",
+      "evidence": [
+        {
+          "pdf_page": 13,
+          "exact_excerpt": "Wikipedia API for up-to-date information retrieval, and a knowledge graph for patient symptoms and diseases. These components collectively empower the model to access a"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S075",
+      "title": "EcoRxAgent: an AI agent for generating economically substitutable prescriptions",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 249,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "LLM drug-selection, prescription-generation and safety-checking roles use patient clinical context to propose economically substitutable prescriptions, with physician evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S075_Li_2026_EcoRxAgent_an_AI_agent_for_generating.md",
+      "source_sha256": "55f54c96b3c3dd558ff299eb835cad1523ed7f2cfa8d6cacf1e239c77455790d",
+      "evidence": [
+        {
+          "pdf_page": 14,
+          "exact_excerpt": "Candidate prescription generation tool. The candidate prescription generation tool constitutes the second core module of EcoRxAgent, tasked with transforming the broad list of candidate"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S079",
+      "title": "Agentic AI System for Stress Monitoring: A Multi-agent Healthcare Crew",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 250,
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "confidence": "Moderate",
+      "finding": "A conventional stress classifier and numeric threshold trigger one Mistral summary-generation call. Automatic thresholding is not demonstrated LLM agent decision-making or collaborating LLM reasoning.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S079_Iqbal_2026_Agentic_AI_System_for_Stress_Monitoring.md",
+      "source_sha256": "a6ccd0a64e3f5d7dca1114e1fc9faaa77e8aeba927add7e0f08f5cc046c0472b",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "dynamic thresholding computation to determine abnormal stress patterns. The primary role of this agent is to handle the raw physiological input data (heart rate"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S114",
+      "title": "Quality optimization with low positive factual hallucination for the HPI in hyperthyroidism admission notes using multi agent LLM with RAG",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 252,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Specialized symptom, examination and treatment agents refine individual admission-note modules; a composition agent checks cross-paragraph consistency, with blinded clinical evaluation.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S114_Zeng_2026_Quality_optimization_with_low_positive_factual.md",
+      "source_sha256": "d1b68446a75d1b4751782ce26ddc87611c2788a19e9c291bd483a585af16997e",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "exact_excerpt": "specialized agents (symptom, examination, and treatment agents) work in parallel (see Supplementary Note 1 for prompt templates): the symptom and examination agents employ diagnosis‑driven"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S144",
+      "title": "Personalised health plan development using agentic AI in Singapore's national preventive care programme: a pilot study",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 254,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "HealthGuide@Home routes preference gathering, personalization, option discovery and iterative feedback for individual preventive health plans; evaluated with residents and clinicians.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S144_Goh_2026_Personalised_health_plan_development_using_agentic.md",
+      "source_sha256": "fe00cbbd0435da96218c5b22437163c8f88fc071e4f6a5148e05aab9773ccc40",
+      "evidence": [
+        {
+          "pdf_page": 9,
+          "exact_excerpt": "four-journey process (Fig. 1): (1) Preference gathering, where the router collects initial user inputs; (2) Personalization, where it reﬁnes inputs to align recommendations with"
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    },
+    {
+      "rid": "S147",
+      "title": "TrajOnco: a multi-agent framework for temporal reasoning over longitudinal EHR for multi-cancer early detection",
+      "recorded_decision": "Included",
+      "recorded_check": "Read (abstract + open-access full text)",
+      "screening_row": 255,
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "confidence": "Moderate",
+      "finding": "Worker/manager agents and longitudinal memory synthesize individual EHR trajectories into patient-level cancer-risk predictions; evaluate discrimination separately from population insight mining.",
+      "limits": "Additional source-level eligibility screen. Retention is provisional and does not establish low risk of bias, clinical benefit or complete source authentication.",
+      "markdown": "papers/non_reviews/clinical/md/S147_Zeng_2026_TrajOnco_a_multiagent_framework_for_temporal.md",
+      "source_sha256": "12a80e38847b50ec0e22937602617a374ad3dfdc14286064e5c97de30250978e",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "exact_excerpt": "worker and man-ager agent prompts were kept consistent across cancer types, with only the cancer type modiﬁed, ensuring comparable model behavior (Supplemen-tary Section 3)."
+        }
+      ],
+      "review_method": "Local Markdown methods/evaluation passages; not independent human adjudication"
+    }
+  ]
+}

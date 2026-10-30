@@ -1,10 +1,24 @@
 # Clinical AI feature definitions
 
-This feature set supports a larger systematic review using review papers and original research. Feature development and the initial paper test are early phases. Later work will compare the selected literature, investigate gaps, propose five additional dimensions and develop the review manuscript. Those five dimensions have not yet been defined or checked for novelty. They are separate from the five topic sections used to navigate this form.
+This feature set supports a systematic review using review papers and original research. The current extraction set combines the review-derived features with five finalized research-led comparison additions. See the [filled assessment](additional_feature_assessment.md) for their results and source pages.
 
 **Open [Feature_framework_and_paper_test.xlsx](../outputs/Feature_framework_and_paper_test.xlsx). Fill in Common features, then the topic sections that apply to the paper.**
 
-There are 61 comparison rows: 23 common and 38 specialized, across nine dimensions. Some rows group related features or possible values. The five topic sections help you find the relevant rows; a paper may need several sections. The form also has 12 paper-information fields and two supplementary details about use.
+There are 66 comparison rows: 23 common and 43 specialized. The set contains 61 review-derived rows across nine dimensions plus five finalized proposed comparisons, AD01–AD05. Some rows group related features or possible values. The five topic sections help you find the relevant rows; a paper may need several sections. The form also has 12 paper-information fields and two supplementary details about use.
+
+## Final proposed additions: AD01–AD05
+
+These five rows are part of the extraction set. The selection is fixed. Their broader subjects overlap earlier work; their proposed contribution is the focused comparison.
+
+| ID | Addition | Recording rule |
+| --- | --- | --- |
+| AD01 | Clinical meaning preservation | Record negation, certainty, timing and attribution lost or changed between source and output; give counts, denominator and page. General hallucination claims alone do not establish this comparison. |
+| AD02 | Human–AI error complementarity | Record human-only, AI-only and shared errors on the same cases. State the error definition and denominator; error overlap alone does not prove a benefit from combining outputs. |
+| AD03 | Model-provider diversity | Record provider/model composition, agent count, supervisor, comparator and result for mixed-provider versus single-provider teams. Preserve differences in model capability. |
+| AD04 | Scoring-method dependence | Record scores under each clinical grading method for the same system comparison, and whether the ranking or conclusion changes. A different score is not itself worse model performance. |
+| AD05 | Evaluator-context dependence | Record evaluator groups, the shared output pool, judged outcome and differences between groups. Ordinary pooled agreement alone is insufficient; do not infer that location causes differences. |
+
+Read the extracted findings on **Proposed results** in the framework workbook. In the PRISMA template, use rows 105–109 and record the status, result and source page in the paper column.
 
 ## What the terms mean
 
@@ -146,7 +160,7 @@ We have not established eligible-review links for these two details. Record them
 
 ## Filling the form
 
-For papers selected through PRISMA, use the blank [extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx). It uses the professor's layout, with papers in columns and features in rows. Each part of a grouped feature has its own row, so the 61 main groups appear as 87 component rows, followed by two supplementary rows. This does not change the agreed feature decisions.
+For papers selected through PRISMA, use the blank [extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx). It uses the professor's layout, with papers in columns and features in rows. Each part of a grouped feature has its own row, so the original 61 groups appear as 87 component rows. Five proposed-comparison rows bring the main component total to 92, followed by two supplementary rows. This does not change the agreed feature decisions.
 
 1. Fill in Paper information and Common features.
 2. Check the five topic sections. Choose those that match the system's tasks, behavior and people who used it.

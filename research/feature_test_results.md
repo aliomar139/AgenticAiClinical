@@ -4,13 +4,19 @@
 
 The pilot was our initial test of the feature set. It was not a claim that all 46 papers were pilot studies. We checked whether review-derived features could describe the papers and where reporting remained unclear.
 
+## Results for the final proposed additions
+
+AD01–AD05 are included in the framework and both extraction forms. Seven paper–addition pairs have extracted findings, across five distinct papers; the remaining 223 pairs are Not established, not coded absent. The original 4,094 entries are unchanged. The combined file now has 4,324 entries across 46 papers and 94 definitions. Counts are targeted minimums, not prevalence or independent verification.
+
+Use **Proposed results** in the main workbook for the filled findings, and the [assessment](additional_feature_assessment.md) for their interpretation and review-coverage limits.
+
 ## Research sequence
 
 We drew candidate features from 27 clinical-review candidates. One historical survey provides context only. We then tested how well the features describe 46 clinical research papers. These papers are a practice set; formal searching and PRISMA screening will determine the final included studies.
 
 ## Current selection decision
 
-The current feature set has 23 common and 38 specialized comparison rows, across nine dimensions. Five topic sections help you choose which specialized features apply. Keep useful specialized features even when few papers report them. The earlier reporting cutoffs no longer decide inclusion.
+The current feature set has 23 common and 43 specialized comparison rows: 61 review-derived rows plus five final proposed additions. The original review-derived set uses nine dimensions. Five topic sections help you choose which specialized features apply. Keep useful specialized features even when few papers report them. The earlier reporting cutoffs no longer decide inclusion.
 
 All 89 original candidates remain: 50 individual features, 37 grouped as separately recorded features or options, and two supplementary details about use. The two are supplementary because their links to eligible reviews are unestablished. Each grouped part keeps its own meaning, value, evidence status and source page. Confirming one part does not confirm the whole row.
 
@@ -114,9 +120,9 @@ The table keeps the decision and reason for each original candidate. No candidat
 
 ## Evidence limits and earlier recheck
 
-The pilot has 4,094 entries across 46 papers and 89 candidates. Of these, 1,320 are confirmed and 2,328 are Not established. Other entries include Not reported, Not applicable, Context only and Proposed only. All papers received targeted checks, but we have not completed full extraction of every feature.
+The original pilot has 4,094 entries across 46 papers and 89 candidates. Of these, 1,320 are confirmed and 2,328 are Not established. Other entries include Not reported, Not applicable, Context only and Proposed only. All papers received targeted checks, but we have not completed full extraction of every feature.
 
-An earlier check of eight features produced 368 judgments, kept in [the supporting CSV](evidence/exports/optional_feature_recheck.csv) and the Eight-field recheck sheet. The same assistant repeated that check; a separate reader has not verified it. Finalizing the feature design did not add new source extraction.
+An earlier check of eight features produced 368 judgments. Its CSV is archived, and the Eight-field recheck sheet retains that history. A separate reader has not verified it. The final five additions now have their own extracted findings, kept separate from that earlier check.
 
 Read the findings with these limits:
 
@@ -132,6 +138,6 @@ One Yuan cost discussion remains unresolved. We did not fetch outside supplement
 
 The initial feature test is one phase of a larger systematic review using reviews and original research. Next, write the review protocol, search strategy and eligibility rules. A separate reader still needs to check the feature selection and unresolved source readings. Use the current feature set to record information from papers included after screening.
 
-The later goal is to compare the findings, identify gaps and propose five additional dimensions with clearly defined features. Check whether those dimensions are already covered in existing work before claiming they are new. They have not yet been developed and are separate from the five topic sections in the current form. After developing this contribution, draft the abstract and continue with the full review manuscript, revising claims as the evidence becomes firm.
+The later goal is to compare findings, identify gaps and assess five additional features under one proposed group. The [additional-feature assessment](additional_feature_assessment.md) documents prior discussion of the supplied ideas, checks the 46 papers under explicit rules and recommends refinements and replacements. It does not establish new scientific topics or change the existing feature counts. The proposed group is separate from the five topic sections in the current form. After developing this contribution, draft the abstract and continue with the full review manuscript, revising claims as the evidence becomes firm.
 
 The initial test cannot guarantee that every future paper will fit or establish final reporting rates. Keep evidence drawn from reviews distinguishable from evidence drawn directly from original studies.
