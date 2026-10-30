@@ -1,7 +1,7 @@
-# Research-paper candidates
+# Primary-study paper groups
 
-Open [Clinical](clinical/README.md) for the 46 papers used in the feature pilot. Open [Other](other/README.md) for the 20 remaining candidates.
+- [primary_agentic/](primary_agentic/README.md): 116 selected clinical-agent reports.
+- [secondary_clinical_llm/](secondary_clinical_llm/README.md): 24 secondary LLM reports, one related-model comparator and one hold.
+- [other/](other/README.md): 63 papers/background records outside the two core sets.
 
-Each group separates PDFs from Markdown text; the HTML source is in `other/source/`. Ten reviews were moved out of the imported 76-file batch, leaving 66 records here. We kept the pilot IDs.
-
-These folders do not decide final PRISMA inclusion or exclusion. Full feature extraction remains unfinished.
+Keep the groups separate during synthesis, while recording the common taxonomy fields consistently. The [primary report index](primary_agentic/README.md) and [secondary report index](secondary_clinical_llm/README.md) identify the selected reports for extraction.

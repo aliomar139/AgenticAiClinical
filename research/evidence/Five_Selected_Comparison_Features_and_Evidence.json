@@ -1,0 +1,2964 @@
+{
+  "status": "Final selected additions integrated into the extraction framework",
+  "selection_policy": "Do not replace or reopen this set during routine work. Change it only at the user's request or when verified source evidence invalidates a selection; explain the specific reason.",
+  "scope": "Five proposed comparison dimensions supplement the 61 review-derived comparison rows. Broad concepts overlap earlier work; complete novelty is not established.",
+  "dimensions": [
+    {
+      "id": "AD01",
+      "name": "Clinical meaning preservation",
+      "simple_meaning": "Does AI keep the details that change what a clinical statement means?",
+      "features": [
+        "Negation: present versus absent findings",
+        "Diagnostic certainty: suspected versus confirmed",
+        "Timing and attribution: past versus current, and who experienced the finding"
+      ],
+      "research_evidence": [
+        {
+          "paper_id": 18,
+          "author": "Gülegen",
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.pdf",
+          "pdf_page": 7,
+          "cue": "absence of psychotherapy",
+          "excerpt": "sertraline to mirtazapine due to gastrointestinal side effects, slight weight gain, improved sleep, absence of psychotherapy, and no prior inpatient treatment. While the human report explicitly integrated all these elements into a coherent longitudinal summary, the AI report selectively emphasized medication changes and side effects but omitted or fragmented contextual information, such as the lack of psychotherapy or inpatient stays. These omissions led to false negatives at the item level, reducing recall and F1 despite largely correct information. In the medical history and medication categories, the excerpts show both the strengths and risks of AI enrichment. Co",
+          "meaning": "AI omits negative history/context that the human report preserved."
+        },
+        {
+          "paper_id": 19,
+          "author": "Grolleau",
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.pdf",
+          "pdf_page": 6,
+          "cue": "diagnosticuncertainty",
+          "excerpt": "egories:dischargeplansforstablechronicconditionswith littlechangefrombaseline,incompleteconveyanceofdiagnosticuncertaintyorcompeting Figure 3. Bar Graph of Physician-Reported Safety Assessment of Unedited Artificial Intelligence Summaries Reviews, No. Maximum harm level No harm Mild Moderate Severe Death Likely Unlikely Extremely unlikely Not applicable Extremely likely Likelihood of harm Thefigureshowsthedistributionofmaximumharm severityandlikelihoodratingsacross100physician reviews.Physiciansratedharmseverityusingthe AgencyforHealthcareResearchandQualityCommon FormatHarmScaleandassessedlikelihoodofharm. Table 1. Frequency and Types of Errors Reported in Unedit",
+          "meaning": "Observed summary problems include incomplete conveyance of diagnostic uncertainty."
+        },
+        {
+          "paper_id": 66,
+          "author": "Trejo Omeñaca",
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.pdf",
+          "pdf_page": 11,
+          "cue": "Admission chronology",
+          "excerpt": "alitative comparison of human- and AI-generated HDRs. HDR Domain Mismatched Cases Patterns Observed Admission chronology 12/27 (44%) Date or level-of-care pathway (e.g., ED vs. ward) wrong or missing in AI report. Examples: Case 4 (01-06 vs. 31-05), Case 5 (04-05 vs. 03-05), Case 6 (three different dates documented). Discharge date 6/27 (22%) AI usually matched; human had the occasional extra day noted (e.g., Case 11). Social/baseline context 14/27 (52%) Human versions added living situation, occupation, or functional status; AI also included some details, but not always the same as the clinician and omitted information (e.g., Case 6 and Case 2), sometimes not f",
+          "meaning": "Reports errors or omissions in admission dates and care pathways."
+        }
+      ],
+      "related_review_evidence": [
+        {
+          "review_key": "Chen_2025_Evaluating_large_language_models_and_agents",
+          "author": "Chen",
+          "markdown": "papers/reviews/selected/md/LIB0004_Chen_2025_evaluating_large_language_models_and_agents_in_healthcare_key_challenges_in_clinical_applications.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0004_Chen_2025_evaluating_large_language_models_and_agents_in_healthcare_key_challenges_in_clinical_applications.pdf",
+          "pdf_page": 7,
+          "cue": "negation-based",
+          "excerpt": "cal VQA. Their findings revealed that models are particularly prone to hallucinations when handling negation-based questions or multi-step reasoning tasks, and they proposed targeted im- provements to mitigate these issues. In terms of reasoning capabilities in medical VQA, Be şler et al [ 26 ] evaluated GPT-4o’s performance in a radiology exam that includes a clinically oriented reasoning part. Their findings highlighted the potential of LLMs to assist radiologists in eval- uating and managing cases, even in zero-shot scenarios. 4.3.4. Others In addition to the application in scenarios such as image classifica- tion, report generation, and VQA, LLMs also ",
+          "meaning": "Discusses negation-related failures in visual question answering."
+        },
+        {
+          "review_key": "Yao_2026_LLM-Based_Multi-Agent_Systems_for_Clinical_Workflows",
+          "author": "Yao",
+          "markdown": "papers/reviews/selected/md/LIB0028_Yao_2026_llm_based_multi_agent_systems_for_clinical_workflows_a_survey_of_ai_hospitals.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0028_Yao_2026_llm_based_multi_agent_systems_for_clinical_workflows_a_survey_of_ai_hospitals.pdf",
+          "pdf_page": 20,
+          "cue": "temporal links",
+          "excerpt": "e evidence, or uncited use of retrieved content. Knowledge graphs preserve entities, relations, and temporal links that are hard to keep stable in free text alone (Li et al., 2024d; Yu et al., 2025; Chen et al., 2026). They fit longitudinal or relation-heavy workflows, but can fail through entity drift or incorrect linkage. Medical decision trees turn regulated checks into explicit pathways for triage, contraindication review, or structured diagnosis (Yang et al., 2024; Li et al., 2023). Their main value is predictable control, and their main risk is brittleness when the input state is incomplete or off-distribution. LLM-as-KB uses model-internal knowledge",
+          "meaning": "Discusses preservation of entities, relations and temporal links in knowledge graphs."
+        }
+      ],
+      "proposed_gap": "A focused comparison of which clinical qualifiers survive the transformation from source record or consultation to generated documentation, rather than an overall completeness or hallucination score.",
+      "existing_overlap": [
+        "feature-064",
+        "feature-065",
+        "feature-081",
+        "feature-040"
+      ],
+      "distinct_focus": "Records semantic attributes of the same clinical fact before and after transformation; related existing fields remain relevant.",
+      "limitation": "Negation, temporal links and uncertainty are already discussed individually. Novelty would lie in this specific synthesis, not inventing those concepts.",
+      "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+      "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+      "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+      "confirmed_supporting_paper_ids": [
+        18,
+        19,
+        66
+      ],
+      "filled_results": [
+        {
+          "paper_id": 66,
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.pdf",
+          "pdf_page": 11,
+          "cue": "Admission chronology 12/27",
+          "excerpt": "comparison of human- and AI-generated HDRs. HDR Domain Mismatched Cases Patterns Observed Admission chronology 12/27 (44%) Date or level-of-care pathway (e.g., ED vs. ward) wrong or missing in AI report. Examples: Case 4 (01-06 vs. 31-05), Case 5 (04-05 vs. 03-05), Case 6 (three different dates documented). Discharge date 6/27 (22%) AI usually matched; human had the occasional extra day noted (e.g., Case 11). Social/baseline context 14/27 (52%) Human versions added living situation, occupation, or functional status; AI also included some details, but not always the same as the clinician and omitted information (e.g., Case 6 and Case 2), sometimes not found in the course documentation. Diagnostic labels 11/27 (41%) Humans frequently added comorbid or situational diagnoses (e.g., SARS-CoV-2, acidosis, and psychiatric history) that AI left out or phrased more broadly (e.g., Cases 3, 14, and 25). Medication and dosage 15/27 (56%) Divergences in dose (amoxicillin 1 g q8h vs. 500 mg q12h), omission of gastro-protection, or additional heparin/NSAIDs only in human report (Cases 4, 7, 10). Investigations 10/",
+          "reported_result": "The qualitative comparison flags admission-chronology discrepancies in 12 of 27 paired discharge reports (44% as rounded by the authors), involving dates or care pathways wrong or missing in the AI report.",
+          "metrics": {
+            "numerator": 12,
+            "denominator": 27,
+            "unit": "paired discharge reports in the qualitative subset",
+            "reported_percent": 44,
+            "outcome": "Admission-chronology discrepancies",
+            "not_established": "All discrepancies causing clinical harm"
+          },
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        },
+        {
+          "paper_id": 18,
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.pdf",
+          "pdf_page": 7,
+          "cue": "absence of psychotherapy",
+          "excerpt": " to mirtazapine due to gastrointestinal side effects, slight weight gain, improved sleep, absence of psychotherapy, and no prior inpatient treatment. While the human report explicitly integrated all these elements into a coherent longitudinal summary, the AI report selectively emphasized medication changes and side effects but omitted or fragmented contextual information, such as the lack of psychotherapy or inpatient stays. These omissions led to false negatives at the item level, reducing recall and F1 despite largely correct information. In the medical history and medication categories, the excerpts show both the strengths and risks of AI enrichment. Compared with the human report, the AI sometimes appended additional medication context, such as an assumed indication or duration of treatment, even when the human report listed only the medication names. In interview no. 1, for example, the human report listed hypertension and appendectomy, penicillin and hay fever, and medication with mirtazapine and ramipril. The AI report, in contrast, included additional speci fications, such as stating that ",
+          "reported_result": "The AI report omitted or fragmented negative history/context, including absence of psychotherapy or prior inpatient treatment, which the human report retained. This is a qualitative example, not an incidence estimate.",
+          "metrics": null,
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        },
+        {
+          "paper_id": 19,
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.pdf",
+          "pdf_page": 6,
+          "cue": "diagnosticuncertainty",
+          "excerpt": "schargeplansforstablechronicconditionswith littlechangefrombaseline,incompleteconveyanceofdiagnosticuncertaintyorcompeting Figure 3. Bar Graph of Physician-Reported Safety Assessment of Unedited Artificial Intelligence Summaries Reviews, No. Maximum harm level No harm Mild Moderate Severe Death Likely Unlikely Extremely unlikely Not applicable Extremely likely Likelihood of harm Thefigureshowsthedistributionofmaximumharm severityandlikelihoodratingsacross100physician reviews.Physiciansratedharmseverityusingthe AgencyforHealthcareResearchandQualityCommon FormatHarmScaleandassessedlikelihoodofharm. Table 1. Frequency and Types of Errors Reported in Unedited Artificial Intelligence Summaries Error type Reviews, No. (%), (n = 100) a Representative examples Omission 25 (25.0) “Did not mention pulmonary function tests ordered to be done outpatient as an action item” “Omitted smoldering myeloma from one-liner, past medical history, and problem-based summary” “For cirrhosis, key things to know are also whether there is history of esophageal varices (which patient has), as that changes management” Inacc",
+          "reported_result": "The authors identify incomplete conveyance of diagnostic uncertainty among the observed omissions in generated hospital summaries. No separate rate for this subtype is extracted here.",
+          "metrics": null,
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        }
+      ],
+      "confirmed_result_paper_ids": [
+        18,
+        19,
+        66
+      ],
+      "selection_status": "Final selected proposed addition",
+      "proposal_id": "proposed-dimension-01",
+      "definition": "Does AI keep the details that change what a clinical statement means?",
+      "recording_rule": "Record negation, certainty, timing and attribution lost or changed between source and output; give counts, denominator and page. General hallucination claims alone do not establish this comparison.",
+      "applies_to": "Generated clinical notes, reports or summaries compared with their source.",
+      "confirmed_result_count": 3,
+      "source_type": "Final proposed comparison addition; research-led"
+    },
+    {
+      "id": "AD02",
+      "name": "Human–AI error complementarity",
+      "simple_meaning": "Do clinicians and AI make mistakes on different cases?",
+      "features": [
+        "Human-only errors",
+        "AI-only errors",
+        "Shared errors and the result after combining or correcting outputs"
+      ],
+      "research_evidence": [
+        {
+          "paper_id": 64,
+          "author": "Tanno",
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+          "pdf_page": 7,
+          "cue": "nonoverlapping",
+          "excerpt": "ed an error in the corresponding report. Large proportions of the clinically significant errors are nonoverlapping (72.7% for MIMIC-CXR and 59.7% for IND1 of total cases with at least one clinically significant error, respectively), suggesting frequent inconsistency in detected issues between the AI-generated reports and the original ones. Notably, in 27.3% and 22.7% of such cases in the MIMIC-CXR and IND1 datasets, clinically significant errors were identified only in the human reports, but not in the corresponding AI-generated reports. Some examples are provided in Extended Data Table 3 illustrating the nuanced nature of these differences. By contrast, t",
+          "meaning": "Reports substantial non-overlap of clinically significant errors between original clinician reports and AI reports."
+        }
+      ],
+      "related_review_evidence": [
+        {
+          "review_key": "Artsi_2025_Large_language_models_in_real-world_clinical",
+          "author": "Artsi",
+          "markdown": "papers/reviews/selected/md/LIB0001_Artsi_2025_large_language_models_in_real_world_clinical_workflows_a_systematic_review_of_applications_and_implementation.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0001_Artsi_2025_large_language_models_in_real_world_clinical_workflows_a_systematic_review_of_applications_and_implementation.pdf",
+          "pdf_page": 7,
+          "cue": "automation over-reliance",
+          "excerpt": "anisms and override options are crucial to prevent unintended consequences such as clinical errors, automation over-reliance, data bias, and alert fatigue ( 22). These risks can disrupt work0f_lows and raise ethical concerns about accountability. Human oversight and ongoing monitoring are essential to ensure AI supports, rather than compromises, clinical care ( 19). Ensuring that AI tools are clinically effective requires more than technical performance. This includes interoperability with EHRs, standardized evaluation metrics, and human-centered design features like transparency and clinician oversight. By applying these strategies, AI can move beyond experimental ",
+          "meaning": "Discusses oversight and over-reliance, a broader human–AI safety issue."
+        }
+      ],
+      "proposed_gap": "Compare matched-case error overlap, including human-only errors, rather than comparing overall human and AI accuracy or simply recording human oversight.",
+      "existing_overlap": [
+        "feature-058",
+        "feature-079",
+        "feature-081"
+      ],
+      "distinct_focus": "The relationship between two sets of errors, not either system's error rate alone.",
+      "limitation": "Different errors suggest an opportunity for collaboration; they do not prove that a combined workflow improves outcomes.",
+      "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+      "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+      "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+      "confirmed_supporting_paper_ids": [
+        64
+      ],
+      "filled_results": [
+        {
+          "paper_id": 64,
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+          "pdf_page": 7,
+          "cue": "nonoverlapping",
+          "excerpt": "r in the corresponding report. Large proportions of the clinically significant errors are nonoverlapping (72.7% for MIMIC-CXR and 59.7% for IND1 of total cases with at least one clinically significant error, respectively), suggesting frequent inconsistency in detected issues between the AI-generated reports and the original ones. Notably, in 27.3% and 22.7% of such cases in the MIMIC-CXR and IND1 datasets, clinically significant errors were identified only in the human reports, but not in the corresponding AI-generated reports. Some examples are provided in Extended Data Table 3 illustrating the nuanced nature of these differences. By contrast, there are also a considerable number of instances in which the AI-generated reports contain clinically significant errors, but the original reports do not. Examples of such instances are pro - vided in Extended Data Table 4; some of these errors pertain to the limited spatial reasoning and counting capabilities of visual–lan - guage models. The presence of such disparities suggests that there may be potential complementarity between the AI system ",
+          "reported_result": "Among cases with at least one reported clinically significant error, human/AI error-case non-overlap was 72.7% in MIMIC-CXR and 59.7% in IND1. Human-only error cases represented 27.3% and 22.7%, respectively.",
+          "metrics": {
+            "unit": "case with at least one clinically significant error in either original or AI report",
+            "datasets": {
+              "MIMIC-CXR": {
+                "nonoverlap_percent": 72.7,
+                "human_only_percent": 27.3
+              },
+              "IND1": {
+                "nonoverlap_percent": 59.7,
+                "human_only_percent": 22.7
+              }
+            },
+            "error_rule": "At least one of four raters identifies a clinically significant error",
+            "not_established": "Benefits of combining reports or effects on patient outcomes"
+          },
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        }
+      ],
+      "confirmed_result_paper_ids": [
+        64
+      ],
+      "selection_status": "Final selected proposed addition",
+      "proposal_id": "proposed-dimension-02",
+      "definition": "Do clinicians and AI make mistakes on different cases?",
+      "recording_rule": "Record human-only, AI-only and shared errors on the same cases. State the error definition and denominator; error overlap alone does not prove a benefit from combining outputs.",
+      "applies_to": "Matched human and AI outputs evaluated for case-level errors.",
+      "confirmed_result_count": 1,
+      "source_type": "Final proposed comparison addition; research-led"
+    },
+    {
+      "id": "AD03",
+      "name": "Model-provider diversity",
+      "simple_meaning": "Does a team mixing model providers perform differently from a team using one provider?",
+      "features": [
+        "Provider and model composition",
+        "Single-provider versus mixed-provider team comparison",
+        "Agent count, supervisor and shared-error controls"
+      ],
+      "research_evidence": [
+        {
+          "paper_id": 73,
+          "author": "Yuan",
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf",
+          "pdf_page": 3,
+          "cue": "Three cross-vendor models",
+          "excerpt": " (b) Single-Vendor MAC: Three identical models collaborate under a supervisor (c) Mixed-Vendor MAC: Three cross-vendor models collaborate under a supervisor Supervisor Supervisor Example Case Narrative Case information: A 12-year-old female presented with asymptomatic vulvar edema of 1 month's duration that was previously treated with topical antifungals and corticosteroids with no improvement... Physical Examination: Examination revealed swelling, erythema and palpable induration on the labia minora and majora of the vulva. Diagnostic Tests: Slight increase in erythrocyte sedimentation rate, normal angiotensin-converting enzyme levels... 1. Crohn’s Disease (Metastat",
+          "meaning": "Compares single-model, single-vendor three-agent and mixed-vendor three-agent configurations, with a fixed supervisor unless stated otherwise."
+        }
+      ],
+      "related_review_evidence": [
+        {
+          "review_key": "Muqoddam_2026_Governing_Agentic_AI_in_Healthcare_A",
+          "author": "Muqoddam",
+          "markdown": "papers/reviews/selected/md/LIB0015_Muqoddam_2026_governing_agentic_ai_in_healthcare_a_systematic_review_of_autonomous_decision_making_clinical_safety_and_public_accoun.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0015_Muqoddam_2026_governing_agentic_ai_in_healthcare_a_systematic_review_of_autonomous_decision_making_clinical_safety_and_public_accoun.pdf",
+          "pdf_page": 22,
+          "cue": "correlated error",
+          "excerpt": "moves through downstream agents without correction, and single-agent fixed-pipeline designs exhibit correlated error because the same model processes each stage. The clearest statement of the practical consequence comes from the frailty study, whose authors report that despite the agentic system outperforming a single-model approach, with the highest single-agent failure rate reaching 20.1 per cent for one model configuration, the residual error rates remain too high to support an autonomous approach to classification using electronic health record data, and could result in patient-level misclassification ( Lee et al., 2026 ). The agentic architecture reduce",
+          "meaning": "Already discusses correlated error when the same model processes stages."
+        }
+      ],
+      "proposed_gap": "Compare the empirical effect of provider mixing in clinical teams, rather than treating all multi-agent collaboration or correlated failure as one category.",
+      "existing_overlap": [
+        "feature-027",
+        "feature-033",
+        "feature-035",
+        "feature-037"
+      ],
+      "distinct_focus": "Provider composition as an experimental comparison, not merely the number of agents or their clinical roles.",
+      "limitation": "Changing providers also changes model capabilities. A performance difference alone does not isolate diversity as the cause.",
+      "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+      "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+      "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+      "confirmed_supporting_paper_ids": [
+        73
+      ],
+      "filled_results": [
+        {
+          "paper_id": 73,
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf",
+          "pdf_page": 4,
+          "cue": "Table 2: Performance on MME subset (n=40)",
+          "excerpt": "ngle-Vendor MAC (Claude) 33.32 48.06 50.53 57.06 Mixed-Vendor MAC 39.31 49.82 55.05 61.35 Table 2: Performance on MME subset (n=40). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 10.00 22.50 25.00 27.50 Single-LLM (Gemini) 30.00 37.50 42.50 47.50 Single-LLM (Claude) 2.50 22.50 30.00 42.50 Single-Vendor MAC (OpenAI) 15.00 25.00 30.00 35.00 Single-Vendor MAC (Gemini) 35.00 45.00 47.50 47.50 Single-Vendor MAC (Claude) 35.00 45.00 50.00 57.50 Mixed-Vendor MAC 40.00 52.50 60.00 65.00 Table 3: Performance on HMS subset (n=88). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 43.18 57.95 68.18 76.14 Single-LLM (Gemini) 47.73 59.09 64.77 70.45 Single-LLM (Claude) 39.77 56.82 65.91 75.00 Single-Vendor MAC (OpenAI) 47.73 56.82 62.50 77.27 Single-Vendor MAC (Gemini) 43.18 51.14 56.82 59.09 Single-Vendor MAC (Claude) 43.18 56.82 67.05 72.73 Mixed-Vendor MAC 51.14 60.23 68.18 77.27 Table 4: Performance on LIRICAL subset (n=370). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 28.61 36.51 41.14 48.50 Single-LLM (Gemini) 36.",
+          "reported_result": "On the 40-case MME subset, reported Recall@1 was 40.00% for the mixed-provider team versus 35.00% for each of the best single-provider teams. The strongest single-model baseline scored 30.00%.",
+          "metrics": {
+            "metric": "Reported Recall@1",
+            "dataset": "MME subset",
+            "sample_size": 40,
+            "mixed_provider_percent": 40.0,
+            "best_single_provider_percent": 35.0,
+            "best_single_model_percent": 30.0,
+            "calculated_difference_percentage_points": 5.0,
+            "not_established": "Provider diversity independently causes the performance difference"
+          },
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        }
+      ],
+      "confirmed_result_paper_ids": [
+        73
+      ],
+      "selection_status": "Final selected proposed addition",
+      "proposal_id": "proposed-dimension-04",
+      "definition": "Does a team mixing model providers perform differently from a team using one provider?",
+      "recording_rule": "Record provider/model composition, agent count, supervisor, comparator and result for mixed-provider versus single-provider teams. Preserve differences in model capability.",
+      "applies_to": "Multi-agent systems with a tested provider-composition comparison.",
+      "confirmed_result_count": 1,
+      "source_type": "Final proposed comparison addition; research-led"
+    },
+    {
+      "id": "AD04",
+      "name": "Scoring-method dependence",
+      "simple_meaning": "Does the reported score or conclusion change when clinical answers are graded differently?",
+      "features": [
+        "Paired scores under different grading methods",
+        "Whether system rankings change",
+        "Whether the main conclusion survives the change"
+      ],
+      "related_review_evidence": [
+        {
+          "review_key": "Xu_2025_A_Comprehensive_Survey_of_AI_Agents",
+          "author": "Xu",
+          "markdown": "papers/reviews/selected/md/LIB0020_Xu_2026_a_comprehensive_survey_of_ai_agents_in_healthcare.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0020_Xu_2026_a_comprehensive_survey_of_ai_agents_in_healthcare.pdf",
+          "pdf_page": 28,
+          "cue": "Meta-evaluation",
+          "excerpt": "s structured extraction (NER-based F1) with an LLM scoring module for completeness and readability. Meta-evaluation of LLM judges. The reliability of LLM judges is a growing concern. Surveys [223,224] identify issues such as prompt sensitivity, bias, and inconsistent scoring, and recommend reporting expert agreement (Spearman or Kendall correlation), prompt robustness, and the use of supporting evidence. To validate, resources such as RadEvalX [225] and ReXrank [226] provide expert annotations and leaderboards to benchmark how well automated metrics, including LLM-based ones, align with human evaluation. Later studies [227] suggest grounding judgments in pr",
+          "meaning": "Discusses evaluator reliability and LLM-judge limitations more broadly."
+        }
+      ],
+      "proposed_gap": "Paired comparison of conclusions under an LLM-based clinical grading protocol and ontology-based diagnosis-name matching, rather than only listing an evaluator or discussing judge reliability.",
+      "existing_overlap": [
+        "feature-059",
+        "feature-060",
+        "feature-062"
+      ],
+      "distinct_focus": "How the evaluation protocol changes the measured effect and conclusion for the same system comparison.",
+      "limitation": "Xu already discusses evaluator reliability, bias and inconsistent scoring. This is a narrower proposed comparison field, not a claim that scoring reliability is an unmentioned topic.",
+      "filled_results": [
+        {
+          "paper_id": 73,
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf",
+          "pdf_page": 4,
+          "cue": "Table 2: Performance on MME subset (n=40)",
+          "excerpt": "ngle-Vendor MAC (Claude) 33.32 48.06 50.53 57.06 Mixed-Vendor MAC 39.31 49.82 55.05 61.35 Table 2: Performance on MME subset (n=40). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 10.00 22.50 25.00 27.50 Single-LLM (Gemini) 30.00 37.50 42.50 47.50 Single-LLM (Claude) 2.50 22.50 30.00 42.50 Single-Vendor MAC (OpenAI) 15.00 25.00 30.00 35.00 Single-Vendor MAC (Gemini) 35.00 45.00 47.50 47.50 Single-Vendor MAC (Claude) 35.00 45.00 50.00 57.50 Mixed-Vendor MAC 40.00 52.50 60.00 65.00 Table 3: Performance on HMS subset (n=88). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 43.18 57.95 68.18 76.14 Single-LLM (Gemini) 47.73 59.09 64.77 70.45 Single-LLM (Claude) 39.77 56.82 65.91 75.00 Single-Vendor MAC (OpenAI) 47.73 56.82 62.50 77.27 Single-Vendor MAC (Gemini) 43.18 51.14 56.82 59.09 Single-Vendor MAC (Claude) 43.18 56.82 67.05 72.73 Mixed-Vendor MAC 51.14 60.23 68.18 77.27 Table 4: Performance on LIRICAL subset (n=370). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 28.61 36.51 41.14 48.50 Single-LLM (Gemini) 36.",
+          "reported_result": "Under the original grading protocol, the mixed-provider team scored 40.00% Recall@1 on MME; the best single-provider teams scored 35.00%.",
+          "metrics": {
+            "metric": "Reported Recall@1",
+            "dataset": "MME subset",
+            "sample_size": 40,
+            "protocol": "Original evaluation protocol",
+            "mixed_provider_percent": 40.0,
+            "best_single_provider_percent": 35.0
+          },
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        },
+        {
+          "paper_id": 73,
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf",
+          "pdf_page": 8,
+          "cue": "Table 7: BioLORD Evaluation on MME subset (n=40)",
+          "excerpt": "ngle-Vendor MAC (Claude) 18.35 25.81 29.25 32.07 Mixed-Vendor MAC 22.99 27.42 30.45 33.68 Table 7: BioLORD Evaluation on MME subset (n=40). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 5.00 7.50 7.50 7.50 Single-LLM (Gemini) 25.00 35.00 37.50 40.00 Single-LLM (Claude) 2.50 22.50 30.00 35.00 Single-Vendor MAC (OpenAI) 5.00 5.00 5.00 7.50 Single-Vendor MAC (Gemini) 25.00 30.00 32.50 32.50 Single-Vendor MAC (Claude) 27.50 30.00 35.00 37.50 Mixed-Vendor MAC 30.00 35.00 40.00 42.50 Table 8: BioLORD Evaluation on HMS subset (n=88). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 42.53 57.47 67.82 74.71 Single-LLM (Gemini) 47.13 55.17 63.22 68.97 Single-LLM (Claude) 39.08 56.32 64.37 74.71 Single-Vendor MAC (OpenAI) 47.13 56.32 63.22 75.86 Single-Vendor MAC (Gemini) 43.68 50.57 56.32 59.77 Single-Vendor MAC (Claude) 39.08 55.17 64.37 72.41 Mixed-Vendor MAC 48.28 57.47 64.37 72.41 Table 9: BioLORD Evaluation on LIRICAL subset (n=370). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 12.43 16.49 18.65 20.54 Single-LLM (Gemin",
+          "reported_result": "Under BioLORD diagnosis-name matching, the mixed-provider team scored 30.00% Recall@1 on MME; the best single-provider team scored 27.50%. The mixed-team advantage persisted, although the scores and margin differed.",
+          "metrics": {
+            "metric": "Reported Recall@1",
+            "dataset": "MME subset",
+            "sample_size": 40,
+            "protocol": "BioLORD ontology-based matching",
+            "mixed_provider_percent": 30.0,
+            "best_single_provider_percent": 27.5,
+            "calculated_difference_percentage_points": 2.5,
+            "interpretation": "Scores depend on the scoring rule; the mixed-team ranking remains ahead on this subset. This is not deterioration of model performance between runs."
+          },
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        }
+      ],
+      "confirmed_result_paper_ids": [
+        73
+      ],
+      "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+      "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+      "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+      "selection_status": "Final selected proposed addition",
+      "proposal_id": "proposed-dimension-06",
+      "definition": "Does the reported score or conclusion change when clinical answers are graded differently?",
+      "recording_rule": "Record scores under each clinical grading method for the same system comparison, and whether the ranking or conclusion changes. A different score is not itself worse model performance.",
+      "applies_to": "Studies grading the same system comparison under different clinical scoring protocols.",
+      "confirmed_result_count": 1,
+      "source_type": "Final proposed comparison addition; research-led"
+    },
+    {
+      "id": "AD05",
+      "name": "Evaluator-context dependence",
+      "simple_meaning": "Do clinicians from different practice settings judge the same AI output differently?",
+      "features": [
+        "Evaluator location and clinical background",
+        "Between-group judgments of the same outputs",
+        "Differences in preference versus clinically significant error ratings"
+      ],
+      "research_evidence": [
+        {
+          "paper_id": 64,
+          "author": "Tanno",
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+          "pdf_page": 3,
+          "cue": "regional inter-rater variation",
+          "excerpt": "are in the United States. Board-certified radiologists are recruited in both countries to study the regional inter-rater variation. Table 1 | Comparison of automatic report generation metrics on the MIMIC-CXR dataset Model Sections Clinical metrics CheXpert F1 (all) CheXpert F1 (top 5) Radiograph F1 CXR-RePaiR11 Findings only 0.281 – 0.091 M2 Transformer12 Findings only – 0.567 0.220 RGRG39 Findings only 0.447 0.547 – Med-PaLM-M22, 12B Findings only 0.514 0.565 0.252 R2Gen10 Findings + Impressions 0.228 0.346 0.134 WCT14 Findings + Impressions 0.294 – 0.143 CvT-21DistillGPT2 (ref. 13) Findings + Impressions 0.384 – 0.154 BioVil-T15 Findings + Impressions 0.317 – – R2GenGP",
+          "meaning": "Recruits raters in India and the United States to examine regional rating variation."
+        },
+        {
+          "paper_id": 64,
+          "author": "Tanno",
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+          "pdf_page": 6,
+          "cue": "raters in two locations are incongruent",
+          "excerpt": "to account in part for observed regional variation in rater preferences. We also highlight that the raters in two locations are incongruent on the relative frequency of clinically significant errors for the IND1 dataset; the India-based raters flagged fewer errors in AI-generated reports than in the GT reports, whereas the reverse trend was observed for the US-based raters. Finally, Fig. 4c compares the amount of disagreement between the abnormal and the normal cases. For the abnormal cases of IND1, marginally more clinically significant errors were reported in the human-written GT reports than in the AI-generated reports on average and vice versa for the MIMIC-CXR dataset. T o co",
+          "meaning": "The rater groups differ in their relative assessment of clinically significant errors in AI and original reports on IND1."
+        }
+      ],
+      "related_review_evidence": [
+        {
+          "review_key": "Chen_2025_Evaluating_large_language_models_and_agents",
+          "author": "Chen",
+          "markdown": "papers/reviews/selected/md/LIB0004_Chen_2025_evaluating_large_language_models_and_agents_in_healthcare_key_challenges_in_clinical_applications.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0004_Chen_2025_evaluating_large_language_models_and_agents_in_healthcare_key_challenges_in_clinical_applications.pdf",
+          "pdf_page": 9,
+          "cue": "Indian raters",
+          "excerpt": "icipate in evaluating the LLMs [ 32 , 35 ]. For instance, Singhal et al [ 4 ] engaged 5 non-medical Indian raters to analyze the usefulness and practicality of LLM’s responses to long-form questions. This approach enables the capture of details that may be overlooked when solely relying on expert perspectives. 6. Evaluation dimensions 6.1. Traditional evaluation dimensions Accuracy is the most commonly used dimension, typically measured by the proportion of correct answers relative to the GT in MCQs [ 120 ], or by human scoring based on established guidelines in open-ended ques- tions [ 10 ]. Many studies also use natural language metrics to assess the se",
+          "meaning": "Notes the use of different evaluator populations; this is not itself a matched location-sensitivity analysis."
+        },
+        {
+          "review_key": "Xu_2025_A_Comprehensive_Survey_of_AI_Agents",
+          "author": "Xu",
+          "markdown": "papers/reviews/selected/md/LIB0020_Xu_2026_a_comprehensive_survey_of_ai_agents_in_healthcare.md",
+          "pdf": "papers/reviews/selected/pdf/LIB0020_Xu_2026_a_comprehensive_survey_of_ai_agents_in_healthcare.pdf",
+          "pdf_page": 28,
+          "cue": "Meta-evaluation",
+          "excerpt": "s structured extraction (NER-based F1) with an LLM scoring module for completeness and readability. Meta-evaluation of LLM judges. The reliability of LLM judges is a growing concern. Surveys [223,224] identify issues such as prompt sensitivity, bias, and inconsistent scoring, and recommend reporting expert agreement (Spearman or Kendall correlation), prompt robustness, and the use of supporting evidence. To validate, resources such as RadEvalX [225] and ReXrank [226] provide expert annotations and leaderboards to benchmark how well automated metrics, including LLM-based ones, align with human evaluation. Later studies [227] suggest grounding judgments in pr",
+          "meaning": "Discusses evaluator reliability and LLM-judge limitations more broadly."
+        }
+      ],
+      "proposed_gap": "Compare whether the conclusion about the same outputs changes across clinical evaluator groups, rather than only naming assessors or reporting one pooled score.",
+      "existing_overlap": [
+        "feature-060",
+        "feature-063",
+        "feature-073"
+      ],
+      "distinct_focus": "Variation attributable to evaluation context as an object of comparison; ordinary inter-rater agreement alone is not enough.",
+      "limitation": "The observed group difference does not establish location as the cause; training, institutional practices and reporting preferences may contribute.",
+      "status": "Selected for an explicitly filled comparison-results assessment; review novelty remains provisional",
+      "review_gap_status": "Related topics are reviewed. The exact narrow comparison was not located as a standalone synthesis dimension in targeted checks; absence is not established.",
+      "integration_status": "Filled assessment only; original framework and extraction workbook unchanged",
+      "confirmed_supporting_paper_ids": [
+        64
+      ],
+      "filled_results": [
+        {
+          "paper_id": 64,
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+          "pdf_page": 6,
+          "cue": "raters in two locations are incongruent",
+          "excerpt": " in part for observed regional variation in rater preferences. We also highlight that the raters in two locations are incongruent on the relative frequency of clinically significant errors for the IND1 dataset; the India-based raters flagged fewer errors in AI-generated reports than in the GT reports, whereas the reverse trend was observed for the US-based raters. Finally, Fig. 4c compares the amount of disagreement between the abnormal and the normal cases. For the abnormal cases of IND1, marginally more clinically significant errors were reported in the human-written GT reports than in the AI-generated reports on average and vice versa for the MIMIC-CXR dataset. T o compare the distributions of error types across datasets, we explore the disagreement reasons for the edits made in reports (Extended Data Figs. 4a and 5). For both the model-generated reports and the original ones, the most dominant category of errors across the two datasets is the ‘incorrect finding’ category. The ‘incorrect finding’ category is less specific than the other two categories (‘incorrect severity’ and ‘incorrect location’). For the a",
+          "reported_result": "For IND1, India-based raters reported fewer clinically significant errors in AI reports than in original reports; US-based raters showed the reverse pattern. This is a reported directional result, not a numeric effect estimate extracted from the graph.",
+          "metrics": {
+            "dataset": "IND1",
+            "metric": "Reported relative clinically significant error frequency",
+            "India_group": "AI reports lower than original reports",
+            "US_group": "AI reports higher than original reports",
+            "not_established": "Location itself causes the difference or one group is more correct"
+          },
+          "verification": "Result and page checked in the supplied full text; not independently replicated"
+        }
+      ],
+      "confirmed_result_paper_ids": [
+        64
+      ],
+      "selection_status": "Final selected proposed addition",
+      "proposal_id": "proposed-dimension-05",
+      "definition": "Do clinicians from different practice settings judge the same AI output differently?",
+      "recording_rule": "Record evaluator groups, the shared output pool, judged outcome and differences between groups. Ordinary pooled agreement alone is insufficient; do not infer that location causes differences.",
+      "applies_to": "Studies comparing judgments across evaluator groups on shared outputs.",
+      "confirmed_result_count": 1,
+      "source_type": "Final proposed comparison addition; research-led"
+    }
+  ],
+  "source_inventory": [
+    {
+      "paper_id": 3,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0117_Balloch_2024_use_of_an_ambient_artificial_intelligence_tool_to_improve_quality_of_clinical_documentation.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0117_Balloch_2024_use_of_an_ambient_artificial_intelligence_tool_to_improve_quality_of_clinical_documentation.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0117_Balloch_2024_use_of_an_ambient_artificial_intelligence_tool_to_improve_quality_of_clinical_documentation.pdf",
+      "sha256": "c19cc4e3c73eaae0b89074cf6865e67fdcc821622ae3fb80b3dd293c39bf9ac1"
+    },
+    {
+      "paper_id": 4,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0118_Barak_Corren_2024_harnessing_the_power_of_generative_ai_for_clinical_summaries_perspectives_from_emergency_physicians.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0118_Barak_Corren_2024_harnessing_the_power_of_generative_ai_for_clinical_summaries_perspectives_from_emergency_physicians.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0118_Barak_Corren_2024_harnessing_the_power_of_generative_ai_for_clinical_summaries_perspectives_from_emergency_physicians.pdf",
+      "sha256": "9082e54ba31285c51fd284476e6d9235eb4a1faae11e9af63189bf5bfa970eca"
+    },
+    {
+      "paper_id": 5,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0119_Benary_2023_leveraging_large_language_models_for_decision_support_in_personalized_oncology.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0119_Benary_2023_leveraging_large_language_models_for_decision_support_in_personalized_oncology.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0119_Benary_2023_leveraging_large_language_models_for_decision_support_in_personalized_oncology.pdf",
+      "sha256": "cabced4e9beb47636b40a0550fec9268958e1aeefa2e2806eb5a02248e44fafc"
+    },
+    {
+      "paper_id": 8,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0120_Bundy_2024_can_the_administrative_loads_of_physicians_be_alleviated_by_ai_facilitated_clinical_documentation.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0120_Bundy_2024_can_the_administrative_loads_of_physicians_be_alleviated_by_ai_facilitated_clinical_documentation.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0120_Bundy_2024_can_the_administrative_loads_of_physicians_be_alleviated_by_ai_facilitated_clinical_documentation.pdf",
+      "sha256": "8e874156198b99076b2506f4967a97a9fafcc90871b54bc37843f36b1802f0fb"
+    },
+    {
+      "paper_id": 9,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Chen_2025_Enhancing_Clinical_Decision-Making_Integrating_Multi-Agent_Systems.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0099_Chen_2025_enhancing_clinical_decision_making_integrating_multi_agent_systems_with_ethical_ai_governance.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0099_Chen_2025_enhancing_clinical_decision_making_integrating_multi_agent_systems_with_ethical_ai_governance.pdf",
+      "sha256": "98b136655fec5b6c8086f7dd9d7a2aaea8e2747722936f2b7c9a52c2b65fa433"
+    },
+    {
+      "paper_id": 11,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Chen_2026_MAP_evaluation_and_multi-agent_enhancement_of.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+      "sha256": "4948be13ff35990cf3446822d3c10c840dda644f4c84dbda7ff027b04b6f3fe7"
+    },
+    {
+      "paper_id": 12,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0008_Cheng_2025_collaborative_medical_triage_under_uncertainty_a_multi_agent_dynamic_matching_approach.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0008_Cheng_2025_collaborative_medical_triage_under_uncertainty_a_multi_agent_dynamic_matching_approach.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0008_Cheng_2025_collaborative_medical_triage_under_uncertainty_a_multi_agent_dynamic_matching_approach.pdf",
+      "sha256": "ee80eb699a8a6d7fa609ac78adaf0bcfaf2a4f763941c669213400c9f1c69c18"
+    },
+    {
+      "paper_id": 15,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Ferber_2025_Development_and_validation_of_an_autonomous.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+      "sha256": "cb0f0beb6c928359633d063f4c03f3f206d7940b5b4b6905ac2c126085fd6a25"
+    },
+    {
+      "paper_id": 16,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0009_Gaber_2025_evaluating_large_language_model_workflows_in_clinical_decision_support_for_triage_and_referral_and_diagnosis.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0009_Gaber_2025_evaluating_large_language_model_workflows_in_clinical_decision_support_for_triage_and_referral_and_diagnosis.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0009_Gaber_2025_evaluating_large_language_model_workflows_in_clinical_decision_support_for_triage_and_referral_and_diagnosis.pdf",
+      "sha256": "0666a1c83978a76db3ce82e60bf548f8cb87029cc88d0cdb034249903bde4f8b"
+    },
+    {
+      "paper_id": 17,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0010_Ge_2026_clinicalagents_multi_agent_orchestration_for_clinical_decision_making_with_dual_memory.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0010_Ge_2026_clinicalagents_multi_agent_orchestration_for_clinical_decision_making_with_dual_memory.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0010_Ge_2026_clinicalagents_multi_agent_orchestration_for_clinical_decision_making_with_dual_memory.pdf",
+      "sha256": "4c1618723f60bddbb17beebea0563fc72f2257513d9f1530665ed16bf52942fc"
+    },
+    {
+      "paper_id": 18,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.pdf",
+      "sha256": "bc410e8fd5c85c1aef4c6d80ca824af93a3861b1a90c9453d3dd999f896d3bb8"
+    },
+    {
+      "paper_id": 19,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.pdf",
+      "sha256": "60b75de8351905f6c5f164f57baeac23572e00eb8da9b489148eecf314403682"
+    },
+    {
+      "paper_id": 22,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0011_Hager_2024_evaluation_and_mitigation_of_the_limitations_of_large_language_models_in_clinical_decision_making.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0011_Hager_2024_evaluation_and_mitigation_of_the_limitations_of_large_language_models_in_clinical_decision_making.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0011_Hager_2024_evaluation_and_mitigation_of_the_limitations_of_large_language_models_in_clinical_decision_making.pdf",
+      "sha256": "b77527de2b024f98c6f1ed41d3efb9d32e3a532f0aef83e53a7119b023bfa28f"
+    },
+    {
+      "paper_id": 23,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0012_Han_2024_development_of_a_large_language_model_based_multi_agent_clinical_decision_support_system_for_korean_triage_and_acuity_scale_kt.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0012_Han_2024_development_of_a_large_language_model_based_multi_agent_clinical_decision_support_system_for_korean_triage_and_acuity_scale_kt.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0012_Han_2024_development_of_a_large_language_model_based_multi_agent_clinical_decision_support_system_for_korean_triage_and_acuity_scale_kt.pdf",
+      "sha256": "11a28f6205eeca2383a65971768a721e24bd8837a2450493dab6233af21c310a"
+    },
+    {
+      "paper_id": 25,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0123_Heilmeyer_2026_implementation_outcomes_of_ai_documentation_support_in_routine_clinical_practice_a_non_randomized_controlled_trial.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0123_Heilmeyer_2026_implementation_outcomes_of_ai_documentation_support_in_routine_clinical_practice_a_non_randomized_controlled_trial.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0123_Heilmeyer_2026_implementation_outcomes_of_ai_documentation_support_in_routine_clinical_practice_a_non_randomized_controlled_trial.pdf",
+      "sha256": "31922b6b3c2aef052753f69677870a52e2ccdb1ae5ee49587364bdbc32f55538"
+    },
+    {
+      "paper_id": 27,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0124_Huang_2025_efficiency_and_quality_of_generative_aiassisted_radiograph_reporting.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0124_Huang_2025_efficiency_and_quality_of_generative_aiassisted_radiograph_reporting.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0124_Huang_2025_efficiency_and_quality_of_generative_aiassisted_radiograph_reporting.pdf",
+      "sha256": "aa61c4e12f29f85e6ad55282333f763b9c97d607151aa68643bf820513743b8c"
+    },
+    {
+      "paper_id": 28,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0013_Ibrahim_2026_triagent_an_adaptive_multi_agent_architecture_for_crisis_clinical_decision_support_under_incomplete_information.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0013_Ibrahim_2026_triagent_an_adaptive_multi_agent_architecture_for_crisis_clinical_decision_support_under_incomplete_information.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0013_Ibrahim_2026_triagent_an_adaptive_multi_agent_architecture_for_crisis_clinical_decision_support_under_incomplete_information.pdf",
+      "sha256": "c826c506e8daf3318c8393771cbcd4eb7bba26fcaf740f7e242b74b9ed32a6e7"
+    },
+    {
+      "paper_id": 29,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0125_Ju_2025_generative_ai_based_nursing_diagnosis_and_documentation_recommendation_using_virtual_patient_electronic_nursing_record_data.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0125_Ju_2025_generative_ai_based_nursing_diagnosis_and_documentation_recommendation_using_virtual_patient_electronic_nursing_record_data.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0125_Ju_2025_generative_ai_based_nursing_diagnosis_and_documentation_recommendation_using_virtual_patient_electronic_nursing_record_data.pdf",
+      "sha256": "786a9e5d58c6a14fb1b01846a3ea9e953b43f250b71e92a9b45132d37c4c74b8"
+    },
+    {
+      "paper_id": 30,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0126_Kachhia_2024_a_generative_ai_driven_clinical_decision_support_framework_using_large_language_models.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0126_Kachhia_2024_a_generative_ai_driven_clinical_decision_support_framework_using_large_language_models.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0126_Kachhia_2024_a_generative_ai_driven_clinical_decision_support_framework_using_large_language_models.pdf",
+      "sha256": "90139c50c54d63aa8bc5e85ef00a51321c75b932d4363ae9fbbaa14e815e15bc"
+    },
+    {
+      "paper_id": 33,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Ke_2024_Mitigating_Cognitive_Biases_in_Clinical_Decision-Making.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+      "sha256": "967cdd39f101f3006ab47832ad858c690f8863f3550b674016e75ff1ad6090da"
+    },
+    {
+      "paper_id": 35,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0127_Korom_2025_ai_based_clinical_decision_support_for_primary_care_a_real_world_study.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0127_Korom_2025_ai_based_clinical_decision_support_for_primary_care_a_real_world_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0127_Korom_2025_ai_based_clinical_decision_support_for_primary_care_a_real_world_study.pdf",
+      "sha256": "75f57fd112a722ce0b6113813fdb1f15bdee1f5828acbc37d1d280d21f34b2c2"
+    },
+    {
+      "paper_id": 36,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0128_Kresevic_2024_optimization_of_hepatological_clinical_guidelines_interpretation_by_large_language_models_a_retrieval_augmented_generati.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0128_Kresevic_2024_optimization_of_hepatological_clinical_guidelines_interpretation_by_large_language_models_a_retrieval_augmented_generati.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0128_Kresevic_2024_optimization_of_hepatological_clinical_guidelines_interpretation_by_large_language_models_a_retrieval_augmented_generati.pdf",
+      "sha256": "1b2e30e151d5e8cddf38b63bd9364aecd4a39e4d8728f72b98e06197559ce20e"
+    },
+    {
+      "paper_id": 42,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0014_Liu_2025_multi_agent_self_triage_system_with_medical_flowcharts.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0014_Liu_2025_multi_agent_self_triage_system_with_medical_flowcharts.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0014_Liu_2025_multi_agent_self_triage_system_with_medical_flowcharts.pdf",
+      "sha256": "dc458b69396e89bb48ab0495e6b9efbf466e2ff953ff659b8ee2c00c5a0db1cd"
+    },
+    {
+      "paper_id": 44,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Liu_2026_EvoMDT_a_self-evolving_multi-agent_system_for.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0080_Liu_2026_evomdt_a_self_evolving_multi_agent_system_for_structured_clinical_decision_making_in_multi_cancer.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0080_Liu_2026_evomdt_a_self_evolving_multi_agent_system_for_structured_clinical_decision_making_in_multi_cancer.pdf",
+      "sha256": "d4f037bb9956b80a2a4687b880fc977c7385834303ecf814f8a9546291f922d1"
+    },
+    {
+      "paper_id": 45,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0129_Alvaro_de_la_Parra_2026_clinical_documentation_quality_in_routine_care_with_ai_scribe_support_a_largescale_spanish_analysis.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0129_Alvaro_de_la_Parra_2026_clinical_documentation_quality_in_routine_care_with_ai_scribe_support_a_largescale_spanish_analysis.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0129_Alvaro_de_la_Parra_2026_clinical_documentation_quality_in_routine_care_with_ai_scribe_support_a_largescale_spanish_analysis.pdf",
+      "sha256": "6b8fe9a75e61aa34d5a75c5662b1363991ac795350be62d3cdca5522ed962b95"
+    },
+    {
+      "paper_id": 47,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0130_Ong_2025_large_language_model_as_clinical_decision_support_system_augments_medication_safety_in_16_clinical_specialties.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0130_Ong_2025_large_language_model_as_clinical_decision_support_system_augments_medication_safety_in_16_clinical_specialties.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0130_Ong_2025_large_language_model_as_clinical_decision_support_system_augments_medication_safety_in_16_clinical_specialties.pdf",
+      "sha256": "f9e2dd2fe264f38b82b89ca53a47eea60f689b4d9fb34d2682d22fb4a7ac62a0"
+    },
+    {
+      "paper_id": 48,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0131_Palm_2025_assessing_the_quality_of_ai_generated_clinical_notes_validated_evaluation_of_a_large_language_model_ambient_scribe.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0131_Palm_2025_assessing_the_quality_of_ai_generated_clinical_notes_validated_evaluation_of_a_large_language_model_ambient_scribe.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0131_Palm_2025_assessing_the_quality_of_ai_generated_clinical_notes_validated_evaluation_of_a_large_language_model_ambient_scribe.pdf",
+      "sha256": "1c78f50c7e7452db9bd7a79fc181f889cfb203b91744ee16ac051dbf2ff601a1"
+    },
+    {
+      "paper_id": 49,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0132_Park_2026_artificial_intelligence_generated_electronic_medical_record_summarization_in_breast_surgical_oncology.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0132_Park_2026_artificial_intelligence_generated_electronic_medical_record_summarization_in_breast_surgical_oncology.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0132_Park_2026_artificial_intelligence_generated_electronic_medical_record_summarization_in_breast_surgical_oncology.pdf",
+      "sha256": "4ec329e77dfda9851bf5d053b0576a6794b0073c86f692d79388440729782db3"
+    },
+    {
+      "paper_id": 51,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0133_Rahrisch_2026_generative_ai_in_preanesthetic_consultations_effects_on_efficiency_documentation_workload_quality_and_physicianpatient_in.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0133_Rahrisch_2026_generative_ai_in_preanesthetic_consultations_effects_on_efficiency_documentation_workload_quality_and_physicianpatient_in.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0133_Rahrisch_2026_generative_ai_in_preanesthetic_consultations_effects_on_efficiency_documentation_workload_quality_and_physicianpatient_in.pdf",
+      "sha256": "463b21f9494f57ea34a88f0c220c925326a1363a1826b7aa11b618b718df423e"
+    },
+    {
+      "paper_id": 52,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0134_Rao_2023_assessing_the_utility_of_chatgpt_throughout_the_entire_clinical_workflow_development_and_usability_study.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0134_Rao_2023_assessing_the_utility_of_chatgpt_throughout_the_entire_clinical_workflow_development_and_usability_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0134_Rao_2023_assessing_the_utility_of_chatgpt_throughout_the_entire_clinical_workflow_development_and_usability_study.pdf",
+      "sha256": "ea3b003be59bf29d603869b38f491e0edb8b7d43a85201412458cd3d2b42b1fc"
+    },
+    {
+      "paper_id": 55,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0135_Sandmann_2024_systematic_analysis_of_chatgpt_google_search_and_llama_2_for_clinical_decision_support_tasks.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0135_Sandmann_2024_systematic_analysis_of_chatgpt_google_search_and_llama_2_for_clinical_decision_support_tasks.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0135_Sandmann_2024_systematic_analysis_of_chatgpt_google_search_and_llama_2_for_clinical_decision_support_tasks.pdf",
+      "sha256": "634b387336e16f625b8a6f18c076b7d084d595c725c923b144523455aee32053"
+    },
+    {
+      "paper_id": 56,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0136_Sandmann_2025_benchmark_evaluation_of_deepseek_large_language_models_in_clinical_decision_making.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0136_Sandmann_2025_benchmark_evaluation_of_deepseek_large_language_models_in_clinical_decision_making.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0136_Sandmann_2025_benchmark_evaluation_of_deepseek_large_language_models_in_clinical_decision_making.pdf",
+      "sha256": "8ae08a03be6570f65b7e3bf2c2bd5cd9122b494ecfbe88e5bc1afffe5729fe9a"
+    },
+    {
+      "paper_id": 57,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0110_Sankara_Reddy_Thamma_2025_agentic_ai_for_clinical_decision_support_real_time_diagnosis_triage_and_treatment_planning.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0110_Sankara_Reddy_Thamma_2025_agentic_ai_for_clinical_decision_support_real_time_diagnosis_triage_and_treatment_planning.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0110_Sankara_Reddy_Thamma_2025_agentic_ai_for_clinical_decision_support_real_time_diagnosis_triage_and_treatment_planning.pdf",
+      "sha256": "69a4e9da3e200d8b4bc3a0b09d7a522f2d1627f623d33034943438bfd8617d5a"
+    },
+    {
+      "paper_id": 59,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0111_Lu_2024_triage_agent_towards_better_multi_agents_collaborations_for_large_language_model_based_clinical_triage.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0111_Lu_2024_triage_agent_towards_better_multi_agents_collaborations_for_large_language_model_based_clinical_triage.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0111_Lu_2024_triage_agent_towards_better_multi_agents_collaborations_for_large_language_model_based_clinical_triage.pdf",
+      "sha256": "4c73388ed91e812e349b136efae0666830ae9d3849ffec34a784bf2f7ccc77e3"
+    },
+    {
+      "paper_id": 63,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0137_Stephan_2024_ai_in_dental_radiologyimproving_the_efficiency_of_reporting_with_chatgpt_comparative_study.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0137_Stephan_2024_ai_in_dental_radiologyimproving_the_efficiency_of_reporting_with_chatgpt_comparative_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0137_Stephan_2024_ai_in_dental_radiologyimproving_the_efficiency_of_reporting_with_chatgpt_comparative_study.pdf",
+      "sha256": "3242f5da998fd663e5ac7aeaad5260c6492a6275bf57f7bdd02a87253106af1f"
+    },
+    {
+      "paper_id": 64,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+      "sha256": "aa7de7188e3b7f4a5729de359b0f8abb103746bbf86c0add66f7f64b5d15c043"
+    },
+    {
+      "paper_id": 65,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0139_Taylor_2026_quality_of_clinical_notes_created_by_ambient_listening_generative_ai_pragmatic_prospective_pilot_study.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0139_Taylor_2026_quality_of_clinical_notes_created_by_ambient_listening_generative_ai_pragmatic_prospective_pilot_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0139_Taylor_2026_quality_of_clinical_notes_created_by_ambient_listening_generative_ai_pragmatic_prospective_pilot_study.pdf",
+      "sha256": "4d19d491fbf58994af9193111517e1c072ba3ee234d9f66e349ba7f999948924"
+    },
+    {
+      "paper_id": 66,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.pdf",
+      "sha256": "3b3c2acd86e08e8ceed3c9358bfb44588f515d15b10e46b53fd71c38cd82c344"
+    },
+    {
+      "paper_id": 67,
+      "original_markdown": "papers/non_reviews/secondary_clinical_llm/md/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.pdf",
+      "sha256": "9032ba463122539f9ed35ee7a8376d327c745d41fcd35f771a613c7a1f497b2e"
+    },
+    {
+      "paper_id": 68,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Wang_2025_LLM-based_multi-agent_system_for_neuro-ophthalmic_diagnosis.md",
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0142_Wang_2025_llm_based_multi_agent_system_for_neuro_ophthalmic_diagnosis_and_personalized_treatment_planning.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0142_Wang_2025_llm_based_multi_agent_system_for_neuro_ophthalmic_diagnosis_and_personalized_treatment_planning.pdf",
+      "sha256": "0dc1a5fc83006903d59f341520300d98ac7388257b0b95a1e550efbc98a991ea"
+    },
+    {
+      "paper_id": 69,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Wu_2025_Orchestrator_Multi-Agent_Clinical_Decision_Support_System.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0047_Wu_2025_orchestrator_multi_agent_clinical_decision_support_system_for_secondary_headache_diagnosis_in_primary_care.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0047_Wu_2025_orchestrator_multi_agent_clinical_decision_support_system_for_secondary_headache_diagnosis_in_primary_care.pdf",
+      "sha256": "77a00c40cfc1f9b6ef862ee153f6f35459528c27111515076c5f9b84f3cb5652"
+    },
+    {
+      "paper_id": 70,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0113_Xiang_2026_sparse_multi_stage_expert_agent_routing_for_complex_clinical_reasoning.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0113_Xiang_2026_sparse_multi_stage_expert_agent_routing_for_complex_clinical_reasoning.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0113_Xiang_2026_sparse_multi_stage_expert_agent_routing_for_complex_clinical_reasoning.pdf",
+      "sha256": "24bd8adb7b420d7385fa457f953e33029bc7c6ca649a0fc37f3a6d2309dd8e3a"
+    },
+    {
+      "paper_id": 72,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0114_Yu_2025_from_passive_to_proactive_a_hierarchical_multi_agent_framework_for_automated_medical_pre_consultation.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0114_Yu_2025_from_passive_to_proactive_a_hierarchical_multi_agent_framework_for_automated_medical_pre_consultation.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0114_Yu_2025_from_passive_to_proactive_a_hierarchical_multi_agent_framework_for_automated_medical_pre_consultation.pdf",
+      "sha256": "78d274dd548427d662edacb1267c913d1aede1be46365a596e74bdbad4ca16f8"
+    },
+    {
+      "paper_id": 73,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf",
+      "sha256": "4fa01195e9dfa3a421b0af86385f00c22c88ac04fc21d192e2dc3277ba1db394"
+    },
+    {
+      "paper_id": 74,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/R0116_Zhan_2026_medcollab_ibis_guided_multi_agent_collaboration_with_hierarchical_disease_relation_chains_for_clinical_diagnosis.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0116_Zhan_2026_medcollab_ibis_guided_multi_agent_collaboration_with_hierarchical_disease_relation_chains_for_clinical_diagnosis.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0116_Zhan_2026_medcollab_ibis_guided_multi_agent_collaboration_with_hierarchical_disease_relation_chains_for_clinical_diagnosis.pdf",
+      "sha256": "4ada63c86590a6ee55a67c2c3844f17daaf8da2abb1e452fd8927d28df4d8237"
+    },
+    {
+      "paper_id": 75,
+      "original_markdown": "papers/non_reviews/primary_agentic/md/Zhao_2026_An_agentic_system_for_rare_disease.md",
+      "markdown": "papers/non_reviews/primary_agentic/md/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+      "sha256": "3785ee3b63482c605fa102ed4d041d9be8b050c6e9d2c76f03aa884c885512df"
+    }
+  ],
+  "support_summary": {
+    "unique_supporting_paper_ids": [
+      18,
+      19,
+      64,
+      66,
+      73
+    ],
+    "paper_dimension_entries": 7,
+    "result_source_records": 8,
+    "occurrence_interpretation": "Confirmed result examples; no claim of 20-paper coverage, exhaustive prevalence or five independent evidence bodies."
+  },
+  "novelty_conclusion": "Research result availability is established for each selected dimension. Complete novelty relative to reviews is not established. Related review coverage is documented, and the proposed contribution concerns narrower matched comparisons.",
+  "limits": [
+    "Qualitative findings remain useful entries but are not quantitative effect estimates.",
+    "A reported result is not independently replicated or evidence of causation.",
+    "No universal fill rate for the eventual PRISMA-selected papers is established.",
+    "Earlier targeted all-46 searches are retained; unconfirmed cells are not coded absent."
+  ],
+  "original_proposal_source": "docs/reference/Original_Comparison_Features_Proposal_Template.docx",
+  "extraction_entries": [
+    {
+      "paper": 3,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 4,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 5,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 8,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 9,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 11,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 12,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 15,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 16,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 17,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 18,
+      "field": 89,
+      "status": "Evaluated",
+      "value": "The AI report omitted or fragmented negative history/context, including absence of psychotherapy or prior inpatient treatment, which the human report retained. This is a qualitative example, not an incidence estimate.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.md",
+          "page": 7,
+          "cue": "absence of psychotherapy",
+          "passage": " to mirtazapine due to gastrointestinal side effects, slight weight gain, improved sleep, absence of psychotherapy, and no prior inpatient treatment. While the human report explicitly integrated all these elements into a coherent longitudinal summary, the AI report selectively emphasized medication changes and side effects but omitted or fragmented contextual information, such as the lack of psychotherapy or inpatient stays. These omissions led to false negatives at the item level, reducing recall and F1 despite largely correct information. In the medical history and medication categories, the excerpts show both the strengths and risks of AI enrichment. Compared with the human report, the AI sometimes appended additional medication context, such as an assumed indication or duration of treatment, even when the human report listed only the medication names. In interview no. 1, for example, the human report listed hypertension and appendectomy, penicillin and hay fever, and medication with mirtazapine and ramipril. The AI report, in contrast, included additional speci fications, such as stating that "
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 19,
+      "field": 89,
+      "status": "Evaluated",
+      "value": "The authors identify incomplete conveyance of diagnostic uncertainty among the observed omissions in generated hospital summaries. No separate rate for this subtype is extracted here.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.md",
+          "page": 6,
+          "cue": "diagnosticuncertainty",
+          "passage": "schargeplansforstablechronicconditionswith littlechangefrombaseline,incompleteconveyanceofdiagnosticuncertaintyorcompeting Figure 3. Bar Graph of Physician-Reported Safety Assessment of Unedited Artificial Intelligence Summaries Reviews, No. Maximum harm level No harm Mild Moderate Severe Death Likely Unlikely Extremely unlikely Not applicable Extremely likely Likelihood of harm Thefigureshowsthedistributionofmaximumharm severityandlikelihoodratingsacross100physician reviews.Physiciansratedharmseverityusingthe AgencyforHealthcareResearchandQualityCommon FormatHarmScaleandassessedlikelihoodofharm. Table 1. Frequency and Types of Errors Reported in Unedited Artificial Intelligence Summaries Error type Reviews, No. (%), (n = 100) a Representative examples Omission 25 (25.0) “Did not mention pulmonary function tests ordered to be done outpatient as an action item” “Omitted smoldering myeloma from one-liner, past medical history, and problem-based summary” “For cirrhosis, key things to know are also whether there is history of esophageal varices (which patient has), as that changes management” Inacc"
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 22,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 23,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 25,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 27,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 28,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 29,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 30,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 33,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 35,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 36,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 42,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 44,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 45,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 47,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 48,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 49,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 51,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 52,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 55,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 56,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 57,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 59,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 63,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 64,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 65,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 66,
+      "field": 89,
+      "status": "Evaluated",
+      "value": "The qualitative comparison flags admission-chronology discrepancies in 12 of 27 paired discharge reports (44% as rounded by the authors), involving dates or care pathways wrong or missing in the AI report.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.md",
+          "page": 11,
+          "cue": "Admission chronology 12/27",
+          "passage": "comparison of human- and AI-generated HDRs. HDR Domain Mismatched Cases Patterns Observed Admission chronology 12/27 (44%) Date or level-of-care pathway (e.g., ED vs. ward) wrong or missing in AI report. Examples: Case 4 (01-06 vs. 31-05), Case 5 (04-05 vs. 03-05), Case 6 (three different dates documented). Discharge date 6/27 (22%) AI usually matched; human had the occasional extra day noted (e.g., Case 11). Social/baseline context 14/27 (52%) Human versions added living situation, occupation, or functional status; AI also included some details, but not always the same as the clinician and omitted information (e.g., Case 6 and Case 2), sometimes not found in the course documentation. Diagnostic labels 11/27 (41%) Humans frequently added comorbid or situational diagnoses (e.g., SARS-CoV-2, acidosis, and psychiatric history) that AI left out or phrased more broadly (e.g., Cases 3, 14, and 25). Medication and dosage 15/27 (56%) Divergences in dose (amoxicillin 1 g q8h vs. 500 mg q12h), omission of gastro-protection, or additional heparin/NSAIDs only in human report (Cases 4, 7, 10). Investigations 10/"
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 67,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 68,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 69,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 70,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 72,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 73,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 74,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 75,
+      "field": 89,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD01"
+    },
+    {
+      "paper": 3,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 4,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 5,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 8,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 9,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 11,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 12,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 15,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 16,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 17,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 18,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 19,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 22,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 23,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 25,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 27,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 28,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 29,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 30,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 33,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 35,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 36,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 42,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 44,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 45,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 47,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 48,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 49,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 51,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 52,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 55,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 56,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 57,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 59,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 63,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 64,
+      "field": 90,
+      "status": "Evaluated",
+      "value": "Among cases with at least one reported clinically significant error, human/AI error-case non-overlap was 72.7% in MIMIC-CXR and 59.7% in IND1. Human-only error cases represented 27.3% and 22.7%, respectively.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "page": 7,
+          "cue": "nonoverlapping",
+          "passage": "r in the corresponding report. Large proportions of the clinically significant errors are nonoverlapping (72.7% for MIMIC-CXR and 59.7% for IND1 of total cases with at least one clinically significant error, respectively), suggesting frequent inconsistency in detected issues between the AI-generated reports and the original ones. Notably, in 27.3% and 22.7% of such cases in the MIMIC-CXR and IND1 datasets, clinically significant errors were identified only in the human reports, but not in the corresponding AI-generated reports. Some examples are provided in Extended Data Table 3 illustrating the nuanced nature of these differences. By contrast, there are also a considerable number of instances in which the AI-generated reports contain clinically significant errors, but the original reports do not. Examples of such instances are pro - vided in Extended Data Table 4; some of these errors pertain to the limited spatial reasoning and counting capabilities of visual–lan - guage models. The presence of such disparities suggests that there may be potential complementarity between the AI system "
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 65,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 66,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 67,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 68,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 69,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 70,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 72,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 73,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 74,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 75,
+      "field": 90,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD02"
+    },
+    {
+      "paper": 3,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 4,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 5,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 8,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 9,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 11,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 12,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 15,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 16,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 17,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 18,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 19,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 22,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 23,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 25,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 27,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 28,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 29,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 30,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 33,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 35,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 36,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 42,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 44,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 45,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 47,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 48,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 49,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 51,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 52,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 55,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 56,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 57,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 59,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 63,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 64,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 65,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 66,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 67,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 68,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 69,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 70,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 72,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 73,
+      "field": 91,
+      "status": "Evaluated",
+      "value": "On the 40-case MME subset, reported Recall@1 was 40.00% for the mixed-provider team versus 35.00% for each of the best single-provider teams. The strongest single-model baseline scored 30.00%.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "page": 4,
+          "cue": "Table 2: Performance on MME subset (n=40)",
+          "passage": "ngle-Vendor MAC (Claude) 33.32 48.06 50.53 57.06 Mixed-Vendor MAC 39.31 49.82 55.05 61.35 Table 2: Performance on MME subset (n=40). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 10.00 22.50 25.00 27.50 Single-LLM (Gemini) 30.00 37.50 42.50 47.50 Single-LLM (Claude) 2.50 22.50 30.00 42.50 Single-Vendor MAC (OpenAI) 15.00 25.00 30.00 35.00 Single-Vendor MAC (Gemini) 35.00 45.00 47.50 47.50 Single-Vendor MAC (Claude) 35.00 45.00 50.00 57.50 Mixed-Vendor MAC 40.00 52.50 60.00 65.00 Table 3: Performance on HMS subset (n=88). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 43.18 57.95 68.18 76.14 Single-LLM (Gemini) 47.73 59.09 64.77 70.45 Single-LLM (Claude) 39.77 56.82 65.91 75.00 Single-Vendor MAC (OpenAI) 47.73 56.82 62.50 77.27 Single-Vendor MAC (Gemini) 43.18 51.14 56.82 59.09 Single-Vendor MAC (Claude) 43.18 56.82 67.05 72.73 Mixed-Vendor MAC 51.14 60.23 68.18 77.27 Table 4: Performance on LIRICAL subset (n=370). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 28.61 36.51 41.14 48.50 Single-LLM (Gemini) 36."
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 74,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 75,
+      "field": 91,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD03"
+    },
+    {
+      "paper": 3,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 4,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 5,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 8,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 9,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 11,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 12,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 15,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 16,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 17,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 18,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 19,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 22,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 23,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 25,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 27,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 28,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 29,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 30,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 33,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 35,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 36,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 42,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 44,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 45,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 47,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 48,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 49,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 51,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 52,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 55,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 56,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 57,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 59,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 63,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 64,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 65,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 66,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 67,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 68,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 69,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 70,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 72,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 73,
+      "field": 92,
+      "status": "Evaluated",
+      "value": "Under the original grading protocol, the mixed-provider team scored 40.00% Recall@1 on MME; the best single-provider teams scored 35.00%. Under BioLORD diagnosis-name matching, the mixed-provider team scored 30.00% Recall@1 on MME; the best single-provider team scored 27.50%. The mixed-team advantage persisted, although the scores and margin differed.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "page": 4,
+          "cue": "Table 2: Performance on MME subset (n=40)",
+          "passage": "ngle-Vendor MAC (Claude) 33.32 48.06 50.53 57.06 Mixed-Vendor MAC 39.31 49.82 55.05 61.35 Table 2: Performance on MME subset (n=40). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 10.00 22.50 25.00 27.50 Single-LLM (Gemini) 30.00 37.50 42.50 47.50 Single-LLM (Claude) 2.50 22.50 30.00 42.50 Single-Vendor MAC (OpenAI) 15.00 25.00 30.00 35.00 Single-Vendor MAC (Gemini) 35.00 45.00 47.50 47.50 Single-Vendor MAC (Claude) 35.00 45.00 50.00 57.50 Mixed-Vendor MAC 40.00 52.50 60.00 65.00 Table 3: Performance on HMS subset (n=88). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 43.18 57.95 68.18 76.14 Single-LLM (Gemini) 47.73 59.09 64.77 70.45 Single-LLM (Claude) 39.77 56.82 65.91 75.00 Single-Vendor MAC (OpenAI) 47.73 56.82 62.50 77.27 Single-Vendor MAC (Gemini) 43.18 51.14 56.82 59.09 Single-Vendor MAC (Claude) 43.18 56.82 67.05 72.73 Mixed-Vendor MAC 51.14 60.23 68.18 77.27 Table 4: Performance on LIRICAL subset (n=370). Model versions consistent with Table 1. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 28.61 36.51 41.14 48.50 Single-LLM (Gemini) 36."
+        },
+        {
+          "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+          "page": 8,
+          "cue": "Table 7: BioLORD Evaluation on MME subset (n=40)",
+          "passage": "ngle-Vendor MAC (Claude) 18.35 25.81 29.25 32.07 Mixed-Vendor MAC 22.99 27.42 30.45 33.68 Table 7: BioLORD Evaluation on MME subset (n=40). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 5.00 7.50 7.50 7.50 Single-LLM (Gemini) 25.00 35.00 37.50 40.00 Single-LLM (Claude) 2.50 22.50 30.00 35.00 Single-Vendor MAC (OpenAI) 5.00 5.00 5.00 7.50 Single-Vendor MAC (Gemini) 25.00 30.00 32.50 32.50 Single-Vendor MAC (Claude) 27.50 30.00 35.00 37.50 Mixed-Vendor MAC 30.00 35.00 40.00 42.50 Table 8: BioLORD Evaluation on HMS subset (n=88). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 42.53 57.47 67.82 74.71 Single-LLM (Gemini) 47.13 55.17 63.22 68.97 Single-LLM (Claude) 39.08 56.32 64.37 74.71 Single-Vendor MAC (OpenAI) 47.13 56.32 63.22 75.86 Single-Vendor MAC (Gemini) 43.68 50.57 56.32 59.77 Single-Vendor MAC (Claude) 39.08 55.17 64.37 72.41 Mixed-Vendor MAC 48.28 57.47 64.37 72.41 Table 9: BioLORD Evaluation on LIRICAL subset (n=370). Model versions consistent with Table 6. Setup R@1 R@3 R@5 R@10 Single-LLM (OpenAI) 12.43 16.49 18.65 20.54 Single-LLM (Gemin"
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 74,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 75,
+      "field": 92,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD04"
+    },
+    {
+      "paper": 3,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 4,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 5,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 8,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 9,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 11,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 12,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 15,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 16,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 17,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 18,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 19,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 22,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 23,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 25,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 27,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 28,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 29,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 30,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 33,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 35,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 36,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 42,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 44,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 45,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 47,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 48,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 49,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 51,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 52,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 55,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 56,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 57,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 59,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 63,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 64,
+      "field": 93,
+      "status": "Evaluated",
+      "value": "For IND1, India-based raters reported fewer clinically significant errors in AI reports than in original reports; US-based raters showed the reverse pattern. This is a reported directional result, not a numeric effect estimate extracted from the graph.",
+      "evidence": [
+        {
+          "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+          "page": 6,
+          "cue": "raters in two locations are incongruent",
+          "passage": " in part for observed regional variation in rater preferences. We also highlight that the raters in two locations are incongruent on the relative frequency of clinically significant errors for the IND1 dataset; the India-based raters flagged fewer errors in AI-generated reports than in the GT reports, whereas the reverse trend was observed for the US-based raters. Finally, Fig. 4c compares the amount of disagreement between the abnormal and the normal cases. For the abnormal cases of IND1, marginally more clinically significant errors were reported in the human-written GT reports than in the AI-generated reports on average and vice versa for the MIMIC-CXR dataset. T o compare the distributions of error types across datasets, we explore the disagreement reasons for the edits made in reports (Extended Data Figs. 4a and 5). For both the model-generated reports and the original ones, the most dominant category of errors across the two datasets is the ‘incorrect finding’ category. The ‘incorrect finding’ category is less specific than the other two categories (‘incorrect severity’ and ‘incorrect location’). For the a"
+        }
+      ],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 65,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 66,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 67,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 68,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 69,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 70,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 72,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 73,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 74,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    },
+    {
+      "paper": 75,
+      "field": 93,
+      "status": "Not established",
+      "value": "No qualifying result established in the targeted check; not proof of absence.",
+      "evidence": [],
+      "check_origin": "Final proposed-addition extraction",
+      "feature_id": "AD05"
+    }
+  ],
+  "current_workbooks": [
+    "research/Clinical_AI_Taxonomy_and_Pilot_Results.xlsx",
+    "outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx"
+  ],
+  "original_proposal_sha256": "8e73807cabe1c62bcd05b191a2f21956c06f64715268b11f762d07b0ff81a572"
+}

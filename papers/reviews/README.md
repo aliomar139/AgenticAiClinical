@@ -1,5 +1,5 @@
-# Reviews
+# Review-paper sources
 
-Open [Selected](selected/README.md) for the 28 selected source pairs, including one historical survey. Open [Not selected](not_selected/README.md) for the 55 reference and context records.
+[selected/](selected/README.md) contains 28 review/context sources used for framework development. [not_selected/](not_selected/README.md) contains 62 background review sources. These groups are separate from the primary-study extraction sets.
 
-Each group separates PDFs from Markdown text. Read the [review rules](../../research/review_selection.md) before using a source as evidence. A paper outside the selected group is not automatically eligible.
+[Review selection criteria](../../research/Review_Paper_Selection_Criteria.md) - [Review feature coverage](../../docs/Review_Papers_Feature_Coverage.xlsx)

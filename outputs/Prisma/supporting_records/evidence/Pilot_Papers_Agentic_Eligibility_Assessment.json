@@ -1,0 +1,1159 @@
+{
+  "scope": "Patient-specific clinical support; implemented LLM-agent mechanism; empirical evaluation.",
+  "agentic_rule": "Model-directed tool/action selection, conditional reasoning/retrieval feedback, or interacting clinical reasoning agents. Independent model outputs, fixed human prompts and fixed ASR/RAG/generation pipelines alone do not establish agency.",
+  "counting_note": "Retain/exclude are working source-based recommendations. Unreported agency is not a claim that a proprietary product can never be agentic.",
+  "counts": {
+    "Exclude": 24,
+    "Retain": 13
+  },
+  "original_feature_test_changed": false,
+  "records": [
+    {
+      "report_id": "P003",
+      "pilot_id": 3,
+      "title": "Use of an ambient artificial intelligence tool to improve quality of clinical documentation",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Simulated consultations evaluate an ambient ASR-to-GPT-4 note/letter pipeline. A model-directed action or tool-selection loop is not established.",
+      "limits": "Clinical documentation remains useful context; absence of reported agency is the exclusion basis, not low clinical value.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "pipeline of AI models",
+          "excerpt": "l-world clinical consultation audio into a clinic note and letter, using a pipeline of AI models including speech-to-text and LLMs. 8 Converting the transcript into a medical note involves using an LLM (GPT-4 32K) guided by a ‘prompt’ (specifically a standardised note https://doi.org/10.1016/j.fhj.2024.100157 2514-6645/©2024",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 1,
+          "anchor": "Converting the transcript",
+          "excerpt": "letter, using a pipeline of AI models including speech-to-text and LLMs. 8 Converting the transcript into a medical note involves using an LLM (GPT-4 32K) guided by a ‘prompt’ (specifically a standardised note https://doi.org/10.1016/j.fhj.2024.100157 2514-6645/©2024 Published by Elsevier Ltd on behalf of Royal College of Physic",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0117_Balloch_2024_use_of_an_ambient_artificial_intelligence_tool_to_improve_quality_of_clinical_documentation.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0117_Balloch_2024_use_of_an_ambient_artificial_intelligence_tool_to_improve_quality_of_clinical_documentation.pdf",
+      "markdown_sha256": "c19cc4e3c73eaae0b89074cf6865e67fdcc821622ae3fb80b3dd293c39bf9ac1",
+      "pdf_sha256": "c827aed085c1249f51fe6024b8639a939df283ea60a9471c9f7a13780b03506f",
+      "pdf_pages": 5,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P004",
+      "pilot_id": 4,
+      "title": "Harnessing the Power of Generative AI for Clinical Summaries: Perspectives From Emergency Physicians",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "GPT-4 produces clinical summaries from fixed prompts and the first generated output. There is no evaluated agent-directed clinical workflow.",
+      "limits": "This is an empirical mixed-methods documentation study, not a review.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "The same prompts were used",
+          "excerpt": "ff format, and an 8th grade reading level “letter to the family ” summary. The same prompts were used for all scenarios and the first output of ChatGPT was used for the study. Two pediatricians (AMF and YBC) initially formulated these prompts, with re finements made after a pilot interview with one pediatric emergency medicine at",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "first output of ChatGPT",
+          "excerpt": "the family ” summary. The same prompts were used for all scenarios and the first output of ChatGPT was used for the study. Two pediatricians (AMF and YBC) initially formulated these prompts, with re finements made after a pilot interview with one pediatric emergency medicine attending physician. Each prompt used a blend of str",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0118_Barak_Corren_2024_harnessing_the_power_of_generative_ai_for_clinical_summaries_perspectives_from_emergency_physicians.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0118_Barak_Corren_2024_harnessing_the_power_of_generative_ai_for_clinical_summaries_perspectives_from_emergency_physicians.pdf",
+      "markdown_sha256": "9082e54ba31285c51fd284476e6d9235eb4a1faae11e9af63189bf5bfa970eca",
+      "pdf_sha256": "3aee118037b97f237375993731fc9706aa709bb5f9c935c722a19ee50bd407b6",
+      "pdf_pages": 11,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P005",
+      "pilot_id": 5,
+      "title": "Leveraging Large Language Models for Decision Support in Personalized Oncology",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Four LLMs receive case-specific treatment prompts independently; investigators combine treatment lists for tumor-board assessment. This is not implemented multi-agent collaboration or agent-directed tool use.",
+      "limits": "Do not confuse combining independent model outputs with a clinical agent team.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "These adapted templates",
+          "excerpt": "pted specifically to the LLM at hand (eTable 3; eFigure 1 inSupplement 1). These adapted templates were then used for prompting an LLM for each patient case separately. An exemplary template used as an LLM prompt was: “Given a <diagnosis of disease> with mutations <enumeration of mutations>. What are possible targeted therapie",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "Treatment options from the 4 LLMs",
+          "excerpt": "ions from human experts. Assessment of Results in an Interdisciplinary MTB Treatment options from the 4 LLMs were condensed into 2 types of summaries for evaluation in the MTB: (1) combined treatment option, which contained options identified by at least 2 different LLMs; and (2) clinical treatment option, containing options with at lea",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0119_Benary_2023_leveraging_large_language_models_for_decision_support_in_personalized_oncology.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0119_Benary_2023_leveraging_large_language_models_for_decision_support_in_personalized_oncology.pdf",
+      "markdown_sha256": "cabced4e9beb47636b40a0550fec9268958e1aeefa2e2806eb5a02248e44fafc",
+      "pdf_sha256": "e23e7fbb3a48e1a4569656520327a2da78fb30fa1170dc53370de7e4d98c7edc",
+      "pdf_pages": 11,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P008",
+      "pilot_id": 8,
+      "title": "Can the Administrative Loads of Physicians be Alleviated by AI-Facilitated Clinical Documentation?",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The reported DAX Copilot workflow records an encounter and drafts a note for physician editing. Clinical-time agent planning, tool selection or coordinated reasoning roles are not established.",
+      "limits": "Proprietary implementation details are limited; this judgment concerns evidence in the report, not a claim about every DAX product capability.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "typical DAXC workflow",
+          "excerpt": "technology could most effectively be incorporated into practice at AH. The typical DAXC workflow involves several steps. The clinician will usually open the DAXC application and start a recording prior to entering a patient’s room. Information about the visit (the reason for visit, the patient’s medical history, etc.) may be",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "a preliminary clinical note is drafted",
+          "excerpt": "As the patient visit concludes, the clinician will stop the recording, and a preliminary clinical note is drafted within 30 s for review. The clinician can then edit the drafted note and finalize it within the electronic health record (EHR) or on their mobile phone. METHODS Between August 17 and September 13, 2023, we conducted semi-structur",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0120_Bundy_2024_can_the_administrative_loads_of_physicians_be_alleviated_by_ai_facilitated_clinical_documentation.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0120_Bundy_2024_can_the_administrative_loads_of_physicians_be_alleviated_by_ai_facilitated_clinical_documentation.pdf",
+      "markdown_sha256": "8e874156198b99076b2506f4967a97a9fafcc90871b54bc37843f36b1802f0fb",
+      "pdf_sha256": "aa95ee93c90510db3bf13ac7542b149f1dd860421c55ec2fffd08e580ad2088d",
+      "pdf_pages": 6,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P012",
+      "pilot_id": 12,
+      "title": "Collaborative Medical Triage under Uncertainty: A Multi-Agent Dynamic Matching Approach",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Recipient, Inquirer and Department agents coordinate repeated symptom inquiry and patient-specific department recommendations, evaluated on clinical triage cases.",
+      "limits": "Offline/multi-turn triage evaluation; separate it from demonstrated benefit in deployed patient care.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "Our system employs three specialized agents",
+          "excerpt": "efficient detail-oriented questioning that impedes rapid triage decisions. Our system employs three specialized agents—RecipientAgent, InquirerAgent, and DepartmentAgent—that collaborate through Inquiry Guidance mechanism and Classification Guidance Mechanism to transform unstructured patient symptoms into accurate department recommendations. To ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 1,
+          "anchor": "3,360 real-world cases",
+          "excerpt": "Chinese medical triage dataset from “Ai Ai Yi Medical Network”, comprising 3,360 real-world cases spanning 9 primary departments and 62 secondary departments. Experimental results demonstrate that our multi-agent system achieves 89.6% accuracy in primary department classification and 74.3% accuracy in secondary department cla",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0008_Cheng_2025_collaborative_medical_triage_under_uncertainty_a_multi_agent_dynamic_matching_approach.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0008_Cheng_2025_collaborative_medical_triage_under_uncertainty_a_multi_agent_dynamic_matching_approach.pdf",
+      "markdown_sha256": "ee80eb699a8a6d7fa609ac78adaf0bcfaf2a4f763941c669213400c9f1c69c18",
+      "pdf_sha256": "5ffe9c4de1d16f10c9d1d02a63b873993c9e4fd07edefb538427f8d01d58bc5d",
+      "pdf_pages": 8,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P017",
+      "pilot_id": 17,
+      "title": "ClinicalAgents: Multi-Agent Orchestration for Clinical Decision Making with Dual-Memory",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "An orchestrator selects clinical actions, updates dual memory and backtracks when evidence is missing. The main evaluation covers patient-specific MedChain referral, testing, diagnosis and treatment workflows.",
+      "limits": "Extract the clinical workflow/dialogue subsets separately from ancillary exam and biomedical QA results.",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "anchor": "orchestrator O selects the backtracking",
+          "excerpt": "missing-evidenceEm t at stept and the updated working memoryMt+1 work, the orchestrator O selects the backtracking target stage and actionacall (action in A): Mt+1 work←O(M t work,Em t ,Iupdate), acall∼O(·|M t+1 work,Iselect). (9) 3.3 Dual-Memory System To support consistent multi-turn reasoning, ClinicalAgents adopts a dual-memory architectu",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 6,
+          "anchor": "two-thirds of the cases",
+          "excerpt": "assess multimodal clinical reasoning. From this subset, we randomly sample two-thirds of the cases (2,023) for the main experiments using a fixed random seed (seed=42). For text-only cases, we use them as historical cases in the experience memory, and the test cases are strictly held out from the experience memory to prevent d",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0010_Ge_2026_clinicalagents_multi_agent_orchestration_for_clinical_decision_making_with_dual_memory.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0010_Ge_2026_clinicalagents_multi_agent_orchestration_for_clinical_decision_making_with_dual_memory.pdf",
+      "markdown_sha256": "4c1618723f60bddbb17beebea0563fc72f2257513d9f1530665ed16bf52942fc",
+      "pdf_sha256": "8fb1330969c4afcf12f6f200ff4ba1a53880334bea054d5ffc103bccca845bf8",
+      "pdf_pages": 12,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P018",
+      "pilot_id": 18,
+      "title": "AI-generated documentation of psychiatric interviews: a proof-of-concept study",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "QUIXXS transcribes, compresses transcript segments with a domain-specific prompt and joins summaries into a psychiatric report. The evaluated pipeline does not establish agent-directed control.",
+      "limits": "Six simulated interviews provide empirical documentation evidence; they do not establish a runtime agent.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "Every segment is compressed",
+          "excerpt": "h the transcript is divided into segments of approximately 5 minutes each. Every segment is compressed using a domain-speci fic summarization prompt. The resulting partial summaries are then sequentially linked together into an overall synthesis, which serves as the essential basis for form filling and further AI functions (e.g., ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "sequentially linked together",
+          "excerpt": "n-speci fic summarization prompt. The resulting partial summaries are then sequentially linked together into an overall synthesis, which serves as the essential basis for form filling and further AI functions (e.g., cross-sectional analyses). In the final step, a previously selected form template is completed with the obtained info",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.pdf",
+      "markdown_sha256": "bc410e8fd5c85c1aef4c6d80ca824af93a3861b1a90c9453d3dd999f896d3bb8",
+      "pdf_sha256": "4ce999707f7c2a8619be699034e73f0a6b7d427195a0d46725faab561ac7b328",
+      "pdf_pages": 13,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P022",
+      "pilot_id": 22,
+      "title": "Evaluation and mitigation of the limitations of large language models in clinical decision-making",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "LLMs choose which patient examinations, laboratory results and imaging information to obtain before diagnosing and planning treatment in the MIMIC-CDM environment.",
+      "limits": "Retain the interactive information-gathering evaluation; distinguish the full-information second-reader comparison.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "iteratively gather and synthesize",
+          "excerpt": "e provide LLMs with a patient’s history of present illness and ask them to iteratively gather and synthesize additional information such as physical examinations, laboratory results and imaging reports until they are confident enough to provide a diagnosis and treatment plan. Our dataset, task and analysis comprise a large-scale evaluat",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 1,
+          "anchor": "2,400 real patient cases",
+          "excerpt": "based on the Medical Information Mart for Intensive Care database spanning 2,400 real patient cases and four common abdominal pathologies as well as a framework to simulate a realistic clinical setting. We show that current state-of-the-art LLMs do not accurately diagnose patients across all pathologies (performing significantl",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0011_Hager_2024_evaluation_and_mitigation_of_the_limitations_of_large_language_models_in_clinical_decision_making.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0011_Hager_2024_evaluation_and_mitigation_of_the_limitations_of_large_language_models_in_clinical_decision_making.pdf",
+      "markdown_sha256": "b77527de2b024f98c6f1ed41d3efb9d32e3a532f0aef83e53a7119b023bfa28f",
+      "pdf_sha256": "de35909ffa19749c68513e5533e074e0c9196d6768abf37ef0914b144dcef1a0",
+      "pdf_pages": 26,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P023",
+      "pilot_id": 23,
+      "title": "Development of a Large Language Model-based Multi-Agent Clinical Decision Support System for Korean Triage and Acuity Scale (KTAS)-Based Triage and Treatment Planning in Emergency Departments",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Four clinical-role agents coordinate triage, prescribing and management with RxNorm and web-search tools; a clinician evaluates outputs on simulated ED cases.",
+      "limits": "Small simulated case series with one expert reviewer; eligibility does not establish low risk of bias.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "Every agent has the ability to search the web",
+          "excerpt": "Fig. 1. Model architecture. mendations. Every agent has the ability to search the web via the DuckDuckGo search tool [27]. D. System Workflow The system employs a streamlined workflow that mirrors the collaborative nature of emergency department operations while optimizing patient care. At the core of this system,",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "randomly selected 43 cases",
+          "excerpt": ", which comprises simulated emergency department scenarios [15]. Utilizing randomly selected 43 cases, scenarios were carefully curated to represent a diverse range of emergency medical situations, providing a comprehensive test of the system’s capabilities across various clinical presentations. An experienced emergency physician",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0012_Han_2024_development_of_a_large_language_model_based_multi_agent_clinical_decision_support_system_for_korean_triage_and_acuity_scale_kt.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0012_Han_2024_development_of_a_large_language_model_based_multi_agent_clinical_decision_support_system_for_korean_triage_and_acuity_scale_kt.pdf",
+      "markdown_sha256": "11a28f6205eeca2383a65971768a721e24bd8837a2450493dab6233af21c310a",
+      "pdf_sha256": "8cbf01245ec0e10783b4aca8356bc725377533b5ffc23565c1c15730e5da411e",
+      "pdf_pages": 16,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P025",
+      "pilot_id": 25,
+      "title": "Implementation outcomes of AI documentation support in routine clinical practice: A non-randomized controlled trial",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The intervention is clinician-triggered inline text autocompletion; clinicians accept or override model suggestions. An agent controller is not established.",
+      "limits": "Preserve the existing note about inconsistent clinician/date counts; it is a separate extraction issue, not the exclusion reason.",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "anchor": "autocompletion mechanism",
+          "excerpt": "vided inline suggestions up to a length of one to two sentences through an autocompletion mechanism analogous to consumer systems (e.g., office software assistants). Users accepted proposals via dedicated keystrokes or overrode them through continued typing, maintaining continuous editorial control. Fig 1 illustrates the inline",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 4,
+          "anchor": "terminating at a sentence boundary",
+          "excerpt": "s were generated incrementally and limited to a single sentence by design, terminating at a sentence boundary marker. Because users could continue typing while suggestion generation was ongoing, the acceptance rate reflects the proportion of generated content incorporated into the final text, rather than guaranteed full visibility of eac",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0123_Heilmeyer_2026_implementation_outcomes_of_ai_documentation_support_in_routine_clinical_practice_a_non_randomized_controlled_trial.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0123_Heilmeyer_2026_implementation_outcomes_of_ai_documentation_support_in_routine_clinical_practice_a_non_randomized_controlled_trial.pdf",
+      "markdown_sha256": "31922b6b3c2aef052753f69677870a52e2ccdb1ae5ee49587364bdbc32f55538",
+      "pdf_sha256": "e5bd65d294c562a72a021902f378622a7e561cf60ca204208f14c1574343825f",
+      "pdf_pages": 13,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P027",
+      "pilot_id": 27,
+      "title": "Efficiency and Quality of Generative AI–Assisted Radiograph Reporting",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "A multimodal encoder-decoder generates draft radiograph reports from images and clinical data, with radiologist review. Event-triggered inference is not evidence of an agent.",
+      "limits": "Prospective clinical evaluation remains valid background for documentation; the review criterion is agentic implementation.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "multimodalencoder-decoder",
+          "excerpt": "rence and Deployment Thegenerativemodelusedinthisprospectivecohortstudywasamultimodalencoder-decoder transformer-basedmodel20jointlyconditionedontextandimages,trainedusinganinstitutional Figure 1. Overview of Model Development and Deployment Radiograph images Clinical data AI model Radiograph images Clinical data Model-generated",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "performsinferencetogeneratedraftAIreports",
+          "excerpt": "serverreceivesimagingandclinicaldatafromtheEHRasimageacquisitions complete,performsinferencetogeneratedraftAIreports,andlogsallactivitytoamonitoring database.ThedraftAIreportismadeavailableascustomfieldsincludedwithinatemplateselectable withintheradiologyreportingsoftwareassoonasinferencecompletes,withinsecondsofimage acquisition.Thus,radiologi",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0124_Huang_2025_efficiency_and_quality_of_generative_aiassisted_radiograph_reporting.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0124_Huang_2025_efficiency_and_quality_of_generative_aiassisted_radiograph_reporting.pdf",
+      "markdown_sha256": "aa61c4e12f29f85e6ad55282333f763b9c97d607151aa68643bf820513743b8c",
+      "pdf_sha256": "b52605896c343c9d83d0fe3e8aad8d00e3c7511013a48429aed72cf6d6bfb9ea",
+      "pdf_pages": 12,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P028",
+      "pilot_id": 28,
+      "title": "TriAgent: An Adaptive Multi-Agent Architecture for Crisis Clinical Decision Support Under Incomplete Information",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "A ReAct orchestrator selects tools from patient state, can escalate emergencies and perform critique-triggered remediation; clinical-task evaluation uses patient-disjoint MIMIC-derived cases.",
+      "limits": "Architectural/retrospective evaluation, not proof of real-world safety; retain the distinction between learned triage head and LLM orchestration.",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "anchor": "ORCHESTRATOR LLM",
+          "excerpt": "terministic; outside ReAct loop // ReAct loop (max n iterations) repeat T ←ORCHESTRATOR LLM (S, available_tools) ifT = emergency escalation then E← EMERGENCY ESCALATION (S) A← LOGAUDIT TRACE (S, E) return (E,A) // emergency bypass; Critique Agent bypassed end H← CALLTOOL (T , S) // act: invoke selected tool S← UPDATE (S",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 8,
+          "anchor": "patient-disjoint from the evaluation cases",
+          "excerpt": "s retrieval. The head is trained on 415,423 MIMIC-IV-ED triage encounters, patient-disjoint from the evaluation cases, using a three-way split for the text model, the tree, and threshold tuning. Missing vitals are left unimputed, since absent charting is itself predictive of high acuity (the sickest patients bypass routine charting). A single th",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0013_Ibrahim_2026_triagent_an_adaptive_multi_agent_architecture_for_crisis_clinical_decision_support_under_incomplete_information.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0013_Ibrahim_2026_triagent_an_adaptive_multi_agent_architecture_for_crisis_clinical_decision_support_under_incomplete_information.pdf",
+      "markdown_sha256": "c826c506e8daf3318c8393771cbcd4eb7bba26fcaf740f7e242b74b9ed32a6e7",
+      "pdf_sha256": "e6d42faabf3462f638d5bbf48ec4094cb288344b9be69ae6dfbce242afdd3ed8",
+      "pdf_pages": 22,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P029",
+      "pilot_id": 29,
+      "title": "Generative AI-Based Nursing Diagnosis and Documentation Recommendation Using Virtual Patient Electronic Nursing Record Data",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Nurses enter patient information and a one-line description; a ChatGPT API produces a nursing record that nurses revise. No model-directed clinical action sequence is demonstrated.",
+      "limits": "Virtual-patient clinical documentation task; do not label it a non-empirical paper.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "nurses provided a brief",
+          "excerpt": "demographic information and selected a nursing documentation method. Next, nurses provided a brief, one-line description of the patient’s condition in the prompt field. The generative AI model, trained on existing nursing records, then generated a recommended nursing record based on the provided information. The SmartENR AI ve",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 4,
+          "anchor": "click the",
+          "excerpt": " description of the patient’s condition in the designated prompt field and click the “Generate Nursing Record” button. - Review the AI-generated nursing diagnosis recommendations and, if necessary, modify them based on clinical judgment before copying and pasting the content into the ENR system. - Participants we",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0125_Ju_2025_generative_ai_based_nursing_diagnosis_and_documentation_recommendation_using_virtual_patient_electronic_nursing_record_data.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0125_Ju_2025_generative_ai_based_nursing_diagnosis_and_documentation_recommendation_using_virtual_patient_electronic_nursing_record_data.pdf",
+      "markdown_sha256": "786a9e5d58c6a14fb1b01846a3ea9e953b43f250b71e92a9b45132d37c4c74b8",
+      "pdf_sha256": "d2f7772f90b2dcb79adb7d66d1f8d1c50048a81db92649259e564341e0ff357d",
+      "pdf_pages": 10,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P030",
+      "pilot_id": 30,
+      "title": "A Generative AI-Driven Clinical Decision Support Framework Using Large Language Models",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The implemented evaluation is a preprocessed CKD classification pipeline. The report does not establish an LLM agent coordinating clinical reasoning, tools or actions.",
+      "limits": "Keep reporting and validation concerns separate from this mechanism-based exclusion.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "chi-squared feature selection",
+          "excerpt": "ill in blank data and categorical encoding, along with minmax scaling. The Chi-squared feature selection, an 80:20 train test split, and a SMOTE were used to balance the classes. An evaluation of performance was conducted using accuracy, sensitivity, specificity, F1 -score, MCC, and AUROC with a GPT-4o-based model. Fig. 1 present th",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 5,
+          "anchor": "20% reserved for testing",
+          "excerpt": " was finished. The remaining 80% of the dataset is used for training, with 20% reserved for testing. G. SMOTE for Balancing The SMOTE strategy, which enhances the illustration of the minority class, mitigates the effects of class imbalance. By addin g synthetic examples, SMOTE improves learning by giving the classifier a more e",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0126_Kachhia_2024_a_generative_ai_driven_clinical_decision_support_framework_using_large_language_models.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0126_Kachhia_2024_a_generative_ai_driven_clinical_decision_support_framework_using_large_language_models.pdf",
+      "markdown_sha256": "90139c50c54d63aa8bc5e85ef00a51321c75b932d4363ae9fbbaa14e815e15bc",
+      "pdf_sha256": "7d364e849a675d96fff2b69f74a3a7ab7961c5494c689495a14e4a7510b07c61",
+      "pdf_pages": 10,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P035",
+      "pilot_id": 35,
+      "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "AI Consult makes prompted GPT-4o reviews at predefined EHR events and returns severity, rationale and advice. Event-triggered alerts do not establish model-selected tools, planning or agent interaction.",
+      "limits": "This is a substantial live clinical evaluation. Exclusion is from the agentic-only synthesis, not a judgment that its clinical findings are unimportant.",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "anchor": "predefined events",
+          "excerpt": "hosted EMR (Easy Clinic). The EMR triggers AI Consult calls in response to predefined events: whenever the user finishes typing and navigates away from a critical field (i.e., chief complaint, clinical notes, investigations, ---",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 6,
+          "anchor": "reliance on a prompted general model",
+          "excerpt": "ee Appendix E. Model-agnostic. The design of AI Consult—in particular, its reliance on a prompted general model rather than a specialized or fine-tuned model—permits any model to easily be used. This allows more performant models, cheaper models, or models that meet other specific needs to easily be substituted in. Penda opted to use GPT-4",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0127_Korom_2025_ai_based_clinical_decision_support_for_primary_care_a_real_world_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0127_Korom_2025_ai_based_clinical_decision_support_for_primary_care_a_real_world_study.pdf",
+      "markdown_sha256": "75f57fd112a722ce0b6113813fdb1f15bdee1f5828acbc37d1d280d21f34b2c2",
+      "pdf_sha256": "b3c3816df9eef4a67243dc03ee7b017ec7698a2a94748523843f3579eb4b22ee",
+      "pdf_pages": 125,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P042",
+      "pilot_id": 42,
+      "title": "Multi-agent Self-triage System with Medical Flowcharts",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Retrieval, decision and chat agents select and navigate clinical triage flowcharts through patient-dependent question/answer interactions.",
+      "limits": "Synthetic patient conversations and flowchart-task evaluation; do not infer prospective clinical effectiveness.",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "anchor": "Decision agent interprets patient input",
+          "excerpt": "en having a stomachache for a few hours now”) from the flowchart database. Decision agent interprets patient input and determines the next step based on the flowchart. Chat agent generates concise and empathetic responses to patients, based on both the output of the decision agent. d. Example AMA self-triage flowchart for abdominal pain in ad",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 4,
+          "anchor": "large synthetic datasets",
+          "excerpt": " essential consideration for real-world healthcare assessment, we utilized large synthetic datasets generated by LLMs. In particular, given the back-and-forth nature of conversational patient triaging, it would not be possible to use a pre-recorded or existing dataset of human conversation to test our AI system. We generated sy",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0014_Liu_2025_multi_agent_self_triage_system_with_medical_flowcharts.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0014_Liu_2025_multi_agent_self_triage_system_with_medical_flowcharts.pdf",
+      "markdown_sha256": "dc458b69396e89bb48ab0495e6b9efbf466e2ff953ff659b8ee2c00c5a0db1cd",
+      "pdf_sha256": "96f15297d62c44afad75e649a68f026007632efac3138bb45c4ced65a649801e",
+      "pdf_pages": 36,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P045",
+      "pilot_id": 45,
+      "title": "Clinical documentation quality in routine care with AI scribe support: a large‑scale Spanish analysis",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The reported scribe converts speech to structured drafts using predefined templates, followed by physician review. No agent-directed runtime mechanism is established.",
+      "limits": "Large-scale routine-care documentation evaluation; architectural evidence, not sample size, decides this exclusion.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "predefined clinical templates",
+          "excerpt": "l documentation. Generated drafts are automatically organized according to predefined clinical templates and are made available within the electronic health record for physician review. Clinicians may edit, accept, or reject any generated content before completing the clinical record, and no AI-generated information is incorporated ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "Clinicians may edit",
+          "excerpt": "e made available within the electronic health record for physician review. Clinicians may edit, accept, or reject any generated content before completing the clinical record, and no AI-generated information is incorporated into the medical record without physician validation. The system supports multiple specialties and la",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0129_Alvaro_de_la_Parra_2026_clinical_documentation_quality_in_routine_care_with_ai_scribe_support_a_largescale_spanish_analysis.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0129_Alvaro_de_la_Parra_2026_clinical_documentation_quality_in_routine_care_with_ai_scribe_support_a_largescale_spanish_analysis.pdf",
+      "markdown_sha256": "6b8fe9a75e61aa34d5a75c5662b1363991ac795350be62d3cdca5522ed962b95",
+      "pdf_sha256": "c5799f54b120b110c91c7d6690e2676476efde4f5a6d932719bbae32974944e0",
+      "pdf_pages": 12,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P048",
+      "pilot_id": 48,
+      "title": "Assessing the quality of AI-generated clinical notes: validated evaluation of a large language model ambient scribe",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The evaluated Suki system transcribes encounters and summarizes them into specialty-specific notes. Agent planning, adaptive tools or collaborative agent reasoning are not established.",
+      "limits": "Commercial/proprietary components are incompletely specified; the criterion is not demonstrated in the supplied report.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "This scribing process involves",
+          "excerpt": "arizes audio-recorded medical interactions into structured clinical notes. This scribing process involves three major steps: (1) integrating with the physician’s electronic health record (EHR) to retrieve information about the patient and encounter context, (2) transcribing the conversation between the doctor, patient, and any other ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "summarizes audio-recorded medical interactions",
+          "excerpt": "atient interactions. Suki is an ambient clinical documentation system that summarizes audio-recorded medical interactions into structured clinical notes. This scribing process involves three major steps: (1) integrating with the physician’s electronic health record (EHR) to retrieve information about the patient and encounter context, (2) transcribi",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0131_Palm_2025_assessing_the_quality_of_ai_generated_clinical_notes_validated_evaluation_of_a_large_language_model_ambient_scribe.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0131_Palm_2025_assessing_the_quality_of_ai_generated_clinical_notes_validated_evaluation_of_a_large_language_model_ambient_scribe.pdf",
+      "markdown_sha256": "1c78f50c7e7452db9bd7a79fc181f889cfb203b91744ee16ac051dbf2ff601a1",
+      "pdf_sha256": "d9c57f66abac57ce21741c85983fddf2108bd021c4e3562a9ed2ff1555b3ddde",
+      "pdf_pages": 8,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P051",
+      "pilot_id": 51,
+      "title": "Generative AI in preanesthetic consultations: Effects on efficiency, documentation workload, quality, and physician–patient interaction: A simulation trial",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The intervention transcribes consultation audio and uses GPT-4 with a predefined unchanged prompt to generate a structured report; clinicians review the output.",
+      "limits": "Randomized simulation of a clinical documentation task, not an agent evaluation.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "Based on a predefined prompt",
+          "excerpt": "processed by a large language model (LLM) based on the GPT-4 architecture. Based on a predefined prompt (provided in the Supplementary Appendix), the system generated a structured medical report, which was made available through a web interface and could be transferred into the clinical information system. The prompt used in this s",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "remained unchanged",
+          "excerpt": "stem. The prompt used in this study was developed by the investigators and remained unchanged throughout the study period, ensuring consistency of generated output. The Isaac application uses a proprietary system- level prompt specifically designed for clinical contexts to guide style, structure, and content focus, while ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0133_Rahrisch_2026_generative_ai_in_preanesthetic_consultations_effects_on_efficiency_documentation_workload_quality_and_physicianpatient_in.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0133_Rahrisch_2026_generative_ai_in_preanesthetic_consultations_effects_on_efficiency_documentation_workload_quality_and_physicianpatient_in.pdf",
+      "markdown_sha256": "463b21f9494f57ea34a88f0c220c925326a1363a1826b7aa11b618b718df423e",
+      "pdf_sha256": "7dc7dc30a597a65bb53c2b042cfc34c90716731a971034e6eb850f1264b86e66",
+      "pdf_pages": 9,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P052",
+      "pilot_id": 52,
+      "title": "Assessing the Utility of ChatGPT Throughout the Entire Clinical Workflow: Development and Usability Study",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Researchers supply differential-diagnosis, testing, final-diagnosis and management prompts in a predetermined sequence. The model does not direct its own clinical information-gathering workflow.",
+      "limits": "Conversational history and successive prompts alone do not establish agentic control.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "each portion of the clinical workflow",
+          "excerpt": "oss patient age, gender, and acuity of clinical presentation. We presented each portion of the clinical workflow as a successive prompt to the model (differential diagnosis, diagnostic testing, final diagnosis, and clinical management questions were presented one after the other; Figure 1A). J Med Internet Res 2023 | vol. 25 | e48659 | p. 2",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 1,
+          "anchor": "successive prompt",
+          "excerpt": "ty of LLMs to assist in the full scope of iterative clinical reasoning via successive prompting, in effect acting as artificial physicians, has not yet been evaluated. Objective: This study aimed to evaluate ChatGPT’s capacity for ongoing clinical decision support via its performance on standardized clinical vignettes. M",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0134_Rao_2023_assessing_the_utility_of_chatgpt_throughout_the_entire_clinical_workflow_development_and_usability_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0134_Rao_2023_assessing_the_utility_of_chatgpt_throughout_the_entire_clinical_workflow_development_and_usability_study.pdf",
+      "markdown_sha256": "ea3b003be59bf29d603869b38f491e0edb8b7d43a85201412458cd3d2b42b1fc",
+      "pdf_sha256": "b9ce05dc3692e09a82fcbf36c03f0c540b0220f415ef3a791dc8d10c7b08da36",
+      "pdf_pages": 9,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P055",
+      "pilot_id": 55,
+      "title": "Systematic analysis of ChatGPT, Google search and Llama 2 for clinical decision support tasks",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The study compares prompted LLM recommendations with a separately performed Google search. Follow-up prompt refinement is investigator-directed, not an implemented agent workflow.",
+      "limits": "Clinical case benchmark, not excluded simply because it is a benchmark; the missing implemented agency is primary.",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "anchor": "Could there be other diagnoses",
+          "excerpt": "st hoc testing. At this observation, we reiterated and refined the prompt “Could there be other diagnoses, particularly matching the symptoms? ” after which GPT-4 proposed the right diagnosis. Interestingly, the manual Google search was superior and received almost perfect consensus score in this case. We believe that the condition’s",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 1,
+          "anchor": "Google search for comparison",
+          "excerpt": "d in a sub-study. For benchmarking the diagnostic task, we conduct a naïve Google search for comparison. Overall, GPT-4 performed best with superior performances over GPT-3·5 considering diagnosis and examination and superior performance over Google for diagnosis. Except for treatment, better performance on frequent vs rare disease",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0135_Sandmann_2024_systematic_analysis_of_chatgpt_google_search_and_llama_2_for_clinical_decision_support_tasks.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0135_Sandmann_2024_systematic_analysis_of_chatgpt_google_search_and_llama_2_for_clinical_decision_support_tasks.pdf",
+      "markdown_sha256": "634b387336e16f625b8a6f18c076b7d084d595c725c923b144523455aee32053",
+      "pdf_sha256": "9eb87fa89d7c8088e482a537ea5d973d995a38065ee096d10b4f1bb98bf1ac64",
+      "pdf_pages": 8,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P056",
+      "pilot_id": 56,
+      "title": "Benchmark evaluation of DeepSeek large language models in clinical decision-making",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "DeepSeek and comparator models answer standardized diagnosis/treatment prompts. Reasoning-model inference alone does not establish a clinical agent.",
+      "limits": "Retain the distinction between intrinsic reasoning and implemented tool/environment control.",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "anchor": "standardized prompting",
+          "excerpt": "-2 Methods The selection and processing of patient case reports as well as standardized prompting were performed as in our previous study by Sandmann et al.15. In summary, 1,020 manually written cases from German patient casebooks by Thieme and Elsevier were identified. Five clinical spe - cialties were considered: gynecology",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 1,
+          "anchor": "125 patient cases",
+          "excerpt": "y LLMs, including GPT-4o and Gemini-2.0 Flash Thinking Experimental. Using 125 patient cases with sufficient statistical power, covering a broad range of frequent and rare diseases, we found that DeepSeek models perform equally well and in some cases better than proprietary LLMs. Our study demonstrates that open-source L",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0136_Sandmann_2025_benchmark_evaluation_of_deepseek_large_language_models_in_clinical_decision_making.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0136_Sandmann_2025_benchmark_evaluation_of_deepseek_large_language_models_in_clinical_decision_making.pdf",
+      "markdown_sha256": "8ae08a03be6570f65b7e3bf2c2bd5cd9122b494ecfbe88e5bc1afffe5729fe9a",
+      "pdf_sha256": "32793105a1a2600696e90c2c458ca5907873114f69a7f9328b2ad6337c624306",
+      "pdf_pages": 11,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P057",
+      "pilot_id": 57,
+      "title": "Agentic AI for Clinical Decision Support: Real-Time Diagnosis, Triage, and Treatment Planning",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The report describes coordinated intake, diagnosis, triage and treatment agents, memory/API integration and human-review escalation, with an empirical synthetic-case comparison.",
+      "limits": "Retain as reported, with major reporting/authentication limitations: underlying foundation model/version and reproducible implementation are insufficiently specified. Reported empirical claims are not independently verified.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "Coordinator Agent:",
+          "excerpt": "lans while accounting for allergies, contraindications, and comorbidities. Coordinator Agent: Orchestrates workflow, memory synchronization, agent role hand -offs, and audit logging. Table 1. Summary of Agent Roles and Responsibilities Agent Type Primary Role Key Technologies Used Intake Agent Capture symptoms and structu",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 5,
+          "anchor": "Each metric was calculated over 150",
+          "excerpt": "(1–5) measuring trust, usability, and perceived helpfulness of the system. Each metric was calculated over 150 unique cases. For quantitative rigor, we computed means, standard deviations, and confidence intervals. Statistical significance of system differ ences was tested using a two-tailed t-test at α = 0.05. Golden et al. (2023) emphas",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0110_Sankara_Reddy_Thamma_2025_agentic_ai_for_clinical_decision_support_real_time_diagnosis_triage_and_treatment_planning.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0110_Sankara_Reddy_Thamma_2025_agentic_ai_for_clinical_decision_support_real_time_diagnosis_triage_and_treatment_planning.pdf",
+      "markdown_sha256": "69a4e9da3e200d8b4bc3a0b09d7a522f2d1627f623d33034943438bfd8617d5a",
+      "pdf_sha256": "ddfa3d646f8bac9b0fb8843b008d20bc7680010a03f28d3718e2e50c73e4e8e4",
+      "pdf_pages": 6,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P059",
+      "pilot_id": 59,
+      "title": "TRIAGE AGENT: Towards Better Multi-Agents Collaborations for Large Language Model-Based Clinical Triage",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The actual supplied paper is Lu et al. TRIAGE AGENT: heterogeneous clinical-role agents debate triage decisions with self-confidence/early stopping and clinical-case evaluations.",
+      "limits": "Filename/frontmatter say Schmidgall AgentClinic, but PDF and Markdown body contain Lu et al. TRIAGE AGENT. Code the supplied body; do not count AgentClinic as an additional report.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "Meng Lu",
+          "excerpt": "Multi-Agents Collaborations for Large Language Model-Based Clinical Triage Meng Lu♠, Brandon Ho♡, Dennis Ren♡, Xuan Wang♠∗ ♠Department of Computer Science, Virginia Tech, Blacksburg, V A, USA ♡Children’s National Hospital, Washington DC, USA (menglu,xuanw)@vt.edu; (bho2,dmren2)@childrensnational.org Abstract Th",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "Experiments on three ESI clinical triage test sets",
+          "excerpt": "re accurate triage and improving the timeliness of clinical interventions. Experiments on three ESI clinical triage test sets demonstrate that TRIAGE AGENT significantly improves zero-shot performance with GPT-3.5-turbo and GPT-4, reducing discordance rates by up to 10.84% and 18.42%, respectively. Additionally, we are the first to publicly release a cl",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0111_Lu_2024_triage_agent_towards_better_multi_agents_collaborations_for_large_language_model_based_clinical_triage.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0111_Lu_2024_triage_agent_towards_better_multi_agents_collaborations_for_large_language_model_based_clinical_triage.pdf",
+      "markdown_sha256": "4c73388ed91e812e349b136efae0666830ae9d3849ffec34a784bf2f7ccc77e3",
+      "pdf_sha256": "d6e22eb07a1959c62bac7516b3aa04258878aecb5f1b495dab703550f43880a1",
+      "pdf_pages": 18,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P063",
+      "pilot_id": 63,
+      "title": "AI in Dental Radiology—Improving the Efficiency of Reporting With ChatGPT: Comparative Study",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Students generate dental radiology reports with ChatGPT using a standardized checklist prompt. The implementation does not establish model-directed agent actions.",
+      "limits": "Educational participation is a secondary scope issue; the primary reason is the fixed prompted mechanism.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "standardized prompt derived from a diagnostic checklist",
+          "excerpt": "s and generating radiology reports manually or assisted by ChatGPT using a standardized prompt derived from a diagnostic checklist. Results: Reports generated by ChatGPT showed a high degree of textual similarity to reference reports; however, they often lacked critical diagnostic information typically included in reports authored by students. Despite this, ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "100 dental students",
+          "excerpt": "eports with those manually created by dental students. Methods: A total of 100 dental students were tasked with analyzing panoramic radiographs and generating radiology reports manually or assisted by ChatGPT using a standardized prompt derived from a diagnostic checklist. Results: Reports generated by ChatGPT showed a hig",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0137_Stephan_2024_ai_in_dental_radiologyimproving_the_efficiency_of_reporting_with_chatgpt_comparative_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0137_Stephan_2024_ai_in_dental_radiologyimproving_the_efficiency_of_reporting_with_chatgpt_comparative_study.pdf",
+      "markdown_sha256": "3242f5da998fd663e5ac7aeaad5260c6492a6275bf57f7bdd02a87253106af1f",
+      "pdf_sha256": "8df7ba115b96a889509fa469fc000e54c815c7be74fd54ca2ad0665018abe652",
+      "pdf_pages": 16,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P064",
+      "pilot_id": 64,
+      "title": "Collaboration between clinicians and vision–language models in radiology report generation",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Flamingo-CXR is a fine-tuned vision-language report generator with clinician assessment/editing. The evaluated generator does not establish agent-directed tools or reasoning coordination.",
+      "limits": "Preserve its human-AI error-complementarity findings in the broader feature test; they are not automatically eligible agent-study evidence.",
+      "evidence": [
+        {
+          "pdf_page": 2,
+          "anchor": "fine-tuning the Flamingo",
+          "excerpt": "accuracy. Results The Flamingo-CXR report generation model is developed by fine-tuning the Flamingo vision–language foundation model8 on the task of generating a radiology report for a chest X-ray (CXR), using training data from two large deidentified datasets of CXR images and the corresponding radiology reports: (1) the MIMIC",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "human radiologists",
+          "excerpt": "r the relevant previous methods. Disease classification in comparison with human radiologists For the IND1 dataset, Fig. 2a shows that the generated reports of our model are overall as accurate (in terms of the microaveraged F1 score) as one of the two radiologists in describing six clinical conditions in chest radiograph",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf",
+      "markdown_sha256": "aa7de7188e3b7f4a5729de359b0f8abb103746bbf86c0add66f7f64b5d15c043",
+      "pdf_sha256": "b950f9666b1999a4f3cbf1f557a55034bfca8af1a887027269117ce2e5449680",
+      "pdf_pages": 28,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P065",
+      "pilot_id": 65,
+      "title": "Quality of Clinical Notes Created by Ambient Listening Generative AI: Pragmatic Prospective Pilot Study",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The reported ambient scribe generates draft notes for physician review and quality scoring. No implemented clinical-time agent control is established.",
+      "limits": "Limited architecture disclosure means agent eligibility is not demonstrated; do not infer hidden commercial capabilities.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "capturing patient-physician conversations",
+          "excerpt": "ambient listening generative AI technology to generate draft notes [ 2,3], capturing patient-physician conversations during encounters and converting them to documentation that is reviewed, modified, and approved by the physician. To date, the literature related to AI scribes has signaled improvements in time per note for physicians, with a pot",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "reviewed, modified, and approved",
+          "excerpt": "nversations during encounters and converting them to documentation that is reviewed, modified, and approved by the physician. To date, the literature related to AI scribes has signaled improvements in time per note for physicians, with a potential for reducing workload and burnout [4,5]. While capitalizing on the potential benefits of ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0139_Taylor_2026_quality_of_clinical_notes_created_by_ambient_listening_generative_ai_pragmatic_prospective_pilot_study.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0139_Taylor_2026_quality_of_clinical_notes_created_by_ambient_listening_generative_ai_pragmatic_prospective_pilot_study.pdf",
+      "markdown_sha256": "4d19d491fbf58994af9193111517e1c072ba3ee234d9f66e349ba7f999948924",
+      "pdf_sha256": "231f4b5721a542b1b1bb39af2c96d5ec102a03086bafa855960a6375c6bd5457",
+      "pdf_pages": 9,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P066",
+      "pilot_id": 66,
+      "title": "Leave as Fast as You Can: Using Generative AI to Automate and Accelerate Hospital Discharge Reports",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The report mentions multi-agent prompting during development but does not specify a reproducible evaluated runtime controller, agent roles/interactions or conditional action mechanism for the deployed discharge-report service.",
+      "limits": "The clinical documentation evaluation is empirical. Exclude for an unestablished agentic mechanism, not because discharge summaries are non-clinical. Preserve all existing AD01 evidence unchanged.",
+      "evidence": [
+        {
+          "pdf_page": 5,
+          "anchor": "multi-agent frameworks tailored",
+          "excerpt": "mpting strategies, from patternstructured prompting configurations [34] to multi-agent frameworks tailored for specific sub-tasks in least-to-most and maieutic prompting approaches [35,36]. This approach aligns with the principles of design thinking, which advocate for flexibility, non-linear workflows, and iterative ideation to foste",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 7,
+          "anchor": "Upon clinician activation",
+          "excerpt": "ternal module, it seamlessly interfaces with hospital information systems. Upon clinician activation, the hospital software backend encrypts the clinical course and emergency report of the patient and transfers it securely to the AI-HDR tool. User interaction remains ---",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.pdf",
+      "markdown_sha256": "3b3c2acd86e08e8ceed3c9358bfb44588f515d15b10e46b53fd71c38cd82c344",
+      "pdf_sha256": "6232a29c396a17b12383e49109234339f6bd1cf23a6562ff0bc26968826d8082",
+      "pdf_pages": 19,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P067",
+      "pilot_id": 67,
+      "title": "Evaluating Patient and Professional Satisfaction and Documentation Time Reduction Through AI-Driven Automatic Clinical Note Generation in Primary Care: Proof-of-Concept Study",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The actual completed study uses Whisper and Claude note structuring with fixed prompt templates and physician review. No model-directed clinical agent is established.",
+      "limits": "Assess Fuster-Casanovas et al. 2026, DOI 10.2196/80549, as printed in the body, despite older protocol metadata in the filename/frontmatter. Do not exclude it as a protocol.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "Prompt templates and output constraints",
+          "excerpt": "5-haiku-20241022) via Amazon Bedrock with EU-based cross-region inference. Prompt templates and output constraints were defined prior to study initiation based on clinician feedback and internal real-world consultation examples and remained unchanged throughout the study period. End-to-end pipeline latency (from audio upload to draft note ava",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "remained unchanged throughout",
+          "excerpt": "ed on clinician feedback and internal real-world consultation examples and remained unchanged throughout the study period. End-to-end pipeline latency (from audio upload to draft note availability) was automatically logged and JMIR AI Fuster-Casanovas et al https://ai.jmir.org/2026/1/e80549 JMIR AI 2026 | vol. 5 | e80549 | p. 3 (pag",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.pdf",
+      "markdown_sha256": "9032ba463122539f9ed35ee7a8376d327c745d41fcd35f771a613c7a1f497b2e",
+      "pdf_sha256": "deca6462123ebbb602d64cd6a5e8cd4a450700bfbff39dd8d664be9b5dd948d4",
+      "pdf_pages": 12,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P070",
+      "pilot_id": 70,
+      "title": "Sparse Multi-Stage Expert-Agent Routing for Complex Clinical Reasoning",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Expert agents are adaptively activated as patient evidence changes, maintaining case state and memory; evaluation includes staged clinical cases and hospital MDT cases.",
+      "limits": "Separate reconstructed benchmarks, metric validation and the reported hospital-case evaluation; metadata/authenticity remains unverified.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "adaptively activates a sparse set",
+          "excerpt": "om multiple modalities, the framework maintains an evolving case state and adaptively activates a sparse set of medical expert agents, supported by expert-specific memory across stages. To evaluate free-text diagnostic conclusions beyond surface similarity, we further introduce ClinFEScore, a factaware semantic evaluation protocol for c",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "200 real hospital",
+          "excerpt": " controlled evaluation, we assess ClinFEScore and the routing framework on 200 real hospital multidisciplinary team (MDT) cases collected under ethics approval and data-use authorisation. The experiments show that sparse routing reduces consultation cost without sacrificing the factual quality of the final conclusion. Re",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0113_Xiang_2026_sparse_multi_stage_expert_agent_routing_for_complex_clinical_reasoning.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0113_Xiang_2026_sparse_multi_stage_expert_agent_routing_for_complex_clinical_reasoning.pdf",
+      "markdown_sha256": "24bd8adb7b420d7385fa457f953e33029bc7c6ca649a0fc37f3a6d2309dd8e3a",
+      "pdf_sha256": "87366a3dcc6f69a28fa7204d3b794370585945175f84a74a4806662ddf369958",
+      "pdf_pages": 14,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P072",
+      "pilot_id": 72,
+      "title": "From Passive to Proactive: A Hierarchical Multi-Agent Framework for Automated Medical Pre-Consultation",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "A controller dynamically schedules specialized consultation agents, checks task completion and directs patient history-taking/triage, with task and clinician evaluation.",
+      "limits": "Clinical pre-consultation simulation/benchmark evidence; do not equate task-completion scores with patient benefit.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "A Controller agent coordinates",
+          "excerpt": "eration (T4), withT 1–T3 further divided into 13 domain-specific subtasks. A Controller agent coordinates specialized agents through dynamic completion assessment, adaptive prompt generation, and hierarchical task management. The system was evaluated on 1,372 de-identified electronic health records a Chinese medical platform, with pe",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "Physician evaluation",
+          "excerpt": ".2% using agent-driven scheduling versus 93.1% with sequential processing. Physician evaluation (n=18) yielded mean scores of 4.56 for Chief Complaints, 4.48 for History of Present Illness, and 4.69 for Past History on a 5-point scale, with low inter-rater variability (SD<0.23). The system demonstrated robust cross-model ge",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0114_Yu_2025_from_passive_to_proactive_a_hierarchical_multi_agent_framework_for_automated_medical_pre_consultation.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0114_Yu_2025_from_passive_to_proactive_a_hierarchical_multi_agent_framework_for_automated_medical_pre_consultation.pdf",
+      "markdown_sha256": "78d274dd548427d662edacb1267c913d1aede1be46365a596e74bdbad4ca16f8",
+      "pdf_sha256": "ec976ad20223017ed818e4e6bae12f07d18fc1159b5d0d2648b2a882c96ec4fc",
+      "pdf_pages": 25,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P073",
+      "pilot_id": 73,
+      "title": "Do Mixed-Vendor Multi-Agent LLMs Improve Clinical Diagnosis?",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Distinct doctor agents revise patient-specific differential diagnoses through a supervised conversation; vendor composition is evaluated on rare-disease and diagnostic cases.",
+      "limits": "A fixed conversation protocol can still implement multi-agent reasoning. Keep this distinct from independent one-shot model outputs and human-authored prompt sequences.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "three doctor",
+          "excerpt": "e-Vendor, and Mixed-Vendor MultiAgent Conversation (MAC) frameworks. Using three doctor agents instantiated with o4-mini, Gemini-2.5-Pro, and Claude-4.5-Sonnet, we evaluate performance on RareBench and DiagnosisArena. Mixed-vendor configurations consistently outperform single-vendor counterparts, achieving state-of-",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "supervising agent",
+          "excerpt": "inical decision-making as a dialogue between three “doctor\" agents and one supervising agent. The process follows a fixed protocol: each doctor LLM proposes and revises ranked diagnosis lists in order, while the supervisor LLM monitors the discussion, provides feedback, and ultimately decides on the final output. Unlike ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf",
+      "markdown_sha256": "4fa01195e9dfa3a421b0af86385f00c22c88ac04fc21d192e2dc3277ba1db394",
+      "pdf_sha256": "f5fe6d71b7a7f335777f84625da300b1294dcbb0e803ef51b9d99d926a9e8252",
+      "pdf_pages": 18,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "P074",
+      "pilot_id": 74,
+      "title": "MedCollab: IBIS-Guided Multi-Agent Collaboration with Hierarchical Disease Relation Chains for Clinical Diagnosis",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Specialist and examination agents produce evidence-linked hypotheses; verifier feedback updates agent weights and drives iterative diagnostic consensus, evaluated on clinical cases.",
+      "limits": "Offline clinical diagnostic evaluation; metadata and reported performance are not independently authenticated.",
+      "evidence": [
+        {
+          "pdf_page": 7,
+          "anchor": "consensus process iterates",
+          "excerpt": "e preserving those grounded in patient evidence and medical knowledge. The consensus process iterates until the selected HDRC and final diagnosis remain unchanged for two consecutive rounds or the maximum number of deliberation rounds (T= 4) is reached. The final report is generated from the accepted IBIS tuples and the selected ",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 7,
+          "anchor": "curated 983 cases",
+          "excerpt": "le preserving cross-lingual comparability. (2) MIMIC-IV [8], from which we curated 983 cases. To ensure cross-dataset consistency, MIMIC-IV records were reformatted into a standardized clinical-case schema aligned with ClinicalBench. DeepSeek-V4-Pro was utilized as an auxiliary processing tool to map content to the targe",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0116_Zhan_2026_medcollab_ibis_guided_multi_agent_collaboration_with_hierarchical_disease_relation_chains_for_clinical_diagnosis.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0116_Zhan_2026_medcollab_ibis_guided_multi_agent_collaboration_with_hierarchical_disease_relation_chains_for_clinical_diagnosis.pdf",
+      "markdown_sha256": "4ada63c86590a6ee55a67c2c3844f17daaf8da2abb1e452fd8927d28df4d8237",
+      "pdf_sha256": "c0c56c92b7fd7ff15d575054a1e0577bb042ec23f323ad8905dfdfb50acec43c",
+      "pdf_pages": 13,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "R0342",
+      "pilot_id": 19,
+      "title": "Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "MedAgentBrief uses a fixed draft/refine/verify sequence over clinical notes. The reported FHIR retrieval and LangChain orchestration do not establish agent-selected actions or coordinated autonomous roles.",
+      "limits": "Prospective patient-specific documentation evaluation remains useful context. Self-labeling as agentic is insufficient under the same rule applied to other fixed pipelines.",
+      "evidence": [
+        {
+          "pdf_page": 3,
+          "anchor": "3-stage process",
+          "excerpt": "gallclinicalnotesinasingle-contextwindow,ourpipelineusesanagenticworkflow,a3-stageprocessthatiterativelybuildsandverifiesthesummary( Figure 1;eAppendix1in Supple- ment1).Thisapproachhasbeenassociatedwithimprovedfactualrecallcomparedwithsingle-pass prompting(presentingallnotestothemodelinasinglequerywithoutiterativeref",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "Nosubstantivepromptrevisions",
+          "excerpt": "rcecode,and predeploymentevaluationmetrics,havebeenpublishedseparately. 18 Nosubstantiveprompt revisionsweremadeduringthepilot.Theworkflowprocessesonlyfree-textclinicalnotes(eg, patienthistoryandphysicalanddailyprogressnotes)anddoesnotaccessstructureddata,suchas laboratoryresults,medicationlists,orflowsheetdata,fromtheelectronicheal",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.pdf",
+      "markdown_sha256": "60b75de8351905f6c5f164f57baeac23572e00eb8da9b489148eecf314403682",
+      "pdf_sha256": "b3775f39f2fa4b540408d5306cfd8a485be14afa615b18d290c1e34b22311e66",
+      "pdf_pages": 13,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "R0616",
+      "pilot_id": 47,
+      "title": "Large language model as clinical decision support system augments medication safety in 16 clinical specialties",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "Native and RAG-enhanced LLMs are evaluated for medication review, with the native Claude model selected for the intervention. An implemented agent controller is not established.",
+      "limits": "Patient-specific prescribing support is in scope clinically; the mechanism fails the agentic criterion.",
+      "evidence": [
+        {
+          "pdf_page": 4,
+          "anchor": "native) model was the adopted model",
+          "excerpt": "parative performance of different modes of delivery The Claude 3.5 Sonnet (native) model was the adopted model in LLM-CDSS due to the best overall performance during validation. There was no statistically significant differences in mean accuracy between different modes of care: co-pilot (pharmacist with LLM-CDSS), human only (pharmacist w",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 3,
+          "anchor": "We evaluated outputs from native LLMs",
+          "excerpt": "ary healthcare institution. Comparative performance of native and RAG-LLMs We evaluated outputs from native LLMs and retrieval augmented generation (RAG)-LLMs. Mean performance of all models were presented in Figure 1. Of the native models, Gemini Flash scored the lowest while Claude 3.5 Sonnet performed the best on Table 1. Demographics of",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0130_Ong_2025_large_language_model_as_clinical_decision_support_system_augments_medication_safety_in_16_clinical_specialties.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0130_Ong_2025_large_language_model_as_clinical_decision_support_system_augments_medication_safety_in_16_clinical_specialties.pdf",
+      "markdown_sha256": "f9e2dd2fe264f38b82b89ca53a47eea60f689b4d9fb34d2682d22fb4a7ac62a0",
+      "pdf_sha256": "75cce0a05bfca7570f86767e0663de978522d05d27d9018324f5fc959a8ca86e",
+      "pdf_pages": 31,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "R0736",
+      "pilot_id": 16,
+      "title": "Evaluating large language model workflows in clinical decision support for triage and referral and diagnosis",
+      "recommendation": "Retain",
+      "exclusion_code": null,
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The methods specify query decomposition, retrieval and repeated critique/refinement/retrieval; an LLM judges whether output is sufficient. This is conditional feedback control, not static RAG alone.",
+      "limits": "This supersedes the original RAG-only screening classification for this supplementary full-text assessment. Specialty labels partly use an LLM-derived reference; record that appraisal concern separately.",
+      "evidence": [
+        {
+          "pdf_page": 10,
+          "anchor": "iterative loops of critique",
+          "excerpt": " additional layer in the workflow tries to enhance the performance through iterative loops of critique, re finement, and retrieval. In these loops, the LLM evaluates the generated responses, identifies gaps or inaccuracies, and refines the output Fig. 7 | Flow diagram for the data preprocessing. This figure illustrates our data pr",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 11,
+          "anchor": "determine whether it was sufficient",
+          "excerpt": "as needed. We used an LLM to evaluate the output and determine whether it was sufficient for the given query. This iterative process intends to achieve higher accuracy alignment with the query, to create more precise and reliable outputs. Triage level evaluation framework The triage level is based on the Emergency Se",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/primary_agentic/md/R0009_Gaber_2025_evaluating_large_language_model_workflows_in_clinical_decision_support_for_triage_and_referral_and_diagnosis.md",
+      "pdf": "papers/non_reviews/primary_agentic/pdf/R0009_Gaber_2025_evaluating_large_language_model_workflows_in_clinical_decision_support_for_triage_and_referral_and_diagnosis.pdf",
+      "markdown_sha256": "0666a1c83978a76db3ce82e60bf548f8cb87029cc88d0cdb034249903bde4f8b",
+      "pdf_sha256": "1ede908c1b518af71cbb63360512a625bea6f4ac300d1e7efe7db22eafbc6c2a",
+      "pdf_pages": 14,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    },
+    {
+      "report_id": "R0854",
+      "pilot_id": 36,
+      "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+      "recommendation": "Exclude",
+      "exclusion_code": "E7",
+      "clinical_task": "Patient-specific clinical task or associated clinical documentation evaluation",
+      "empirical_evaluation": "Reported in supplied full report; not independently verified",
+      "finding": "The study reformats hepatitis guidelines and compares GPT-4 prompting/RAG configurations. Agent-directed clinical actions, conditional retrieval control or multi-agent reasoning are not established.",
+      "limits": "Guideline question-answering accuracy remains contextual evidence; high performance is not an eligibility criterion.",
+      "evidence": [
+        {
+          "pdf_page": 1,
+          "anchor": "prompt engineering",
+          "excerpt": "d LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering. Our framework involved guideline conversion into the best-structured format that can be ef ficiently processed by LLMs to provide the most accurate output. An ablation study was conducted to evaluate the impact of different form",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        },
+        {
+          "pdf_page": 2,
+          "anchor": "text-based lists",
+          "excerpt": "were formatted with a consistent structure and tables were re-formatted to text-based lists, accuracy further improved to 90.0% (vs. 43.0%; p < 0.001). Finally, the addition of custom prompt engineering led to an improvement in accuracy of 99.0% (vs. 43.0%; p < 0.001), with no further improvement despite few-shot learni",
+          "normalization": "Unicode NFKC, Markdown headings removed, whitespace collapsed"
+        }
+      ],
+      "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0128_Kresevic_2024_optimization_of_hepatological_clinical_guidelines_interpretation_by_large_language_models_a_retrieval_augmented_generati.md",
+      "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0128_Kresevic_2024_optimization_of_hepatological_clinical_guidelines_interpretation_by_large_language_models_a_retrieval_augmented_generati.pdf",
+      "markdown_sha256": "1b2e30e151d5e8cddf38b63bd9364aecd4a39e4d8728f72b98e06197559ce20e",
+      "pdf_sha256": "8e9ed482cb8f51d1576c45648ab640422ce943db71eec46e82ba7adf79af1dc2",
+      "pdf_pages": 9,
+      "assessment_method": "AI-assisted targeted full-text methods and evaluation assessment; no independent human adjudication or risk-of-bias score"
+    }
+  ]
+}

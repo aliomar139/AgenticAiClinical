@@ -1,35 +1,15 @@
 # Paper library
 
-For the current screening recommendations, open the [PRISMA paper groups](PRISMA/README.md): 87 provisional keeps, 25 recommended exclusions and four unclear reports. Each report has PDF and Markdown shortcuts; its original source files remain in the library.
-
-Choose a group below to find a source paper. Each group separates PDFs from Markdown text.
-
-```text
-papers/
-  reviews/
-    selected/       pdf/  md/
-    not_selected/   pdf/  md/
-  non_reviews/
-    clinical/       pdf/  md/
-    other/          pdf/  md/  source/
-  reference/
-    professor/
-    legacy/
-    earlier_studies/
-    duplicates/
-    versions/
-    imports/
-```
-
-| Group | Records | Meaning |
+| Collection | Records | How to use it |
 | --- | ---: | --- |
-| [Selected reviews](reviews/selected/README.md) | 28 | 27 clinical-review candidates plus one historical non-LLM survey. |
-| [Reviews not selected](reviews/not_selected/README.md) | 55 | Reference/context only; excluded review types do not contribute evidence. |
-| [Clinical research examples](non_reviews/clinical/README.md) | 46 | Provisional examples used for feature testing; extraction is unfinished. |
-| [Other candidates](non_reviews/other/README.md) | 20 | Other study types, methods and boundary cases; one HTML-only source. |
+| [Primary clinical agents](non_reviews/primary_agentic/README.md) | 116 | Selected primary extraction set. |
+| [Secondary clinical LLMs](non_reviews/secondary_clinical_llm/README.md) | 26 | 24 core secondary reports, one related model comparator and one hold. |
+| [Other research and context](non_reviews/other/README.md) | 63 | Outside the selected primary/secondary core sets. |
+| [Selected reviews](reviews/selected/README.md) | 28 | Framework-development review/context sources. |
+| [Reviews not selected](reviews/not_selected/README.md) | 62 | Background review collection. |
 
-Reviews help us choose features. Research papers help us test how well those features describe each study. A paper's current folder does not decide its final PRISMA inclusion or exclusion.
+The selected primary and secondary collection uses one file convention: `R####_Author_Year_short_title.pdf` and the matching `.md`. The sequential `R####` is a filename ID; [Paper_Library_Catalogue.json](Paper_Library_Catalogue.json) maps it to the original `current_report_id`, which remains the report ID for PRISMA and extraction. The title remains in the filename and index. Professor reference papers remain unchanged.
 
-Git shares the selected review and clinical-example PDF/text pairs, plus the candidate and context texts already shared. Other review PDFs, excluded review texts, other-candidate PDFs/HTML and reference downloads stay local. The folder guides and [library list](library_manifest.json) describe the full local collection.
+The [Paper_Library_Catalogue.json](Paper_Library_Catalogue.json) lists all canonical sources. The original 46-paper feature findings remain preserved even when a report belongs to a different review group now. Sources under reference/ are historical import material, not additional selected reports.
 
-See [project progress](../README.md), [feature definitions](../research/feature_definitions.md), [review collection](../research/review_selection.md) and [initial feature test results](../research/feature_test_results.md).
+[Current PRISMA selection](../outputs/Prisma/README.md) - [Extraction form and instructions](../outputs/feature_extraction/README.md)

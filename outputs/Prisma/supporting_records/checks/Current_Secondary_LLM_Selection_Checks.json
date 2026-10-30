@@ -1,0 +1,15 @@
+{
+  "assessed": 26,
+  "core_secondary_include": 24,
+  "related_lm_comparator": 1,
+  "implementation_hold": 1,
+  "no_numerical_cap": true,
+  "source_passages": 52,
+  "source_pairs_unchanged": true,
+  "scientific_feature_and_office_files_unchanged": true,
+  "primary_flow_unchanged": true,
+  "primary_reports": 116,
+  "project_core_reports": 140,
+  "links_verified": true,
+  "errors": []
+}

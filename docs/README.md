@@ -1,14 +1,10 @@
-# Documents and supporting tables
-
-Use [Proposed_comparison_dimensions.docx](Proposed_comparison_dimensions.docx) for the final five additions. Their findings are filled on **Proposed results** in the [framework workbook](../outputs/Feature_framework_and_paper_test.xlsx). Use the [PRISMA extraction template](../outputs/PRISMA/Paper_feature_extraction_template.xlsx) after paper selection.
+# Shareable taxonomy and review documents
 
 | File | Purpose |
 | --- | --- |
-| [Proposed_comparison_dimensions.docx](Proposed_comparison_dimensions.docx) | Final five additions, features to record, findings and source pages. |
-| [Review_dimensions_and_features.docx](Review_dimensions_and_features.docx) | Review-derived tables and diagram, followed by the five proposed additions. |
-| [Features_reported_in_reviews.xlsx](Features_reported_in_reviews.xlsx) | Recorded review values, with the five additions listed separately from review-frequency coding. |
-| [Review_scope_and_comparability.xlsx](Review_scope_and_comparability.xlsx) | Selected-review scope and a reference list of the five additions. |
+| [Clinical_AI_Taxonomy_Definitions.docx](Clinical_AI_Taxonomy_Definitions.docx) | Word explanation of the review-derived dimensions and current feature additions. |
+| [Five_Selected_Comparison_Features.docx](Five_Selected_Comparison_Features.docx) | Definitions and supported findings for AD01–AD05. |
+| [Review_Papers_Feature_Coverage.xlsx](Review_Papers_Feature_Coverage.xlsx) | Which taxonomy features are reported in the framework-development reviews. |
+| [Review_Papers_Scope_and_Comparability.xlsx](Review_Papers_Scope_and_Comparability.xlsx) | Review scope and limits on comparing coverage. |
 
-The supplied layouts are preserved. Unchanged originals are in `reference/`, including [the original proposal](reference/New_Dimensions_original.docx). Earlier proposals are historical. The current Word guide replaces the old New_Dimensions working copy.
-
-The selected collection has 27 clinical-review candidates and one historical survey used only for context. Blank review links mean unestablished, not absent. The proposed additions do not create new review-frequency counts or establish that their broad subjects were never mentioned.
+[reference/](reference/README.md) retains the original supplied templates as reference sources. Current documents are here at the top level. Enter new paper findings in the [extraction form](../outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx), not in the review-coverage workbooks.

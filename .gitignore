@@ -1,5 +1,8 @@
 # Local history and reference material
 /archive/
+**/history/
+**/backup/
+/tmp/
 /papers/reference/*
 !/papers/reference/README.md
 /HANDOFF.md
@@ -12,18 +15,18 @@
 /papers/reviews/not_selected/md/*
 /papers/non_reviews/other/pdf/
 /papers/non_reviews/other/source/
-!/papers/reviews/not_selected/md/Alshehri_2023_A_Precise_Survey_on_Multi-agent_in.md
-!/papers/reviews/not_selected/md/Dorri_2018_Multi-Agent_Systems_A_Survey.md
-!/papers/reviews/not_selected/md/Eguia_2024_Clinical_Decision_Support_and_Natural_Language.md
-!/papers/reviews/not_selected/md/Khan_2024_Frameworks_for_procurement_integration_monitoring_and.md
-!/papers/reviews/not_selected/md/Lam_2022_Randomized_Controlled_Trials_of_Artificial_Intelligence.md
-!/papers/reviews/not_selected/md/Ng_2025_Evaluating_the_performance_of_artificial_intelligence-based.md
-!/papers/reviews/not_selected/md/Nweke_2025_Multi-Agent_AI_Systems_in_Healthcare_A.md
-!/papers/reviews/not_selected/md/Perkins_2024_Improving_Clinical_Documentation_with_Artificial_Intelligence.md
-!/papers/reviews/not_selected/md/Wang_2023_Human-Centered_Design_and_Evaluation_of_AI-Empowered.md
-!/papers/reviews/not_selected/md/Yim_2024_Preliminary_Evidence_of_the_Use_of.md
-!/papers/reviews/not_selected/md/Yin_2021_Role_of_Artificial_Intelligence_Applications_in.md
-!/papers/reviews/not_selected/md/Yusuf_2025_A_Systematic_Review_of_Multi-Agent_Systems.md
+!/papers/reviews/not_selected/md/LIB0032_Alshehri_2023_a_precise_survey_on_multi_agent_in_medical_domains.md
+!/papers/reviews/not_selected/md/LIB0040_Dorri_2018_multi_agent_systems_a_survey.md
+!/papers/reviews/not_selected/md/LIB0041_Eguia_2024_clinical_decision_support_and_natural_language_processing_in_medicine_systematic_literature_review.md
+!/papers/reviews/not_selected/md/LIB0050_Khan_2024_frameworks_for_procurement_integration_monitoring_and_evaluation_of_artificial_intelligence_tools_in_clinical_settings_a_s.md
+!/papers/reviews/not_selected/md/LIB0052_Lam_2022_randomized_controlled_trials_of_artificial_intelligence_in_clinical_practice_systematic_review.md
+!/papers/reviews/not_selected/md/LIB0057_Ng_2025_evaluating_the_performance_of_artificial_intelligence_based_speech_recognition_for_clinical_documentation_a_systematic_revie.md
+!/papers/reviews/not_selected/md/LIB0059_Nweke_2025_multi_agent_ai_systems_in_healthcare_a_systematic_review_enhancing_clinical_decision_making.md
+!/papers/reviews/not_selected/md/LIB0062_Perkins_2024_improving_clinical_documentation_with_artificial_intelligence_a_systematic_review.md
+!/papers/reviews/not_selected/md/LIB0082_Wang_2023_human_centered_design_and_evaluation_of_ai_empowered_clinical_decision_support_systems_a_systematic_review.md
+!/papers/reviews/not_selected/md/LIB0086_Yim_2024_preliminary_evidence_of_the_use_of_generative_ai_in_health_care_clinical_services_systematic_narrative_review.md
+!/papers/reviews/not_selected/md/LIB0087_Yin_2021_role_of_artificial_intelligence_applications_in_real_life_clinical_practice_systematic_review.md
+!/papers/reviews/not_selected/md/LIB0089_Yusuf_2025_a_systematic_review_of_multi_agent_systems_in_healthcare_applications_challenges_and_strategic_approaches.md
 
 # Local agent, editor and environment settings
 /.agents/
