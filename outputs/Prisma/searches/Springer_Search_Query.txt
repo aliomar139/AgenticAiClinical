@@ -1,0 +1,10 @@
+SpringerLink Advanced Search
+Executed: 2026-10-29; 553 records before Open Access filtering and 212 after filtering.
+Filters: 2023-2026; Article and Conference paper; English; Open Access only.
+Limitation: SpringerLink did not search abstracts for this strategy, so agent terms were applied to titles; abstracts were added from Crossref or Europe PMC by DOI for screening.
+
+Title field:
+agentic OR "multi-agent" OR multiagent OR "AI agent" OR "AI agents" OR "autonomous agent" OR "retrieval-augmented generation" OR "retrieval augmented generation" OR "tool use" OR "tool-augmented"
+
+Keywords:
+("large language model" OR LLM OR ChatGPT OR "GPT-4") AND (clinical OR clinician OR patient OR hospital OR diagnosis OR triage OR "decision support")

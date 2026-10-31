@@ -12,7 +12,7 @@ Use **Proposed results** in the main workbook for the filled findings, and the [
 
 ## Research sequence
 
-We drew candidate features from 27 clinical-review candidates. One historical survey provides context only. We then tested how well the features describe 46 clinical research papers. These papers are a practice set; formal searching and PRISMA screening will determine the final included studies.
+The original feature-development exercise used 27 clinical-review candidates and one historical survey. The current active Related Work cohort is restricted to 23 systematic reviews and meta-analyses. We tested how well the retained features describe 46 clinical research papers. These papers are a practice set; formal searching and PRISMA screening will determine the final included studies.
 
 ## Current selection decision
 

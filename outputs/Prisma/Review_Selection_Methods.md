@@ -28,6 +28,12 @@ The 48 download pairs are separately accounted for in the merge ledger: seven du
 
 The old five-source account with 5,357 hits and 163 included studies is kept in history/ but is not used as audited search history. Actual retrieved sources have stable report IDs in the current register.
 
+## Review sources for Related Work and taxonomy comparison
+
+The active review-source cohort contains 23 systematic reviews and meta-analyses from 2023 onward: 20 systematic reviews and three systematic reviews with meta-analysis. Four broad surveys and Salem (2015) have moved to the not-selected review library. These review-source decisions do not change the primary-study PRISMA flow or its 116 included primary reports.
+
+The active taxonomy review-source map now excludes survey observations. Its 47 survey observations remain available in the excluded-source audit. No feature was removed: Code execution remains supported by the 46-paper primary-study pilot.
+
 ## Primary full-text exclusion reasons
 
 | Code | Reason | Reports |

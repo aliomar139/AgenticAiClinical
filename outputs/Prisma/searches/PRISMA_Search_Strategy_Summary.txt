@@ -1,0 +1,13 @@
+Search strategy summary
+
+The primary search targeted LLM agents, agentic systems, multi-agent systems, retrieval-augmented generation and tool use in clinical care. Concepts were adapted to each database syntax while keeping the same clinical and AI concepts. Searches were limited to English-language records dated 2023 through 2026.
+
+PubMed ran on 2026-10-28 and returned 868 records. The executed query used title/abstract terms and publication-type/title exclusions for reviews, systematic reviews, meta-analyses, editorials, letters, comments, surveys and scoping papers; it did not use MeSH terms.
+
+IEEE Xplore ran on 2026-10-28 in Command Search, searching All Metadata with Journals and Conferences selected. It returned 1,092 records.
+
+SpringerLink ran on 2026-10-29 using title and keyword fields because the interface did not search abstracts. The search returned 553 records before the Open Access filter and 212 afterward. DOI-linked abstracts were supplemented from Crossref or Europe PMC for screening.
+
+The three executed database searches returned 2,172 records: 868 PubMed, 1,092 IEEE Xplore and 212 SpringerLink. Before screening, 88 duplicates and nine other record types were removed, leaving 2,075 title-screened records. The recorded flow then reports 1,011 title exclusions, 1,064 abstract-screened records, 342 abstract exclusions and 467 records excluded under the agentic-only scope amendment.
+
+Scopus was not run because institutional access was unavailable; its query remains a documented plan, not a search result. The original search log is outputs/Prisma/supporting_records/searches/Search_Strategies_and_Export_Counts.xlsx. The current PRISMA flow counts reports, not confirmed unique investigations.

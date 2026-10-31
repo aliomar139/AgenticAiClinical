@@ -17,11 +17,11 @@ We started with review papers because each review brings together findings from 
 | --- | --- |
 | Learn from existing reviews | Identify the dimensions and features already discussed. Review sources and feature evidence are collected; some source/type checks and independent verification remain. |
 | Test the feature set | Use 46 research papers to see how well the features describe studies. This initial test and the agreed taxonomy are preserved, including unresolved evidence rather than invented values. |
-| Select and examine research papers | The primary search, selection records and secondary assessment are documented. We have 116 primary and 24 secondary core reports ready for extraction. The new selected-set extraction form is still blank. |
+| Select and examine research papers | The primary search, selection records and secondary assessment are documented. The selected-set extraction form is populated for 116 primary and 24 secondary core reports; all entries still need source verification. |
 | Compare coverage and assess additional features | AD01–AD05 are integrated into the taxonomy and forms, with targeted findings extracted. Whole-set comparisons, trends and research gaps still depend on completing extraction and appraisal. |
 | Write the review | Develop the methodology, results, related work, discussion, limitations, references and visuals. The complete SLR manuscript remains to be written; revise the abstract as findings become established. |
 
-The [selection methods](outputs/Prisma/Review_Selection_Methods.md) record the search and eligibility decisions, including later reassessments. We still need to align the assignment-facing protocol and Related Work list with the professor's SLR-only and 2023+ requirements. Keep review sources, primary agentic papers and secondary LLM findings distinguishable, including where multiple reports describe the same investigation.
+The [selection methods](outputs/Prisma/Review_Selection_Methods.md) record the search and eligibility decisions, including later reassessments. The active review cohort and comparison matrix now follow the professor's SLR-only and 2023+ requirements. Keep review sources, primary agentic papers and secondary LLM findings distinguishable, including where multiple reports describe the same investigation.
 
 ## Dimensions, features and values
 
@@ -55,13 +55,13 @@ The nine review-derived dimensions are supplemented by five final proposed compa
 
 The form has 66 comparison rows: 23 common and 43 specialized. This includes the 61 review-derived rows and five final proposed additions. Some rows group related features, so 66 is not a count of atomic features. All 89 original candidate records remain, alongside five new definitions, AD01–AD05. The PRISMA form provides 92 main component rows and two supplementary rows. Frequency of use and duration of each interaction remain supplementary because their eligible-review links are unestablished.
 
-The blank extraction form gives each component its own row: 87 original main-component rows plus five selected additions make 92 main rows, followed by two supplementary rows. This keeps separate values and evidence from being mixed together.
+The extraction form gives each component its own row: 87 original main-component rows plus five selected additions make 92 main rows, followed by two supplementary rows. This keeps separate values and evidence from being mixed together.
 
 Primary agents and secondary LLM applications use the same common fields, then the specialized sections that apply. Explainability is recorded through **Explanation of decisions**; reasoning quality is assessed separately. A model's displayed reasoning is not automatically a faithful explanation. Agent-only fields are Not applicable when they truly do not apply; insufficient architectural reporting remains Not established.
 
 ## Which review papers we used
 
-The framework-development library contains 28 sources: 27 clinical-review candidates and Salem's historical survey. Their original feature-development policy allowed systematic reviews, meta-analyses and surveys; this is broader than the professor's requested SLR-only Related Work list.
+The active review cohort contains 23 systematic reviews and meta-analyses published in 2023 or later. Four broad surveys and Salem's 2015 historical survey now sit in `papers/reviews/not_selected/`. Older survey observations remain in a separate audit field and do not support active feature selection.
 
 | Type | Meaning and use here |
 | --- | --- |
@@ -70,9 +70,9 @@ The framework-development library contains 28 sources: 27 clinical-review candid
 | Survey or narrative review | Gives a broader account of a field. Some surveys informed the original taxonomy, but they should not be presented as SLRs just because they are in the review library. Here, survey means a review article, not a questionnaire. |
 | Scoping review | Maps the breadth of evidence, concepts and gaps. Keep it distinct from the focused SLR we are preparing. |
 
-The original framework policy kept scoping, rapid, narrative and conceptual reviews, and reviews of unconfirmed type, outside active feature evidence. Review type and review quality still require separate checks. See [Review Paper Selection Criteria](research/Review_Paper_Selection_Criteria.md) for the original source list and decisions.
+The current active cohort excludes surveys, scoping, rapid, narrative and conceptual reviews, plus records without established systematic methods. Review type and review quality remain separate checks. See [Review Paper Selection Criteria](research/Review_Paper_Selection_Criteria.md) for the original source list and decisions.
 
-The assignment asks for publications from 2023 onward and a list of existing SLRs. All 140 core original-research reports have saved metadata years from 2023 through 2026, subject to the recorded metadata checks. Salem 2015 remains historical background, not an eligible entry in the requested 2023+ SLR list. We need to prepare that stricter list without silently rewriting the broader provenance of the taxonomy.
+The assignment asks for publications from 2023 onward and a list of existing SLRs. All 140 core original-research reports have saved metadata years from 2023 through 2026, subject to the recorded metadata checks. The strict 23-review cohort is documented separately from historical and non-systematic review sources.
 
 ## What we have done
 
@@ -92,7 +92,7 @@ research/                         Taxonomy, original pilot results and feature e
   evidence/                       Structured definitions, findings and source passages
   tools/prisma/                   Current register and flow rebuild scripts
 outputs/
-  feature_extraction/             Blank taxonomy extraction form and instructions
+  feature_extraction/             Populated taxonomy extraction workbook and instructions
   Prisma/                         Current flow, selection methods and secondary selection
     supporting_records/           Detailed registers, evidence, searches and checks
 docs/                             Shareable Word explanations and review-comparison workbooks
@@ -109,29 +109,29 @@ archive/                          Local migration snapshots and earlier versions
 | File | What it is for |
 | --- | --- |
 | [Clinical_AI_Taxonomy_and_Pilot_Results.xlsx](research/Clinical_AI_Taxonomy_and_Pilot_Results.xlsx) | Current features, definitions, decisions and evidence from the original 46-paper test. Start with Feature results; Proposed results contains AD01–AD05 findings. Preserve the historical evidence. |
-| [Clinical_AI_Feature_Extraction_Form.xlsx](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) | Blank form for the selected reports. Open Extraction at F1. Features are rows and paper/setup entries are columns; record the state, value/result and source page. |
+| [Clinical_AI_Feature_Extraction_Form.xlsx](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) | Populated working form for 140 core reports. Open Extraction at F1. Features are rows, canonical R#### reports are columns, and all status fields remain Not checked pending source verification. |
 | [Clinical_AI_Taxonomy_Definitions.docx](docs/Clinical_AI_Taxonomy_Definitions.docx) | Review-dimension tables and a diagram showing how dimensions group related features. |
 | [Five_Selected_Comparison_Features.docx](docs/Five_Selected_Comparison_Features.docx) | Definitions, component features, rules and findings for the five selected comparisons. |
-| [Review_Papers_Feature_Coverage.xlsx](docs/Review_Papers_Feature_Coverage.xlsx) | Values and descriptions recorded from the framework-development reviews. |
-| [Review_Papers_Scope_and_Comparability.xlsx](docs/Review_Papers_Scope_and_Comparability.xlsx) | What each review covers and how its scope supports or limits comparison. |
+| [Review_Papers_Feature_Coverage.xlsx](docs/Review_Papers_Feature_Coverage.xlsx) | 23-row systematic-review and meta-analysis comparison matrix plus a blank primary-study extraction skeleton. |
+| [Review_Papers_Scope_and_Comparability.xlsx](docs/Review_Papers_Scope_and_Comparability.xlsx) | Scope and comparability notes for the same 23 retained systematic reviews and meta-analyses. |
 | [PRISMA overview](outputs/Prisma/README.md) | Entry point to the current primary flow, methods, selection register, source records and evidence. |
 | [Secondary_Clinical_LLM_Selection.md](outputs/Prisma/Secondary_Clinical_LLM_Selection.md) | The secondary scope and all 26 assessment outcomes. There is no eight-paper limit. |
 | [Paper_Library_Catalogue.json](papers/Paper_Library_Catalogue.json) | Canonical file paths, source hashes and paper-group membership. |
 
 For detailed recording rules, read the [Clinical AI Taxonomy Guide](research/Clinical_AI_Taxonomy_Guide.md). [Pilot 46-Paper Feature Findings](research/Pilot_46_Paper_Feature_Findings.md) explains the initial test and its limits. The [five-feature evidence assessment](research/Five_Comparison_Features_Evidence.md) preserves the selected comparisons and their qualifications. The [research evidence guide](research/evidence/README.md), [paper library guide](papers/README.md) and [extraction instructions](outputs/feature_extraction/README.md) explain the supporting files.
 
-The selected primary and secondary papers use one filename pattern: `R####_Author_Year_short_title.pdf` with a matching `.md`. The Paper Library Catalogue maps each filename ID to its original report ID, which remains the ID for selection records and extraction. The [renaming map](outputs/Prisma/supporting_records/records/Workspace_File_Renaming_Map.md) resolves earlier filenames. Older generated versions live in ignored history/ or archive/; original search dates and publication years remain part of the provenance.
+The selected primary and secondary papers use one filename pattern: `R####_Author_Year_short_title.pdf` with a matching `.md`. The Paper Library Catalogue maps each filename ID to its report-register ID. The extraction workbook now displays canonical R#### filename IDs; review-comparison aliases R0143–R0165 map to the existing LIB#### review files. The [renaming map](outputs/Prisma/supporting_records/records/Workspace_File_Renaming_Map.md) resolves earlier filenames. Older generated versions live in ignored history/ or archive/; original search dates and publication years remain part of the provenance.
 
 ## What remains
 
 1. Align the assignment-facing documentation: prepare exactly two consolidated notes, Existing SLRs / Related Work and Original Research Papers / Contributions. Keep the SLR-only 2023+ list distinct from broader taxonomy-development sources, and state the primary/secondary scope and selection amendments clearly.
 2. Address collection and verification gaps honestly. Decide how to handle the unavailable Scopus search and inaccessible reports. ResearchGate account creation and author requests remain undocumented. Resolve flagged metadata and report-to-investigation relationships; do not report 140 documents as 140 unique studies.
-3. Record team responsibilities and begin extraction across all 140 core reports in the expanded blank form. Verify and reuse original pilot evidence where applicable; do not overwrite it or assume it completes the new set. Arrange separate-reader checking and suitable critical appraisal.
+3. Record team responsibilities and verify the populated extraction across all 140 core reports. Verify and reuse original pilot evidence where applicable; do not overwrite it or assume it completes the new set. Arrange separate-reader checking and suitable critical appraisal.
 4. Compare the extracted findings by clinical task, population, system type and evaluation setting. Keep primary agents, secondary LLMs and the related model comparator distinguishable. Develop patterns, charts and evidence-supported gaps; preserve the AD01–AD05 definitions and check prior coverage before claiming novelty.
 5. Write the SLR manuscript, including related work, methodology, results, discussion, contributions, limitations, references and visuals. The existing PRISMA diagram and taxonomy tables are supporting material, not a completed review or final synthesis.
 
 An evidence status distinguishes described, measured, explicitly absent, unreported, unclear and outside-scope information. A blank means unfinished work. Not reported does not prove absence, and Not applicable needs a reason. Showing reasoning does not prove explainability or clinical validity. Counts from incomplete checks do not establish prevalence across all clinical AI research.
 
-**The blank extraction form has 140 paper/setup columns (F–EO)** for all 116 primary and 24 secondary core reports. Use current report IDs while study linkage remains unresolved. P027 is a separate OPT-125M comparator; P030 remains held for implementation clarification.
+**The extraction form contains entries for 140 core reports (F–EO).** All 140 check statuses remain Not checked. Verify entries against source papers before treating extraction as complete. Use current report IDs while study linkage remains unresolved. P027 is a separate OPT-125M comparator; P030 remains held for implementation clarification.
 
-The user plans to complete feature extraction across all 140 core reports in the single workbook. No new extraction has been started yet.
+The next task is to source-check and correct the populated feature extraction across all 140 core reports.
