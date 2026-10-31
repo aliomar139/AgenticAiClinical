@@ -1,0 +1,90 @@
+[
+  {
+    "topic": "Diagnosis and clinical reasoning",
+    "primary": 24,
+    "secondary": 5,
+    "total": 29,
+    "tasks": "Diagnosis or assessment; Treatment planning",
+    "pdf_examples": [
+      "<b>R0005</b> Chen (2026): ClinVerse: A Realistic Multi-Agent Diagnostic Environment for Training...",
+      "<b>R0127</b> Korom (2025): AI-based Clinical Decision Support for Primary Care: A Real-World Study"
+    ]
+  },
+  {
+    "topic": "Triage, emergency and acute-care decisions",
+    "primary": 18,
+    "secondary": 0,
+    "total": 18,
+    "tasks": "Diagnosis or assessment; Treatment planning",
+    "pdf_examples": [
+      "<b>R0007</b> Wang (2026): Disparity Laundering: Consensus Without Fairness in Clinical...",
+      "<b>R0008</b> Cheng (2025): Collaborative Medical Triage under Uncertainty: A Multi-Agent Dynamic..."
+    ]
+  },
+  {
+    "topic": "Treatment planning and prescribing",
+    "primary": 14,
+    "secondary": 4,
+    "total": 18,
+    "tasks": "Treatment planning; Diagnosis or assessment",
+    "pdf_examples": [
+      "<b>R0004</b> Bai (2026): Consistent but Biased: Chair Personas Trade Noise for Bias in...",
+      "<b>R0082</b> Wang (2025): A multimodal LLM-agent framework for personalized clinical..."
+    ]
+  },
+  {
+    "topic": "Clinical prediction and screening",
+    "primary": 15,
+    "secondary": 3,
+    "total": 18,
+    "tasks": "Diagnosis or assessment; Clinical documentation",
+    "pdf_examples": [
+      "<b>R0001</b> Hu (2026): TIR-EC: Incentivizing Tool-Use Reinforcement Learning for Post-Arrival...",
+      "<b>R0016</b> Cui (2024): LLMs-based Few-Shot Disease Predictions using EHR: A Novel Approach..."
+    ]
+  },
+  {
+    "topic": "Clinical documentation, extraction and handoffs",
+    "primary": 9,
+    "secondary": 17,
+    "total": 26,
+    "tasks": "Clinical documentation; Diagnosis or assessment",
+    "pdf_examples": [
+      "<b>R0002</b> Vaidya (2026): MedPAO-VL: Interpretable and Protocol-Compliant Agent for Structured...",
+      "<b>R0003</b> Vaidya (2026): MedPAO-Assist: Edge-Deployable, Modality-Aware Agentic AI for Radiology..."
+    ]
+  },
+  {
+    "topic": "Patient communication, history taking and ongoing care",
+    "primary": 15,
+    "secondary": 0,
+    "total": 15,
+    "tasks": "Patient education or communication; Treatment planning",
+    "pdf_examples": [
+      "<b>R0015</b> Zhenzhu (2024): GPT-agents based on medical guidelines can improve the responsiveness...",
+      "<b>R0019</b> Hao (2025): Personalizing prostate cancer education for patients using an..."
+    ]
+  },
+  {
+    "topic": "Clinical calculations and device workflows",
+    "primary": 4,
+    "secondary": 0,
+    "total": 4,
+    "tasks": "Other clinical task; Medication safety",
+    "pdf_examples": [
+      "<b>R0039</b> Klang (2026): Orchestrated multi agents sustain accuracy under clinical-scale...",
+      "<b>R0067</b> Kumar (2024): An LLM-Powered Clinical Calculator Chatbot Backed by Verifiable..."
+    ]
+  },
+  {
+    "topic": "Clinical evidence retrieval and data access",
+    "primary": 1,
+    "secondary": 1,
+    "total": 2,
+    "tasks": "Diagnosis or assessment; Treatment planning",
+    "pdf_examples": [
+      "<b>R0081</b> Hu (2025): A self-correcting Agentic Graph RAG for clinical decision support in...",
+      "<b>R0128</b> Kresevic (2024): Optimization of hepatological clinical guidelines interpretation by..."
+    ]
+  }
+]

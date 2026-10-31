@@ -1,6 +1,11 @@
 ## Active extraction update, 31 October 2026
 
-Current extraction contains **130 reports (100 primary, 30 secondary)** and **46 comparison groups**, sorted by topic. The [detailed form](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) and [current doctor-format v2](outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx) implement the audit. See [cleanup decisions](research/relevance_audit/Extraction_Cleanup_Applied.md) for the archived records and complete feature mapping. Earlier references below to 140 reports, 116 primary or 94 active fields describe the pre-audit state; historical pilot results retain their original denominators. Full independent extraction checking remains pending.
+Current extraction contains **130 reports (100 primary, 30 secondary)** and **46 comparison groups**, sorted by topic.
+- [**Consolidated Visuals & PRISMA Dossier (11-Page PDF)**](outputs/current_visuals_and_prisma/Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf)
+- [**Complete Visuals, Figures & Source Tables Hub**](outputs/current_visuals_and_prisma/README.md)
+- [Reviewed outputs grouped by purpose](outputs/current_visuals_and_prisma/grouped/README.md) | [Review findings](outputs/current_visuals_and_prisma/Output_Review.md)
+- [Detailed extraction form](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) and [Doctor-format v2](outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx)
+- See [cleanup decisions](research/relevance_audit/Extraction_Cleanup_Applied.md) and [PRISMA count reconciliation](outputs/current_visuals_and_prisma/PRISMA_Reconciliation_and_Flow.md) for the archived records, 5 methods-only papers, and 5 eligibility holds. Historical 46-paper pilot results retain their original denominators. Full independent extraction checking remains pending.
 
 # Systematic review of clinical LLMs and AI agents
 
@@ -96,6 +101,7 @@ research/                         Taxonomy, original pilot results and feature e
   evidence/                       Structured definitions, findings and source passages
   tools/prisma/                   Current register and flow rebuild scripts
 outputs/
+  current_visuals_and_prisma/  Consolidated PDF, SVG/PNG figures, source tables & PRISMA flow
   feature_extraction/             Populated taxonomy extraction workbook and instructions
   Prisma/                         Current flow, selection methods and secondary selection
     supporting_records/           Detailed registers, evidence, searches and checks

@@ -2,6 +2,8 @@
 
 | File | Purpose |
 | --- | --- |
+| [Clinical_AI_Abstract_and_Introduction.docx](Clinical_AI_Abstract_and_Introduction.docx) | Word version of the working draft abstract and introduction with references. |
+| [Clinical_AI_Abstract_and_Introduction.md](Clinical_AI_Abstract_and_Introduction.md) | Markdown source of the working draft abstract and introduction. |
 | [Clinical_AI_Taxonomy_Definitions.docx](Clinical_AI_Taxonomy_Definitions.docx) | Word explanation of the review-derived dimensions and current feature additions. |
 | [Five_Selected_Comparison_Features.docx](Five_Selected_Comparison_Features.docx) | Definitions and supported findings for AD01–AD05. |
 | [Review_Papers_Feature_Coverage.xlsx](Review_Papers_Feature_Coverage.xlsx) | Which taxonomy features are reported in the framework-development reviews. |

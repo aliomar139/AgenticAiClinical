@@ -1,0 +1,303 @@
+[
+  {
+    "Stage": "Database Identification",
+    "Item": "PubMed records identified (2023-2026)",
+    "Count": 868,
+    "Status": "Documented",
+    "Source": "PubMed Search Records"
+  },
+  {
+    "Stage": "Database Identification",
+    "Item": "IEEE Xplore records identified (2023-2026)",
+    "Count": 1092,
+    "Status": "Documented",
+    "Source": "IEEE Search Records"
+  },
+  {
+    "Stage": "Database Identification",
+    "Item": "SpringerLink open access records identified",
+    "Count": 212,
+    "Status": "Documented",
+    "Source": "Springer Search Records"
+  },
+  {
+    "Stage": "Database Identification",
+    "Item": "Scopus database search",
+    "Count": "Not run",
+    "Status": "Not run (no institutional access)",
+    "Source": "Search Log"
+  },
+  {
+    "Stage": "Database Identification",
+    "Item": "Total database search records identified",
+    "Count": 2172,
+    "Status": "Audited",
+    "Source": "Search Strategies & Export Counts"
+  },
+  {
+    "Stage": "Database Deduplication",
+    "Item": "Duplicates removed before screening",
+    "Count": 88,
+    "Status": "Audited",
+    "Source": "Merge ledger"
+  },
+  {
+    "Stage": "Database Deduplication",
+    "Item": "Other record types / invalid removed",
+    "Count": 9,
+    "Status": "Audited",
+    "Source": "Merge ledger"
+  },
+  {
+    "Stage": "Database Screening",
+    "Item": "Records screened on title",
+    "Count": 2075,
+    "Status": "Audited",
+    "Source": "Title/Abstract Register"
+  },
+  {
+    "Stage": "Database Screening",
+    "Item": "Title exclusions (E1 659; E2 151; E3 64; E5 137)",
+    "Count": 1011,
+    "Status": "Audited",
+    "Source": "Title/Abstract Register"
+  },
+  {
+    "Stage": "Database Screening",
+    "Item": "Records screened on abstract",
+    "Count": 1064,
+    "Status": "Audited",
+    "Source": "Title/Abstract Register"
+  },
+  {
+    "Stage": "Database Screening",
+    "Item": "Abstract exclusions (incl. 4 screening duplicates)",
+    "Count": 342,
+    "Status": "Audited",
+    "Source": "Title/Abstract Register"
+  },
+  {
+    "Stage": "Database Screening",
+    "Item": "Scope exclusions (RAG-only non-agentic first pass)",
+    "Count": 467,
+    "Status": "Audited",
+    "Source": "Title/Abstract Register"
+  },
+  {
+    "Stage": "Database Retrieval",
+    "Item": "First-pass database reports sought",
+    "Count": 255,
+    "Status": "Audited",
+    "Source": "Retrieval Ledger"
+  },
+  {
+    "Stage": "Database Retrieval",
+    "Item": "Reopened database records from cross-checks",
+    "Count": 9,
+    "Status": "Audited (3 title, 3 abstract, 3 scope)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Database Retrieval",
+    "Item": "Total database reports sought",
+    "Count": 264,
+    "Status": "Audited (255 + 9)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Database Retrieval",
+    "Item": "Database reports not retrieved",
+    "Count": 134,
+    "Status": "Audited",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Database Eligibility",
+    "Item": "Database reports assessed for eligibility",
+    "Count": 130,
+    "Status": "Audited (264 - 134)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Database Eligibility",
+    "Item": "Database reports excluded on full text",
+    "Count": 42,
+    "Status": "Audited (E7 29, E2 5, E5 5, E3 2, E6 1)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Database Inclusion",
+    "Item": "Database reports included in historical primary",
+    "Count": 88,
+    "Status": "Audited (130 - 42)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Supplementary source entries (46 pilot + 48 downloads)",
+    "Count": 94,
+    "Status": "Audited",
+    "Source": "Supplementary Ledger"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Linked to database records (23) or repeated (1)",
+    "Count": 24,
+    "Status": "Audited",
+    "Source": "Supplementary Ledger"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Additional reports tracked to review",
+    "Count": 70,
+    "Status": "Audited (94 - 24)",
+    "Source": "Supplementary Ledger"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Other-source reports not retrieved",
+    "Count": 1,
+    "Status": "Audited (incomplete preview)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Other-source reports assessed for eligibility",
+    "Count": 69,
+    "Status": "Audited (70 - 1)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Other-source reports excluded on full text",
+    "Count": 41,
+    "Status": "Audited (E7 18, E2 10, E5 9, E3 3, E4 1)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Other Sources",
+    "Item": "Other-source reports included in historical primary",
+    "Count": 28,
+    "Status": "Audited (69 - 41)",
+    "Source": "Decision Register"
+  },
+  {
+    "Stage": "Combined Historical Primary",
+    "Item": "Historical included primary reports",
+    "Count": 116,
+    "Status": "Historical cohort (88 DB + 28 Other)",
+    "Source": "All Decisions JSON"
+  },
+  {
+    "Stage": "Purposive Secondary Candidates",
+    "Item": "Candidates assessed for clinical LLM comparison",
+    "Count": 26,
+    "Status": "Audited",
+    "Source": "Secondary Assessment"
+  },
+  {
+    "Stage": "Purposive Secondary Candidates",
+    "Item": "Core secondary clinical LLM reports",
+    "Count": 24,
+    "Status": "Pre-audit baseline",
+    "Source": "Secondary Assessment"
+  },
+  {
+    "Stage": "Purposive Secondary Candidates",
+    "Item": "Related language-model comparator (P027 OPT-125M)",
+    "Count": 1,
+    "Status": "Retained separately",
+    "Source": "Secondary Assessment"
+  },
+  {
+    "Stage": "Purposive Secondary Candidates",
+    "Item": "Held for implementation clarification (P030 GPT-4o)",
+    "Count": 1,
+    "Status": "Held separately",
+    "Source": "Secondary Assessment"
+  },
+  {
+    "Stage": "31-Oct-2026 Audit Reconciled Primary",
+    "Item": "Historical primary reports audited",
+    "Count": 116,
+    "Status": "Reconciled base",
+    "Source": "Extraction Cleanup Applied"
+  },
+  {
+    "Stage": "31-Oct-2026 Audit Reconciled Primary",
+    "Item": "Retained in active primary clinical-agent cohort",
+    "Count": 100,
+    "Status": "Active primary",
+    "Source": "Current Extraction Cohort"
+  },
+  {
+    "Stage": "31-Oct-2026 Audit Reconciled Primary",
+    "Item": "Transferred from primary to secondary comparison",
+    "Count": 6,
+    "Status": "Moved to secondary",
+    "Source": "Relevance Audit CSV"
+  },
+  {
+    "Stage": "31-Oct-2026 Audit Reconciled Primary",
+    "Item": "Removed: Methods/background only",
+    "Count": 5,
+    "Status": "Excluded from clinical synthesis",
+    "Source": "Relevance Audit CSV"
+  },
+  {
+    "Stage": "31-Oct-2026 Audit Reconciled Primary",
+    "Item": "Removed: Held for scope/implementation clarification",
+    "Count": 5,
+    "Status": "Unresolved eligibility hold",
+    "Source": "Relevance Audit CSV"
+  },
+  {
+    "Stage": "31-Oct-2026 Audit Reconciled Secondary",
+    "Item": "Active secondary comparison reports (24 core + 6 transferred)",
+    "Count": 30,
+    "Status": "Active secondary",
+    "Source": "Current Extraction Cohort"
+  },
+  {
+    "Stage": "Active Extraction Cohort",
+    "Item": "Total active research reports in synthesis",
+    "Count": 130,
+    "Status": "100 Primary + 30 Secondary",
+    "Source": "Current Extraction Cohort"
+  },
+  {
+    "Stage": "Separate Evidence Cohorts",
+    "Item": "Systematic reviews & meta-analyses (2023+)",
+    "Count": 23,
+    "Status": "Separate Related Work cohort",
+    "Source": "Doctor Format Review Values"
+  },
+  {
+    "Stage": "Separate Evidence Cohorts",
+    "Item": "Methods/background papers preserved",
+    "Count": 5,
+    "Status": "Preserved outside clinical synthesis",
+    "Source": "Removed from Active Extraction"
+  },
+  {
+    "Stage": "Separate Evidence Cohorts",
+    "Item": "Eligibility holds pending resolution (5 primary + 1 secondary)",
+    "Count": 6,
+    "Status": "Unresolved eligibility",
+    "Source": "Removed from Active Extraction"
+  },
+  {
+    "Stage": "Unresolved Investigation Linkage",
+    "Item": "Confirmed unique clinical investigations / trials",
+    "Count": "Unresolved",
+    "Status": "Report-to-study linkage pending",
+    "Source": "PRISMA Record Limits"
+  },
+  {
+    "Stage": "Unresolved Independent Extraction",
+    "Item": "Independently verified extraction reports",
+    "Count": 0,
+    "Status": "130/130 Not checked; Checked by blank",
+    "Source": "Doctor Format Workbook"
+  }
+]

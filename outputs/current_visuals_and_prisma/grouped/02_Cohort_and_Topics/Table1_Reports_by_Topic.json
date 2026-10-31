@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Diagnosis and clinical reasoning",
+    "short_topic": "Diagnosis & Reasoning",
+    "primary_reports": 24,
+    "secondary_reports": 5,
+    "total_reports": 29,
+    "percent_of_cohort": 22.31,
+    "denominator": 130
+  },
+  {
+    "topic": "Clinical documentation, extraction and handoffs",
+    "short_topic": "Documentation & Handoffs",
+    "primary_reports": 9,
+    "secondary_reports": 17,
+    "total_reports": 26,
+    "percent_of_cohort": 20.0,
+    "denominator": 130
+  },
+  {
+    "topic": "Triage, emergency and acute-care decisions",
+    "short_topic": "Triage & Acute Care",
+    "primary_reports": 18,
+    "secondary_reports": 0,
+    "total_reports": 18,
+    "percent_of_cohort": 13.85,
+    "denominator": 130
+  },
+  {
+    "topic": "Treatment planning and prescribing",
+    "short_topic": "Treatment & Prescribing",
+    "primary_reports": 14,
+    "secondary_reports": 4,
+    "total_reports": 18,
+    "percent_of_cohort": 13.85,
+    "denominator": 130
+  },
+  {
+    "topic": "Clinical prediction and screening",
+    "short_topic": "Prediction & Screening",
+    "primary_reports": 15,
+    "secondary_reports": 3,
+    "total_reports": 18,
+    "percent_of_cohort": 13.85,
+    "denominator": 130
+  },
+  {
+    "topic": "Patient communication, history taking and ongoing care",
+    "short_topic": "Patient Communication",
+    "primary_reports": 15,
+    "secondary_reports": 0,
+    "total_reports": 15,
+    "percent_of_cohort": 11.54,
+    "denominator": 130
+  },
+  {
+    "topic": "Clinical calculations and device workflows",
+    "short_topic": "Calculations & Devices",
+    "primary_reports": 4,
+    "secondary_reports": 0,
+    "total_reports": 4,
+    "percent_of_cohort": 3.08,
+    "denominator": 130
+  },
+  {
+    "topic": "Clinical evidence retrieval and data access",
+    "short_topic": "Evidence Retrieval & Access",
+    "primary_reports": 1,
+    "secondary_reports": 1,
+    "total_reports": 2,
+    "percent_of_cohort": 1.54,
+    "denominator": 130
+  }
+]

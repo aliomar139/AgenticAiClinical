@@ -1,0 +1,9 @@
+topic,short_topic,primary_reports,secondary_reports,total_reports,percent_of_cohort,denominator
+Diagnosis and clinical reasoning,Diagnosis & Reasoning,24,5,29,22.31,130
+"Clinical documentation, extraction and handoffs",Documentation & Handoffs,9,17,26,20.0,130
+"Triage, emergency and acute-care decisions",Triage & Acute Care,18,0,18,13.85,130
+Treatment planning and prescribing,Treatment & Prescribing,14,4,18,13.85,130
+Clinical prediction and screening,Prediction & Screening,15,3,18,13.85,130
+"Patient communication, history taking and ongoing care",Patient Communication,15,0,15,11.54,130
+Clinical calculations and device workflows,Calculations & Devices,4,0,4,3.08,130
+Clinical evidence retrieval and data access,Evidence Retrieval & Access,1,1,2,1.54,130

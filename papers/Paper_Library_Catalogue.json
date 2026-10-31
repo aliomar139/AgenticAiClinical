@@ -2750,9 +2750,9 @@
     },
     {
       "pilot_id": 64,
-      "title": "Collaboration between clinicians and vision–language models in radiology report generation",
+      "title": "Collaboration between clinicians and vision-language models in radiology report generation",
       "author": "Tanno",
-      "year": "2024",
+      "year": 2024,
       "group": "non_reviews/secondary_clinical_llm",
       "clinical_candidate": true,
       "role": "Clinical application",
@@ -7340,9 +7340,9 @@
       "extraction_audit_date": "2026-10-31"
     },
     {
-      "title": "AI-Based EMG Reporting: A Randomized Controlled Trial.",
+      "title": "AI-Based EMG Reporting: A Randomized Controlled Trial",
       "author": "Gorenshtein",
-      "year": "2025",
+      "year": 2025,
       "doi": "10.1007/s00415-025-13261-3",
       "group": "non_reviews/primary_agentic",
       "markdown": "papers/non_reviews/primary_agentic/md/R0092_Gorenshtein_2025_ai_based_emg_reporting_a_randomized_controlled_trial.md",
@@ -7934,9 +7934,9 @@
       "extraction_audit_date": "2026-10-31"
     },
     {
-      "title": "Collaboration between clinicians and vision–language models in radiology report generation",
+      "title": "Collaboration between clinicians and vision-language models in radiology report generation",
       "author": "Tanno",
-      "year": "2024",
+      "year": 2024,
       "doi": "10.1038/s41591-024-03302-1",
       "group": "non_reviews/secondary_clinical_llm",
       "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.md",
@@ -8628,9 +8628,9 @@
       "extraction_audit_date": "2026-10-31"
     },
     {
-      "title": "A multi-agent GraphRAG framework for pharmacotherapy safety verification in clinical decision support systems.",
-      "author": "Ryzhenko",
-      "year": "2026",
+      "title": "AI-Based EMG Reporting: A Randomized Controlled Trial",
+      "author": "Gorenshtein",
+      "year": 2025,
       "doi": "10.3389/fmed.2026.1898857",
       "group": "non_reviews/other",
       "markdown": "papers/non_reviews/other/md/R0092_Ryzhenko_2026_a_multi_agent_graphrag_framework_for_pharmacotherapy_safety_verification_in_clinical_decision_support_systems.md",
@@ -8648,9 +8648,9 @@
       "extraction_audit_date": "2026-10-31"
     },
     {
-      "title": "Swin-Qwen3: a three-stage vision-language framework for automated radiology report generation with multi-agent verification.",
-      "author": "Abdaoui",
-      "year": "2026",
+      "title": "Collaboration between clinicians and vision-language models in radiology report generation",
+      "author": "Tanno",
+      "year": 2024,
       "doi": "10.3389/fradi.2026.1875905",
       "group": "non_reviews/other",
       "markdown": "papers/non_reviews/other/md/R0138_Abdaoui_2026_swin_qwen3_a_three_stage_vision_language_framework_for_automated_radiology_report_generation_with_multi_agent_verificatio.md",

@@ -1,0 +1,6 @@
+code,feature,primary_yes,primary_nr,primary_unclear,primary_na,primary_pct_all,primary_pct_app,secondary_yes,secondary_nr,secondary_unclear,secondary_na,secondary_pct_all,secondary_pct_app,review_yes,review_total,total_active_yes,total_active_nr,total_active_unclear,total_active_na
+AD01,AD01: Clinical meaning preservation,10,75,3,12,10.0,11.36,8,20,0,2,26.67,28.57,0,23,18,95,3,14
+AD02,AD02: Human–AI error complementarity,0,82,1,17,0.0,0.0,1,27,0,2,3.33,3.57,0,23,1,109,1,19
+AD03,AD03: Model-provider diversity,4,79,4,13,4.0,4.6,1,27,0,2,3.33,3.57,0,23,5,106,4,15
+AD04,AD04: Scoring-method dependence,11,80,7,2,11.0,11.22,3,25,0,2,10.0,10.71,0,23,14,105,7,4
+AD05,AD05: Evaluator-context dependence,7,76,4,13,7.0,8.05,2,26,0,2,6.67,7.14,0,23,9,102,4,15
