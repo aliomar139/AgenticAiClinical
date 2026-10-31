@@ -1,6 +1,6 @@
 # Reviewed outputs by purpose
 
-Open the [combined dossier](../Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf) for the complete sequence, or choose a group below. The PRISMA and 46-feature pages retain their source aspect ratios and larger page sizes for legibility.
+Open the [combined dossier](../Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf) for the complete sequence, or choose a group below. The rebuilt PDF uses uniform A4 landscape pages and splits dense charts into readable panels.
 
 | Group | Contents |
 | --- | --- |

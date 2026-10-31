@@ -1,0 +1,92 @@
+{
+  "pages": 19,
+  "page_size": "A4 landscape",
+  "active_reports": 130,
+  "primary_reports": 100,
+  "secondary_reports": 30,
+  "review_reports": 23,
+  "comparison_groups": 46,
+  "component_to_code_comparisons": 5980,
+  "component_to_code_mismatches": 0,
+  "sections": [
+    "Current evidence and scope",
+    "PRISMA: historical selection routes",
+    "PRISMA: audit reconciliation",
+    "Clinical topics in the active cohort",
+    "Publication years in the selected cohort",
+    "Reporting coverage: groups 1-16",
+    "Reporting coverage: groups 17-32",
+    "Reporting coverage: groups 33-46",
+    "Topic-by-feature coverage: groups 1-16",
+    "Topic-by-feature coverage: groups 17-32",
+    "Topic-by-feature coverage: groups 33-46",
+    "Safety, oversight and outcome reporting",
+    "Five proposed comparison additions",
+    "Representative reports by clinical topic",
+    "Representative reports by clinical topic",
+    "Candidate synthesis questions and evidence",
+    "Candidate synthesis questions and evidence",
+    "Remaining methods work and limitations",
+    "Sources, conventions and validation"
+  ],
+  "charts": [
+    {
+      "kind": "routes",
+      "text_regions": 26
+    },
+    {
+      "kind": "topics",
+      "text_regions": 18
+    },
+    {
+      "kind": "years",
+      "text_regions": 23
+    },
+    {
+      "kind": "coverage",
+      "text_regions": 40
+    },
+    {
+      "kind": "coverage",
+      "text_regions": 40
+    },
+    {
+      "kind": "coverage",
+      "text_regions": 36
+    },
+    {
+      "kind": "heatmap",
+      "text_regions": 152
+    },
+    {
+      "kind": "heatmap",
+      "text_regions": 152
+    },
+    {
+      "kind": "heatmap",
+      "text_regions": 134
+    },
+    {
+      "kind": "safety",
+      "text_regions": 38
+    }
+  ],
+  "chart_labels": 659,
+  "layout": "Automatic flow layout; measured chart text regions checked for overlap and bounds",
+  "workbook_sha256": "ac3bc3053dc8ff221765a2be8b58d3811b45621714624810089f8b38565dce46",
+  "pdf_sha256": "ba7d39d0cebbb9debe4a578ce4064df2e7d7a3a554c5e81c8c945ddb579df5af",
+  "year_note": "R0018 first online 2025; volume 2026. R0138 first online 2024; issue 2025.",
+  "render_validation": {
+    "pages_rendered": 19,
+    "engine": "PyMuPDF",
+    "dpi": 108,
+    "out_of_bounds_text": 0,
+    "overlapping_text_lines": 0,
+    "embedded_raster_images": 0
+  },
+  "source_table_rows_verified": 121,
+  "visual_review": {
+    "pages_reviewed": 19,
+    "result": "Passed; all page renders inspected, including full-size coverage and heatmap samples"
+  }
+}

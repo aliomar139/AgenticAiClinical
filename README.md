@@ -1,7 +1,7 @@
 ## Active extraction update, 31 October 2026
 
 Current extraction contains **130 reports (100 primary, 30 secondary)** and **46 comparison groups**, sorted by topic.
-- [**Consolidated Visuals & PRISMA Dossier (11-Page PDF)**](outputs/current_visuals_and_prisma/Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf)
+- [**Consolidated Visuals & PRISMA Dossier (19-Page PDF)**](outputs/current_visuals_and_prisma/Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf)
 - [**Complete Visuals, Figures & Source Tables Hub**](outputs/current_visuals_and_prisma/README.md)
 - [Reviewed outputs grouped by purpose](outputs/current_visuals_and_prisma/grouped/README.md) | [Review findings](outputs/current_visuals_and_prisma/Output_Review.md)
 - [Detailed extraction form](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) and [Doctor-format v2](outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx)

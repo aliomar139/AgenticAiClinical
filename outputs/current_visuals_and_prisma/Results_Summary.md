@@ -50,7 +50,7 @@ Studies consistently describe setup parameters and baseline technical evaluation
 - Reference standard: 128/130 (98.5%)
 - Care setting: 124/130 (95.4%)
 - Output quality: 122/130 (93.8%)
-- Model and version: 121/130 (93.1%)
+- Model and version: 126/130 (96.9%)
 - Human oversight / accountability: 112/130 (86.2%)
 
 ### Translational and Governance Gaps (Sparse Reporting < 25%)

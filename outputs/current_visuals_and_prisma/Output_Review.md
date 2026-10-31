@@ -11,7 +11,7 @@ All 121 quantitative source-table rows match the current v2 workbook: topic coun
 - Tanno uses first online publication in 2024; its journal issue is 2025. Publisher record: https://www.nature.com/articles/s41591-024-03302-1 and PubMed: https://pubmed.ncbi.nlm.nih.gov/39511432/ . A consistent publication-year convention still needs to be checked across the complete corpus.
 - Topic examples now come from actual source titles and must belong to their displayed topic. Manually invented or misassigned representative labels were removed.
 - Zero mapped review coverage now means zero retained mappings; it does not prove complete novelty or literature-wide absence. Scoring-method differences no longer imply that a model deteriorated. Cohort-year counts no longer establish field-wide exponential growth.
-- PRISMA and 46-feature figures use larger PDF pages at their original aspect ratios, replacing compressed landscape images. Standalone figures remain available in PNG, SVG and PDF.
+- The rebuilt PDF uses uniform A4 landscape pages, wrapped tables and split vector-chart panels. Standalone figures remain available in PNG, SVG and PDF.
 
 ## Limits
 
@@ -20,3 +20,7 @@ This checks the output package against saved extraction and selection records, w
 ## Organization
 
 Start at [grouped outputs](grouped/README.md). Four folders pair figures with their source CSV/JSON and relevant notes. These are browsing copies; the original generator paths remain stable. `grouped/manifest.json` records their source paths and checksums.
+
+## Full PDF rebuild
+
+The consolidated report now contains 19 uniform A4 landscape pages. Charts are drawn as vector objects from the current workbook; dense coverage and heatmap sections span three pages each. Every page was rendered and visually reviewed. Automated checks found zero overlapping text lines and zero out-of-bounds text. All 5,980 grouped values were independently reaggregated from the detailed component evidence with zero mismatches; 121 source-table rows and the historical/audit PRISMA partition were checked. Details and file fingerprints are recorded in [PDF_Rebuild_Validation.json](PDF_Rebuild_Validation.json). R0018 keeps 2025 as its verified first-online year despite a 2026 volume footer.

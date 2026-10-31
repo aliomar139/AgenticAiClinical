@@ -138,7 +138,7 @@ def group():
         ('02_Cohort_and_Topics','Cohort and topics',[1,2],['Topic_Summary_Table.md']),
         ('03_Feature_Coverage','Feature coverage and outcomes',[3,4,5],[]),
         ('04_Research_Questions_and_Next_Steps','Research questions and next steps',[6],['Research_Gap_Table.md','Methodological_Tasks_Remaining.md'])]
-    grouped=OUT/'grouped';manifest=[];index=['# Reviewed outputs by purpose','','Open the [combined dossier](../Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf) for the complete sequence, or choose a group below. The PRISMA and 46-feature pages retain their source aspect ratios and larger page sizes for legibility.','','| Group | Contents |','| --- | --- |']
+    grouped=OUT/'grouped';manifest=[];index=['# Reviewed outputs by purpose','','Open the [combined dossier](../Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf) for the complete sequence, or choose a group below. The rebuilt PDF uses uniform A4 landscape pages and splits dense charts into readable panels.','','| Group | Contents |','| --- | --- |']
     for folder,label,nums,docs in categories:
         dest=grouped/folder;dest.mkdir(parents=True,exist_ok=True);files=[]
         for n in nums:
@@ -180,7 +180,7 @@ All {checks} quantitative source-table rows match the current v2 workbook: topic
 - Tanno uses first online publication in 2024; its journal issue is 2025. Publisher record: https://www.nature.com/articles/s41591-024-03302-1 and PubMed: https://pubmed.ncbi.nlm.nih.gov/39511432/ . A consistent publication-year convention still needs to be checked across the complete corpus.
 - Topic examples now come from actual source titles and must belong to their displayed topic. Manually invented or misassigned representative labels were removed.
 - Zero mapped review coverage now means zero retained mappings; it does not prove complete novelty or literature-wide absence. Scoring-method differences no longer imply that a model deteriorated. Cohort-year counts no longer establish field-wide exponential growth.
-- PRISMA and 46-feature figures use larger PDF pages at their original aspect ratios, replacing compressed landscape images. Standalone figures remain available in PNG, SVG and PDF.
+- The rebuilt PDF uses uniform A4 landscape pages, wrapped tables and split vector-chart panels. Standalone figures remain available in PNG, SVG and PDF.
 
 ## Limits
 
@@ -193,7 +193,7 @@ Start at [grouped outputs](grouped/README.md). Four folders pair figures with th
     (OUT/'Output_Review.md').write_text(review,encoding='utf8')
     p=OUT/'README.md';text=p.read_text(encoding='utf8')
     text=text.replace('publication-ready','reviewed').replace('print-ready','high-resolution')
-    text='> Reviewed and grouped: [Browse by purpose](grouped/README.md) | [Review findings and corrections](Output_Review.md). The PDF uses expanded pages for dense figures.\n\n'+text if 'Reviewed and grouped:' not in text else text
+    text='> Reviewed and grouped: [Browse by purpose](grouped/README.md) | [Review findings and corrections](Output_Review.md). The PDF uses uniform A4 pages and split panels for dense figures.\n\n'+text if 'Reviewed and grouped:' not in text else text
     p.write_text(text,encoding='utf8')
     print(f'PASS: {checks} quantitative table rows; grouped {len(manifest)} files into four categories.')
 
