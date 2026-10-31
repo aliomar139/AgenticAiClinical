@@ -1173,6 +1173,15 @@
   "taxonomy": "research/evidence/Active_Compact_Taxonomy.json",
   "workbooks": {
     "Clinical_AI_Feature_Extraction_Form.xlsx": "outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx",
-    "Clinical_AI_Doctor_Format_Yes_No_v2.xlsx": "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx"
+    "Clinical_AI_Doctor_Format_Yes_No_v2.xlsx": "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx"
+  },
+  "layout": {
+    "papers": "columns, F onward",
+    "dimensions": "column A, vertically merged and colored",
+    "features": "columns B:D, one row per group",
+    "content_guidance": "column E",
+    "detailed_feature_rows": "23:68",
+    "v2_feature_rows": "19:64",
+    "v2_coverage_count_rows": "14:17"
   }
 }

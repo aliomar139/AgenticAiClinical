@@ -1,6 +1,6 @@
 ## Active extraction update, 31 October 2026
 
-Current extraction contains **130 reports (100 primary, 30 secondary)** and **46 comparison groups**, sorted by topic. The [detailed form](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) and [current doctor-format v2](outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx) implement the audit. See [cleanup decisions](research/relevance_audit/Extraction_Cleanup_Applied.md) for the archived records and complete feature mapping. Earlier references below to 140 reports, 116 primary or 94 active fields describe the pre-audit state; historical pilot results retain their original denominators. Full independent extraction checking remains pending.
+Current extraction contains **130 reports (100 primary, 30 secondary)** and **46 comparison groups**, sorted by topic. The [detailed form](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) and [current doctor-format v2](outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx) implement the audit. See [cleanup decisions](research/relevance_audit/Extraction_Cleanup_Applied.md) for the archived records and complete feature mapping. Earlier references below to 140 reports, 116 primary or 94 active fields describe the pre-audit state; historical pilot results retain their original denominators. Full independent extraction checking remains pending.
 
 # Systematic review of clinical LLMs and AI agents
 

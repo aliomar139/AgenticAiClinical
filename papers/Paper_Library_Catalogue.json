@@ -9269,7 +9269,7 @@
     "held_from_prior_core": 5,
     "groups": 46,
     "cohort": "outputs/feature_extraction/Current_Extraction_Cohort.json",
-    "v2_workbook": "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx",
+    "v2_workbook": "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx",
     "note": "Physical folders and prior selection counts preserve provenance; active membership follows the cohort ledger. Unique investigations unresolved."
   }
 }

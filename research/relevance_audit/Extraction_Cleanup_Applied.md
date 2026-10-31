@@ -44,4 +44,9 @@ Current cohort: [Current_Extraction_Cohort.json](../../outputs/feature_extractio
 
 The previous 116-primary-report PRISMA outputs describe the selection before this audit. Within that set, the audit retains 100 primary, transfers six to the secondary comparison set, assigns five to methods/background and holds five for clarification. The prior 24 secondary reports remain, giving 30 secondary. Do not present the old PRISMA figure as the final flow for the 130-report extraction. A revised flow must show the pending branch and reconcile the original screening register; this cleanup does not invent final exclusions or independent adjudication.
 
-The original v2 filename was locked by Excel during export. The current edited workbook is `outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx`; the locked original remains the older version. Close Excel before replacing it.
+
+After Excel closed, the validated cleaned workbook replaced the original v2 filename. SHA-256 equality confirmed the copy; the temporary duplicate was removed.
+
+## Doctor-layout revision
+
+Both workbooks now follow the supplied template: dimensions merge vertically in column A, each feature occupies one row in columns B?D, and column E describes its components or content. Papers occupy columns F onward, with same-topic papers adjacent. Ten dimension colors distinguish the nine core dimensions and the research additions. V2 retains two sheets, 46 Yes/No groups, all metadata and numerical coverage formulas; its feature rows are 19?64. The detailed workbook retains feature rows 23?68. No extraction values or membership decisions changed during this layout revision. Pre-layout copies remain in `archive/2026-10-31_before_doctor_layout/`.
