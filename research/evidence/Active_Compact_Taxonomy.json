@@ -1,0 +1,591 @@
+{
+  "date": "2026-10-31",
+  "groups": [
+    {
+      "id": "G01",
+      "dimension": "Clinical purpose and users",
+      "name": "Care setting",
+      "components": [
+        "Care setting"
+      ],
+      "source_indices": [
+        1
+      ]
+    },
+    {
+      "id": "G02",
+      "dimension": "Clinical purpose and users",
+      "name": "Intended users",
+      "components": [
+        "Intended users"
+      ],
+      "source_indices": [
+        2
+      ]
+    },
+    {
+      "id": "G03",
+      "dimension": "Clinical purpose and users",
+      "name": "Patient population",
+      "components": [
+        "Patient population"
+      ],
+      "source_indices": [
+        3
+      ]
+    },
+    {
+      "id": "G04",
+      "dimension": "Clinical purpose and users",
+      "name": "Care stage and encounter",
+      "components": [
+        "Stages of care covered",
+        "Encounter type"
+      ],
+      "source_indices": [
+        11,
+        47
+      ]
+    },
+    {
+      "id": "G05",
+      "dimension": "Clinical input",
+      "name": "Data provenance",
+      "components": [
+        "Source of data or cases"
+      ],
+      "source_indices": [
+        18
+      ]
+    },
+    {
+      "id": "G06",
+      "dimension": "Clinical input",
+      "name": "Tested languages",
+      "components": [
+        "Tested languages"
+      ],
+      "source_indices": [
+        19
+      ]
+    },
+    {
+      "id": "G07",
+      "dimension": "Outputs and interaction",
+      "name": "Interaction and delivery",
+      "components": [
+        "Dialogue format",
+        "Delivery channel"
+      ],
+      "source_indices": [
+        25,
+        24
+      ]
+    },
+    {
+      "id": "G08",
+      "dimension": "Model and knowledge",
+      "name": "Model and version",
+      "components": [
+        "Model or product name and version"
+      ],
+      "source_indices": [
+        26
+      ]
+    },
+    {
+      "id": "G09",
+      "dimension": "Model and knowledge",
+      "name": "Model access",
+      "components": [
+        "Model openness"
+      ],
+      "source_indices": [
+        27
+      ]
+    },
+    {
+      "id": "G10",
+      "dimension": "Model and knowledge",
+      "name": "Prompting",
+      "components": [
+        "Prompt instructions and examples"
+      ],
+      "source_indices": [
+        28
+      ]
+    },
+    {
+      "id": "G11",
+      "dimension": "Model and knowledge",
+      "name": "Training and fine-tuning",
+      "components": [
+        "Model training or fine-tuning"
+      ],
+      "source_indices": [
+        29
+      ]
+    },
+    {
+      "id": "G12",
+      "dimension": "Model and knowledge",
+      "name": "Knowledge and retrieval",
+      "components": [
+        "Retrieval of external information",
+        "Knowledge sources"
+      ],
+      "source_indices": [
+        30,
+        31
+      ]
+    },
+    {
+      "id": "G13",
+      "dimension": "System and agents",
+      "name": "System architecture",
+      "components": [
+        "System structure",
+        "Agent framework",
+        "Agent roles and assigned tasks"
+      ],
+      "source_indices": [
+        32,
+        33,
+        35
+      ]
+    },
+    {
+      "id": "G14",
+      "dimension": "System and agents",
+      "name": "Agent collaboration",
+      "components": [
+        "How agents work together"
+      ],
+      "source_indices": [
+        36
+      ]
+    },
+    {
+      "id": "G15",
+      "dimension": "System and agents",
+      "name": "Planning",
+      "components": [
+        "Task steps and planning"
+      ],
+      "source_indices": [
+        38
+      ]
+    },
+    {
+      "id": "G16",
+      "dimension": "System and agents",
+      "name": "Memory",
+      "components": [
+        "Memory and how long it lasts"
+      ],
+      "source_indices": [
+        39
+      ]
+    },
+    {
+      "id": "G17",
+      "dimension": "System and agents",
+      "name": "Tool use",
+      "components": [
+        "Use of external tools",
+        "Specialist clinical tools",
+        "Code execution"
+      ],
+      "source_indices": [
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "id": "G18",
+      "dimension": "System and agents",
+      "name": "Correction during use",
+      "components": [
+        "Correction during system use"
+      ],
+      "source_indices": [
+        43
+      ]
+    },
+    {
+      "id": "G19",
+      "dimension": "Clinical integration",
+      "name": "Workflow fit",
+      "components": [
+        "Fit with clinical work"
+      ],
+      "source_indices": [
+        46
+      ]
+    },
+    {
+      "id": "G20",
+      "dimension": "Clinical integration",
+      "name": "Clinical record access / integration",
+      "components": [
+        "Reading or changing patient records",
+        "Integration with the clinical record system"
+      ],
+      "source_indices": [
+        44,
+        45
+      ]
+    },
+    {
+      "id": "G21",
+      "dimension": "Clinical integration",
+      "name": "Observed use / adoption",
+      "components": [
+        "Duration of use",
+        "Use and adoption"
+      ],
+      "source_indices": [
+        49,
+        52
+      ]
+    },
+    {
+      "id": "G22",
+      "dimension": "Clinical integration",
+      "name": "Implementation barriers",
+      "components": [
+        "Implementation barriers"
+      ],
+      "source_indices": [
+        53
+      ]
+    },
+    {
+      "id": "G23",
+      "dimension": "Study and evaluation",
+      "name": "Study design",
+      "components": [
+        "Study design"
+      ],
+      "source_indices": [
+        54
+      ]
+    },
+    {
+      "id": "G24",
+      "dimension": "Study and evaluation",
+      "name": "Evaluation sample",
+      "components": [
+        "Evaluation sample"
+      ],
+      "source_indices": [
+        55
+      ]
+    },
+    {
+      "id": "G25",
+      "dimension": "Study and evaluation",
+      "name": "Testing conditions",
+      "components": [
+        "Where and how testing occurred"
+      ],
+      "source_indices": [
+        56
+      ]
+    },
+    {
+      "id": "G26",
+      "dimension": "Study and evaluation",
+      "name": "Comparison condition",
+      "components": [
+        "Comparison condition"
+      ],
+      "source_indices": [
+        57
+      ]
+    },
+    {
+      "id": "G27",
+      "dimension": "Study and evaluation",
+      "name": "Reference standard",
+      "components": [
+        "Reference standard"
+      ],
+      "source_indices": [
+        58
+      ]
+    },
+    {
+      "id": "G28",
+      "dimension": "Study and evaluation",
+      "name": "Evaluation method",
+      "components": [
+        "Evaluation method"
+      ],
+      "source_indices": [
+        59
+      ]
+    },
+    {
+      "id": "G29",
+      "dimension": "Study and evaluation",
+      "name": "Independent data / site testing",
+      "components": [
+        "Testing on new data or at another site"
+      ],
+      "source_indices": [
+        60
+      ]
+    },
+    {
+      "id": "G30",
+      "dimension": "Outcomes",
+      "name": "Output quality",
+      "components": [
+        "Correctness",
+        "Clinical suitability",
+        "Completeness",
+        "Reasoning quality"
+      ],
+      "source_indices": [
+        61,
+        62,
+        63,
+        65
+      ]
+    },
+    {
+      "id": "G31",
+      "dimension": "Outcomes",
+      "name": "Consistency",
+      "components": [
+        "Consistency of generated answers"
+      ],
+      "source_indices": [
+        64
+      ]
+    },
+    {
+      "id": "G32",
+      "dimension": "Outcomes",
+      "name": "Communication / readability",
+      "components": [
+        "Readability",
+        "Communication quality"
+      ],
+      "source_indices": [
+        66,
+        67
+      ]
+    },
+    {
+      "id": "G33",
+      "dimension": "Outcomes",
+      "name": "Task / tool performance",
+      "components": [
+        "Correct use of tools",
+        "Task completion"
+      ],
+      "source_indices": [
+        68,
+        69
+      ]
+    },
+    {
+      "id": "G34",
+      "dimension": "Outcomes",
+      "name": "Efficiency / resource use",
+      "components": [
+        "System response time",
+        "Clinician time and workload",
+        "Cost"
+      ],
+      "source_indices": [
+        76,
+        70,
+        77
+      ]
+    },
+    {
+      "id": "G35",
+      "dimension": "Outcomes",
+      "name": "User experience / wellbeing",
+      "components": [
+        "Usability",
+        "User experience",
+        "Clinician wellbeing"
+      ],
+      "source_indices": [
+        71,
+        72,
+        75
+      ]
+    },
+    {
+      "id": "G36",
+      "dimension": "Outcomes",
+      "name": "Patient evaluation",
+      "components": [
+        "Patient experience",
+        "Patient health outcomes"
+      ],
+      "source_indices": [
+        73,
+        74
+      ]
+    },
+    {
+      "id": "G37",
+      "dimension": "Safety and governance",
+      "name": "Human oversight / accountability",
+      "components": [
+        "Human review and control",
+        "Actions and required approval",
+        "Accountability"
+      ],
+      "source_indices": [
+        78,
+        37,
+        88
+      ]
+    },
+    {
+      "id": "G38",
+      "dimension": "Safety and governance",
+      "name": "Safety / recovery",
+      "components": [
+        "Safety checks and observed errors",
+        "Stopping or asking for clinical help",
+        "Failure recovery"
+      ],
+      "source_indices": [
+        80,
+        79,
+        81
+      ]
+    },
+    {
+      "id": "G39",
+      "dimension": "Safety and governance",
+      "name": "Privacy / consent / security",
+      "components": [
+        "Privacy",
+        "Consent for system use or recording",
+        "Security"
+      ],
+      "source_indices": [
+        82,
+        48,
+        83
+      ]
+    },
+    {
+      "id": "G40",
+      "dimension": "Safety and governance",
+      "name": "Fairness / access",
+      "components": [
+        "Fairness and access"
+      ],
+      "source_indices": [
+        84
+      ]
+    },
+    {
+      "id": "G41",
+      "dimension": "Safety and governance",
+      "name": "Explanation / traceability",
+      "components": [
+        "How decisions are explained",
+        "Links to supporting evidence",
+        "Record of actions"
+      ],
+      "source_indices": [
+        86,
+        85,
+        87
+      ]
+    },
+    {
+      "id": "G42",
+      "dimension": "Research additions",
+      "name": "AD01: Clinical meaning preservation",
+      "components": [
+        "Clinical meaning preservation"
+      ],
+      "source_indices": [
+        89
+      ]
+    },
+    {
+      "id": "G43",
+      "dimension": "Research additions",
+      "name": "AD02: Human–AI error complementarity",
+      "components": [
+        "Human–AI error complementarity"
+      ],
+      "source_indices": [
+        90
+      ]
+    },
+    {
+      "id": "G44",
+      "dimension": "Research additions",
+      "name": "AD03: Model-provider diversity",
+      "components": [
+        "Model-provider diversity"
+      ],
+      "source_indices": [
+        91
+      ]
+    },
+    {
+      "id": "G45",
+      "dimension": "Research additions",
+      "name": "AD04: Scoring-method dependence",
+      "components": [
+        "Scoring-method dependence"
+      ],
+      "source_indices": [
+        92
+      ]
+    },
+    {
+      "id": "G46",
+      "dimension": "Research additions",
+      "name": "AD05: Evaluator-context dependence",
+      "components": [
+        "Evaluator-context dependence"
+      ],
+      "source_indices": [
+        93
+      ]
+    }
+  ],
+  "aggregation": "Any Yes -> Yes; all N/A -> N/A; all applicable No -> No; otherwise Unclear if any, else NR. Yes means at least one component, not all.",
+  "metadata_features": [
+    "Clinical specialty",
+    "Diagnosis or assessment",
+    "Treatment planning",
+    "Medication safety",
+    "Clinical documentation",
+    "Patient education or communication",
+    "Follow-up or monitoring",
+    "Other clinical task",
+    "Free-text input",
+    "Structured patient data",
+    "Medical images",
+    "Physiological signals",
+    "Audio input",
+    "Genetic data",
+    "Text response",
+    "Clinical document output",
+    "Structured output",
+    "Spoken output",
+    "Number of agents"
+  ],
+  "archived_features": [
+    "Frequency of use",
+    "Duration of each interaction"
+  ]
+}

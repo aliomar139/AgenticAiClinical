@@ -1,24 +1,9 @@
 # Feature extraction
 
-**Open [Clinical_AI_Feature_Extraction_Form.xlsx](Clinical_AI_Feature_Extraction_Form.xlsx), choose Extraction, and start at F1.** The rows are the agreed taxonomy; each paper or tested setup gets a column. Read How to fill inside the workbook.
+Open [Clinical_AI_Feature_Extraction_Form.xlsx](Clinical_AI_Feature_Extraction_Form.xlsx). Extraction contains 130 active reports: 100 primary and 30 secondary. Paper columns F:EE follow topic, then analysis group and stable ID. Topic is row 18; analysis group is row 19. The 46 comparison groups occupy rows 23–68. How to fill contains the group definitions and coding rules.
 
-## Which workbook does what
+Each grouped evidence cell retains component labels, original reporting states and page references. Reported tasks and input/output types occupy metadata rows 20–22. Missing reporting never implies absence. All check statuses remain Not checked and Checked by remains blank.
 
-| Workbook | Role |
-| --- | --- |
-| Clinical_AI_Feature_Extraction_Form.xlsx | Working form populated for 140 core reports. Paper columns are F through EO; all entries remain Not checked pending source verification. |
-| [Clinical_AI_Doctor_Format_Yes_No_v2.xlsx](../doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx) | Separate two-sheet version with papers as rows, Yes/No feature codes, numerical counts and explicit missing-evidence labels. Includes 23 reviews and 140 research reports. |
-| [Clinical_AI_Taxonomy_and_Pilot_Results.xlsx](../../research/Clinical_AI_Taxonomy_and_Pilot_Results.xlsx) | Definitions, decisions, evidence and historical 46-paper results. Preserve those results. |
+The [two-sheet doctor-format workbook](../doctor_format_v2/README.md) presents the same groups as Yes/No/NR/Unclear/N/A with numerical counts. Its Review values sheet also contains the 23 retained systematic reviews and meta-analyses. Counts measure reporting coverage; they are not quality scores.
 
-## Capacity
-
-The form has 140 populated paper/setup columns, F through EO, for the 116 primary and 24 secondary core reports. These use canonical R#### filename IDs; the catalogue retains their earlier selection-record IDs. Verify the canonical filename ID (R####) in each row 1 cell against the report register and source catalogue. P027 comparator and P030 hold are outside the 140 core reports.
-
-## Filling a column
-
-1. Verify the canonical R#### filename ID in row 1 against the report register and catalogue. Check that the PDF link in row 2 opens the matching source; complete reviewer/check details only as appropriate. Study linkage remains unresolved, so do not invent study IDs.
-2. Check the tested setup and paper details against the source, then verify common and applicable specialized features. Confirm each entry gives the value/result, reporting state and source page or section as the form instructs.
-3. For secondary papers, record LLM design, clinical workflow and evaluation. Agent-specific fields are Not applicable where absence is established; architecture that is not described is Not established. Preserve the five selected addition definitions.
-4. Keep Checked by blank and status Not checked until a separate reader verifies the source and values. Preserve missing evidence; do not infer it from the title or abstract.
-
-P027 is a related small-language-model comparator, outside the 140 core reports. P030 is held for implementation clarification. Their source files remain in the secondary library. Neither blocks extraction of the core set.
+Read the [applied cleanup record](../../research/relevance_audit/Extraction_Cleanup_Applied.md) for removed/held reports, topic totals, taxonomy reductions and source corrections. [Current_Extraction_Cohort.json](Current_Extraction_Cohort.json) controls active membership; physical library folders retain their historical locations. Original 94-field values remain in the local pre-cleanup archive. Preserve the historical 46-paper pilot workbook.

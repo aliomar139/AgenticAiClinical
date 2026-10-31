@@ -1,0 +1,1178 @@
+{
+  "date": "2026-10-31",
+  "active_primary": 100,
+  "active_secondary": 30,
+  "active_reports": 130,
+  "unique_studies": null,
+  "groups": 46,
+  "active": [
+    {
+      "id": "R0005",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "F",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0005_Chen_2026_clinverse_a_realistic_multi_agent_diagnostic_environment_for_training_and_evaluating_medical_agents.pdf"
+    },
+    {
+      "id": "R0010",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "G",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0010_Ge_2026_clinicalagents_multi_agent_orchestration_for_clinical_decision_making_with_dual_memory.pdf"
+    },
+    {
+      "id": "R0011",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "H",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0011_Hager_2024_evaluation_and_mitigation_of_the_limitations_of_large_language_models_in_clinical_decision_making.pdf"
+    },
+    {
+      "id": "R0031",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "I",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf"
+    },
+    {
+      "id": "R0036",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "J",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0036_Zhao_2026_an_autonomous_multimodal_ai_agent_for_evidence_grounded_ophthalmic_diagnosis.pdf"
+    },
+    {
+      "id": "R0047",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "K",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0047_Wu_2025_orchestrator_multi_agent_clinical_decision_support_system_for_secondary_headache_diagnosis_in_primary_care.pdf"
+    },
+    {
+      "id": "R0049",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "L",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf"
+    },
+    {
+      "id": "R0057",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "M",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf"
+    },
+    {
+      "id": "R0058",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "N",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf"
+    },
+    {
+      "id": "R0060",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "O",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf"
+    },
+    {
+      "id": "R0064",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "P",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf"
+    },
+    {
+      "id": "R0066",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "Q",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf"
+    },
+    {
+      "id": "R0070",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "R",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf"
+    },
+    {
+      "id": "R0071",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "S",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf"
+    },
+    {
+      "id": "R0072",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "T",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0072_Qi_2026_rarecollab_an_agentic_system_diagnosing_mendelian_disorders_with_integrated_phenotypic_and_molecular_evidence.pdf"
+    },
+    {
+      "id": "R0077",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "U",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0077_Ji_2026_early_diagnosis_of_axial_spondyloarthritis_in_primary_care_using_multi_agent_systems.pdf"
+    },
+    {
+      "id": "R0084",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "V",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0084_Gallingani_2025_agentic_generative_artificial_intelligence_system_for_classification_of_pathology_confirmed_primary_progressive_aphasi.pdf"
+    },
+    {
+      "id": "R0089",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "W",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf"
+    },
+    {
+      "id": "R0096",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "X",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf"
+    },
+    {
+      "id": "R0098",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "Y",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf"
+    },
+    {
+      "id": "R0104",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "Z",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0104_Adla_2026_enhancing_patient_care_with_ai_agents_integrating_advanced_chatbot_technologies_for_improved_healthcare_delivery.pdf"
+    },
+    {
+      "id": "R0113",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AA",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0113_Xiang_2026_sparse_multi_stage_expert_agent_routing_for_complex_clinical_reasoning.pdf"
+    },
+    {
+      "id": "R0115",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AB",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0115_Yuan_2026_do_mixed_vendor_multi_agent_llms_improve_clinical_diagnosis.pdf"
+    },
+    {
+      "id": "R0116",
+      "type": "Primary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AC",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0116_Zhan_2026_medcollab_ibis_guided_multi_agent_collaboration_with_hierarchical_disease_relation_chains_for_clinical_diagnosis.pdf"
+    },
+    {
+      "id": "R0127",
+      "type": "Secondary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AD",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0127_Korom_2025_ai_based_clinical_decision_support_for_primary_care_a_real_world_study.pdf"
+    },
+    {
+      "id": "R0134",
+      "type": "Secondary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AE",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0134_Rao_2023_assessing_the_utility_of_chatgpt_throughout_the_entire_clinical_workflow_development_and_usability_study.pdf"
+    },
+    {
+      "id": "R0135",
+      "type": "Secondary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AF",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0135_Sandmann_2024_systematic_analysis_of_chatgpt_google_search_and_llama_2_for_clinical_decision_support_tasks.pdf"
+    },
+    {
+      "id": "R0136",
+      "type": "Secondary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AG",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0136_Sandmann_2025_benchmark_evaluation_of_deepseek_large_language_models_in_clinical_decision_making.pdf"
+    },
+    {
+      "id": "R0142",
+      "type": "Secondary",
+      "topic": "Diagnosis and clinical reasoning",
+      "column": "AH",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0142_Wang_2025_llm_based_multi_agent_system_for_neuro_ophthalmic_diagnosis_and_personalized_treatment_planning.pdf"
+    },
+    {
+      "id": "R0007",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AI",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0007_Wang_2026_disparity_laundering_consensus_without_fairness_in_clinical_multi_agent_systems.pdf"
+    },
+    {
+      "id": "R0008",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AJ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0008_Cheng_2025_collaborative_medical_triage_under_uncertainty_a_multi_agent_dynamic_matching_approach.pdf"
+    },
+    {
+      "id": "R0009",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AK",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0009_Gaber_2025_evaluating_large_language_model_workflows_in_clinical_decision_support_for_triage_and_referral_and_diagnosis.pdf"
+    },
+    {
+      "id": "R0012",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AL",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0012_Han_2024_development_of_a_large_language_model_based_multi_agent_clinical_decision_support_system_for_korean_triage_and_acuity_scale_kt.pdf"
+    },
+    {
+      "id": "R0013",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AM",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0013_Ibrahim_2026_triagent_an_adaptive_multi_agent_architecture_for_crisis_clinical_decision_support_under_incomplete_information.pdf"
+    },
+    {
+      "id": "R0014",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AN",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0014_Liu_2025_multi_agent_self_triage_system_with_medical_flowcharts.pdf"
+    },
+    {
+      "id": "R0021",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AO",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0021_Iapascurta_V_2026_multi_agent_system_for_early_sepsis_management_support_a_follow_up_evaluation_study.pdf"
+    },
+    {
+      "id": "R0030",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AP",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0030_Li_2026_an_llm_enhanced_ai_agent_for_rapid_diagnosis_of_acute_aortic_dissection_in_multi_center_settings.pdf"
+    },
+    {
+      "id": "R0037",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AQ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0037_Yan_2026_a_multiagent_large_language_model_framework_for_emergency_treatment_recommendation_in_acute_ischemic_stroke_development_and_v.pdf"
+    },
+    {
+      "id": "R0040",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AR",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf"
+    },
+    {
+      "id": "R0052",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AS",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf"
+    },
+    {
+      "id": "R0056",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AT",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0056_Ekingen_2026_agentic_gpt_5_0_system_outperforms_standard_large_language_models_and_human_experts_in_critical_care_clinical_decision_ma.pdf"
+    },
+    {
+      "id": "R0063",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AU",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf"
+    },
+    {
+      "id": "R0076",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AV",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0076_Omar_2025_impact_of_patient_communication_style_on_agentic_ai_generated_clinical_advice_in_e_medicine.pdf"
+    },
+    {
+      "id": "R0109",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AW",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0109_Yan_2026_a_multi_agent_mllm_framework_for_imaging_grounded_treatment_recommendation_in_acute_ischemic_stroke.pdf"
+    },
+    {
+      "id": "R0110",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AX",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0110_Sankara_Reddy_Thamma_2025_agentic_ai_for_clinical_decision_support_real_time_diagnosis_triage_and_treatment_planning.pdf"
+    },
+    {
+      "id": "R0111",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AY",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0111_Lu_2024_triage_agent_towards_better_multi_agents_collaborations_for_large_language_model_based_clinical_triage.pdf"
+    },
+    {
+      "id": "R0114",
+      "type": "Primary",
+      "topic": "Triage, emergency and acute-care decisions",
+      "column": "AZ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0114_Yu_2025_from_passive_to_proactive_a_hierarchical_multi_agent_framework_for_automated_medical_pre_consultation.pdf"
+    },
+    {
+      "id": "R0004",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BA",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0004_Bai_2026_consistent_but_biased_chair_personas_trade_noise_for_bias_in_multi_agent_clinical_decisions.pdf"
+    },
+    {
+      "id": "R0006",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BB",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0006_Nusrat_2026_opengray_a_benchmark_for_evaluating_the_decisions_of_radiotherapy_planning_agents.pdf"
+    },
+    {
+      "id": "R0022",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BC",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf"
+    },
+    {
+      "id": "R0029",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BD",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0029_Zhang_2026_cdtd_agent_a_retrieval_augmented_multi_agent_digital_health_framework_for_integrated_diabetes_care_a_single_case_expert_rat.pdf"
+    },
+    {
+      "id": "R0032",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BE",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf"
+    },
+    {
+      "id": "R0033",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BF",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf"
+    },
+    {
+      "id": "R0041",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BG",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf"
+    },
+    {
+      "id": "R0046",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BH",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0046_Zoller_2026_clinical_decision_support_in_hematological_malignancies_using_a_case_grounded_ai_agent.pdf"
+    },
+    {
+      "id": "R0065",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BI",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf"
+    },
+    {
+      "id": "R0078",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BJ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0078_Liu_2026_llm_driven_collaborative_framework_for_knowledge_enhanced_cancer_pain_assessment_and_management.pdf"
+    },
+    {
+      "id": "R0080",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BK",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0080_Liu_2026_evomdt_a_self_evolving_multi_agent_system_for_structured_clinical_decision_making_in_multi_cancer.pdf"
+    },
+    {
+      "id": "R0094",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BL",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf"
+    },
+    {
+      "id": "R0100",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BM",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf"
+    },
+    {
+      "id": "R0103",
+      "type": "Primary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BN",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0103_Kochuiev_2026_an_agentic_ai_framework_for_integrated_decision_support_and_surgical_planning_in_intracerebral_hemorrhage.pdf"
+    },
+    {
+      "id": "R0082",
+      "type": "Secondary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BO",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf"
+    },
+    {
+      "id": "R0105",
+      "type": "Secondary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BP",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0105_Li_2026_ecorxagent_an_ai_agent_for_generating_economically_substitutable_prescriptions.pdf"
+    },
+    {
+      "id": "R0119",
+      "type": "Secondary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BQ",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0119_Benary_2023_leveraging_large_language_models_for_decision_support_in_personalized_oncology.pdf"
+    },
+    {
+      "id": "R0130",
+      "type": "Secondary",
+      "topic": "Treatment planning and prescribing",
+      "column": "BR",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0130_Ong_2025_large_language_model_as_clinical_decision_support_system_augments_medication_safety_in_16_clinical_specialties.pdf"
+    },
+    {
+      "id": "R0001",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BS",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0001_Hu_2026_incentivizing_tool_use_reinforcement_learning_for_post_arrival_emergency_care_prediction.pdf"
+    },
+    {
+      "id": "R0018",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BT",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf"
+    },
+    {
+      "id": "R0034",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BU",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0034_Li_2026_a_multidisciplinary_team_based_large_language_model_framework_for_predicting_postoperative_neurological_complications_in_acute.pdf"
+    },
+    {
+      "id": "R0035",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BV",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0035_Shang_2026_a_large_language_model_driven_multidisciplinary_ai_agent_system_predicts_delirium_in_emergency_critically_ill_patients.pdf"
+    },
+    {
+      "id": "R0042",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BW",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0042_Liu_2026_rescue_an_end_to_end_multi_agent_llm_system_for_proactive_rare_disease_patient_screening_in_the_ehr.pdf"
+    },
+    {
+      "id": "R0043",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BX",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0043_Shi_2026_pho_agents_a_large_language_model_powered_multi_agent_system_for_predicting_health_outcomes.pdf"
+    },
+    {
+      "id": "R0059",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BY",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf"
+    },
+    {
+      "id": "R0062",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "BZ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0062_Gallifant_2026_an_agentic_ai_system_enhances_clinical_detection_of_immunotherapy_toxicities_a_multi_phase_validation_study.pdf"
+    },
+    {
+      "id": "R0068",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CA",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf"
+    },
+    {
+      "id": "R0087",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CB",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf"
+    },
+    {
+      "id": "R0091",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CC",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf"
+    },
+    {
+      "id": "R0099",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CD",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0099_Chen_2025_enhancing_clinical_decision_making_integrating_multi_agent_systems_with_ethical_ai_governance.pdf"
+    },
+    {
+      "id": "R0101",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CE",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf"
+    },
+    {
+      "id": "R0108",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CF",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0108_Zeng_2026_trajonco_a_multi_agent_framework_for_temporal_reasoning_over_longitudinal_ehr_for_multi_cancer_early_detection.pdf"
+    },
+    {
+      "id": "R0112",
+      "type": "Primary",
+      "topic": "Clinical prediction and screening",
+      "column": "CG",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0112_Anderson_2026_agent_role_structure_and_operating_characteristics_in_large_language_model_clinical_classification_a_comparative_study_of.pdf"
+    },
+    {
+      "id": "R0016",
+      "type": "Secondary",
+      "topic": "Clinical prediction and screening",
+      "column": "CH",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf"
+    },
+    {
+      "id": "R0048",
+      "type": "Secondary",
+      "topic": "Clinical prediction and screening",
+      "column": "CI",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf"
+    },
+    {
+      "id": "R0079",
+      "type": "Secondary",
+      "topic": "Clinical prediction and screening",
+      "column": "CJ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf"
+    },
+    {
+      "id": "R0002",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CK",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0002_Vaidya_2026_medpao_vl_interpretable_and_protocol_compliant_agent_for_structured_radiology_report_generation.pdf"
+    },
+    {
+      "id": "R0023",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CL",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0023_Solages_2026_gllaucomed_a_secure_large_language_model_powered_agentic_workflow_for_automated_medication_extraction_from_free_text_glau.pdf"
+    },
+    {
+      "id": "R0027",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CM",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0027_Moll_2026_skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of_myeloma_records_at_expert_level_concordance.pdf"
+    },
+    {
+      "id": "R0028",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CN",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0028_Wu_2026_audiologist_guided_multimodal_ai_for_pure_tone_audiometry_and_tympanometry_interpretation_and_reporting.pdf"
+    },
+    {
+      "id": "R0038",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CO",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0038_Amagai_2026_pause_agents_a_clinician_in_the_loop_multi_agent_ai_pipeline_for_icu_to_ward_handoff_briefs.pdf"
+    },
+    {
+      "id": "R0050",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CP",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf"
+    },
+    {
+      "id": "R0053",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CQ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0053_Larsen_2026_extraction_of_human_phenotype_ontology_hpo_concepts_from_clinical_notes_utilizing_large_language_models_llm_with_model_con.pdf"
+    },
+    {
+      "id": "R0092",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CR",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0092_Gorenshtein_2025_ai_based_emg_reporting_a_randomized_controlled_trial.pdf"
+    },
+    {
+      "id": "R0106",
+      "type": "Primary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CS",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0106_Zeng_2026_quality_optimization_with_low_positive_factual_hallucination_for_the_hpi_in_hyperthyroidism_admission_notes_using_multi_agent.pdf"
+    },
+    {
+      "id": "R0003",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CT",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0003_Vaidya_2026_medpao_assist_edge_deployable_modality_aware_agentic_ai_for_radiology_report_structuring.pdf"
+    },
+    {
+      "id": "R0117",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CU",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0117_Balloch_2024_use_of_an_ambient_artificial_intelligence_tool_to_improve_quality_of_clinical_documentation.pdf"
+    },
+    {
+      "id": "R0118",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CV",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0118_Barak_Corren_2024_harnessing_the_power_of_generative_ai_for_clinical_summaries_perspectives_from_emergency_physicians.pdf"
+    },
+    {
+      "id": "R0120",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CW",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0120_Bundy_2024_can_the_administrative_loads_of_physicians_be_alleviated_by_ai_facilitated_clinical_documentation.pdf"
+    },
+    {
+      "id": "R0121",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CX",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0121_Gulegen_2026_ai_generated_documentation_of_psychiatric_interviews_a_proof_of_concept_study.pdf"
+    },
+    {
+      "id": "R0122",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CY",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0122_Grolleau_2026_physician_reported_safety_outcomes_of_ai_generated_hospital_course_summaries.pdf"
+    },
+    {
+      "id": "R0123",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "CZ",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0123_Heilmeyer_2026_implementation_outcomes_of_ai_documentation_support_in_routine_clinical_practice_a_non_randomized_controlled_trial.pdf"
+    },
+    {
+      "id": "R0125",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DA",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0125_Ju_2025_generative_ai_based_nursing_diagnosis_and_documentation_recommendation_using_virtual_patient_electronic_nursing_record_data.pdf"
+    },
+    {
+      "id": "R0129",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DB",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0129_Alvaro_de_la_Parra_2026_clinical_documentation_quality_in_routine_care_with_ai_scribe_support_a_largescale_spanish_analysis.pdf"
+    },
+    {
+      "id": "R0131",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DC",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0131_Palm_2025_assessing_the_quality_of_ai_generated_clinical_notes_validated_evaluation_of_a_large_language_model_ambient_scribe.pdf"
+    },
+    {
+      "id": "R0132",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DD",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0132_Park_2026_artificial_intelligence_generated_electronic_medical_record_summarization_in_breast_surgical_oncology.pdf"
+    },
+    {
+      "id": "R0133",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DE",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0133_Rahrisch_2026_generative_ai_in_preanesthetic_consultations_effects_on_efficiency_documentation_workload_quality_and_physicianpatient_in.pdf"
+    },
+    {
+      "id": "R0137",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DF",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0137_Stephan_2024_ai_in_dental_radiologyimproving_the_efficiency_of_reporting_with_chatgpt_comparative_study.pdf"
+    },
+    {
+      "id": "R0138",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DG",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0138_Tanno_2024_collaboration_between_clinicians_and_visionlanguage_models_in_radiology_report_generation.pdf"
+    },
+    {
+      "id": "R0139",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DH",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0139_Taylor_2026_quality_of_clinical_notes_created_by_ambient_listening_generative_ai_pragmatic_prospective_pilot_study.pdf"
+    },
+    {
+      "id": "R0140",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DI",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0140_Trejo_Omenaca_2025_leave_as_fast_as_you_can_using_generative_ai_to_automate_and_accelerate_hospital_discharge_reports.pdf"
+    },
+    {
+      "id": "R0141",
+      "type": "Secondary",
+      "topic": "Clinical documentation, extraction and handoffs",
+      "column": "DJ",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.pdf"
+    },
+    {
+      "id": "R0015",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DK",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf"
+    },
+    {
+      "id": "R0019",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DL",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0019_Hao_Y_2025_personalizing_prostate_cancer_education_for_patients_using_an_ehr_integrated_llm_agent.pdf"
+    },
+    {
+      "id": "R0024",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DM",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0024_Sakiyama_2026_planner_executor_style_multimodal_agentic_system_to_answer_patient_questions_in_lung_cancer_screening_ct.pdf"
+    },
+    {
+      "id": "R0026",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DN",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0026_Zaitseva_2026_a_multi_agent_large_language_model_llm_platform_for_structured_medical_anamnesis_in_outpatient_care.pdf"
+    },
+    {
+      "id": "R0044",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DO",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0044_Kini_2026_conversational_artificial_intelligence_for_pre_procedural_patient_preparation_implementation_validation_and_patient_satisfac.pdf"
+    },
+    {
+      "id": "R0045",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DP",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf"
+    },
+    {
+      "id": "R0051",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DQ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0051_Livin_2026_towards_conversational_artificial_intelligence_for_disease_management.pdf"
+    },
+    {
+      "id": "R0061",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DR",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf"
+    },
+    {
+      "id": "R0073",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DS",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf"
+    },
+    {
+      "id": "R0074",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DT",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0074_Steinbuch_2026_comparative_performance_of_agentic_ai_and_physicians_in_taking_clinical_history_across_leading_large_language_models_ll.pdf"
+    },
+    {
+      "id": "R0075",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DU",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0075_Goldblum_2026_an_implantable_device_that_converses_with_patients_and_learns_to_co_manage_epilepsy.pdf"
+    },
+    {
+      "id": "R0085",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DV",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0085_Wu_2025_chatmyopia_an_ai_agent_for_myopia_related_consultation_in_primary_eye_care_settings.pdf"
+    },
+    {
+      "id": "R0086",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DW",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0086_Wang_2025_enhancing_large_language_models_with_ai_agents_for_chronic_gastritis_management_comprehensive_comparative_study.pdf"
+    },
+    {
+      "id": "R0088",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DX",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf"
+    },
+    {
+      "id": "R0107",
+      "type": "Primary",
+      "topic": "Patient communication, history taking and ongoing care",
+      "column": "DY",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0107_Goh_2026_personalised_health_plan_development_using_agentic_ai_in_singapore_s_national_preventive_care_programme_a_pilot_study.pdf"
+    },
+    {
+      "id": "R0039",
+      "type": "Primary",
+      "topic": "Clinical calculations and device workflows",
+      "column": "DZ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf"
+    },
+    {
+      "id": "R0067",
+      "type": "Primary",
+      "topic": "Clinical calculations and device workflows",
+      "column": "EA",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0067_Kumar_2024_an_llm_powered_clinical_calculator_chatbot_backed_by_verifiable_clinical_calculators_and_their_metadata.pdf"
+    },
+    {
+      "id": "R0069",
+      "type": "Primary",
+      "topic": "Clinical calculations and device workflows",
+      "column": "EB",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0069_Meka_2024_using_llms_to_interpret_arterial_blood_gases_comparison_of_a_novel_math_scratchpad_with_different_prompting_methods_in_a_thr.pdf"
+    },
+    {
+      "id": "R0095",
+      "type": "Primary",
+      "topic": "Clinical calculations and device workflows",
+      "column": "EC",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf"
+    },
+    {
+      "id": "R0081",
+      "type": "Primary",
+      "topic": "Clinical evidence retrieval and data access",
+      "column": "ED",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf"
+    },
+    {
+      "id": "R0128",
+      "type": "Secondary",
+      "topic": "Clinical evidence retrieval and data access",
+      "column": "EE",
+      "source_pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0128_Kresevic_2024_optimization_of_hepatological_clinical_guidelines_interpretation_by_large_language_models_a_retrieval_augmented_generati.pdf"
+    }
+  ],
+  "inactive": [
+    {
+      "id": "R0017",
+      "title": "Conversational health agents: a personalized large language model-powered agent framework.",
+      "year": "2025",
+      "current_scope": "Primary",
+      "extraction_column": "V",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0017_Abbasian_M_2025_conversational_health_agents_a_personalized_large_language_model_powered_agent_framework.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0017_Abbasian_M_2025_conversational_health_agents_a_personalized_large_language_model_powered_agent_framework.md",
+      "sha256": "1b94c662c365ea1b29073f073bac62e296b189a4b37515c2e90d73cac857bab6",
+      "workbook_title": "Conversational health agents: a personalized large language model-powered agent framework.; Markdown title/front matter and p. 1.",
+      "topic_code": "COMM",
+      "recommendation_code": "HOLD",
+      "specialty_tags": [
+        "General health",
+        "Wearables"
+      ],
+      "rationale": "openCHA is an implemented tool-using platform, but its own evidence is dominated by demonstrations; separate clinical agent evaluation from component-model and cited-use-case results.",
+      "main_topic": "Patient communication, history taking and ongoing care",
+      "recommendation": "Hold for scope/implementation clarification",
+      "evidence_location": "PDF pp. 6-8, demonstrations and use cases",
+      "short_source_cue": "For this demo, we implement 2 tasks",
+      "qualification": "Confirm independently evaluated clinical-agent tasks; cited ChatDiet/diabetes studies should not be double counted as fresh platform results.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "Conversational health agents: a personalized large language model-powered agent framework."
+    },
+    {
+      "id": "R0020",
+      "title": "FHIR-AgentEval: A Modular Sandbox for Benchmarking Clinical LLM Agents with an Evaluation of Memory-Augmented Configurations.",
+      "year": "2026",
+      "current_scope": "Primary",
+      "extraction_column": "Y",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0020_Mokssit_Y_2026_fhir_agenteval_a_modular_sandbox_for_benchmarking_clinical_llm_agents_with_an_evaluation_of_memory_augmented_configurati.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0020_Mokssit_Y_2026_fhir_agenteval_a_modular_sandbox_for_benchmarking_clinical_llm_agents_with_an_evaluation_of_memory_augmented_configurati.md",
+      "sha256": "bfa85c7c1ca86287fda95630de27371b1e050aac7b7716e2b3f3e15aec29660a",
+      "workbook_title": "FHIR-AgentEval: A Modular Sandbox for Benchmarking Clinical LLM Agents with an Evaluation of Memory-Augmented Configurations.; Markdown title/front matter and p. 1.",
+      "topic_code": "INFO",
+      "recommendation_code": "METHODS_ONLY",
+      "specialty_tags": [
+        "Clinical informatics",
+        "FHIR"
+      ],
+      "rationale": "The task set is explicitly curated clinical administrative FHIR scenarios; useful infrastructure evidence, but outside a patient-specific clinical reasoning synthesis.",
+      "main_topic": "Clinical evidence retrieval and data access",
+      "recommendation": "Remove from clinical synthesis; retain as methods/background",
+      "evidence_location": "PDF p. 3, Task structure and Task curation process",
+      "short_source_cue": "We manually curated the benchmark by defining clinical administrative scenarios",
+      "qualification": "Agentic mechanism is clear; the clinical-synthesis issue is task scope, not lack of agents.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "FHIR-AgentEval: A Modular Sandbox for Benchmarking Clinical LLM Agents with an Evaluation of Memory-Augmented Configurations."
+    },
+    {
+      "id": "R0025",
+      "title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning.",
+      "year": "2026",
+      "current_scope": "Primary",
+      "extraction_column": "AD",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0025_Thippa_2026_an_agentic_ai_and_n8n_automation_powered_maternal_care_framework_with_predictive_pregnancy_monitoring_and_continuous_learn.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0025_Thippa_2026_an_agentic_ai_and_n8n_automation_powered_maternal_care_framework_with_predictive_pregnancy_monitoring_and_continuous_learn.md",
+      "sha256": "5c75f8c52a47b6d5110bedc3984cbdde987e520b3292e24ff6492597755ef8c8",
+      "workbook_title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning.; Markdown title/front matter and p. 1.",
+      "topic_code": "PREDICT",
+      "recommendation_code": "HOLD",
+      "specialty_tags": [
+        "Obstetrics",
+        "Remote monitoring"
+      ],
+      "rationale": "The maternal prototype is implemented and simulated, but n8n executes a prescribed RAG/summary/priority/Switch sequence; clarify whether the LLM controls workflow actions or supplies a classification inside fixed automation.",
+      "main_topic": "Clinical prediction and screening",
+      "recommendation": "Hold for scope/implementation clarification",
+      "evidence_location": "PDF pp. 5-8, cognitive synthesis, routing and simulated case study",
+      "short_source_cue": "Using a cascading conditional Switch node",
+      "qualification": "The simulation is real evidence of implementation, not clinical validation. Resolve whether this is a clinical agent policy or a fixed automation pipeline before assigning its analysis group.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning."
+    },
+    {
+      "id": "R0054",
+      "title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant.",
+      "year": "2026",
+      "current_scope": "Primary",
+      "extraction_column": "BG",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0054_Corga_2026_dr_info_at_the_point_of_care_a_prospective_pilot_study_of_physician_perceived_value_of_an_agentic_artificial_intelligence_c.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0054_Corga_2026_dr_info_at_the_point_of_care_a_prospective_pilot_study_of_physician_perceived_value_of_an_agentic_artificial_intelligence_c.md",
+      "sha256": "03af93680398134014ad95b1c02ca8f87bb19be588b2350a92f485d86e132ff3",
+      "workbook_title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant.; Markdown title/front matter and p. 1.",
+      "topic_code": "INFO",
+      "recommendation_code": "HOLD",
+      "specialty_tags": [
+        "Multispecialty",
+        "Point-of-care information"
+      ],
+      "rationale": "The usability study evaluates a real clinical assistant, but its query-decomposition/retrieval description is insufficient to establish adaptive agency in the evaluated configuration.",
+      "main_topic": "Clinical evidence retrieval and data access",
+      "recommendation": "Hold for scope/implementation clarification",
+      "evidence_location": "PDF p. 2, architecture description and study purpose",
+      "short_source_cue": "it decomposes a physician’s query",
+      "qualification": "Separate the evaluated usability study from companion technical benchmarks, and establish which runtime controller was actually used.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant."
+    },
+    {
+      "id": "R0055",
+      "title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing.",
+      "year": "2026",
+      "current_scope": "Primary",
+      "extraction_column": "BH",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.md",
+      "sha256": "c5d11fa5aafe7b57e9cfbc0b94d793c97fbdf02fff44c6ebea396a510248c8e4",
+      "workbook_title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing.; Markdown title/front matter and p. 1.",
+      "topic_code": "TRAIN",
+      "recommendation_code": "METHODS_ONLY",
+      "specialty_tags": [
+        "Surgery",
+        "Professional training"
+      ],
+      "rationale": "ReflectOR benchmarks surgical transcript processing and presents a debriefing prototype using a simulated teaching procedure; the evaluated purpose is team reflection rather than patient-specific clinical support.",
+      "main_topic": "Professional training and team debriefing",
+      "recommendation": "Remove from clinical synthesis; retain as methods/background",
+      "evidence_location": "PDF pp. 3 and 6-7, contributions and preliminary evaluation",
+      "short_source_cue": "one male surgery professor acting as the surgeon and two first-year medical students",
+      "qualification": "This is a narrow-scope recommendation: a broader review of surgical-team AI could include it.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing."
+    },
+    {
+      "id": "R0083",
+      "title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows.",
+      "year": "2025",
+      "current_scope": "Primary",
+      "extraction_column": "CJ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.md",
+      "sha256": "3124e8fb787399b3617852c2cc18c740ab011aee5db21c47f0e14abdc91ebc34",
+      "workbook_title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows.; Markdown title/front matter and p. 1.",
+      "topic_code": "TREAT",
+      "recommendation_code": "HOLD",
+      "specialty_tags": [
+        "Oncology",
+        "Evidence synthesis"
+      ],
+      "rationale": "HopeAI is described mainly as trial-evidence curation and statistical synthesis; establish whether the 50 evaluated scenarios and runtime actions meet patient-specific clinical-agent eligibility.",
+      "main_topic": "Treatment planning and prescribing",
+      "recommendation": "Hold for scope/implementation clarification",
+      "evidence_location": "PDF pp. 2-3, Clinical scenarios and HopeAI description",
+      "short_source_cue": "extract, curate, and standardize clinical evidence",
+      "qualification": "Obtain the evaluated question set and operational workflow. The reported agentic step is evidence synthesis rather than clearly documented patient-case action.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows."
+    },
+    {
+      "id": "R0090",
+      "title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions.",
+      "year": "2025",
+      "current_scope": "Primary",
+      "extraction_column": "CQ",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0090_Chen_2025_proof_of_concept_for_voice_based_mri_scanner_control_using_large_language_models_in_real_time_guided_interventions.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0090_Chen_2025_proof_of_concept_for_voice_based_mri_scanner_control_using_large_language_models_in_real_time_guided_interventions.md",
+      "sha256": "055c4f4c669ef06d99f6fbc1b4f4da4d8958a9bd3853a97e681a097acb488ff4",
+      "workbook_title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions.; Markdown title/front matter and p. 1.",
+      "topic_code": "TOOLS",
+      "recommendation_code": "HOLD",
+      "specialty_tags": [
+        "Radiology",
+        "Interventional workflows"
+      ],
+      "rationale": "The system controls an MRI scanner, but the evaluated endpoints are device commands rather than patient-specific diagnosis or treatment decisions; its inclusion depends on whether procedural automation is in scope.",
+      "main_topic": "Clinical calculations and device workflows",
+      "recommendation": "Hold for scope/implementation clarification",
+      "evidence_location": "PDF pp. 5-6, study design and scanner tasks",
+      "short_source_cue": "real MRI scanner environment",
+      "qualification": "Procedural automation is clinically adjacent. Resolve whether the review includes device-operation tasks before exclusion.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions."
+    },
+    {
+      "id": "R0093",
+      "title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems.",
+      "year": "2025",
+      "current_scope": "Primary",
+      "extraction_column": "CT",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0093_Low_2025_answering_real_world_clinical_questions_using_large_language_model_retrieval_augmented_generation_and_agentic_systems.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0093_Low_2025_answering_real_world_clinical_questions_using_large_language_model_retrieval_augmented_generation_and_agentic_systems.md",
+      "sha256": "9eb310c2a204454e4da3591f9a85b5dbf56eb59a1cfee8db7d1ef61224b77379",
+      "workbook_title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems.; Markdown title/front matter and p. 1.",
+      "topic_code": "INFO",
+      "recommendation_code": "METHODS_ONLY",
+      "specialty_tags": [
+        "Evidence synthesis",
+        "Clinical research"
+      ],
+      "rationale": "The agentic component generates cohort-based real-world studies and causal evidence; this is evidence-generation infrastructure rather than an evaluated patient-case clinical agent.",
+      "main_topic": "Clinical evidence retrieval and data access",
+      "recommendation": "Remove from clinical synthesis; retain as methods/background",
+      "evidence_location": "PDF pp. 2-3, Response generation and ChatRWD design",
+      "short_source_cue": "intermediate code generated by ChatRWD for patient cohorts",
+      "qualification": "Clinical questions motivate the system, but the evaluated agentic work generates cohort-based research evidence.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems."
+    },
+    {
+      "id": "R0097",
+      "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records.",
+      "year": "2024",
+      "current_scope": "Primary",
+      "extraction_column": "CX",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.md",
+      "sha256": "1ce0f4d1043f571efd08a6bc09860340d551b18cebd68b4b19b5fa71714d714d",
+      "workbook_title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records.; Markdown title/front matter and p. 1.",
+      "topic_code": "INFO",
+      "recommendation_code": "METHODS_ONLY",
+      "specialty_tags": [
+        "Clinical informatics",
+        "EHR"
+      ],
+      "rationale": "The evaluated endpoint is multi-table EHR query/code execution rather than clinical case-management performance; retain as a methods reference under the recorded data-task exclusion.",
+      "main_topic": "Clinical evidence retrieval and data access",
+      "recommendation": "Remove from clinical synthesis; retain as methods/background",
+      "evidence_location": "PDF pp. 3-7, problem formulation and EHR QA experiments",
+      "short_source_cue": "multi-tabular reasoning task based on EHRs",
+      "qualification": "A broader clinical-workflow automation review could retain this; the recorded primary scope excludes data-only tasks.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records."
+    },
+    {
+      "id": "R0102",
+      "title": "LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology",
+      "year": "2025",
+      "current_scope": "Primary",
+      "extraction_column": "DC",
+      "source_pdf": "papers/non_reviews/primary_agentic/pdf/R0102_Deng_2025_llm_augmented_multi_agent_cooperative_framework_for_medical_case_retrieval_in_cardiology.pdf",
+      "source_markdown": "papers/non_reviews/primary_agentic/md/R0102_Deng_2025_llm_augmented_multi_agent_cooperative_framework_for_medical_case_retrieval_in_cardiology.md",
+      "sha256": "725ca7a119c3606fc955f3313f7e99b666e320c8fd19549042c1d0136dbeafbe",
+      "workbook_title": "LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology; Markdown title/front matter and p. 1.",
+      "topic_code": "INFO",
+      "recommendation_code": "METHODS_ONLY",
+      "specialty_tags": [
+        "Clinical informatics",
+        "Cardiology"
+      ],
+      "rationale": "The evaluated contribution is medical document/case retrieval with IR metrics and mixed retrieval benchmarks; downstream patient diagnosis or management is not evaluated.",
+      "main_topic": "Clinical evidence retrieval and data access",
+      "recommendation": "Remove from clinical synthesis; retain as methods/background",
+      "evidence_location": "PDF pp. 6-10, IR formulation, iterative retrieval and evaluation",
+      "short_source_cue": "Recall@10 and NDCG",
+      "qualification": "Retrieval relevance is measured; a downstream patient decision or clinical case-management endpoint is not established.",
+      "audit_basis": "AI-assisted relevance screening of saved full text; targeted PDF methods checks for boundary cases. Not independent human adjudication or risk-of-bias appraisal.",
+      "source_title": "LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology"
+    }
+  ],
+  "archive": "archive\\2026-10-31_extraction_pre_cleanup",
+  "taxonomy": "research/evidence/Active_Compact_Taxonomy.json",
+  "workbooks": {
+    "Clinical_AI_Feature_Extraction_Form.xlsx": "outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx",
+    "Clinical_AI_Doctor_Format_Yes_No_v2.xlsx": "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx"
+  }
+}

@@ -1,3 +1,5 @@
+> Cohort/taxonomy amendment, 31 October 2026: the manuscript now uses 100 primary and 30 secondary active reports, with five eligibility holds outside extraction. Its original 94-item framework maps to 46 active groups; the 46-paper pilot stays historical. The older claim table below describes the previous draft. Current evidence: outputs/feature_extraction/Current_Extraction_Cohort.json and research/evidence/Active_Compact_Taxonomy.json. These numerical amendments do not add a completed clinical synthesis or final PRISMA flow.
+
 # Abstract and introduction: source and editorial notes
 
 These notes accompany [the manuscript draft](../../docs/Clinical_AI_Abstract_and_Introduction.md). They contain the outline, paragraph roles and evidence checks; they are not part of the manuscript.

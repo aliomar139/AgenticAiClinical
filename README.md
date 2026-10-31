@@ -1,3 +1,7 @@
+## Active extraction update, 31 October 2026
+
+Current extraction contains **130 reports (100 primary, 30 secondary)** and **46 comparison groups**, sorted by topic. The [detailed form](outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx) and [current doctor-format v2](outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx) implement the audit. See [cleanup decisions](research/relevance_audit/Extraction_Cleanup_Applied.md) for the archived records and complete feature mapping. Earlier references below to 140 reports, 116 primary or 94 active fields describe the pre-audit state; historical pilot results retain their original denominators. Full independent extraction checking remains pending.
+
 # Systematic review of clinical LLMs and AI agents
 
 The main subject is agentic AI in clinical medicine, with a secondary comparison of clinical LLM applications. The current extraction set contains [116 primary agentic reports](papers/non_reviews/primary_agentic/README.md) and [24 secondary clinical LLM reports](papers/non_reviews/secondary_clinical_llm/README.md). One related small-language-model comparator is kept separately, and one paper is held for implementation clarification. These are reports, not a confirmed count of unique investigations. The [PRISMA overview](outputs/Prisma/README.md) explains the selection and source records.

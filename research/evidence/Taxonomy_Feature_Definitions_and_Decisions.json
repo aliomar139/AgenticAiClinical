@@ -22217,5 +22217,7 @@
     "active_review_observations_after_restriction": 273,
     "features_removed": 0,
     "feature_basis_check": "Code execution lost its Gridach survey mapping but remains supported by a primary clinical paper in the 46-paper pilot (R0718). No framework field met the rule of having only survey support and no systematic-review or primary-study basis."
-  }
+  },
+  "active_compact_taxonomy": "research/evidence/Active_Compact_Taxonomy.json",
+  "active_taxonomy_note": "Original 94 atomic definitions retained as evidence/history; current extraction uses the 46-group mapping."
 }

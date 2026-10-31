@@ -1777,7 +1777,10 @@
       "pdf_sha256": "c827aed085c1249f51fe6024b8639a939df283ea60a9471c9f7a13780b03506f",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 4,
@@ -1794,7 +1797,10 @@
       "pdf_sha256": "3aee118037b97f237375993731fc9706aa709bb5f9c935c722a19ee50bd407b6",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 5,
@@ -1811,7 +1817,10 @@
       "pdf_sha256": "e23e7fbb3a48e1a4569656520327a2da78fb30fa1170dc53370de7e4d98c7edc",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 6,
@@ -1862,7 +1871,10 @@
       "pdf_sha256": "aa95ee93c90510db3bf13ac7542b149f1dd860421c55ec2fffd08e580ad2088d",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 9,
@@ -1879,7 +1891,10 @@
       "pdf_sha256": "bd1aa14276d7a9398af5de6773c6acc2be03f3ee4e9a6089080cd72dbd817583",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 11,
@@ -1896,7 +1911,10 @@
       "pdf_sha256": "64b2e6d50718aa172381374ee033276aeae919563c434b67df48af6c5e285556",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 12,
@@ -1913,7 +1931,10 @@
       "pdf_sha256": "5ffe9c4de1d16f10c9d1d02a63b873993c9e4fd07edefb538427f8d01d58bc5d",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 13,
@@ -1964,7 +1985,10 @@
       "pdf_sha256": "69f491441a78b754264e1faf2d4fa2858c27c10af50a8a297ceae6ac66fcf15f",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 16,
@@ -1981,7 +2005,10 @@
       "pdf_sha256": "1ede908c1b518af71cbb63360512a625bea6f4ac300d1e7efe7db22eafbc6c2a",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 17,
@@ -1998,7 +2025,10 @@
       "pdf_sha256": "8fb1330969c4afcf12f6f200ff4ba1a53880334bea054d5ffc103bccca845bf8",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 18,
@@ -2015,7 +2045,10 @@
       "pdf_sha256": "4ce999707f7c2a8619be699034e73f0a6b7d427195a0d46725faab561ac7b328",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 19,
@@ -2032,7 +2065,10 @@
       "pdf_sha256": "b3775f39f2fa4b540408d5306cfd8a485be14afa615b18d290c1e34b22311e66",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 20,
@@ -2066,7 +2102,10 @@
       "pdf_sha256": "de35909ffa19749c68513e5533e074e0c9196d6768abf37ef0914b144dcef1a0",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 23,
@@ -2083,7 +2122,10 @@
       "pdf_sha256": "8cbf01245ec0e10783b4aca8356bc725377533b5ffc23565c1c15730e5da411e",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 24,
@@ -2117,7 +2159,10 @@
       "pdf_sha256": "e5bd65d294c562a72a021902f378622a7e561cf60ca204208f14c1574343825f",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 26,
@@ -2168,7 +2213,10 @@
       "pdf_sha256": "e6d42faabf3462f638d5bbf48ec4094cb288344b9be69ae6dfbce242afdd3ed8",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 29,
@@ -2185,7 +2233,10 @@
       "pdf_sha256": "d2f7772f90b2dcb79adb7d66d1f8d1c50048a81db92649259e564341e0ff357d",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 30,
@@ -2219,7 +2270,10 @@
       "pdf_sha256": "ab873cc1c0b5f29537cf30e8f93a1a4c000a8c693847f879ce7bd85abf5fda17",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 34,
@@ -2253,7 +2307,10 @@
       "pdf_sha256": "b3c3816df9eef4a67243dc03ee7b017ec7698a2a94748523843f3579eb4b22ee",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 36,
@@ -2270,7 +2327,10 @@
       "pdf_sha256": "8e9ed482cb8f51d1576c45648ab640422ce943db71eec46e82ba7adf79af1dc2",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 37,
@@ -2338,7 +2398,10 @@
       "pdf_sha256": "96f15297d62c44afad75e649a68f026007632efac3138bb45c4ced65a649801e",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 43,
@@ -2355,7 +2418,10 @@
       "pdf_sha256": "5fd8b7c0f9d80cfe9d08c185be8e9410f321aec0af8c316e80165337b7d9a0ac",
       "provisional": true,
       "original_group": "non_reviews/other",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 44,
@@ -2372,7 +2438,10 @@
       "pdf_sha256": "6c9e1499bab4ea8e8113384067dea966ad87ea2b71d4db4d35deb065a8a23327",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 45,
@@ -2389,7 +2458,10 @@
       "pdf_sha256": "c5799f54b120b110c91c7d6690e2676476efde4f5a6d932719bbae32974944e0",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 46,
@@ -2423,7 +2495,10 @@
       "pdf_sha256": "75cce0a05bfca7570f86767e0663de978522d05d27d9018324f5fc959a8ca86e",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 48,
@@ -2440,7 +2515,10 @@
       "pdf_sha256": "d9c57f66abac57ce21741c85983fddf2108bd021c4e3562a9ed2ff1555b3ddde",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 49,
@@ -2457,7 +2535,10 @@
       "pdf_sha256": "5d777987a8d1bbe2e732c01e236def25a8433e2b70994a546c6b22fa39530345",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 50,
@@ -2491,7 +2572,10 @@
       "pdf_sha256": "7dc7dc30a597a65bb53c2b042cfc34c90716731a971034e6eb850f1264b86e66",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 52,
@@ -2508,7 +2592,10 @@
       "pdf_sha256": "b9ce05dc3692e09a82fcbf36c03f0c540b0220f415ef3a791dc8d10c7b08da36",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 55,
@@ -2525,7 +2612,10 @@
       "pdf_sha256": "9eb87fa89d7c8088e482a537ea5d973d995a38065ee096d10b4f1bb98bf1ac64",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 56,
@@ -2542,7 +2632,10 @@
       "pdf_sha256": "32793105a1a2600696e90c2c458ca5907873114f69a7f9328b2ad6337c624306",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 57,
@@ -2559,11 +2652,14 @@
       "pdf_sha256": "ddfa3d646f8bac9b0fb8843b008d20bc7680010a03f28d3718e2e50c73e4e8e4",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 59,
-      "title": "TRIAGE AGENT: Towards Better Multi-Agents Collaborations for Large Language Model-Based Clinical Triage",
+      "title": "TRIAGEAGENT: Towards Better Multi-Agents Collaborations for Large Language Model-Based Clinical Triage",
       "author": "Lu",
       "year": "2024",
       "group": "non_reviews/primary_agentic",
@@ -2576,7 +2672,10 @@
       "pdf_sha256": "d6e22eb07a1959c62bac7516b3aa04258878aecb5f1b495dab703550f43880a1",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 60,
@@ -2644,7 +2743,10 @@
       "pdf_sha256": "8df7ba115b96a889509fa469fc000e54c815c7be74fd54ca2ad0665018abe652",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 64,
@@ -2661,7 +2763,10 @@
       "pdf_sha256": "b950f9666b1999a4f3cbf1f557a55034bfca8af1a887027269117ce2e5449680",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 65,
@@ -2678,7 +2783,10 @@
       "pdf_sha256": "231f4b5721a542b1b1bb39af2c96d5ec102a03086bafa855960a6375c6bd5457",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 66,
@@ -2695,13 +2803,16 @@
       "pdf_sha256": "6232a29c396a17b12383e49109234339f6bd1cf23a6562ff0bc26968826d8082",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 67,
       "title": "Evaluating Patient and Professional Satisfaction and Documentation Time Reduction Through AI-Driven Automatic Clinical Note Generation in Primary Care: Proof-of-Concept Study",
       "author": "Fuster-Casanovas",
-      "year": "2026",
+      "year": 2026,
       "group": "non_reviews/secondary_clinical_llm",
       "clinical_candidate": true,
       "role": "Clinical application",
@@ -2712,7 +2823,11 @@
       "pdf_sha256": "deca6462123ebbb602d64cd6a5e8cd4a450700bfbff39dd8d664be9b5dd948d4",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31",
+      "doi": "10.2196/80549"
     },
     {
       "pilot_id": 68,
@@ -2729,7 +2844,10 @@
       "pdf_sha256": "17b1945fa64bcb2f46288d3d5b1e6626c0e2268231d2e2d2d11df5fe2fdbb5de",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Excluded from working agentic pool"
+      "current_status": "Excluded from working agentic pool",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 69,
@@ -2746,7 +2864,10 @@
       "pdf_sha256": "e2e665d2df6969c8e8af72ecb33df8265f53c6737ee2e73c32e2f3fcf7d7532e",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 70,
@@ -2763,7 +2884,10 @@
       "pdf_sha256": "87366a3dcc6f69a28fa7204d3b794370585945175f84a74a4806662ddf369958",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 71,
@@ -2797,7 +2921,10 @@
       "pdf_sha256": "ec976ad20223017ed818e4e6bae12f07d18fc1159b5d0d2648b2a882c96ec4fc",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 73,
@@ -2814,7 +2941,10 @@
       "pdf_sha256": "f5fe6d71b7a7f335777f84625da300b1294dcbb0e803ef51b9d99d926a9e8252",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 74,
@@ -2831,7 +2961,10 @@
       "pdf_sha256": "c0c56c92b7fd7ff15d575054a1e0577bb042ec23f323ad8905dfdfb50acec43c",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Legacy clinical candidate; outside current 116-report screening set"
+      "current_status": "Legacy clinical candidate; outside current 116-report screening set",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 75,
@@ -2848,7 +2981,10 @@
       "pdf_sha256": "6bfc8640b11f24f84c784d2fd14ab44f62dd452f4084dae9bcd2d3dec104c5e9",
       "provisional": true,
       "original_group": "non_reviews/primary_agentic",
-      "current_status": "Retain recommendation"
+      "current_status": "Retain recommendation",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "pilot_id": 76,
@@ -2881,7 +3017,10 @@
       "reason": "Tool-calling patient EHR emergency-care prediction; evaluated clinical prediction tasks.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MedPAO-VL: Interpretable and Protocol-Compliant Agent for Structured Radiology Report Generation",
@@ -2897,7 +3036,10 @@
       "reason": "Radiology report generation has an explicit plan-act-observe and self-correction loop.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MedPAO-Assist: Edge-Deployable, Modality-Aware Agentic AI for Radiology Report Structuring",
@@ -2913,7 +3055,10 @@
       "reason": "Role-specific extraction/grounding/generation and spoken clinician corrections support patient reporting; bounded human-directed workflow.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Consistent but Biased: Chair Personas Trade Noise for Bias in Multi-Agent Clinical Decisions",
@@ -2929,7 +3074,10 @@
       "reason": "Multi-agent teams make patient-specific surgical decisions on published clinical cases; persona effects evaluated.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ClinVerse: A Realistic Multi-Agent Diagnostic Environment for Training and Evaluating Medical Agents",
@@ -2945,7 +3093,10 @@
       "reason": "EHR-grounded interactive diagnostic agents request examinations and clinical information; evaluated in simulated cases.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "OpenGray: a benchmark for evaluating the decisions of radiotherapy planning agents",
@@ -2961,7 +3112,10 @@
       "reason": "Radiotherapy planning agents are evaluated on patient-derived tasks with known feasible/infeasible decisions.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Disparity Laundering: Consensus Without Fairness in Clinical Multi-Agent Systems",
@@ -2977,7 +3131,10 @@
       "reason": "Multi-agent triage decisions evaluated on 120 real EHR-derived emergency cases under demographic counterfactuals.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "GPT-agents based on medical guidelines can improve the responsiveness and explainability of outcomes for traumatic brain injury rehabilitation.",
@@ -2993,7 +3150,10 @@
       "reason": "Specialized guideline, retrieval, matching and QA agents support rehabilitation consultations.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "LLMs-based Few-Shot Disease Predictions using EHR: A Novel Approach Combining Predictive Agent Reasoning and Critical Agent Instruction.",
@@ -3009,7 +3169,10 @@
       "reason": "Predictor and critic agents reason over patient EHR disease predictions.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Conversational health agents: a personalized large language model-powered agent framework.",
@@ -3025,7 +3188,10 @@
       "reason": "openCHA plans and invokes tools for personalized health support; extract clinical-use subsets separately.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "HOLD",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MoMA: a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling.",
@@ -3041,7 +3207,10 @@
       "reason": "Modality-specific reasoning/critic/predictor agents are evaluated on patient clinical prediction tasks.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent.",
@@ -3057,7 +3226,10 @@
       "reason": "EHR-integrated personalized prostate-cancer education evaluated with patients and clinicians.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "FHIR-AgentEval: A Modular Sandbox for Benchmarking Clinical LLM Agents with an Evaluation of Memory-Augmented Configurations.",
@@ -3073,7 +3245,10 @@
       "reason": "FHIR sandbox includes patient information and genetic-testing actions; appointment-only administrative tasks must be separated.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "METHODS_ONLY",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Multi-Agent System for Early Sepsis Management Support: A Follow-up Evaluation Study.",
@@ -3089,7 +3264,10 @@
       "reason": "Sepsis, antibiotic and guideline-compliance agents evaluated on ten clinical cases.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Reference-Free large language model agents for physician-guided radiotherapy treatment planning.",
@@ -3105,7 +3283,10 @@
       "reason": "Radiotherapy agent interacts with the planning system and adapts constraints using intermediate plan evaluations.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Agent role structure and operating characteristics in large language model clinical classification: A comparative study of specialist and deliberative multi-agent protocols",
@@ -3121,7 +3302,10 @@
       "reason": "Specialist/deliberative role protocols evaluated on patient disease-classification datasets; technical prediction evidence rather than deployed-care benefit.",
       "study_type": "Empirical study",
       "review_record_id": null,
-      "provisional": true
+      "provisional": true,
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "The LLENS Platform for On-Premises Large Language Model Agents in a Japanese University Hospital: Development and Evaluation Study",
@@ -4778,7 +4962,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B001",
-      "filename_id": "R0001"
+      "filename_id": "R0001",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MedPAO-VL: Interpretable and Protocol-Compliant Agent for Structured Radiology Report Generation",
@@ -4796,7 +4983,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B002",
-      "filename_id": "R0002"
+      "filename_id": "R0002",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MedPAO-Assist: Edge-Deployable, Modality-Aware Agentic AI for Radiology Report Structuring",
@@ -4814,7 +5004,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B003",
-      "filename_id": "R0003"
+      "filename_id": "R0003",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Consistent but Biased: Chair Personas Trade Noise for Bias in Multi-Agent Clinical Decisions",
@@ -4832,7 +5025,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B004",
-      "filename_id": "R0004"
+      "filename_id": "R0004",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ClinVerse: A Realistic Multi-Agent Diagnostic Environment for Training and Evaluating Medical Agents",
@@ -4850,7 +5046,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B009",
-      "filename_id": "R0005"
+      "filename_id": "R0005",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "OpenGray: a benchmark for evaluating the decisions of radiotherapy planning agents",
@@ -4868,7 +5067,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B011",
-      "filename_id": "R0006"
+      "filename_id": "R0006",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Disparity Laundering: Consensus Without Fairness in Clinical Multi-Agent Systems",
@@ -4886,7 +5088,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B012",
-      "filename_id": "R0007"
+      "filename_id": "R0007",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Use of an ambient artificial intelligence tool to improve quality of clinical documentation",
@@ -4912,7 +5117,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Harnessing the Power of Generative AI for Clinical Summaries: Perspectives From Emergency Physicians",
@@ -4938,7 +5146,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Leveraging Large Language Models for Decision Support in Personalized Oncology",
@@ -4964,7 +5175,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Can the Administrative Loads of Physicians be Alleviated by AI-Facilitated Clinical Documentation?",
@@ -4990,7 +5204,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Collaborative Medical Triage under Uncertainty: A Multi-Agent Dynamic Matching Approach",
@@ -5012,7 +5229,10 @@
       "eligibility_report_id": "P012",
       "current_review_decision": "Include",
       "current_report_id": "P012",
-      "filename_id": "R0008"
+      "filename_id": "R0008",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Evaluating large language model workflows in clinical decision support for triage and referral and diagnosis",
@@ -5034,7 +5254,10 @@
       "eligibility_report_id": "R0736",
       "current_review_decision": "Include",
       "current_report_id": "R0736",
-      "filename_id": "R0009"
+      "filename_id": "R0009",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ClinicalAgents: Multi-Agent Orchestration for Clinical Decision Making with Dual-Memory",
@@ -5056,7 +5279,10 @@
       "eligibility_report_id": "P017",
       "current_review_decision": "Include",
       "current_report_id": "P017",
-      "filename_id": "R0010"
+      "filename_id": "R0010",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "AI-generated documentation of psychiatric interviews: a proof-of-concept study",
@@ -5082,7 +5308,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries",
@@ -5108,7 +5337,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Evaluation and mitigation of the limitations of large language models in clinical decision-making",
@@ -5130,7 +5362,10 @@
       "eligibility_report_id": "P022",
       "current_review_decision": "Include",
       "current_report_id": "P022",
-      "filename_id": "R0011"
+      "filename_id": "R0011",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Development of a Large Language Model-based Multi-Agent Clinical Decision Support System for Korean Triage and Acuity Scale (KTAS)-Based Triage and Treatment Planning in Emergency Departments",
@@ -5152,7 +5387,10 @@
       "eligibility_report_id": "P023",
       "current_review_decision": "Include",
       "current_report_id": "P023",
-      "filename_id": "R0012"
+      "filename_id": "R0012",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Implementation outcomes of AI documentation support in routine clinical practice: A non-randomized controlled trial",
@@ -5178,7 +5416,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Efficiency and Quality of Generative AI–Assisted Radiograph Reporting",
@@ -5226,7 +5467,10 @@
       "eligibility_report_id": "P028",
       "current_review_decision": "Include",
       "current_report_id": "P028",
-      "filename_id": "R0013"
+      "filename_id": "R0013",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Generative AI-Based Nursing Diagnosis and Documentation Recommendation Using Virtual Patient Electronic Nursing Record Data",
@@ -5252,7 +5496,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A Generative AI-Driven Clinical Decision Support Framework Using Large Language Models",
@@ -5304,7 +5551,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
@@ -5330,7 +5580,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Multi-agent Self-triage System with Medical Flowcharts",
@@ -5352,7 +5605,10 @@
       "eligibility_report_id": "P042",
       "current_review_decision": "Include",
       "current_report_id": "P042",
-      "filename_id": "R0014"
+      "filename_id": "R0014",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Clinical documentation quality in routine care with AI scribe support: a large‑scale Spanish analysis",
@@ -5378,7 +5634,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Large language model as clinical decision support system augments medication safety in 16 clinical specialties",
@@ -5404,7 +5663,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Assessing the quality of AI-generated clinical notes: validated evaluation of a large language model ambient scribe",
@@ -5430,7 +5692,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Artificial Intelligence-Generated Electronic Medical Record Summarization in Breast Surgical Oncology",
@@ -5452,7 +5717,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "GPT-agents based on medical guidelines can improve the responsiveness and explainability of outcomes for traumatic brain injury rehabilitation.",
@@ -5470,7 +5738,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B014",
-      "filename_id": "R0015"
+      "filename_id": "R0015",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "LLMs-based Few-Shot Disease Predictions using EHR: A Novel Approach Combining Predictive Agent Reasoning and Critical Agent Instruction.",
@@ -5488,7 +5759,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B018",
-      "filename_id": "R0016"
+      "filename_id": "R0016",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Conversational health agents: a personalized large language model-powered agent framework.",
@@ -5506,7 +5780,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B019",
-      "filename_id": "R0017"
+      "filename_id": "R0017",
+      "extraction_status": "HOLD",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MoMA: a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling.",
@@ -5524,7 +5801,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B024",
-      "filename_id": "R0018"
+      "filename_id": "R0018",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent.",
@@ -5542,7 +5822,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B025",
-      "filename_id": "R0019"
+      "filename_id": "R0019",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "FHIR-AgentEval: A Modular Sandbox for Benchmarking Clinical LLM Agents with an Evaluation of Memory-Augmented Configurations.",
@@ -5560,7 +5843,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B029",
-      "filename_id": "R0020"
+      "filename_id": "R0020",
+      "extraction_status": "METHODS_ONLY",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Multi-Agent System for Early Sepsis Management Support: A Follow-up Evaluation Study.",
@@ -5578,7 +5864,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B031",
-      "filename_id": "R0021"
+      "filename_id": "R0021",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Reference-Free large language model agents for physician-guided radiotherapy treatment planning.",
@@ -5596,7 +5885,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B035",
-      "filename_id": "R0022"
+      "filename_id": "R0022",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "GLLaucoMed: A Secure Large Language Model-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes.",
@@ -5614,7 +5906,10 @@
       "review_record_id": "R0009",
       "current_review_decision": "Include",
       "current_report_id": "R0009",
-      "filename_id": "R0023"
+      "filename_id": "R0023",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Planner-Executor Style Multimodal Agentic System to Answer Patient Questions in Lung Cancer Screening CT.",
@@ -5632,7 +5927,10 @@
       "review_record_id": "R0010",
       "current_review_decision": "Include",
       "current_report_id": "R0010",
-      "filename_id": "R0024"
+      "filename_id": "R0024",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning.",
@@ -5650,7 +5948,10 @@
       "review_record_id": "R0018",
       "current_review_decision": "Include",
       "current_report_id": "R0018",
-      "filename_id": "R0025"
+      "filename_id": "R0025",
+      "extraction_status": "HOLD",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A multi-agent large language model (LLM) platform for structured medical anamnesis in outpatient care.",
@@ -5668,7 +5969,10 @@
       "review_record_id": "R0026",
       "current_review_decision": "Include",
       "current_report_id": "R0026",
-      "filename_id": "R0026"
+      "filename_id": "R0026",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance.",
@@ -5686,7 +5990,10 @@
       "review_record_id": "R0027",
       "current_review_decision": "Include",
       "current_report_id": "R0027",
-      "filename_id": "R0027"
+      "filename_id": "R0027",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting.",
@@ -5704,7 +6011,10 @@
       "review_record_id": "R0047",
       "current_review_decision": "Include",
       "current_report_id": "R0047",
-      "filename_id": "R0028"
+      "filename_id": "R0028",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study.",
@@ -5722,7 +6032,10 @@
       "review_record_id": "R0049",
       "current_review_decision": "Include",
       "current_report_id": "R0049",
-      "filename_id": "R0029"
+      "filename_id": "R0029",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings.",
@@ -5740,7 +6053,10 @@
       "review_record_id": "R0075",
       "current_review_decision": "Include",
       "current_report_id": "R0075",
-      "filename_id": "R0030"
+      "filename_id": "R0030",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "On-premise medical AI agents for reliable clinical decision-making.",
@@ -5758,7 +6074,10 @@
       "review_record_id": "R0081",
       "current_review_decision": "Include",
       "current_report_id": "R0081",
-      "filename_id": "R0031"
+      "filename_id": "R0031",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "PlanningCopilot: An agentic framework integrating ESAPI modules for autonomous treatment planning in lung radiotherapy.",
@@ -5776,7 +6095,10 @@
       "review_record_id": "R0100",
       "current_review_decision": "Include",
       "current_report_id": "R0100",
-      "filename_id": "R0032"
+      "filename_id": "R0032",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Improving portability of knowledge-based planning using an LLM-driven plan refinement framework in lung radiotherapy.",
@@ -5794,7 +6116,10 @@
       "review_record_id": "R0101",
       "current_review_decision": "Include",
       "current_report_id": "R0101",
-      "filename_id": "R0033"
+      "filename_id": "R0033",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A Multidisciplinary Team-Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study.",
@@ -5812,7 +6137,10 @@
       "review_record_id": "R0130",
       "current_review_decision": "Include",
       "current_report_id": "R0130",
-      "filename_id": "R0034"
+      "filename_id": "R0034",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients.",
@@ -5830,7 +6158,10 @@
       "review_record_id": "R0134",
       "current_review_decision": "Include",
       "current_report_id": "R0134",
-      "filename_id": "R0035"
+      "filename_id": "R0035",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis.",
@@ -5848,7 +6179,10 @@
       "review_record_id": "R0150",
       "current_review_decision": "Include",
       "current_report_id": "R0150",
-      "filename_id": "R0036"
+      "filename_id": "R0036",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study.",
@@ -5866,7 +6200,10 @@
       "review_record_id": "R0159",
       "current_review_decision": "Include",
       "current_report_id": "R0159",
-      "filename_id": "R0037"
+      "filename_id": "R0037",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs.",
@@ -5884,7 +6221,10 @@
       "review_record_id": "R0160",
       "current_review_decision": "Include",
       "current_report_id": "R0160",
-      "filename_id": "R0038"
+      "filename_id": "R0038",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Orchestrated multi agents sustain accuracy under clinical-scale workloads compared to a single agent.",
@@ -5902,7 +6242,10 @@
       "review_record_id": "R0161",
       "current_review_decision": "Include",
       "current_report_id": "R0161",
-      "filename_id": "R0039"
+      "filename_id": "R0039",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical calculations and device workflows",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MAP: evaluation and multi-agent enhancement of large language models for inpatient pathways",
@@ -5920,7 +6263,10 @@
       "review_record_id": "R0164",
       "current_review_decision": "Include",
       "current_report_id": "R0164",
-      "filename_id": "R0040"
+      "filename_id": "R0040",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform.",
@@ -5938,7 +6284,10 @@
       "review_record_id": "R0183",
       "current_review_decision": "Include",
       "current_report_id": "R0183",
-      "filename_id": "R0041"
+      "filename_id": "R0041",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "RESCUE: An end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR.",
@@ -5956,7 +6305,10 @@
       "review_record_id": "R0202",
       "current_review_decision": "Include",
       "current_report_id": "R0202",
-      "filename_id": "R0042"
+      "filename_id": "R0042",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "PHO-Agents: A Large Language Model-Powered Multi-Agent System for Predicting Health Outcomes.",
@@ -5974,7 +6326,10 @@
       "review_record_id": "R0203",
       "current_review_decision": "Include",
       "current_report_id": "R0203",
-      "filename_id": "R0043"
+      "filename_id": "R0043",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction.",
@@ -5992,7 +6347,10 @@
       "review_record_id": "R0209",
       "current_review_decision": "Include",
       "current_report_id": "R0209",
-      "filename_id": "R0044"
+      "filename_id": "R0044",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Real-World Analysis of Organ Transplantation-Specific Agent Based on Large Language Model in Post-Transplant Self-Management During Off-Hours: A Mixed-Methods Study.",
@@ -6010,7 +6368,10 @@
       "review_record_id": "R0221",
       "current_review_decision": "Include",
       "current_report_id": "R0221",
-      "filename_id": "R0045"
+      "filename_id": "R0045",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Clinical decision support in hematological malignancies using a case-grounded AI agent.",
@@ -6028,7 +6389,10 @@
       "review_record_id": "R0222",
       "current_review_decision": "Include",
       "current_report_id": "R0222",
-      "filename_id": "R0046"
+      "filename_id": "R0046",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Orchestrator Multi-Agent Clinical Decision Support System for Secondary Headache Diagnosis in Primary Care",
@@ -6046,7 +6410,10 @@
       "review_record_id": "R0229",
       "current_review_decision": "Include",
       "current_report_id": "R0229",
-      "filename_id": "R0047"
+      "filename_id": "R0047",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ClinNoteAgents: An LLM Multi-Agent System for Predicting and Interpreting Heart Failure 30-Day Readmission from Clinical Notes.",
@@ -6064,7 +6431,10 @@
       "review_record_id": "R0241",
       "current_review_decision": "Include",
       "current_report_id": "R0241",
-      "filename_id": "R0048"
+      "filename_id": "R0048",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "DynamiCare: A Dynamic Multi-Agent Framework for Interactive and Open-Ended Medical Decision-Making.",
@@ -6082,7 +6452,10 @@
       "review_record_id": "R0242",
       "current_review_decision": "Include",
       "current_report_id": "R0242",
-      "filename_id": "R0049"
+      "filename_id": "R0049",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "End-to-End PET/CT Interpretation and Quantification with an LLM-Orchestrated AI Agent: A Real-World Pilot Study.",
@@ -6100,7 +6473,10 @@
       "review_record_id": "R0244",
       "current_review_decision": "Include",
       "current_report_id": "R0244",
-      "filename_id": "R0050"
+      "filename_id": "R0050",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Towards conversational artificial intelligence for disease management.",
@@ -6118,7 +6494,10 @@
       "review_record_id": "R0246",
       "current_review_decision": "Include",
       "current_report_id": "R0246",
-      "filename_id": "R0051"
+      "filename_id": "R0051",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An autonomous AI agent for knowledge and data cooperation in ED clinical decision support.",
@@ -6136,7 +6515,10 @@
       "review_record_id": "R0254",
       "current_review_decision": "Include",
       "current_report_id": "R0254",
-      "filename_id": "R0052"
+      "filename_id": "R0052",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Extraction of Human Phenotype Ontology (HPO) Concepts from Clinical Notes Utilizing Large Language Models (LLM) with Model Context Protocol (MCP).",
@@ -6154,7 +6536,10 @@
       "review_record_id": "R0276",
       "current_review_decision": "Include",
       "current_report_id": "R0276",
-      "filename_id": "R0053"
+      "filename_id": "R0053",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant.",
@@ -6172,7 +6557,10 @@
       "review_record_id": "R0301",
       "current_review_decision": "Include",
       "current_report_id": "R0301",
-      "filename_id": "R0054"
+      "filename_id": "R0054",
+      "extraction_status": "HOLD",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing.",
@@ -6190,7 +6578,10 @@
       "review_record_id": "R0332",
       "current_review_decision": "Include",
       "current_report_id": "R0332",
-      "filename_id": "R0055"
+      "filename_id": "R0055",
+      "extraction_status": "METHODS_ONLY",
+      "extraction_topic": "Professional training and team debriefing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study.",
@@ -6208,7 +6599,10 @@
       "review_record_id": "R0340",
       "current_review_decision": "Include",
       "current_report_id": "R0340",
-      "filename_id": "R0056"
+      "filename_id": "R0056",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents.",
@@ -6226,7 +6620,10 @@
       "review_record_id": "R0361",
       "current_review_decision": "Include",
       "current_report_id": "R0361",
-      "filename_id": "R0057"
+      "filename_id": "R0057",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "DxDirector: an agentic large language model driving the full-process clinical diagnosis.",
@@ -6244,7 +6641,10 @@
       "review_record_id": "R0366",
       "current_review_decision": "Include",
       "current_report_id": "R0366",
-      "filename_id": "R0058"
+      "filename_id": "R0058",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework.",
@@ -6262,7 +6662,10 @@
       "review_record_id": "R0379",
       "current_review_decision": "Include",
       "current_report_id": "R0379",
-      "filename_id": "R0059"
+      "filename_id": "R0059",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis.",
@@ -6280,7 +6683,10 @@
       "review_record_id": "R0401",
       "current_review_decision": "Include",
       "current_report_id": "R0401",
-      "filename_id": "R0060"
+      "filename_id": "R0060",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Development of a generative AI agent for family support in implementing family-based treatment for children and adolescents with anorexia nervosa.",
@@ -6298,7 +6704,10 @@
       "review_record_id": "R0403",
       "current_review_decision": "Include",
       "current_report_id": "R0403",
-      "filename_id": "R0061"
+      "filename_id": "R0061",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An agentic AI system enhances clinical detection of immunotherapy toxicities: a multi-phase validation study.",
@@ -6316,7 +6725,10 @@
       "review_record_id": "R0407",
       "current_review_decision": "Include",
       "current_report_id": "R0407",
-      "filename_id": "R0062"
+      "filename_id": "R0062",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "DispatchMAS: fusing taxonomy and artificial intelligence agents for emergency medical services.",
@@ -6334,7 +6746,10 @@
       "review_record_id": "R0409",
       "current_review_decision": "Include",
       "current_report_id": "R0409",
-      "filename_id": "R0063"
+      "filename_id": "R0063",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Performance Comparison of a Neuro-Symbolic Large Language Model System Versus Human Experts in Acute Cholecystitis Management.",
@@ -6352,7 +6767,10 @@
       "review_record_id": "R0417",
       "current_review_decision": "Include",
       "current_report_id": "R0417",
-      "filename_id": "R0064"
+      "filename_id": "R0064",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "DILIConsult: A Multi-Agent Large Language Model Framework for Evaluating Drug-Induced Liver Injury in ICU Settings.",
@@ -6370,7 +6788,10 @@
       "review_record_id": "R0418",
       "current_review_decision": "Include",
       "current_report_id": "R0418",
-      "filename_id": "R0065"
+      "filename_id": "R0065",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "KERAP: A Knowledge-Enhanced Reasoning Approach for Accurate Zero-shot Diagnosis Prediction Using Multi-agent LLMs.",
@@ -6388,7 +6809,10 @@
       "review_record_id": "R0440",
       "current_review_decision": "Include",
       "current_report_id": "R0440",
-      "filename_id": "R0066"
+      "filename_id": "R0066",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An LLM-Powered Clinical Calculator Chatbot Backed by Verifiable Clinical Calculators and their Metadata.",
@@ -6406,7 +6830,10 @@
       "review_record_id": "R0442",
       "current_review_decision": "Include",
       "current_report_id": "R0442",
-      "filename_id": "R0067"
+      "filename_id": "R0067",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical calculations and device workflows",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "AKI-Detector: A Multi-Agent Framework by Integrating Machine Learning and Large Language Models for Early Prediction of Acute Kidney Injury in ICU.",
@@ -6424,7 +6851,10 @@
       "review_record_id": "R0447",
       "current_review_decision": "Include",
       "current_report_id": "R0447",
-      "filename_id": "R0068"
+      "filename_id": "R0068",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Using LLMs to Interpret Arterial Blood Gases: Comparison of a Novel Math Scratchpad with Different Prompting Methods in a Three-Arm Trial.",
@@ -6442,7 +6872,10 @@
       "review_record_id": "R0448",
       "current_review_decision": "Include",
       "current_report_id": "R0448",
-      "filename_id": "R0069"
+      "filename_id": "R0069",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical calculations and device workflows",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An agentic system for rare disease diagnosis with traceable reasoning",
@@ -6460,7 +6893,10 @@
       "review_record_id": "R0456",
       "current_review_decision": "Include",
       "current_report_id": "R0456",
-      "filename_id": "R0070"
+      "filename_id": "R0070",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Benchmarking large language model-based agent systems for clinical decision tasks.",
@@ -6478,7 +6914,10 @@
       "review_record_id": "R0457",
       "current_review_decision": "Include",
       "current_report_id": "R0457",
-      "filename_id": "R0071"
+      "filename_id": "R0071",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "RareCollab -- An Agentic System Diagnosing Mendelian Disorders with Integrated Phenotypic and Molecular Evidence.",
@@ -6496,7 +6935,10 @@
       "review_record_id": "R0463",
       "current_review_decision": "Include",
       "current_report_id": "R0463",
-      "filename_id": "R0072"
+      "filename_id": "R0072",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Assessing the User Experience of an LLM-Based Conversational Assistant in Diabetes Mellitus Care.",
@@ -6514,7 +6956,10 @@
       "review_record_id": "R0468",
       "current_review_decision": "Include",
       "current_report_id": "R0468",
-      "filename_id": "R0073"
+      "filename_id": "R0073",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Comparative Performance of agentic AI and Physicians in Taking Clinical History across Leading Large Language Models (LLMs).",
@@ -6532,7 +6977,10 @@
       "review_record_id": "R0472",
       "current_review_decision": "Include",
       "current_report_id": "R0472",
-      "filename_id": "R0074"
+      "filename_id": "R0074",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An Implantable Device that Converses with Patients and Learns to Co-Manage Epilepsy.",
@@ -6550,7 +6998,10 @@
       "review_record_id": "R0473",
       "current_review_decision": "Include",
       "current_report_id": "R0473",
-      "filename_id": "R0075"
+      "filename_id": "R0075",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Impact of Patient Communication Style on Agentic AI-Generated Clinical Advice in E-Medicine.",
@@ -6568,7 +7019,10 @@
       "review_record_id": "R0480",
       "current_review_decision": "Include",
       "current_report_id": "R0480",
-      "filename_id": "R0076"
+      "filename_id": "R0076",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems.",
@@ -6586,7 +7040,10 @@
       "review_record_id": "R0481",
       "current_review_decision": "Include",
       "current_report_id": "R0481",
-      "filename_id": "R0077"
+      "filename_id": "R0077",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "LLM-driven collaborative framework for knowledge-enhanced cancer pain assessment and management.",
@@ -6604,7 +7061,10 @@
       "review_record_id": "R0487",
       "current_review_decision": "Include",
       "current_report_id": "R0487",
-      "filename_id": "R0078"
+      "filename_id": "R0078",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An autonomous agentic workflow for clinical detection of cognitive concerns using large language models.",
@@ -6622,7 +7082,10 @@
       "review_record_id": "R0505",
       "current_review_decision": "Include",
       "current_report_id": "R0505",
-      "filename_id": "R0079"
+      "filename_id": "R0079",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer.",
@@ -6640,7 +7103,10 @@
       "review_record_id": "R0507",
       "current_review_decision": "Include",
       "current_report_id": "R0507",
-      "filename_id": "R0080"
+      "filename_id": "R0080",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A self-correcting Agentic Graph RAG for clinical decision support in hepatology.",
@@ -6658,7 +7124,10 @@
       "review_record_id": "R0512",
       "current_review_decision": "Include",
       "current_report_id": "R0512",
-      "filename_id": "R0081"
+      "filename_id": "R0081",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A multimodal LLM-agent framework for personalized clinical decision-making in hepatocellular carcinoma.",
@@ -6676,7 +7145,10 @@
       "review_record_id": "R0514",
       "current_review_decision": "Include",
       "current_report_id": "R0514",
-      "filename_id": "R0082"
+      "filename_id": "R0082",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows.",
@@ -6694,7 +7166,10 @@
       "review_record_id": "R0519",
       "current_review_decision": "Include",
       "current_report_id": "R0519",
-      "filename_id": "R0083"
+      "filename_id": "R0083",
+      "extraction_status": "HOLD",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Agentic Generative Artificial Intelligence System for Classification of Pathology-Confirmed Primary Progressive Aphasia Variants.",
@@ -6712,7 +7187,10 @@
       "review_record_id": "R0565",
       "current_review_decision": "Include",
       "current_report_id": "R0565",
-      "filename_id": "R0084"
+      "filename_id": "R0084",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings.",
@@ -6730,7 +7208,10 @@
       "review_record_id": "R0574",
       "current_review_decision": "Include",
       "current_report_id": "R0574",
-      "filename_id": "R0085"
+      "filename_id": "R0085",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study.",
@@ -6748,7 +7229,10 @@
       "review_record_id": "R0576",
       "current_review_decision": "Include",
       "current_report_id": "R0576",
-      "filename_id": "R0086"
+      "filename_id": "R0086",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "ADAM-1: An AI Reasoning and Bioinformatics Model for Alzheimer's Disease Detection and Microbiome-Clinical Data Integration.",
@@ -6766,7 +7250,10 @@
       "review_record_id": "R0614",
       "current_review_decision": "Include",
       "current_report_id": "R0614",
-      "filename_id": "R0087"
+      "filename_id": "R0087",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study.",
@@ -6784,7 +7271,10 @@
       "review_record_id": "R0617",
       "current_review_decision": "Include",
       "current_report_id": "R0617",
-      "filename_id": "R0088"
+      "filename_id": "R0088",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A Proactive Agent Collaborative Framework for Zero-Shot Multimodal Medical Reasoning.",
@@ -6802,7 +7292,10 @@
       "review_record_id": "R0644",
       "current_review_decision": "Include",
       "current_report_id": "R0644",
-      "filename_id": "R0089"
+      "filename_id": "R0089",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions.",
@@ -6820,7 +7313,10 @@
       "review_record_id": "R0647",
       "current_review_decision": "Include",
       "current_report_id": "R0647",
-      "filename_id": "R0090"
+      "filename_id": "R0090",
+      "extraction_status": "HOLD",
+      "extraction_topic": "Clinical calculations and device workflows",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "CARE-AD: a multi-agent large language model framework for Alzheimer's disease prediction using longitudinal clinical notes.",
@@ -6838,7 +7334,10 @@
       "review_record_id": "R0649",
       "current_review_decision": "Include",
       "current_report_id": "R0649",
-      "filename_id": "R0091"
+      "filename_id": "R0091",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "AI-Based EMG Reporting: A Randomized Controlled Trial.",
@@ -6856,7 +7355,10 @@
       "review_record_id": "R0650",
       "current_review_decision": "Include",
       "current_report_id": "R0650",
-      "filename_id": "R0092"
+      "filename_id": "R0092",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems.",
@@ -6874,7 +7376,10 @@
       "review_record_id": "R0711",
       "current_review_decision": "Include",
       "current_report_id": "R0711",
-      "filename_id": "R0093"
+      "filename_id": "R0093",
+      "extraction_status": "METHODS_ONLY",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology",
@@ -6892,7 +7397,10 @@
       "review_record_id": "R0718",
       "current_review_decision": "Include",
       "current_report_id": "R0718",
-      "filename_id": "R0094"
+      "filename_id": "R0094",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Large language model agents can use tools to perform clinical calculations.",
@@ -6910,7 +7418,10 @@
       "review_record_id": "R0765",
       "current_review_decision": "Include",
       "current_report_id": "R0765",
-      "filename_id": "R0095"
+      "filename_id": "R0095",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical calculations and device workflows",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Enhancing diagnostic capability with multi-agents conversational large language models.",
@@ -6928,7 +7439,10 @@
       "review_record_id": "R0767",
       "current_review_decision": "Include",
       "current_report_id": "R0767",
-      "filename_id": "R0096"
+      "filename_id": "R0096",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records.",
@@ -6946,7 +7460,10 @@
       "review_record_id": "R0779",
       "current_review_decision": "Include",
       "current_report_id": "R0779",
-      "filename_id": "R0097"
+      "filename_id": "R0097",
+      "extraction_status": "METHODS_ONLY",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study",
@@ -6964,7 +7481,10 @@
       "review_record_id": "R0811",
       "current_review_decision": "Include",
       "current_report_id": "R0811",
-      "filename_id": "R0098"
+      "filename_id": "R0098",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Enhancing Clinical Decision-Making: Integrating Multi-Agent Systems with Ethical AI Governance",
@@ -6982,7 +7502,10 @@
       "review_record_id": "R1223",
       "current_review_decision": "Include",
       "current_report_id": "R1223",
-      "filename_id": "R0099"
+      "filename_id": "R0099",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MedFusion-Agent: A Multi-Agent Framework for Conflict-Aware Clinical Pharmacotherapy Planning in Multimorbidity",
@@ -7000,7 +7523,10 @@
       "review_record_id": "R1437",
       "current_review_decision": "Include",
       "current_report_id": "R1437",
-      "filename_id": "R0100"
+      "filename_id": "R0100",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission",
@@ -7018,7 +7544,10 @@
       "review_record_id": "R1524",
       "current_review_decision": "Include",
       "current_report_id": "R1524",
-      "filename_id": "R0101"
+      "filename_id": "R0101",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Generative AI in preanesthetic consultations: Effects on efficiency, documentation workload, quality, and physician–patient interaction: A simulation trial",
@@ -7044,7 +7573,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Assessing the Utility of ChatGPT Throughout the Entire Clinical Workflow: Development and Usability Study",
@@ -7070,7 +7602,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "LLM-augmented multi-agent cooperative framework for medical case retrieval in cardiology",
@@ -7088,7 +7623,10 @@
       "review_record_id": "S013",
       "current_review_decision": "Include",
       "current_report_id": "S013",
-      "filename_id": "R0102"
+      "filename_id": "R0102",
+      "extraction_status": "METHODS_ONLY",
+      "extraction_topic": "Clinical evidence retrieval and data access",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An agentic AI framework for integrated decision support and surgical planning in intracerebral hemorrhage",
@@ -7106,7 +7644,10 @@
       "review_record_id": "S044",
       "current_review_decision": "Include",
       "current_report_id": "S044",
-      "filename_id": "R0103"
+      "filename_id": "R0103",
+      "extraction_status": "Primary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Enhancing patient care with AI agents: integrating advanced chatbot technologies for improved healthcare delivery",
@@ -7124,7 +7665,10 @@
       "review_record_id": "S046",
       "current_review_decision": "Include",
       "current_report_id": "S046",
-      "filename_id": "R0104"
+      "filename_id": "R0104",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "EcoRxAgent: an AI agent for generating economically substitutable prescriptions",
@@ -7142,7 +7686,10 @@
       "review_record_id": "S075",
       "current_review_decision": "Include",
       "current_report_id": "S075",
-      "filename_id": "R0105"
+      "filename_id": "R0105",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Treatment planning and prescribing",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Quality optimization with low positive factual hallucination for the HPI in hyperthyroidism admission notes using multi agent LLM with RAG",
@@ -7160,7 +7707,10 @@
       "review_record_id": "S114",
       "current_review_decision": "Include",
       "current_report_id": "S114",
-      "filename_id": "R0106"
+      "filename_id": "R0106",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Personalised health plan development using agentic AI in Singapore's national preventive care programme: a pilot study",
@@ -7178,7 +7728,10 @@
       "review_record_id": "S144",
       "current_review_decision": "Include",
       "current_report_id": "S144",
-      "filename_id": "R0107"
+      "filename_id": "R0107",
+      "extraction_status": "Primary",
+      "extraction_topic": "Patient communication, history taking and ongoing care",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "TrajOnco: a multi-agent framework for temporal reasoning over longitudinal EHR for multi-cancer early detection",
@@ -7196,7 +7749,10 @@
       "review_record_id": "S147",
       "current_review_decision": "Include",
       "current_report_id": "S147",
-      "filename_id": "R0108"
+      "filename_id": "R0108",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A Multi-Agent MLLM Framework for Imaging-Grounded Treatment Recommendation in Acute Ischemic Stroke",
@@ -7214,7 +7770,10 @@
       "review_record_id": "S159",
       "current_review_decision": "Include",
       "current_report_id": "S159",
-      "filename_id": "R0109"
+      "filename_id": "R0109",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Systematic analysis of ChatGPT, Google search and Llama 2 for clinical decision support tasks",
@@ -7240,7 +7799,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Benchmark evaluation of DeepSeek large language models in clinical decision-making",
@@ -7266,7 +7828,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Agentic AI for Clinical Decision Support: Real-Time Diagnosis, Triage, and Treatment Planning",
@@ -7288,11 +7853,14 @@
       "eligibility_report_id": "P057",
       "current_review_decision": "Include",
       "current_report_id": "P057",
-      "filename_id": "R0110"
+      "filename_id": "R0110",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
-      "title": "AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments",
-      "author": "Schmidgall",
+      "title": "TRIAGEAGENT: Towards Better Multi-Agents Collaborations for Large Language Model-Based Clinical Triage",
+      "author": "Lu",
       "year": "2024",
       "doi": "nan",
       "group": "non_reviews/primary_agentic",
@@ -7310,7 +7878,10 @@
       "eligibility_report_id": "P059",
       "current_review_decision": "Include",
       "current_report_id": "P059",
-      "filename_id": "R0111"
+      "filename_id": "R0111",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Agent role structure and operating characteristics in large language model clinical classification: A comparative study of specialist and deliberative multi-agent protocols",
@@ -7328,7 +7899,10 @@
       "review_record_id": null,
       "current_review_decision": "Include",
       "current_report_id": "B039",
-      "filename_id": "R0112"
+      "filename_id": "R0112",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "AI in Dental Radiology—Improving the Efficiency of Reporting With ChatGPT: Comparative Study",
@@ -7354,7 +7928,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Collaboration between clinicians and vision–language models in radiology report generation",
@@ -7380,7 +7957,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Quality of Clinical Notes Created by Ambient Listening Generative AI: Pragmatic Prospective Pilot Study",
@@ -7406,7 +7986,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Leave as Fast as You Can: Using Generative AI to Automate and Accelerate Hospital Discharge Reports",
@@ -7432,13 +8015,16 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
-      "title": "Assessing Patient-Reported Satisfaction With Care and Documentation Time in Primary Care Through AI-Driven Automatic Clinical Note Generation: Protocol for a Proof-of-Concept Study",
+      "title": "Evaluating Patient and Professional Satisfaction and Documentation Time Reduction Through AI-Driven Automatic Clinical Note Generation in Primary Care: Proof-of-Concept Study",
       "author": "Vidal-Alaball",
-      "year": "2025",
-      "doi": "10.2196/66232",
+      "year": 2026,
+      "doi": "10.2196/80549",
       "group": "non_reviews/secondary_clinical_llm",
       "markdown": "papers/non_reviews/secondary_clinical_llm/md/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.md",
       "pdf": "papers/non_reviews/secondary_clinical_llm/pdf/R0141_FusterCasanovas_2026_evaluating_patient_and_professional_satisfaction_and_documentation_time_reduction_through_ai_driven_automatic_clin.pdf",
@@ -7458,7 +8044,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Sparse Multi-Stage Expert-Agent Routing for Complex Clinical Reasoning",
@@ -7480,7 +8069,10 @@
       "eligibility_report_id": "P070",
       "current_review_decision": "Include",
       "current_report_id": "P070",
-      "filename_id": "R0113"
+      "filename_id": "R0113",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "From Passive to Proactive: A Hierarchical Multi-Agent Framework for Automated Medical Pre-Consultation",
@@ -7502,7 +8094,10 @@
       "eligibility_report_id": "P072",
       "current_review_decision": "Include",
       "current_report_id": "P072",
-      "filename_id": "R0114"
+      "filename_id": "R0114",
+      "extraction_status": "Primary",
+      "extraction_topic": "Triage, emergency and acute-care decisions",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Do Mixed-Vendor Multi-Agent LLMs Improve Clinical Diagnosis?",
@@ -7524,7 +8119,10 @@
       "eligibility_report_id": "P073",
       "current_review_decision": "Include",
       "current_report_id": "P073",
-      "filename_id": "R0115"
+      "filename_id": "R0115",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "MedCollab: IBIS-Guided Multi-Agent Collaboration with Hierarchical Disease Relation Chains for Clinical Diagnosis",
@@ -7546,7 +8144,10 @@
       "eligibility_report_id": "P074",
       "current_review_decision": "Include",
       "current_report_id": "P074",
-      "filename_id": "R0116"
+      "filename_id": "R0116",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "The LLENS Platform for On-Premises Large Language Model Agents in a Japanese University Hospital: Development and Evaluation Study",
@@ -7981,7 +8582,10 @@
       "study_type": "Non-Review / Empirical Study",
       "review_record_id": "R0031",
       "current_review_decision": "Exclude",
-      "current_report_id": "R0031"
+      "current_report_id": "R0031",
+      "extraction_status": "Primary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Multidimensional Assurance of an Electronic Health Record Embedded Generative Artificial Intelligence Summarization Tool.",
@@ -7998,7 +8602,10 @@
       "study_type": "Non-Review / Empirical Study",
       "review_record_id": "R0050",
       "current_review_decision": "Exclude",
-      "current_report_id": "R0050"
+      "current_report_id": "R0050",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Comparative Evaluation of a New Autonomous AI Agent Versus Frontier LLMs for AI-Generated Patient Information Sheets on Pediatric Pathologies.",
@@ -8015,7 +8622,10 @@
       "study_type": "Non-Review / Empirical Study",
       "review_record_id": "R0059",
       "current_review_decision": "Exclude",
-      "current_report_id": "R0059"
+      "current_report_id": "R0059",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical prediction and screening",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "A multi-agent GraphRAG framework for pharmacotherapy safety verification in clinical decision support systems.",
@@ -8032,7 +8642,10 @@
       "study_type": "Non-Review / Empirical Study",
       "review_record_id": "R0092",
       "current_review_decision": "Exclude",
-      "current_report_id": "R0092"
+      "current_report_id": "R0092",
+      "extraction_status": "Primary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Swin-Qwen3: a three-stage vision-language framework for automated radiology report generation with multi-agent verification.",
@@ -8049,7 +8662,10 @@
       "study_type": "Non-Review / Empirical Study",
       "review_record_id": "R0138",
       "current_review_decision": "Exclude",
-      "current_report_id": "R0138"
+      "current_report_id": "R0138",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Clinical documentation, extraction and handoffs",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "An Agentic LLM Framework for Autonomous Surgical Continuum Monitoring: ReAct-Driven Tool-Use Agents for Presurgical, Intraoperative, and Postsurgical Cardiopulmonary Care.",
@@ -8326,7 +8942,10 @@
       "primary_agentic_decision": "Exclude",
       "secondary_llm_decision": "Include",
       "secondary_candidate_manifest": "papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json",
-      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json"
+      "secondary_assessment": "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json",
+      "extraction_status": "Secondary",
+      "extraction_topic": "Diagnosis and clinical reasoning",
+      "extraction_audit_date": "2026-10-31"
     },
     {
       "title": "Optimizing Order Sets With a Large Language Model-Powered Multiagent System.",
@@ -8610,7 +9229,7 @@
   ],
   "feature_test_note": "The original 46-paper clinical feature test remains historical and unchanged; folder relocation is not scientific recoding.",
   "current_selection": {
-    "status": "User finalized current report selection",
+    "status": "Pre-relevance-audit selection; superseded for active extraction by active_extraction",
     "selected_reports": 116,
     "register": "outputs/Prisma/supporting_records/records/All_Reports_Primary_and_Secondary_Decisions.json",
     "note": "Report selection is separate from the original 46-paper feature test and from investigation-level study counts.",
@@ -8640,5 +9259,17 @@
     "review_workbook_ids": "R0143-R0165",
     "maps_to": "Existing LIB#### review-library filenames",
     "count": 23
+  },
+  "active_extraction": {
+    "date": "2026-10-31",
+    "primary_reports": 100,
+    "secondary_reports": 30,
+    "total_reports": 130,
+    "methods_only": 5,
+    "held_from_prior_core": 5,
+    "groups": 46,
+    "cohort": "outputs/feature_extraction/Current_Extraction_Cohort.json",
+    "v2_workbook": "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2_Cleaned.xlsx",
+    "note": "Physical folders and prior selection counts preserve provenance; active membership follows the cohort ledger. Unique investigations unresolved."
   }
 }

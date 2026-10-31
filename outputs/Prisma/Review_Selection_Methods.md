@@ -1,3 +1,5 @@
+> Extraction amendment (31 October 2026): current extraction uses 100 primary and 30 secondary reports. The previous 116-primary flow below is historical. Five eligibility holds remain. See [amendment and reconciliation limits](../../research/relevance_audit/Extraction_Cleanup_Applied.md).
+
 # PRISMA process for the finalized current report set
 
 The user finalized the current selection after assessment of the original search set, preselected papers and additional downloads. There are 116 included reports. This report describes selection of documents; it does not establish 116 unique investigations or a completed systematic review.
