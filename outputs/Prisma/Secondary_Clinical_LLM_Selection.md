@@ -1,4 +1,7 @@
-# Secondary clinical LLM selection
+# Historical secondary assessment: 26 candidates
+
+> This note describes the original 24 retained secondary reports, one comparator and one hold. Current extraction has 30 secondary reports after six transfers from the former primary cohort. Use the [current cohort ledger](../feature_extraction/Current_Extraction_Cohort.json) and [audit reconciliation](../current_visuals_and_prisma/notes/PRISMA_Reconciliation_and_Flow.md). Historical assessment details follow.
+
 
 All 26 original secondary candidates have been assessed against the broader clinical-LLM scope, without an eight-paper cap:
 

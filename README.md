@@ -35,7 +35,7 @@ These are report counts. Unique investigations, independent extraction checking 
 | [research/tools/](research/tools/README.md) | Maintained report, validation and selection tools. |
 | scripts/ | Document-building and repository-navigation utilities. |
 
-The five professor reference PDFs are in [docs/reference/professor_papers/](docs/reference/professor_papers/README.md). Local superseded outputs and migration scripts live under ignored archive/; the [cleanup record](research/maintenance/README.md) records their locations.
+The four distinct professor reference PDFs are in [docs/reference/professor_papers/](docs/reference/professor_papers/README.md). Local superseded outputs and migration scripts live under ignored archive/; the [cleanup record](research/maintenance/README.md) records their locations.
 
 ## Maintaining the outputs
 

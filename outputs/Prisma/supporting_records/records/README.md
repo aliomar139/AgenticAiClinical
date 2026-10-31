@@ -1,9 +1,9 @@
-# Current report decisions
+# Historical selection register
 
-- [Primary_Agentic_Selected_Reports.md](Primary_Agentic_Selected_Reports.md): 116 primary selected reports with source links.
-- [Primary_Agentic_Exclusion_Reasons.md](Primary_Agentic_Exclusion_Reasons.md): 83 primary exclusions and their reasons; some papers are valid secondary comparisons.
-- [All_Reports_Primary_and_Secondary_Decisions.md](All_Reports_Primary_and_Secondary_Decisions.md): all 334 tracked reports, original decisions, primary decisions and secondary outcomes.
-- [All_Reports_Primary_and_Secondary_Decisions.json](All_Reports_Primary_and_Secondary_Decisions.json): the same register with structured source IDs, evidence and input hashes.
-- [Current_Selection_Audit.md](Current_Selection_Audit.md): arithmetic and selection-history explanation.
+[All_Reports_Primary_and_Secondary_Decisions.json](All_Reports_Primary_and_Secondary_Decisions.json) is the retained structured record for the original search, retrieval and eligibility process. It includes source IDs, decisions, exclusion reasons and input hashes. Its 116 retained primary reports describe the selection before the relevance audit.
 
-[Current overview](../../README.md) - [Secondary selection](../../Secondary_Clinical_LLM_Selection.md)
+For current analysis membership use the [130-report cohort ledger](../../../feature_extraction/Current_Extraction_Cohort.json): 100 primary and 30 secondary. The [audit reconciliation](../../../current_visuals_and_prisma/notes/PRISMA_Reconciliation_and_Flow.md) explains transfers, methods-only papers and holds.
+
+[Workspace_File_Renaming_Map.md](Workspace_File_Renaming_Map.md) preserves the source-filename migration history. Redundant generated Markdown listings and superseded checks are retired to the local obsolete-files archive; their structured source data remain here.
+
+[PRISMA overview](../../README.md)

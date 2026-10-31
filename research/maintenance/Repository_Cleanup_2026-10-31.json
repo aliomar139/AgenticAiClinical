@@ -5,15 +5,12 @@
   "output_files_after_moves": 98,
   "output_bytes_before": 37255397,
   "output_bytes_after_moves": 17674329,
-  "protected_files": 19,
+  "protected_files": 16,
   "protected_sha256": {
     "outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx": "7aecc9baa06b896b3be933e7577644d93af7691961631af28f056796f8f258db",
     "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx": "ac3bc3053dc8ff221765a2be8b58d3811b45621714624810089f8b38565dce46",
     "outputs/current_visuals_and_prisma/Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf": "ba7d39d0cebbb9debe4a578ce4064df2e7d7a3a554c5e81c8c945ddb579df5af",
     "research/Clinical_AI_Taxonomy_and_Pilot_Results.xlsx": "59ae30fd3a80d6428f8db0cf3e5410157303606c3c4c32380588e9487b0507e2",
-    "outputs/Prisma/supporting_records/checks/Current_Report_Register_Checks.json": "2edf485824dabd5b81d4e09ffb1455fdf3c359578f8dfb0f957bc7c0515bef19",
-    "outputs/Prisma/supporting_records/checks/Current_Secondary_LLM_Selection_Checks.json": "0fefe5fc931c580b8229a28e88a19f582aab3b8e262d0693235ab786a5c9c823",
-    "outputs/Prisma/supporting_records/checks/Workspace_Naming_and_Extraction_Readiness_Checks.json": "1a4be8dbce66d83bae80b1cb4f30b8d5cbec83037fc1ba8f591dc2c707f63d87",
     "outputs/Prisma/supporting_records/evidence/Downloaded_Papers_Import_and_Deduplication_Log.json": "a594b64b574a807b1101f09803ef4a50db1a6cfad07bc76d7eb728d05bb70808",
     "outputs/Prisma/supporting_records/evidence/Pilot_Papers_Agentic_Eligibility_Assessment.json": "1ce667b60ce320ef877b432b5db0e5898060ddf0c9107e8443c1ecdf2304d453",
     "outputs/Prisma/supporting_records/evidence/Primary_Agentic_Full_Text_Assessments.json": "1f1b36b91a70a67f058d5511714ab83279a9b05ea17a054e847dfac0aca0337f",
@@ -549,5 +546,6 @@
     "protected_file_hashes_verified": 19,
     "python_syntax": "passed"
   },
-  "relocated_files_hash_checked": 49
+  "relocated_files_hash_checked": 49,
+  "later_retirements": "research/maintenance/Obsolete_File_Cleanup_2026-10-31.json"
 }

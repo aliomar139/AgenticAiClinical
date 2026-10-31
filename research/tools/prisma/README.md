@@ -18,6 +18,6 @@ python research/tools/prisma/review_and_group_outputs.py
 
 ## Historical selection and assessments
 
-build_current_paper_selection_register.py reproduces the historical search/selection register. record_pilot_papers_agentic_eligibility.py and record_secondary_llm_eligibility.py reproduce recorded assessments; they do not make new eligibility decisions. Their denominators differ from the later 130-report extraction. Preserve original inputs and review changes before replacing records.
+The historical search/selection register is preserved as source JSON. Its old builder was retired because it recreated obsolete listings and checks. record_pilot_papers_agentic_eligibility.py and record_secondary_llm_eligibility.py reproduce recorded assessments; they do not make new eligibility decisions. Their denominators differ from the later 130-report extraction. Preserve original inputs and review changes before replacing records.
 
 The old presentation renderer, old primary-flow renderer and manually typed markdown generator were retired because they could recreate superseded counts or layouts. Their source remains in archive/repository_cleanup_2026-10-31/retired_generators/. Current resources are listed in the [outputs guide](../../../outputs/README.md).

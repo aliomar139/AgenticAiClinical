@@ -34,11 +34,11 @@ This map resolves old filenames in preserved source workbooks and earlier citati
 | outputs/Prisma/flow/README.md | outputs/Prisma/history/notes/Former_Flow_Folder_Guide.md |
 | outputs/Prisma/screening/PRISMA_SYSTEMATIC_REVIEW_PROCESS.md | [outputs/Prisma/Review_Selection_Methods.md](../../Review_Selection_Methods.md) |
 | outputs/Prisma/screening/secondary_llm_candidates.md | [outputs/Prisma/Secondary_Clinical_LLM_Selection.md](../../Secondary_Clinical_LLM_Selection.md) |
-| outputs/Prisma/screening/included_reports.md | [outputs/Prisma/supporting_records/records/Primary_Agentic_Selected_Reports.md](Primary_Agentic_Selected_Reports.md) |
-| outputs/Prisma/screening/excluded_reports.md | [outputs/Prisma/supporting_records/records/Primary_Agentic_Exclusion_Reasons.md](Primary_Agentic_Exclusion_Reasons.md) |
-| outputs/Prisma/screening/combined_paper_register.md | [outputs/Prisma/supporting_records/records/All_Reports_Primary_and_Secondary_Decisions.md](All_Reports_Primary_and_Secondary_Decisions.md) |
+| outputs/Prisma/screening/included_reports.md | [outputs/Prisma/supporting_records/records/Primary_Agentic_Selected_Reports.md](All_Reports_Primary_and_Secondary_Decisions.json) |
+| outputs/Prisma/screening/excluded_reports.md | [outputs/Prisma/supporting_records/records/Primary_Agentic_Exclusion_Reasons.md](All_Reports_Primary_and_Secondary_Decisions.json) |
+| outputs/Prisma/screening/combined_paper_register.md | [outputs/Prisma/supporting_records/records/All_Reports_Primary_and_Secondary_Decisions.md](All_Reports_Primary_and_Secondary_Decisions.json) |
 | outputs/Prisma/screening/combined_paper_register.json | [outputs/Prisma/supporting_records/records/All_Reports_Primary_and_Secondary_Decisions.json](All_Reports_Primary_and_Secondary_Decisions.json) |
-| outputs/Prisma/screening/PRISMA_flow_audit.md | [outputs/Prisma/supporting_records/records/Current_Selection_Audit.md](Current_Selection_Audit.md) |
+| outputs/Prisma/screening/PRISMA_flow_audit.md | [outputs/Prisma/supporting_records/records/Current_Selection_Audit.md](../../../current_visuals_and_prisma/notes/PRISMA_Reconciliation_and_Flow.md) |
 | outputs/Prisma/screening/README.md | [outputs/Prisma/supporting_records/records/README.md](README.md) |
 | outputs/Prisma/screening/preselected_37_eligibility.md | [outputs/Prisma/supporting_records/evidence/Pilot_Papers_Agentic_Eligibility_Assessment.md](../evidence/Pilot_Papers_Agentic_Eligibility_Assessment.md) |
 | outputs/Prisma/screening/secondary_llm_assessment.md | [outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.md](../evidence/Secondary_Clinical_LLM_Eligibility_Assessment.md) |
@@ -50,8 +50,8 @@ This map resolves old filenames in preserved source workbooks and earlier citati
 | outputs/Prisma/screening/evidence/paper_library_merge.json | [outputs/Prisma/supporting_records/evidence/Downloaded_Papers_Import_and_Deduplication_Log.json](../evidence/Downloaded_Papers_Import_and_Deduplication_Log.json) |
 | outputs/Prisma/screening/evidence/prisma_relevance_check.json | outputs/Prisma/history/assessments/Initial_Relevance_and_Availability_Audit.json |
 | outputs/Prisma/screening/evidence/README.md | [outputs/Prisma/supporting_records/evidence/README.md](../evidence/README.md) |
-| outputs/Prisma/screening/register_validation.json | [outputs/Prisma/supporting_records/checks/Current_Report_Register_Checks.json](../checks/Current_Report_Register_Checks.json) |
-| outputs/Prisma/screening/secondary_group_checks.json | [outputs/Prisma/supporting_records/checks/Current_Secondary_LLM_Selection_Checks.json](../checks/Current_Secondary_LLM_Selection_Checks.json) |
+| outputs/Prisma/screening/register_validation.json | [outputs/Prisma/supporting_records/checks/Current_Report_Register_Checks.json](../../../../research/maintenance/README.md) |
+| outputs/Prisma/screening/secondary_group_checks.json | [outputs/Prisma/supporting_records/checks/Current_Secondary_LLM_Selection_Checks.json](../../../../research/maintenance/README.md) |
 | outputs/Prisma/screening/finalization_checks.json | outputs/Prisma/history/checks/Earlier_Workspace_Organization_Checks.json |
 | outputs/Prisma/source_records/PRISMA_screening.xlsx | [outputs/Prisma/supporting_records/original_screening/Original_Title_Abstract_and_Full_Text_Decisions.xlsx](../original_screening/Original_Title_Abstract_and_Full_Text_Decisions.xlsx) |
 | outputs/Prisma/source_records/papers_to_download.xlsx | [outputs/Prisma/supporting_records/original_screening/Original_Paper_Retrieval_Worklist.xlsx](../original_screening/Original_Paper_Retrieval_Worklist.xlsx) |
@@ -78,7 +78,7 @@ This map resolves old filenames in preserved source workbooks and earlier citati
 | outputs/Prisma/history/workbooks/papers_to_download_orig.xlsx | outputs/Prisma/history/workbooks/Earlier_Original_Download_Worklist.xlsx |
 | research/tools/prisma/assess_preselected_reports.py | [research/tools/prisma/record_pilot_papers_agentic_eligibility.py](../../../../research/tools/prisma/record_pilot_papers_agentic_eligibility.py) |
 | research/tools/prisma/assess_secondary_llm.py | [research/tools/prisma/record_secondary_llm_eligibility.py](../../../../research/tools/prisma/record_secondary_llm_eligibility.py) |
-| research/tools/prisma/reconcile_prisma.py | [research/tools/prisma/build_current_paper_selection_register.py](../../../../research/tools/prisma/build_current_paper_selection_register.py) |
+| research/tools/prisma/reconcile_prisma.py | [research/tools/prisma/build_current_paper_selection_register.py](../../../../research/tools/prisma/README.md) |
 | research/tools/prisma/render_prisma_flow.py | [research/tools/prisma/render_primary_agentic_selection_flow.py](../../../../research/tools/prisma/render_primary_agentic_selection_flow.py) |
 | research/tools/prisma/update_secondary_selection.py | outputs/Prisma/history/scripts/Retired_Secondary_Group_Guide_Migration.py |
 | papers/reviews/selected/md/Artsi_2025_Large_language_models_in_real-world_clinical.md | [papers/reviews/selected/md/LIB0001_Artsi_2025_large_language_models_in_real_world_clinical_workflows_a_systematic_review_of_applications_and_implementation.md](../../../../papers/reviews/selected/md/LIB0001_Artsi_2025_large_language_models_in_real_world_clinical_workflows_a_systematic_review_of_applications_and_implementation.md) |

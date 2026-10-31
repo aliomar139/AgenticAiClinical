@@ -14,3 +14,9 @@ The current PDF, extraction workbooks, historical pilot workbook and structured 
 Run `python scripts/check_repository.py` from the repository root to check local navigation, group indexes and protected-file fingerprints. Rebuild/report commands are listed in [research/tools/prisma/](../tools/prisma/README.md).
 
 Output footprint after cleanup: 183 files / 35.5 MiB before; 101 files / 16.9 MiB afterward. The increase over the initial move-only count is new navigation and validation documentation.
+
+## Obsolete-file pass
+
+A second pass retired nine obsolete files from active locations: duplicated historical report lists, a superseded audit, old workspace/check records and the generator that recreated them. Their snapshots remain under archive/obsolete_files_2026-10-31/. The original search exports, screening workbooks, eligibility evidence and structured decision register remain available.
+
+One byte-identical professor reference and two disposable Python caches were removed. [The decision log](Obsolete_File_Cleanup_2026-10-31.json) records every action and the fingerprints of 495 preserved research/source files. Current workbook and PDF bytes are unchanged.

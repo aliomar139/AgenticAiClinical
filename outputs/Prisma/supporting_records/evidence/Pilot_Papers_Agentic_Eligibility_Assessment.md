@@ -650,4 +650,4 @@ PDF page 2 (normalized source passage):
 
 > were formatted with a consistent structure and tables were re-formatted to text-based lists, accuracy further improved to 90.0% (vs. 43.0%; p < 0.001). Finally, the addition of custom prompt engineering led to an improvement in accuracy of 99.0% (vs. 43.0%; p < 0.001), with no further improvement despite few-shot learni
 
-[Structured evidence and source hashes](Pilot_Papers_Agentic_Eligibility_Assessment.json) - [Combined register](../records/All_Reports_Primary_and_Secondary_Decisions.md)
+[Structured evidence and source hashes](Pilot_Papers_Agentic_Eligibility_Assessment.json) - [Combined register](../records/All_Reports_Primary_and_Secondary_Decisions.json)

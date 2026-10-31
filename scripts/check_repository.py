@@ -30,6 +30,10 @@ assert len(cohort['active'])==130
 assert collections.Counter(p['type'] for p in cohort['active'])=={'Primary':100,'Secondary':30}
 cleanup=json.loads((ROOT/'research/maintenance/Repository_Cleanup_2026-10-31.json').read_text(encoding='utf8'))
 for name,expected in cleanup['protected_sha256'].items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected,name
+second_pass=ROOT/'research/maintenance/Obsolete_File_Cleanup_2026-10-31.json'
+if second_pass.exists():
+    for name,expected in json.loads(second_pass.read_text(encoding='utf8'))['protected_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected,name
 for base in ['scripts','research/tools']:
     for p in (ROOT/base).rglob('*.py'):ast.parse(p.read_text(encoding='utf-8-sig'),filename=str(p))
 print(f'PASS: {links} local navigation links; {len(index["entries"])} indexed files; 130-report cohort; {len(cleanup["protected_sha256"])} protected files; Python syntax.')
