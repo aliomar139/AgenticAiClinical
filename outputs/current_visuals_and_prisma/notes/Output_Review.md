@@ -19,8 +19,8 @@ This checks the output package against saved extraction and selection records, w
 
 ## Organization
 
-Start at [grouped outputs](grouped/README.md). Four folders pair figures with their source CSV/JSON and relevant notes. These are browsing copies; the original generator paths remain stable. `grouped/manifest.json` records their source paths and checksums.
+Start at [grouped outputs](../grouped/README.md). Four folders pair figures with their source CSV/JSON and relevant notes. These are browsing copies; the original generator paths remain stable. `grouped/manifest.json` records their source paths and checksums.
 
 ## Full PDF rebuild
 
-The consolidated report now contains 19 uniform A4 landscape pages. Charts are drawn as vector objects from the current workbook; dense coverage and heatmap sections span three pages each. Every page was rendered and visually reviewed. Automated checks found zero overlapping text lines and zero out-of-bounds text. All 5,980 grouped values were independently reaggregated from the detailed component evidence with zero mismatches; 121 source-table rows and the historical/audit PRISMA partition were checked. Details and file fingerprints are recorded in [PDF_Rebuild_Validation.json](PDF_Rebuild_Validation.json). R0018 keeps 2025 as its verified first-online year despite a 2026 volume footer.
+The consolidated report now contains 19 uniform A4 landscape pages. Charts are drawn as vector objects from the current workbook; dense coverage and heatmap sections span three pages each. Every page was rendered and visually reviewed. Automated checks found zero overlapping text lines and zero out-of-bounds text. All 5,980 grouped values were independently reaggregated from the detailed component evidence with zero mismatches; 121 source-table rows and the historical/audit PRISMA partition were checked. Details and file fingerprints are recorded in [PDF_Rebuild_Validation.json](../checks/PDF_Rebuild_Validation.json). R0018 keeps 2025 as its verified first-online year despite a 2026 volume footer.

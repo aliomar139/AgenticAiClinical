@@ -2,7 +2,7 @@
 
 Current recommendations: **87 retain and 29 exclude** among the original 116 recorded inclusions. The four former holds are resolved as E7 exclusions for the working agentic pool; their complete sources are retained in other/. The previously excluded R0050 remains excluded.
 
-Use the [consolidated library record](../../history/reports/Downloaded_Paper_Library_Merge_Report.md) for the additional 48-download batch, current folders and remaining PRISMA work. These are AI-assisted source checks, not independent human adjudication or risk-of-bias ratings. The original screening workbook preserves its recorded decisions.
+Use the [consolidated library record](../../../../archive/repository_cleanup_2026-10-31/legacy_prisma_history/reports/Downloaded_Paper_Library_Merge_Report.md) for the additional 48-download batch, current folders and remaining PRISMA work. These are AI-assisted source checks, not independent human adjudication or risk-of-bias ratings. The original screening workbook preserves its recorded decisions.
 
 ## Exclusions and retained context
 

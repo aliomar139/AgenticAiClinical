@@ -1,0 +1,553 @@
+{
+  "date": "2026-10-31",
+  "archive": "archive/repository_cleanup_2026-10-31",
+  "output_files_before": 183,
+  "output_files_after_moves": 98,
+  "output_bytes_before": 37255397,
+  "output_bytes_after_moves": 17674329,
+  "protected_files": 19,
+  "protected_sha256": {
+    "outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx": "7aecc9baa06b896b3be933e7577644d93af7691961631af28f056796f8f258db",
+    "outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx": "ac3bc3053dc8ff221765a2be8b58d3811b45621714624810089f8b38565dce46",
+    "outputs/current_visuals_and_prisma/Current_Clinical_AI_Visuals_and_PRISMA_Consolidated.pdf": "ba7d39d0cebbb9debe4a578ce4064df2e7d7a3a554c5e81c8c945ddb579df5af",
+    "research/Clinical_AI_Taxonomy_and_Pilot_Results.xlsx": "59ae30fd3a80d6428f8db0cf3e5410157303606c3c4c32380588e9487b0507e2",
+    "outputs/Prisma/supporting_records/checks/Current_Report_Register_Checks.json": "2edf485824dabd5b81d4e09ffb1455fdf3c359578f8dfb0f957bc7c0515bef19",
+    "outputs/Prisma/supporting_records/checks/Current_Secondary_LLM_Selection_Checks.json": "0fefe5fc931c580b8229a28e88a19f582aab3b8e262d0693235ab786a5c9c823",
+    "outputs/Prisma/supporting_records/checks/Workspace_Naming_and_Extraction_Readiness_Checks.json": "1a4be8dbce66d83bae80b1cb4f30b8d5cbec83037fc1ba8f591dc2c707f63d87",
+    "outputs/Prisma/supporting_records/evidence/Downloaded_Papers_Import_and_Deduplication_Log.json": "a594b64b574a807b1101f09803ef4a50db1a6cfad07bc76d7eb728d05bb70808",
+    "outputs/Prisma/supporting_records/evidence/Pilot_Papers_Agentic_Eligibility_Assessment.json": "1ce667b60ce320ef877b432b5db0e5898060ddf0c9107e8443c1ecdf2304d453",
+    "outputs/Prisma/supporting_records/evidence/Primary_Agentic_Full_Text_Assessments.json": "1f1b36b91a70a67f058d5511714ab83279a9b05ea17a054e847dfac0aca0337f",
+    "outputs/Prisma/supporting_records/evidence/Secondary_Clinical_LLM_Eligibility_Assessment.json": "14ee1bd9496ca1682e36be69d68229b61da45e102a15829c4fa1850815617a09",
+    "outputs/Prisma/supporting_records/original_screening/Original_Paper_Retrieval_Worklist.xlsx": "8a79f3fa521b36d8ab7e49e476b9ab8d2b25e7f25885b81dcf0e0816d289e551",
+    "outputs/Prisma/supporting_records/original_screening/Original_Title_Abstract_and_Full_Text_Decisions.xlsx": "d640654793665b10390322f0d8d7b307b2b8ed85f01b780fc821d35edf89b8b0",
+    "outputs/Prisma/supporting_records/records/All_Reports_Primary_and_Secondary_Decisions.json": "5c5b0b2d202035a3a0a0c724c4bcc9132d967561da86c5bbbfc81ff85bb2aeab",
+    "outputs/Prisma/supporting_records/reference/PRISMA_Methods_Teaching_Slides_Hussein_Hazimeh.pdf": "a4dbe4f7a73d0cc4da0b3d7c39df3b8e03cc658779c632af8bc3a5658755713d",
+    "outputs/Prisma/supporting_records/searches/Search_Strategies_and_Export_Counts.xlsx": "caf5ef8f1652c8985024d2edebd7f781c66adb81cce1ca15b5cdd35e26a8d75d",
+    "outputs/Prisma/supporting_records/searches/exports/IEEE_Search_Records_2026-10-28.csv": "ad2f18830c1cd4a4ee6ea5453cbcbcb822d3584b58a2980a5afbf9d983038a90",
+    "outputs/Prisma/supporting_records/searches/exports/PubMed_Search_Records_2026-10-28.csv": "90fa48bfaaacb0880030aa6769b2aac0473b70f512cab2fa3589305d50fdc908",
+    "outputs/Prisma/supporting_records/searches/exports/Springer_Open_Access_Search_Records_2026-10-29.csv": "e7f42479da16c0e1126cfebd7b33f0b448b78d9af9895af8f18e1a63a92e2fbb"
+  },
+  "provenance_markdown_link_updates": [
+    "outputs/Prisma/supporting_records/evidence/Primary_Agentic_Full_Text_Assessments.md",
+    "outputs/Prisma/supporting_records/records/All_Reports_Primary_and_Secondary_Decisions.md",
+    "outputs/Prisma/supporting_records/records/Current_Selection_Audit.md",
+    "outputs/Prisma/supporting_records/records/Workspace_File_Renaming_Map.md"
+  ],
+  "provenance_markdown_content_check": "Only Markdown link targets changed; non-link text matches HEAD",
+  "moves": [
+    {
+      "source": "outputs/current_visuals_and_prisma/Audit_Report_Existing_Outputs.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Audit_Report_Existing_Outputs.md",
+      "reason": "Supporting report note",
+      "sha256": "65b003d6ddfb6297a9b88bc16dab845221b10a3329a0c812592e4d8fb2e28b81",
+      "bytes": 5558
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/Figure_Captions.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Figure_Captions.md",
+      "reason": "Supporting report note",
+      "sha256": "eb189673576318c50a8abab6deb8fa920b6bc3deed255d502ea67e2d48b4bf73",
+      "bytes": 7450
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/Methodological_Tasks_Remaining.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Methodological_Tasks_Remaining.md",
+      "reason": "Supporting report note",
+      "sha256": "71d3d4bf0f66a348dee5672de2a4df27a3291b29ab449c223adb0bbfb835d852",
+      "bytes": 5165
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/Output_Review.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Output_Review.md",
+      "reason": "Supporting report note",
+      "sha256": "8f29f7df25a27ef3c3cd816a215955c5cd306b7c0352e169851f98e440cf84f3",
+      "bytes": 3586
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/PRISMA_Reconciliation_and_Flow.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/PRISMA_Reconciliation_and_Flow.md",
+      "reason": "Supporting report note",
+      "sha256": "eaeca7905f3600946c6b0da4d32ffbe4a2e3f0baa5ae3beeaedd6a12106d73c7",
+      "bytes": 8320
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/Research_Gap_Table.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Research_Gap_Table.md",
+      "reason": "Supporting report note",
+      "sha256": "acd784b1a177428da55a273ea477a18d3306b61367768316ba950c2f04a4563b",
+      "bytes": 2058
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/Results_Summary.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Results_Summary.md",
+      "reason": "Supporting report note",
+      "sha256": "82e004402ca555401fdb248f0a927c05e4aafcc4ff43fa86672ae61dc0a790f5",
+      "bytes": 7092
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/Topic_Summary_Table.md",
+      "destination": "outputs/current_visuals_and_prisma/notes/Topic_Summary_Table.md",
+      "reason": "Supporting report note",
+      "sha256": "69147be13271b7c8039a652aadcdea8ba0a09030b14964487aedeb87494c2b2f",
+      "bytes": 5435
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/PDF_Rebuild_Validation.json",
+      "destination": "outputs/current_visuals_and_prisma/checks/PDF_Rebuild_Validation.json",
+      "reason": "Validation record",
+      "sha256": "6e722d4a71d779e65ab4d4fc478a47767d8a143a2c118ac08d89ffe03a1fb6c6",
+      "bytes": 2622
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "23fce961243d678e87b45a8e1c3f91089c132070a069c01fadfec6be23e4775f",
+      "bytes": 1070244
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "e9ebbf5065e5de53c2aef5db45359b143ddd57960b13a94c6ec1249d95ec9063",
+      "bytes": 1128193
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "4a8190f0a8a663d924bdd8cf55119918ad2ea14c32c2b7ac3d808a5c64bb6348",
+      "bytes": 330462
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/Table0_PRISMA_Count_Reconciliation.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/Table0_PRISMA_Count_Reconciliation.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "3e8f749b69e27dcae336abadbcadc36a1a84d83a02c0a981ce8a1a2ee0f5389b",
+      "bytes": 4864
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/Table0_PRISMA_Count_Reconciliation.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/Table0_PRISMA_Count_Reconciliation.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "6e4e07c2ee8311d7706c723397aaa172ccf5b5ef25725c44721c78a60c331d77",
+      "bytes": 8832
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/PRISMA_Reconciliation_and_Flow.md",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/PRISMA_Reconciliation_and_Flow.md",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "eaeca7905f3600946c6b0da4d32ffbe4a2e3f0baa5ae3beeaedd6a12106d73c7",
+      "bytes": 8320
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/01_Selection_and_PRISMA/Audit_Report_Existing_Outputs.md",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/01_Selection_and_PRISMA/Audit_Report_Existing_Outputs.md",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "65b003d6ddfb6297a9b88bc16dab845221b10a3329a0c812592e4d8fb2e28b81",
+      "bytes": 5558
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "aba60b30481a4fa6b93a4caf989a27c33a0350d9c3884631e2fea340308734aa",
+      "bytes": 371134
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "232508b27d18153afeef572a30ea8bab504fcbaaae6ec91f266f4d7214b59adc",
+      "bytes": 315412
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "81a2f83e6e96db5733908f3a5c00cc9b795048f12301dbc9b3b9655c672f97c2",
+      "bytes": 103872
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Table1_Reports_by_Topic.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Table1_Reports_by_Topic.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "cfd8495040017a30b34abc0d527a301f6118ab300c98046e41c8978c2720f1e2",
+      "bytes": 770
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Table1_Reports_by_Topic.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Table1_Reports_by_Topic.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "b91581d5df1d9193289b2751b38f52c804c2ffd127f3922efcd0af31f464431e",
+      "bytes": 2046
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "0aee6873b04dede72e79c2b80411df14d59393b265d5aea48a562275d4f55e85",
+      "bytes": 30887
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "a06a5ceb8635d78be0239ead8318970f55977b3368ae6626b3f655c43cace5b5",
+      "bytes": 199336
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "19bda5ca5904dc99cac1436efb310af54b6d7ae57aa8967cc30e1c3f5842b15e",
+      "bytes": 77634
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Table2_Publication_Years.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Table2_Publication_Years.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "72122c91b50c64d364e52619881beb7435c508a9884fecd1def84d5d9b672879",
+      "bytes": 177
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Table2_Publication_Years.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Table2_Publication_Years.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "1caa07610bcda15c965ec44b5749f9913250787d4570c826435671f6ba7a06de",
+      "bytes": 680
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Topic_Summary_Table.md",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Topic_Summary_Table.md",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "06242ad8f925aac17d93d573d2b2b5b990d72d37dbb056de26e5506e036d573c",
+      "bytes": 5483
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/02_Cohort_and_Topics/Topic_Representatives_Verified.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/02_Cohort_and_Topics/Topic_Representatives_Verified.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "7d3fb4c345592acc91d94da42da5e0b9e810c1f2da45489061c3dc53280dfb07",
+      "bytes": 3465
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "c796fe97074d174e5deb9d59389bb624e8a321beb657ce0581acc697e4f9add5",
+      "bytes": 1344432
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "4892a42089625ec3ddc66075aad9f1b00bda241f6a16554730f951c35a68bace",
+      "bytes": 1082713
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "06ba0de29555b57417431faed090e1b15b57694e22faff5d3f139f828810d3de",
+      "bytes": 304912
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Table3_Coverage_46_Comparison_Groups.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Table3_Coverage_46_Comparison_Groups.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "f547a35b57ca168f3a44ee3b8cf6915e01c9686f119fb4196dd345f104407f1a",
+      "bytes": 6999
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Table3_Coverage_46_Comparison_Groups.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Table3_Coverage_46_Comparison_Groups.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "f6313013c369424af3b95c123ea9396eb6e552db25c0c4e94af3f207e35075e6",
+      "bytes": 29315
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "c593d0df935dd464d4dd9137f8a4b274005ff0cae2233831a75848d97f5e8672",
+      "bytes": 1200045
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "53ff9af2330df50efaa643cfc7d9b2f2422f583c6675a0deee39b233fd67678a",
+      "bytes": 1051096
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "8c3368ee74bfe37bf1cd14c462d598cff7b39331079b158ec926512d3604c312",
+      "bytes": 364612
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Table4_Topic_Feature_Heatmap_Matrix.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Table4_Topic_Feature_Heatmap_Matrix.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "5802e307c69d5f21e4b45677f0cfabb77db151b42e008a051a48ebc0e26c03b7",
+      "bytes": 6561
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Table4_Topic_Feature_Heatmap_Matrix.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Table4_Topic_Feature_Heatmap_Matrix.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "aeb6db9597c1d0e017144fb1eb01c33dba3689bafaf801367f9ef0c79731a9ab",
+      "bytes": 48460
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "681b84b1e4c57a2f832f20dff444d5004c4811dc8cc82fd6bad1203b501be1d9",
+      "bytes": 569723
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "c96347c3b3a089130b47487f6ad63a0d0d96ea910844c8ac4b343b0a7e214ab3",
+      "bytes": 501607
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "539f7ba941005d8b1a89dafb854df48966388928ccf4cb967126e68e2710b344",
+      "bytes": 141772
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Table5_Safety_and_Outcomes_Coverage.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Table5_Safety_and_Outcomes_Coverage.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "9a46f6aaa72d05feeec235f2cb0f2b7ff11b3e5c6fdc5fcba895fdc4100042ad",
+      "bytes": 1232
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/03_Feature_Coverage/Table5_Safety_and_Outcomes_Coverage.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/03_Feature_Coverage/Table5_Safety_and_Outcomes_Coverage.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "00100ad3086e89e270f96211a3f4fda93eefe12303f7b39bef77422e54be9e70",
+      "bytes": 5602
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.pdf",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "c11d22540e6502b2cd0c3456a00fe79ae208d30128a61fce09c1f85cc4115948",
+      "bytes": 32391
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.png",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.png",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "6ed3de97a6fd9c3e58b56124d5aacd8da86abe4ed62a10c28b5047a56d15c485",
+      "bytes": 290405
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.svg",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "b0551c0f581611149665349130e95be9842ce3f7c1c276b0e76cd9fbc81b2243",
+      "bytes": 100915
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Table6_AD01_AD05_Coverage.csv",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Table6_AD01_AD05_Coverage.csv",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "fbc14e77b2c015344de68aaa896558a20493d3f0df2369aa8514a18475240b38",
+      "bytes": 763
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Table6_AD01_AD05_Coverage.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Table6_AD01_AD05_Coverage.json",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "1aae44b28672fc8f3610c308a6ca3dcefe1eb6165f10cf9ee4a230d841c7acb1",
+      "bytes": 2865
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Research_Gap_Table.md",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Research_Gap_Table.md",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "6035bfc1a5434a0511efb8685a6a5c0966e8980a062a2c21b1a1a8e5b280a596",
+      "bytes": 2061
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/04_Research_Questions_and_Next_Steps/Methodological_Tasks_Remaining.md",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/04_Research_Questions_and_Next_Steps/Methodological_Tasks_Remaining.md",
+      "reason": "Duplicate grouped browsing copy",
+      "sha256": "71d3d4bf0f66a348dee5672de2a4df27a3291b29ab449c223adb0bbfb835d852",
+      "bytes": 5165
+    },
+    {
+      "source": "outputs/current_visuals_and_prisma/grouped/manifest.json",
+      "destination": "archive/repository_cleanup_2026-10-31/grouped_copies/manifest.json",
+      "reason": "Superseded copy manifest",
+      "sha256": "8be8d64df01669f0cd77eb99474cec63510a0ffef264baba1d3daf9adceef8e3",
+      "bytes": 13634
+    },
+    {
+      "source": "outputs/presentation/Agentic_Architecture_by_Specialty.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/Agentic_Architecture_by_Specialty.pdf",
+      "reason": "Superseded presentation export",
+      "sha256": "506cbe14ce569d96213714dabd42d59e9d6eb4240418053b4495f44f618002fc",
+      "bytes": 26439
+    },
+    {
+      "source": "outputs/presentation/Agentic_Architecture_by_Specialty.png",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/Agentic_Architecture_by_Specialty.png",
+      "reason": "Superseded presentation export",
+      "sha256": "af010149c8a68a269d718eda5aeaa3ccc854c1b08907a6e5a4a12f92685c8094",
+      "bytes": 234709
+    },
+    {
+      "source": "outputs/presentation/Clinical_Evaluation_Metrics_Summary.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/Clinical_Evaluation_Metrics_Summary.pdf",
+      "reason": "Superseded presentation export",
+      "sha256": "4b0c21b79d625ec92340e1522f5ce3888dbdb824b7b7e50728377b37e75ed8f3",
+      "bytes": 25195
+    },
+    {
+      "source": "outputs/presentation/Clinical_Evaluation_Metrics_Summary.png",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/Clinical_Evaluation_Metrics_Summary.png",
+      "reason": "Superseded presentation export",
+      "sha256": "4711c0f908644e417f2cb338c57f147a1de86923af38ed21e7a4e046e7576e13",
+      "bytes": 217762
+    },
+    {
+      "source": "outputs/presentation/PRISMA_2020_Flowchart.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/PRISMA_2020_Flowchart.pdf",
+      "reason": "Superseded presentation export",
+      "sha256": "a093ddad87cd45b9bafefa55fd21ea670748fd27ff1948d9490651b4b468ab34",
+      "bytes": 1070220
+    },
+    {
+      "source": "outputs/presentation/PRISMA_2020_Flowchart.png",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/PRISMA_2020_Flowchart.png",
+      "reason": "Superseded presentation export",
+      "sha256": "e9ebbf5065e5de53c2aef5db45359b143ddd57960b13a94c6ec1249d95ec9063",
+      "bytes": 1128193
+    },
+    {
+      "source": "outputs/presentation/Taxonomy_Dimensions_Distribution.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/Taxonomy_Dimensions_Distribution.pdf",
+      "reason": "Superseded presentation export",
+      "sha256": "11126a82ad42dc7e12ffd2e78f75b08d0edf15c435fef4573ad54db79de89beb",
+      "bytes": 23451
+    },
+    {
+      "source": "outputs/presentation/Taxonomy_Dimensions_Distribution.png",
+      "destination": "archive/repository_cleanup_2026-10-31/presentation/Taxonomy_Dimensions_Distribution.png",
+      "reason": "Superseded presentation export",
+      "sha256": "1510d2709a11393f8dfff1105fea7f3cc56469285b012370bf1cd4c162f72ec8",
+      "bytes": 201214
+    },
+    {
+      "source": "outputs/Prisma/Primary_Agentic_Selection_Flow.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/duplicate_prisma_exports/Primary_Agentic_Selection_Flow.pdf",
+      "reason": "Redundant or superseded selection diagram",
+      "sha256": "8d640dccd3bdbe14bbe327546ecce8ca95e55145bfb448d4701e454e7cfbb798",
+      "bytes": 1070238
+    },
+    {
+      "source": "outputs/Prisma/PRISMA_2020_Provisional_Flowchart.pdf",
+      "destination": "archive/repository_cleanup_2026-10-31/duplicate_prisma_exports/PRISMA_2020_Provisional_Flowchart.pdf",
+      "reason": "Redundant or superseded selection diagram",
+      "sha256": "23fce961243d678e87b45a8e1c3f91089c132070a069c01fadfec6be23e4775f",
+      "bytes": 1070244
+    },
+    {
+      "source": "outputs/Prisma/PRISMA_2020_Provisional_Flowchart.png",
+      "destination": "archive/repository_cleanup_2026-10-31/duplicate_prisma_exports/PRISMA_2020_Provisional_Flowchart.png",
+      "reason": "Redundant or superseded selection diagram",
+      "sha256": "e9ebbf5065e5de53c2aef5db45359b143ddd57960b13a94c6ec1249d95ec9063",
+      "bytes": 1128193
+    },
+    {
+      "source": "outputs/Prisma/PRISMA_2020_Provisional_Flowchart.svg",
+      "destination": "archive/repository_cleanup_2026-10-31/duplicate_prisma_exports/PRISMA_2020_Provisional_Flowchart.svg",
+      "reason": "Redundant or superseded selection diagram",
+      "sha256": "4a8190f0a8a663d924bdd8cf55119918ad2ea14c32c2b7ac3d808a5c64bb6348",
+      "bytes": 330462
+    },
+    {
+      "source": "outputs/Prisma/history",
+      "destination": "archive/repository_cleanup_2026-10-31/legacy_prisma_history",
+      "reason": "Move ignored legacy material outside active outputs",
+      "file_count": 30,
+      "bytes": 2247905
+    },
+    {
+      "source": "outputs/Prisma/Paper_feature_extraction_template.xlsx",
+      "destination": "docs/reference/Paper_feature_extraction_template.xlsx",
+      "reason": "Original doctor template belongs with supplied references",
+      "sha256": "4e424b51ea70591b57b37ac18a8e6f9e439050c8fbd96980129735d1dd29c5ba",
+      "bytes": 32194
+    },
+    {
+      "source": "Bare_Demo_of_IEEEtran_cls_for_IEEE_Computer_Society_Conferences__1___Copy_1 (1).pdf",
+      "destination": "docs/reference/professor_papers/Bare_Demo_of_IEEEtran_cls_for_IEEE_Computer_Society_Conferences__1___Copy_1 (1).pdf",
+      "reason": "Professor writing reference, not a generated project deliverable",
+      "sha256": "397a6d4cce777fbc9865b51b00324e1190ef440122da4963a1cdf2a9ea43e452",
+      "bytes": 5772328
+    },
+    {
+      "source": "Bare_Demo_of_IEEEtran_cls_for_IEEE_Computer_Society_Conferences__1___Copy_1.pdf",
+      "destination": "docs/reference/professor_papers/Bare_Demo_of_IEEEtran_cls_for_IEEE_Computer_Society_Conferences__1___Copy_1.pdf",
+      "reason": "Professor writing reference, not a generated project deliverable",
+      "sha256": "397a6d4cce777fbc9865b51b00324e1190ef440122da4963a1cdf2a9ea43e452",
+      "bytes": 5772328
+    },
+    {
+      "source": "Graph-based_federated_learning_approach_for_intrus.pdf",
+      "destination": "docs/reference/professor_papers/Graph-based_federated_learning_approach_for_intrus.pdf",
+      "reason": "Professor writing reference, not a generated project deliverable",
+      "sha256": "fa5d312295a3276b30727ca6ff8e7bdc2b060984153671f5a2647e42ec494bd1",
+      "bytes": 5445532
+    },
+    {
+      "source": "ihtc2014-ieee2014-CameraReady.pdf",
+      "destination": "docs/reference/professor_papers/ihtc2014-ieee2014-CameraReady.pdf",
+      "reason": "Professor writing reference, not a generated project deliverable",
+      "sha256": "95f45723bf3df30a090a8255a450acb80143178b725f98faaa7e3709fb140f5c",
+      "bytes": 734976
+    },
+    {
+      "source": "profiles.pdf",
+      "destination": "docs/reference/professor_papers/profiles.pdf",
+      "reason": "Professor writing reference, not a generated project deliverable",
+      "sha256": "1b31f7152a029c5f4dae6acb4a18d529c9c62069ef54143252f1514a6704b6d7",
+      "bytes": 1375533
+    },
+    {
+      "source": "research/tools/prisma/create_markdown_deliverables.py",
+      "destination": "archive/repository_cleanup_2026-10-31/retired_generators/create_markdown_deliverables.py",
+      "reason": "Retired generator uses superseded layouts, fixed counts or the historical extraction shape"
+    },
+    {
+      "source": "research/tools/prisma/generate_presentation_visuals.py",
+      "destination": "archive/repository_cleanup_2026-10-31/retired_generators/generate_presentation_visuals.py",
+      "reason": "Retired generator uses superseded layouts, fixed counts or the historical extraction shape"
+    },
+    {
+      "source": "research/tools/prisma/render_primary_agentic_selection_flow.py",
+      "destination": "archive/repository_cleanup_2026-10-31/retired_generators/render_primary_agentic_selection_flow.py",
+      "reason": "Retired generator uses superseded layouts, fixed counts or the historical extraction shape"
+    }
+  ],
+  "output_files_final": 101,
+  "output_bytes_final": 17681995,
+  "validation": {
+    "local_navigation_links": 218,
+    "indexed_current_files": 41,
+    "protected_file_hashes_verified": 19,
+    "python_syntax": "passed"
+  },
+  "relocated_files_hash_checked": 49
+}

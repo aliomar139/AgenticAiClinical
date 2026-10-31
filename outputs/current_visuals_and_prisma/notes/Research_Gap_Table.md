@@ -10,4 +10,4 @@ All five additions have 0/23 mapped Yes values in the retained review register. 
 | AD04 Scoring-method dependence | R0115: the same mixed-provider outputs scored 40% under the original grading protocol and 30% under BioLORD; rank advantage remained. | Different grading, not a deterioration of the model. | Does a comparative advantage persist under different grading protocols? |
 | AD05 Evaluator-context dependence | R0138: India-based and US-based raters reached opposite comparative error patterns on IND1. | Two evaluator cohorts; context alone is not established as the cause. | How do evaluator groups judge the same output pool? |
 
-Source passages and denominators: [Five comparison features evidence](../../research/Five_Comparison_Features_Evidence.md). Examples have not undergone a fresh independent extraction check during this output review.
+Source passages and denominators: [Five comparison features evidence](../../../research/Five_Comparison_Features_Evidence.md). Examples have not undergone a fresh independent extraction check during this output review.

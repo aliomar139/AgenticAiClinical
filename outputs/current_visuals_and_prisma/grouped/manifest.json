@@ -1,248 +1,211 @@
-[
-  {
-    "source": "figures/PRISMA_2020_Provisional_Flowchart.pdf",
-    "grouped": "grouped/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.pdf",
-    "source_sha256": "23fce961243d678e87b45a8e1c3f91089c132070a069c01fadfec6be23e4775f",
-    "sha256": "23fce961243d678e87b45a8e1c3f91089c132070a069c01fadfec6be23e4775f"
-  },
-  {
-    "source": "figures/PRISMA_2020_Provisional_Flowchart.png",
-    "grouped": "grouped/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.png",
-    "source_sha256": "e9ebbf5065e5de53c2aef5db45359b143ddd57960b13a94c6ec1249d95ec9063",
-    "sha256": "e9ebbf5065e5de53c2aef5db45359b143ddd57960b13a94c6ec1249d95ec9063"
-  },
-  {
-    "source": "figures/PRISMA_2020_Provisional_Flowchart.svg",
-    "grouped": "grouped/01_Selection_and_PRISMA/PRISMA_2020_Provisional_Flowchart.svg",
-    "source_sha256": "4a8190f0a8a663d924bdd8cf55119918ad2ea14c32c2b7ac3d808a5c64bb6348",
-    "sha256": "4a8190f0a8a663d924bdd8cf55119918ad2ea14c32c2b7ac3d808a5c64bb6348"
-  },
-  {
-    "source": "source_tables/Table0_PRISMA_Count_Reconciliation.csv",
-    "grouped": "grouped/01_Selection_and_PRISMA/Table0_PRISMA_Count_Reconciliation.csv",
-    "source_sha256": "3e8f749b69e27dcae336abadbcadc36a1a84d83a02c0a981ce8a1a2ee0f5389b",
-    "sha256": "3e8f749b69e27dcae336abadbcadc36a1a84d83a02c0a981ce8a1a2ee0f5389b"
-  },
-  {
-    "source": "source_tables/Table0_PRISMA_Count_Reconciliation.json",
-    "grouped": "grouped/01_Selection_and_PRISMA/Table0_PRISMA_Count_Reconciliation.json",
-    "source_sha256": "6e4e07c2ee8311d7706c723397aaa172ccf5b5ef25725c44721c78a60c331d77",
-    "sha256": "6e4e07c2ee8311d7706c723397aaa172ccf5b5ef25725c44721c78a60c331d77"
-  },
-  {
-    "source": "PRISMA_Reconciliation_and_Flow.md",
-    "grouped": "grouped/01_Selection_and_PRISMA/PRISMA_Reconciliation_and_Flow.md",
-    "source_sha256": "eaeca7905f3600946c6b0da4d32ffbe4a2e3f0baa5ae3beeaedd6a12106d73c7",
-    "sha256": "eaeca7905f3600946c6b0da4d32ffbe4a2e3f0baa5ae3beeaedd6a12106d73c7"
-  },
-  {
-    "source": "Audit_Report_Existing_Outputs.md",
-    "grouped": "grouped/01_Selection_and_PRISMA/Audit_Report_Existing_Outputs.md",
-    "source_sha256": "65b003d6ddfb6297a9b88bc16dab845221b10a3329a0c812592e4d8fb2e28b81",
-    "sha256": "65b003d6ddfb6297a9b88bc16dab845221b10a3329a0c812592e4d8fb2e28b81"
-  },
-  {
-    "source": "figures/Fig1_Active_Reports_by_Topic.pdf",
-    "grouped": "grouped/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.pdf",
-    "source_sha256": "aba60b30481a4fa6b93a4caf989a27c33a0350d9c3884631e2fea340308734aa",
-    "sha256": "aba60b30481a4fa6b93a4caf989a27c33a0350d9c3884631e2fea340308734aa"
-  },
-  {
-    "source": "figures/Fig1_Active_Reports_by_Topic.png",
-    "grouped": "grouped/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.png",
-    "source_sha256": "232508b27d18153afeef572a30ea8bab504fcbaaae6ec91f266f4d7214b59adc",
-    "sha256": "232508b27d18153afeef572a30ea8bab504fcbaaae6ec91f266f4d7214b59adc"
-  },
-  {
-    "source": "figures/Fig1_Active_Reports_by_Topic.svg",
-    "grouped": "grouped/02_Cohort_and_Topics/Fig1_Active_Reports_by_Topic.svg",
-    "source_sha256": "81a2f83e6e96db5733908f3a5c00cc9b795048f12301dbc9b3b9655c672f97c2",
-    "sha256": "81a2f83e6e96db5733908f3a5c00cc9b795048f12301dbc9b3b9655c672f97c2"
-  },
-  {
-    "source": "source_tables/Table1_Reports_by_Topic.csv",
-    "grouped": "grouped/02_Cohort_and_Topics/Table1_Reports_by_Topic.csv",
-    "source_sha256": "cfd8495040017a30b34abc0d527a301f6118ab300c98046e41c8978c2720f1e2",
-    "sha256": "cfd8495040017a30b34abc0d527a301f6118ab300c98046e41c8978c2720f1e2"
-  },
-  {
-    "source": "source_tables/Table1_Reports_by_Topic.json",
-    "grouped": "grouped/02_Cohort_and_Topics/Table1_Reports_by_Topic.json",
-    "source_sha256": "b91581d5df1d9193289b2751b38f52c804c2ffd127f3922efcd0af31f464431e",
-    "sha256": "b91581d5df1d9193289b2751b38f52c804c2ffd127f3922efcd0af31f464431e"
-  },
-  {
-    "source": "figures/Fig2_Publication_Years_by_Group.pdf",
-    "grouped": "grouped/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.pdf",
-    "source_sha256": "0aee6873b04dede72e79c2b80411df14d59393b265d5aea48a562275d4f55e85",
-    "sha256": "0aee6873b04dede72e79c2b80411df14d59393b265d5aea48a562275d4f55e85"
-  },
-  {
-    "source": "figures/Fig2_Publication_Years_by_Group.png",
-    "grouped": "grouped/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.png",
-    "source_sha256": "a06a5ceb8635d78be0239ead8318970f55977b3368ae6626b3f655c43cace5b5",
-    "sha256": "a06a5ceb8635d78be0239ead8318970f55977b3368ae6626b3f655c43cace5b5"
-  },
-  {
-    "source": "figures/Fig2_Publication_Years_by_Group.svg",
-    "grouped": "grouped/02_Cohort_and_Topics/Fig2_Publication_Years_by_Group.svg",
-    "source_sha256": "19bda5ca5904dc99cac1436efb310af54b6d7ae57aa8967cc30e1c3f5842b15e",
-    "sha256": "19bda5ca5904dc99cac1436efb310af54b6d7ae57aa8967cc30e1c3f5842b15e"
-  },
-  {
-    "source": "source_tables/Table2_Publication_Years.csv",
-    "grouped": "grouped/02_Cohort_and_Topics/Table2_Publication_Years.csv",
-    "source_sha256": "72122c91b50c64d364e52619881beb7435c508a9884fecd1def84d5d9b672879",
-    "sha256": "72122c91b50c64d364e52619881beb7435c508a9884fecd1def84d5d9b672879"
-  },
-  {
-    "source": "source_tables/Table2_Publication_Years.json",
-    "grouped": "grouped/02_Cohort_and_Topics/Table2_Publication_Years.json",
-    "source_sha256": "1caa07610bcda15c965ec44b5749f9913250787d4570c826435671f6ba7a06de",
-    "sha256": "1caa07610bcda15c965ec44b5749f9913250787d4570c826435671f6ba7a06de"
-  },
-  {
-    "source": "Topic_Summary_Table.md",
-    "grouped": "grouped/02_Cohort_and_Topics/Topic_Summary_Table.md",
-    "source_sha256": "422b89dd30b092e1b331e1c80a62ff3601ec7ed7695e98abf4059d803785ca29",
-    "sha256": "06242ad8f925aac17d93d573d2b2b5b990d72d37dbb056de26e5506e036d573c"
-  },
-  {
-    "source": "source_tables/Topic_Representatives_Verified.json",
-    "grouped": "grouped/02_Cohort_and_Topics/Topic_Representatives_Verified.json",
-    "source_sha256": "7d3fb4c345592acc91d94da42da5e0b9e810c1f2da45489061c3dc53280dfb07",
-    "sha256": "7d3fb4c345592acc91d94da42da5e0b9e810c1f2da45489061c3dc53280dfb07"
-  },
-  {
-    "source": "figures/Fig3_Reporting_Coverage_46_Groups.pdf",
-    "grouped": "grouped/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.pdf",
-    "source_sha256": "c796fe97074d174e5deb9d59389bb624e8a321beb657ce0581acc697e4f9add5",
-    "sha256": "c796fe97074d174e5deb9d59389bb624e8a321beb657ce0581acc697e4f9add5"
-  },
-  {
-    "source": "figures/Fig3_Reporting_Coverage_46_Groups.png",
-    "grouped": "grouped/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.png",
-    "source_sha256": "4892a42089625ec3ddc66075aad9f1b00bda241f6a16554730f951c35a68bace",
-    "sha256": "4892a42089625ec3ddc66075aad9f1b00bda241f6a16554730f951c35a68bace"
-  },
-  {
-    "source": "figures/Fig3_Reporting_Coverage_46_Groups.svg",
-    "grouped": "grouped/03_Feature_Coverage/Fig3_Reporting_Coverage_46_Groups.svg",
-    "source_sha256": "06ba0de29555b57417431faed090e1b15b57694e22faff5d3f139f828810d3de",
-    "sha256": "06ba0de29555b57417431faed090e1b15b57694e22faff5d3f139f828810d3de"
-  },
-  {
-    "source": "source_tables/Table3_Coverage_46_Comparison_Groups.csv",
-    "grouped": "grouped/03_Feature_Coverage/Table3_Coverage_46_Comparison_Groups.csv",
-    "source_sha256": "f547a35b57ca168f3a44ee3b8cf6915e01c9686f119fb4196dd345f104407f1a",
-    "sha256": "f547a35b57ca168f3a44ee3b8cf6915e01c9686f119fb4196dd345f104407f1a"
-  },
-  {
-    "source": "source_tables/Table3_Coverage_46_Comparison_Groups.json",
-    "grouped": "grouped/03_Feature_Coverage/Table3_Coverage_46_Comparison_Groups.json",
-    "source_sha256": "f6313013c369424af3b95c123ea9396eb6e552db25c0c4e94af3f207e35075e6",
-    "sha256": "f6313013c369424af3b95c123ea9396eb6e552db25c0c4e94af3f207e35075e6"
-  },
-  {
-    "source": "figures/Fig4_Topic_by_Feature_Heatmap.pdf",
-    "grouped": "grouped/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.pdf",
-    "source_sha256": "c593d0df935dd464d4dd9137f8a4b274005ff0cae2233831a75848d97f5e8672",
-    "sha256": "c593d0df935dd464d4dd9137f8a4b274005ff0cae2233831a75848d97f5e8672"
-  },
-  {
-    "source": "figures/Fig4_Topic_by_Feature_Heatmap.png",
-    "grouped": "grouped/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.png",
-    "source_sha256": "53ff9af2330df50efaa643cfc7d9b2f2422f583c6675a0deee39b233fd67678a",
-    "sha256": "53ff9af2330df50efaa643cfc7d9b2f2422f583c6675a0deee39b233fd67678a"
-  },
-  {
-    "source": "figures/Fig4_Topic_by_Feature_Heatmap.svg",
-    "grouped": "grouped/03_Feature_Coverage/Fig4_Topic_by_Feature_Heatmap.svg",
-    "source_sha256": "8c3368ee74bfe37bf1cd14c462d598cff7b39331079b158ec926512d3604c312",
-    "sha256": "8c3368ee74bfe37bf1cd14c462d598cff7b39331079b158ec926512d3604c312"
-  },
-  {
-    "source": "source_tables/Table4_Topic_Feature_Heatmap_Matrix.csv",
-    "grouped": "grouped/03_Feature_Coverage/Table4_Topic_Feature_Heatmap_Matrix.csv",
-    "source_sha256": "5802e307c69d5f21e4b45677f0cfabb77db151b42e008a051a48ebc0e26c03b7",
-    "sha256": "5802e307c69d5f21e4b45677f0cfabb77db151b42e008a051a48ebc0e26c03b7"
-  },
-  {
-    "source": "source_tables/Table4_Topic_Feature_Heatmap_Matrix.json",
-    "grouped": "grouped/03_Feature_Coverage/Table4_Topic_Feature_Heatmap_Matrix.json",
-    "source_sha256": "aeb6db9597c1d0e017144fb1eb01c33dba3689bafaf801367f9ef0c79731a9ab",
-    "sha256": "aeb6db9597c1d0e017144fb1eb01c33dba3689bafaf801367f9ef0c79731a9ab"
-  },
-  {
-    "source": "figures/Fig5_Safety_Oversight_Patient_Outcomes.pdf",
-    "grouped": "grouped/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.pdf",
-    "source_sha256": "681b84b1e4c57a2f832f20dff444d5004c4811dc8cc82fd6bad1203b501be1d9",
-    "sha256": "681b84b1e4c57a2f832f20dff444d5004c4811dc8cc82fd6bad1203b501be1d9"
-  },
-  {
-    "source": "figures/Fig5_Safety_Oversight_Patient_Outcomes.png",
-    "grouped": "grouped/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.png",
-    "source_sha256": "c96347c3b3a089130b47487f6ad63a0d0d96ea910844c8ac4b343b0a7e214ab3",
-    "sha256": "c96347c3b3a089130b47487f6ad63a0d0d96ea910844c8ac4b343b0a7e214ab3"
-  },
-  {
-    "source": "figures/Fig5_Safety_Oversight_Patient_Outcomes.svg",
-    "grouped": "grouped/03_Feature_Coverage/Fig5_Safety_Oversight_Patient_Outcomes.svg",
-    "source_sha256": "539f7ba941005d8b1a89dafb854df48966388928ccf4cb967126e68e2710b344",
-    "sha256": "539f7ba941005d8b1a89dafb854df48966388928ccf4cb967126e68e2710b344"
-  },
-  {
-    "source": "source_tables/Table5_Safety_and_Outcomes_Coverage.csv",
-    "grouped": "grouped/03_Feature_Coverage/Table5_Safety_and_Outcomes_Coverage.csv",
-    "source_sha256": "9a46f6aaa72d05feeec235f2cb0f2b7ff11b3e5c6fdc5fcba895fdc4100042ad",
-    "sha256": "9a46f6aaa72d05feeec235f2cb0f2b7ff11b3e5c6fdc5fcba895fdc4100042ad"
-  },
-  {
-    "source": "source_tables/Table5_Safety_and_Outcomes_Coverage.json",
-    "grouped": "grouped/03_Feature_Coverage/Table5_Safety_and_Outcomes_Coverage.json",
-    "source_sha256": "00100ad3086e89e270f96211a3f4fda93eefe12303f7b39bef77422e54be9e70",
-    "sha256": "00100ad3086e89e270f96211a3f4fda93eefe12303f7b39bef77422e54be9e70"
-  },
-  {
-    "source": "figures/Fig6_Research_Additions_AD01_AD05.pdf",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.pdf",
-    "source_sha256": "c11d22540e6502b2cd0c3456a00fe79ae208d30128a61fce09c1f85cc4115948",
-    "sha256": "c11d22540e6502b2cd0c3456a00fe79ae208d30128a61fce09c1f85cc4115948"
-  },
-  {
-    "source": "figures/Fig6_Research_Additions_AD01_AD05.png",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.png",
-    "source_sha256": "6ed3de97a6fd9c3e58b56124d5aacd8da86abe4ed62a10c28b5047a56d15c485",
-    "sha256": "6ed3de97a6fd9c3e58b56124d5aacd8da86abe4ed62a10c28b5047a56d15c485"
-  },
-  {
-    "source": "figures/Fig6_Research_Additions_AD01_AD05.svg",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Fig6_Research_Additions_AD01_AD05.svg",
-    "source_sha256": "b0551c0f581611149665349130e95be9842ce3f7c1c276b0e76cd9fbc81b2243",
-    "sha256": "b0551c0f581611149665349130e95be9842ce3f7c1c276b0e76cd9fbc81b2243"
-  },
-  {
-    "source": "source_tables/Table6_AD01_AD05_Coverage.csv",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Table6_AD01_AD05_Coverage.csv",
-    "source_sha256": "fbc14e77b2c015344de68aaa896558a20493d3f0df2369aa8514a18475240b38",
-    "sha256": "fbc14e77b2c015344de68aaa896558a20493d3f0df2369aa8514a18475240b38"
-  },
-  {
-    "source": "source_tables/Table6_AD01_AD05_Coverage.json",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Table6_AD01_AD05_Coverage.json",
-    "source_sha256": "1aae44b28672fc8f3610c308a6ca3dcefe1eb6165f10cf9ee4a230d841c7acb1",
-    "sha256": "1aae44b28672fc8f3610c308a6ca3dcefe1eb6165f10cf9ee4a230d841c7acb1"
-  },
-  {
-    "source": "Research_Gap_Table.md",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Research_Gap_Table.md",
-    "source_sha256": "b423be278300b0480d80ffeafa2cad21795e7de594e6229139117af83529133f",
-    "sha256": "6035bfc1a5434a0511efb8685a6a5c0966e8980a062a2c21b1a1a8e5b280a596"
-  },
-  {
-    "source": "Methodological_Tasks_Remaining.md",
-    "grouped": "grouped/04_Research_Questions_and_Next_Steps/Methodological_Tasks_Remaining.md",
-    "source_sha256": "71d3d4bf0f66a348dee5672de2a4df27a3291b29ab449c223adb0bbfb835d852",
-    "sha256": "71d3d4bf0f66a348dee5672de2a4df27a3291b29ab449c223adb0bbfb835d852"
-  }
-]
+{
+  "mode": "navigation-only",
+  "source_table_rows_verified": 121,
+  "entries": [
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "figures/PRISMA_2020_Provisional_Flowchart.pdf",
+      "sha256": "23fce961243d678e87b45a8e1c3f91089c132070a069c01fadfec6be23e4775f"
+    },
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "figures/PRISMA_2020_Provisional_Flowchart.png",
+      "sha256": "e9ebbf5065e5de53c2aef5db45359b143ddd57960b13a94c6ec1249d95ec9063"
+    },
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "figures/PRISMA_2020_Provisional_Flowchart.svg",
+      "sha256": "4a8190f0a8a663d924bdd8cf55119918ad2ea14c32c2b7ac3d808a5c64bb6348"
+    },
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "source_tables/Table0_PRISMA_Count_Reconciliation.csv",
+      "sha256": "3e8f749b69e27dcae336abadbcadc36a1a84d83a02c0a981ce8a1a2ee0f5389b"
+    },
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "source_tables/Table0_PRISMA_Count_Reconciliation.json",
+      "sha256": "6e4e07c2ee8311d7706c723397aaa172ccf5b5ef25725c44721c78a60c331d77"
+    },
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "notes/PRISMA_Reconciliation_and_Flow.md",
+      "sha256": "eaeca7905f3600946c6b0da4d32ffbe4a2e3f0baa5ae3beeaedd6a12106d73c7"
+    },
+    {
+      "group": "01_Selection_and_PRISMA",
+      "source": "notes/Audit_Report_Existing_Outputs.md",
+      "sha256": "65b003d6ddfb6297a9b88bc16dab845221b10a3329a0c812592e4d8fb2e28b81"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "figures/Fig1_Active_Reports_by_Topic.pdf",
+      "sha256": "aba60b30481a4fa6b93a4caf989a27c33a0350d9c3884631e2fea340308734aa"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "figures/Fig1_Active_Reports_by_Topic.png",
+      "sha256": "232508b27d18153afeef572a30ea8bab504fcbaaae6ec91f266f4d7214b59adc"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "figures/Fig1_Active_Reports_by_Topic.svg",
+      "sha256": "81a2f83e6e96db5733908f3a5c00cc9b795048f12301dbc9b3b9655c672f97c2"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "source_tables/Table1_Reports_by_Topic.csv",
+      "sha256": "cfd8495040017a30b34abc0d527a301f6118ab300c98046e41c8978c2720f1e2"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "source_tables/Table1_Reports_by_Topic.json",
+      "sha256": "b91581d5df1d9193289b2751b38f52c804c2ffd127f3922efcd0af31f464431e"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "figures/Fig2_Publication_Years_by_Group.pdf",
+      "sha256": "0aee6873b04dede72e79c2b80411df14d59393b265d5aea48a562275d4f55e85"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "figures/Fig2_Publication_Years_by_Group.png",
+      "sha256": "a06a5ceb8635d78be0239ead8318970f55977b3368ae6626b3f655c43cace5b5"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "figures/Fig2_Publication_Years_by_Group.svg",
+      "sha256": "19bda5ca5904dc99cac1436efb310af54b6d7ae57aa8967cc30e1c3f5842b15e"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "source_tables/Table2_Publication_Years.csv",
+      "sha256": "72122c91b50c64d364e52619881beb7435c508a9884fecd1def84d5d9b672879"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "source_tables/Table2_Publication_Years.json",
+      "sha256": "1caa07610bcda15c965ec44b5749f9913250787d4570c826435671f6ba7a06de"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "notes/Topic_Summary_Table.md",
+      "sha256": "69147be13271b7c8039a652aadcdea8ba0a09030b14964487aedeb87494c2b2f"
+    },
+    {
+      "group": "02_Cohort_and_Topics",
+      "source": "source_tables/Topic_Representatives_Verified.json",
+      "sha256": "7d3fb4c345592acc91d94da42da5e0b9e810c1f2da45489061c3dc53280dfb07"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig3_Reporting_Coverage_46_Groups.pdf",
+      "sha256": "c796fe97074d174e5deb9d59389bb624e8a321beb657ce0581acc697e4f9add5"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig3_Reporting_Coverage_46_Groups.png",
+      "sha256": "4892a42089625ec3ddc66075aad9f1b00bda241f6a16554730f951c35a68bace"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig3_Reporting_Coverage_46_Groups.svg",
+      "sha256": "06ba0de29555b57417431faed090e1b15b57694e22faff5d3f139f828810d3de"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "source_tables/Table3_Coverage_46_Comparison_Groups.csv",
+      "sha256": "f547a35b57ca168f3a44ee3b8cf6915e01c9686f119fb4196dd345f104407f1a"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "source_tables/Table3_Coverage_46_Comparison_Groups.json",
+      "sha256": "f6313013c369424af3b95c123ea9396eb6e552db25c0c4e94af3f207e35075e6"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig4_Topic_by_Feature_Heatmap.pdf",
+      "sha256": "c593d0df935dd464d4dd9137f8a4b274005ff0cae2233831a75848d97f5e8672"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig4_Topic_by_Feature_Heatmap.png",
+      "sha256": "53ff9af2330df50efaa643cfc7d9b2f2422f583c6675a0deee39b233fd67678a"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig4_Topic_by_Feature_Heatmap.svg",
+      "sha256": "8c3368ee74bfe37bf1cd14c462d598cff7b39331079b158ec926512d3604c312"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "source_tables/Table4_Topic_Feature_Heatmap_Matrix.csv",
+      "sha256": "5802e307c69d5f21e4b45677f0cfabb77db151b42e008a051a48ebc0e26c03b7"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "source_tables/Table4_Topic_Feature_Heatmap_Matrix.json",
+      "sha256": "aeb6db9597c1d0e017144fb1eb01c33dba3689bafaf801367f9ef0c79731a9ab"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig5_Safety_Oversight_Patient_Outcomes.pdf",
+      "sha256": "681b84b1e4c57a2f832f20dff444d5004c4811dc8cc82fd6bad1203b501be1d9"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig5_Safety_Oversight_Patient_Outcomes.png",
+      "sha256": "c96347c3b3a089130b47487f6ad63a0d0d96ea910844c8ac4b343b0a7e214ab3"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "figures/Fig5_Safety_Oversight_Patient_Outcomes.svg",
+      "sha256": "539f7ba941005d8b1a89dafb854df48966388928ccf4cb967126e68e2710b344"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "source_tables/Table5_Safety_and_Outcomes_Coverage.csv",
+      "sha256": "9a46f6aaa72d05feeec235f2cb0f2b7ff11b3e5c6fdc5fcba895fdc4100042ad"
+    },
+    {
+      "group": "03_Feature_Coverage",
+      "source": "source_tables/Table5_Safety_and_Outcomes_Coverage.json",
+      "sha256": "00100ad3086e89e270f96211a3f4fda93eefe12303f7b39bef77422e54be9e70"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "figures/Fig6_Research_Additions_AD01_AD05.pdf",
+      "sha256": "c11d22540e6502b2cd0c3456a00fe79ae208d30128a61fce09c1f85cc4115948"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "figures/Fig6_Research_Additions_AD01_AD05.png",
+      "sha256": "6ed3de97a6fd9c3e58b56124d5aacd8da86abe4ed62a10c28b5047a56d15c485"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "figures/Fig6_Research_Additions_AD01_AD05.svg",
+      "sha256": "b0551c0f581611149665349130e95be9842ce3f7c1c276b0e76cd9fbc81b2243"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "source_tables/Table6_AD01_AD05_Coverage.csv",
+      "sha256": "fbc14e77b2c015344de68aaa896558a20493d3f0df2369aa8514a18475240b38"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "source_tables/Table6_AD01_AD05_Coverage.json",
+      "sha256": "1aae44b28672fc8f3610c308a6ca3dcefe1eb6165f10cf9ee4a230d841c7acb1"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "notes/Research_Gap_Table.md",
+      "sha256": "acd784b1a177428da55a273ea477a18d3306b61367768316ba950c2f04a4563b"
+    },
+    {
+      "group": "04_Research_Questions_and_Next_Steps",
+      "source": "notes/Methodological_Tasks_Remaining.md",
+      "sha256": "71d3d4bf0f66a348dee5672de2a4df27a3291b29ab449c223adb0bbfb835d852"
+    }
+  ]
+}

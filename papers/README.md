@@ -1,15 +1,20 @@
 # Paper library
 
-| Collection | Records | How to use it |
+[Paper_Library_Catalogue.json](Paper_Library_Catalogue.json) maps source filenames and report IDs. [Current_Extraction_Cohort.json](../outputs/feature_extraction/Current_Extraction_Cohort.json) defines which reports currently enter the extraction and their analysis groups.
+
+## Active analysis
+
+- 100 primary clinical-agent reports and 30 secondary clinical LLM reports.
+- 23 systematic reviews/meta-analyses used separately for related work and taxonomy coverage.
+- Five methods-only reports and five new eligibility holds remain outside active extraction; the earlier secondary assessment also contains a separate hold and related comparator.
+
+## Physical source folders
+
+| Folder | PDF files | Role |
 | --- | ---: | --- |
-| [Primary clinical agents](non_reviews/primary_agentic/README.md) | 116 | Selected primary extraction set. |
-| [Secondary clinical LLMs](non_reviews/secondary_clinical_llm/README.md) | 26 | 24 core secondary reports, one related model comparator and one hold. |
-| [Other research and context](non_reviews/other/README.md) | 63 | Outside the selected primary/secondary core sets. |
-| [Selected reviews](reviews/selected/README.md) | 28 | Framework-development review/context sources. |
-| [Reviews not selected](reviews/not_selected/README.md) | 62 | Background review collection. |
+| [non_reviews/primary_agentic/](non_reviews/primary_agentic/README.md) | 116 | Historical source location; some reports have since transferred or left active extraction. |
+| [non_reviews/secondary_clinical_llm/](non_reviews/secondary_clinical_llm/README.md) | 26 | Original secondary collection, including the earlier comparator and hold. |
+| [reviews/selected/](reviews/selected/README.md) | 23 | Retained systematic reviews/meta-analyses. |
+| [reviews/not_selected/](reviews/not_selected/README.md) | See folder | Background and non-selected review sources. |
 
-The selected primary and secondary collection uses one file convention: `R####_Author_Year_short_title.pdf` and the matching `.md`. The sequential `R####` is a filename ID; [Paper_Library_Catalogue.json](Paper_Library_Catalogue.json) maps it to the original `current_report_id`, which remains the report ID for PRISMA and extraction. The title remains in the filename and index. Professor reference papers remain unchanged.
-
-The [Paper_Library_Catalogue.json](Paper_Library_Catalogue.json) lists all canonical sources. The original 46-paper feature findings remain preserved even when a report belongs to a different review group now. Sources under reference/ are historical import material, not additional selected reports.
-
-[Current PRISMA selection](../outputs/Prisma/README.md) - [Extraction form and instructions](../outputs/feature_extraction/README.md)
+Keep canonical PDF/Markdown filenames stable. R#### is a filename ID; the catalogue preserves links to earlier selection-register IDs. Current analysis membership follows the cohort ledger rather than physical folder counts. Professor writing references are in [docs/reference/professor_papers/](../docs/reference/professor_papers/README.md).

@@ -1,3 +1,3 @@
-# Research maintenance tools
+# Research tools
 
-[prisma/](prisma/README.md) contains scripts for rebuilding selection registers and diagrams or recording the already-decided eligibility assessments. They support the project; they are not a user workflow for reading or extracting papers.
+[prisma/](prisma/README.md) contains the maintained report builders, validators and selection-record tools. Run them from the repository root. One-time migrations and superseded chart generators are preserved in the local cleanup archive.

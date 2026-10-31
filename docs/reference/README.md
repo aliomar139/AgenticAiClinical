@@ -8,3 +8,5 @@ These are original reference templates, preserved as inputs rather than current 
 - Original_Review_Feature_Values_Template.xlsx
 
 Use [docs/](../README.md) for the current filled documents. Superseded generated versions belong in local ignored history/, not among these supplied references.
+
+[Professor reference papers](professor_papers/README.md) and the [original doctor extraction template](Paper_feature_extraction_template.xlsx) are also preserved here.

@@ -1,10 +1,23 @@
-# Paper selection rebuild scripts
+# Report and selection tools
 
-| Script | Purpose |
+## Current report workflow
+
+```powershell
+python research/tools/prisma/build_complete_pdf.py
+python research/tools/prisma/validate_clean_pdf.py
+python research/tools/prisma/review_and_group_outputs.py
+```
+
+| Tool | Purpose |
 | --- | --- |
-| build_current_paper_selection_register.py | Rebuild current primary and secondary report-decision records from preserved inputs. |
-| render_primary_agentic_selection_flow.py | Render the primary-flow PDF from the register. |
-| record_pilot_papers_agentic_eligibility.py | Reproduce the recorded 37-paper source assessment and verify its passages; not an automatic new-paper classifier. |
-| record_secondary_llm_eligibility.py | Reproduce the recorded 26-paper secondary assessment; not a new scientific decision-maker. |
+| build_complete_pdf.py | Stable entry point to build_clean_pdf.py; produces the current 19-page A4 report. |
+| build_clean_pdf.py | Read the active workbook/cohort, verify component aggregation and draw vector charts. |
+| validate_clean_pdf.py | Render every page and check text bounds and line overlap; save results under checks/. |
+| review_and_group_outputs.py | Verify 121 source-table rows and refresh navigation groups without copying artifacts. |
+| generate_current_visuals_and_prisma.py | Rebuild standalone figures and source tables, then call the same clean PDF builder. |
 
-Run from the workspace root. Current files use the names documented in [the PRISMA overview](../../../outputs/Prisma/README.md). Do not rerun one-time migration scripts in ignored archive/history folders. The obsolete secondary-guide migration script is kept only in local history/scripts/.
+## Historical selection and assessments
+
+build_current_paper_selection_register.py reproduces the historical search/selection register. record_pilot_papers_agentic_eligibility.py and record_secondary_llm_eligibility.py reproduce recorded assessments; they do not make new eligibility decisions. Their denominators differ from the later 130-report extraction. Preserve original inputs and review changes before replacing records.
+
+The old presentation renderer, old primary-flow renderer and manually typed markdown generator were retired because they could recreate superseded counts or layouts. Their source remains in archive/repository_cleanup_2026-10-31/retired_generators/. Current resources are listed in the [outputs guide](../../../outputs/README.md).

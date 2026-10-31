@@ -1,13 +1,14 @@
-# Taxonomy and research findings
+# Research evidence and taxonomy
 
-| File | Purpose |
+| Resource | Purpose |
 | --- | --- |
-| [Clinical_AI_Taxonomy_and_Pilot_Results.xlsx](Clinical_AI_Taxonomy_and_Pilot_Results.xlsx) | Current taxonomy definitions, feature decisions and original 46-paper pilot evidence. |
-| [Clinical_AI_Taxonomy_Guide.md](Clinical_AI_Taxonomy_Guide.md) | How common and specialized fields apply to primary agents and secondary LLM applications. |
-| [Pilot_46_Paper_Feature_Findings.md](Pilot_46_Paper_Feature_Findings.md) | What the original feature-test exercise established and its limits. |
-| [Five_Comparison_Features_Evidence.md](Five_Comparison_Features_Evidence.md) | Evidence and qualifications for the settled AD01–AD05 additions. |
-| [Review_Paper_Selection_Criteria.md](Review_Paper_Selection_Criteria.md) | Selection rules for the review papers used to develop the framework. |
+| [Active compact taxonomy](evidence/Active_Compact_Taxonomy.json) | Current 46-group mapping, component fields and aggregation rules. |
+| [Relevance audit](relevance_audit/Feature_Extraction_Relevance_Audit.md) | Report-level topic groups, relevance decisions and reasons. |
+| [Applied cleanup](relevance_audit/Extraction_Cleanup_Applied.md) | How the audit and taxonomy reduction affected active extraction. |
+| [Historical pilot workbook](Clinical_AI_Taxonomy_and_Pilot_Results.xlsx) | Preserved 46-paper pilot and original feature evidence. |
+| [Taxonomy guide](Clinical_AI_Taxonomy_Guide.md) | Original detailed definitions and extraction background. |
+| [Five comparison additions](Five_Comparison_Features_Evidence.md) | Evidence, denominators and limits for AD01-AD05. |
+| [Review selection criteria](Review_Paper_Selection_Criteria.md) | Eligibility rules for framework-development reviews. |
+| [Maintenance record](maintenance/README.md) | Repository cleanup, archive locations and integrity checks. |
 
-[evidence/](evidence/README.md) stores structured research findings. [tools/](tools/README.md) contains reproducible selection builders. The current PRISMA records are in [outputs/Prisma/](../outputs/Prisma/README.md), not scattered here.
-
-To enter new paper findings, use the [separate extraction form](../outputs/feature_extraction/Clinical_AI_Feature_Extraction_Form.xlsx). Do not overwrite the original pilot results.
+The pilot retains its original 94-field framework and denominators. Enter current paper findings in the [active extraction](../outputs/feature_extraction/README.md). Current results and the report are under [outputs/](../outputs/README.md); structured evidence is under [evidence/](evidence/README.md).

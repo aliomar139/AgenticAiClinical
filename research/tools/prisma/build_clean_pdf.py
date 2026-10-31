@@ -186,6 +186,6 @@ def build_complete_pdf():
     assert all(abs(float(p.mediabox.width)-W)<.1 and abs(float(p.mediabox.height)-H)<.1 for p in pdf.pages)
     temp.replace(dest)
     record=dict(pages=len(pdf.pages),page_size='A4 landscape',active_reports=130,primary_reports=100,secondary_reports=30,review_reports=23,comparison_groups=46,component_to_code_comparisons=5980,component_to_code_mismatches=0,sections=sections,charts=PLOT_LOG,chart_labels=sum(x['text_regions'] for x in PLOT_LOG),layout='Automatic flow layout; measured chart text regions checked for overlap and bounds',workbook_sha256=hashlib.sha256((ROOT/'outputs/doctor_format_v2/Clinical_AI_Doctor_Format_Yes_No_v2.xlsx').read_bytes()).hexdigest(),pdf_sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),year_note='R0018 first online 2025; volume 2026. R0138 first online 2024; issue 2025.')
-    (OUT/'PDF_Rebuild_Validation.json').write_text(json.dumps(record,indent=2),encoding='utf8');print(json.dumps({k:v for k,v in record.items() if k not in ['sections','charts']},indent=2))
+    (OUT/'checks/PDF_Rebuild_Validation.json').write_text(json.dumps(record,indent=2),encoding='utf8');print(json.dumps({k:v for k,v in record.items() if k not in ['sections','charts']},indent=2))
 
 if __name__=='__main__':build_complete_pdf()

@@ -29,7 +29,7 @@ This map resolves old filenames in preserved source workbooks and earlier citati
 | papers/non_reviews/clinical/README.md | [papers/non_reviews/primary_agentic/README.md](../../../../papers/non_reviews/primary_agentic/README.md) |
 | papers/non_reviews/clinical_llm/README.md | [papers/non_reviews/secondary_clinical_llm/README.md](../../../../papers/non_reviews/secondary_clinical_llm/README.md) |
 | papers/non_reviews/clinical_llm/candidate_manifest.json | [papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json](../../../../papers/non_reviews/secondary_clinical_llm/Secondary_Clinical_LLM_Selection_Register.json) |
-| outputs/Prisma/flow/PRISMA_flow_diagram.pdf | [outputs/Prisma/Primary_Agentic_Selection_Flow.pdf](../../Primary_Agentic_Selection_Flow.pdf) |
+| outputs/Prisma/flow/PRISMA_flow_diagram.pdf | [outputs/Prisma/Primary_Agentic_Selection_Flow.pdf](../../../current_visuals_and_prisma/figures/PRISMA_2020_Provisional_Flowchart.pdf) |
 | outputs/Prisma/flow/PRISMA_flow_diagram.png | Removed as a duplicate rendering; the PDF flow is retained. |
 | outputs/Prisma/flow/README.md | outputs/Prisma/history/notes/Former_Flow_Folder_Guide.md |
 | outputs/Prisma/screening/PRISMA_SYSTEMATIC_REVIEW_PROCESS.md | [outputs/Prisma/Review_Selection_Methods.md](../../Review_Selection_Methods.md) |

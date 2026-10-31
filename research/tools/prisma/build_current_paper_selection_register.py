@@ -315,11 +315,11 @@ def main():
         lines.append(f"| {r['report_id']} | {route} | {escape(r['original_decision'])} | {r['final_decision']} | {r.get('secondary_llm_status', '')} | {escape(r['reason'])} | {title_link(r)} |")
     lines += ['', '## How to use this register', '',
               'The current report set is finalized for extraction. Independent checking, metadata authentication, report-to-study linkage, appraisal and synthesis are separate outstanding review work. The original 46-paper feature test remains a broader historical exercise and must not be described as extraction of the entire final set.', '',
-              '[Included reports](Primary_Agentic_Selected_Reports.md) - [Excluded reports](Primary_Agentic_Exclusion_Reasons.md) - [37-report assessment](../evidence/Pilot_Papers_Agentic_Eligibility_Assessment.md) - [Structured register](All_Reports_Primary_and_Secondary_Decisions.json) - [Current flow](../Primary_Agentic_Selection_Flow.pdf)', '']
+              '[Included reports](Primary_Agentic_Selected_Reports.md) - [Excluded reports](Primary_Agentic_Exclusion_Reasons.md) - [37-report assessment](../evidence/Pilot_Papers_Agentic_Eligibility_Assessment.md) - [Structured register](All_Reports_Primary_and_Secondary_Decisions.json) - [Current provisional flow](../../../current_visuals_and_prisma/figures/PRISMA_2020_Provisional_Flowchart.pdf)', '']
     (OUT / 'All_Reports_Primary_and_Secondary_Decisions.md').write_text('\n'.join(lines), encoding='utf-8')
     for decision, name, heading in [('Include', 'Primary_Agentic_Selected_Reports.md', 'Included reports'), ('Exclude', 'Primary_Agentic_Exclusion_Reasons.md', 'Excluded reports')]:
         selected = sorted([r for r in reports.values() if r['final_decision'] == decision], key=lambda r: r['report_id'])
-        listing = ['# ' + heading + ' — primary agentic set', '', f'{len(selected)} reports in the finalized primary register. These are report-level decisions; unique investigations are not yet counted.', '',
+        listing = ['# ' + heading + ' â€” primary agentic set', '', f'{len(selected)} reports in the finalized primary register. These are report-level decisions; unique investigations are not yet counted.', '',
                    'The [secondary clinical LLM comparison](../Secondary_Clinical_LLM_Selection.md) is separate: 24 included, one related LM comparator and one hold among the 26 assessed reports. A primary exclusion does not mean exclusion from the secondary comparison.', '',
                    '| Report | Paper | Primary reason |', '| --- | --- | --- |']
         for r in selected:

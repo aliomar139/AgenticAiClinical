@@ -1,4 +1,4 @@
-> Reviewed and grouped: [Browse by purpose](grouped/README.md) | [Review findings and corrections](Output_Review.md). The PDF uses uniform A4 pages and split panels for dense figures.
+> Reviewed and grouped: [Browse by purpose](grouped/README.md) | [Review findings and corrections](notes/Output_Review.md). The PDF uses uniform A4 pages and split panels for dense figures.
 
 # Current visuals and provisional PRISMA
 
@@ -27,11 +27,11 @@ The report documents first-online versus issue-year differences for R0018 and R0
 ## Browse the supporting files
 
 - [Grouped materials](grouped/README.md): selection/PRISMA; cohort/topics; coverage/outcomes; research questions/next steps.
-- [Review findings](Output_Review.md) and [PDF validation record](PDF_Rebuild_Validation.json).
-- [Source tables](source_tables/) in CSV and JSON.
-- [Standalone figures](figures/) in PNG, SVG and PDF. The consolidated report redraws the data in separate panels.
-- [PRISMA reconciliation](PRISMA_Reconciliation_and_Flow.md).
-- [Topic examples](Topic_Summary_Table.md), [candidate research gaps](Research_Gap_Table.md) and [remaining methods tasks](Methodological_Tasks_Remaining.md).
+- [Review findings](notes/Output_Review.md) and [PDF validation record](checks/PDF_Rebuild_Validation.json).
+- [Source tables](source_tables) in CSV and JSON.
+- [Standalone figures](figures) in PNG, SVG and PDF. The consolidated report redraws the data in separate panels.
+- [PRISMA reconciliation](notes/PRISMA_Reconciliation_and_Flow.md).
+- [Topic examples](notes/Topic_Summary_Table.md), [candidate research gaps](notes/Research_Gap_Table.md) and [remaining methods tasks](notes/Methodological_Tasks_Remaining.md).
 
 ## Rebuild
 

@@ -30,7 +30,7 @@ for start in range(0,len(d),4):
     for j,i in enumerate(range(start,min(start+4,len(d)))):
         im=Image.open(TEMP/f'final_page_{i+1:02}.png');im.thumbnail((830,590));x=(j%2)*850;y=(j//2)*625;canvas.paste(im,(x,y+25));draw.text((x+8,y+5),f'Page {i+1}',fill='black')
     canvas.save(TEMP/f'final_contact_{start//4+1:02}.png')
-p=OUT/'PDF_Rebuild_Validation.json';record=json.loads(p.read_text(encoding='utf8'))
+p=OUT/'checks/PDF_Rebuild_Validation.json';record=json.loads(p.read_text(encoding='utf8'))
 assert record['pdf_sha256']==hashlib.sha256(PDF.read_bytes()).hexdigest()
 record['render_validation']={'pages_rendered':len(d),'engine':'PyMuPDF','dpi':108,'out_of_bounds_text':len(bad),'overlapping_text_lines':len(overlaps),'embedded_raster_images':sum(len(p.get_images()) for p in d)}
 p.write_text(json.dumps(record,indent=2),encoding='utf8')
