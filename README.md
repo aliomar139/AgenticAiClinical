@@ -7,12 +7,12 @@ The current review contains **38 primary studies**, selected through the refined
 | Folder or file | Purpose |
 | --- | --- |
 | [01_Search_and_PRISMA](01_Search_and_PRISMA/) | Screening of 542 records and the PRISMA flow diagram. |
-| [02_Existing_Reviews](02_Existing_Reviews/) | [Comparison workbook](02_Existing_Reviews/Existing_Review_Comparison.xlsx), [27 review PDFs](02_Existing_Reviews/pdfs/) and a [review index](02_Existing_Reviews/Review_Index.csv). R28 remains historical context only. |
+| [02_Existing_Reviews](02_Existing_Reviews/) | [Comparison workbook](02_Existing_Reviews/Existing_Review_Comparison.xlsx), [27 review PDFs](review-papers/) and a [review index](review-papers/Review_Index.csv). R28 remains historical context only. |
 | [03_Taxonomy](03_Taxonomy/) | Fourteen-dimension taxonomy, diagrams and individual trees. |
 | [04_Included_Papers](04_Included_Papers/) | [Included studies and taxonomy](04_Included_Papers/Included_Studies_and_Taxonomy.xlsx), [filled extraction](04_Included_Papers/Study_Extraction_38.xlsx), template and local PDF checklist. |
 | [05_Charts](05_Charts/) | Charts, editable atlas figures, chart data and reproduction script. |
 | [06_For_the_Doctor](06_For_the_Doctor/) | Explanation, presentation and visual-atlas PDF for Dr Hazimi. |
-| [papers](papers/README.md) | All 38 PDFs and a [paper index](papers/Paper_Index.csv) mapping study IDs and PMIDs to filenames. |
+| [research-papers](research-papers/README.md) | All 38 PDFs and a [paper index](research-papers/Paper_Index.csv) mapping study IDs and PMIDs to filenames. |
 | [07_Proposals](07_Proposals/README.md) | Separate new-dimensions proposal awaiting a team decision. |
 | [Updated manuscript](Clinical_AI_Abstract_and_Introduction_Updated.docx) | Current abstract and introduction. |
 
@@ -38,9 +38,9 @@ Independent screening and extraction checks remain open. The supplied explanatio
 
 ## Local PDF links
 
-The five study workbooks link to `../papers/Pxx_PMIDxxxxxxxx_...pdf`. Keep the folders together when copying or cloning the repo, and open the downloaded workbook in desktop Excel. The links are relative to each workbook, so they do not depend on this computer's username or Desktop path. Existing DOI and PubMed references remain available in the download checklist. Records outside the included set retain their online references when their PDFs are not part of this repo.
+The five study workbooks link to `../research-papers/Pxx_PMIDxxxxxxxx_...pdf`. Keep the folders together when copying or cloning the repo, and open the downloaded workbook in desktop Excel. The links are relative to each workbook, so they do not depend on this computer's username or Desktop path. Existing DOI and PubMed references remain available in the download checklist. Records outside the included set retain their online references when their PDFs are not part of this repo.
 
-In the review-comparison workbook, click a title in column D to open its PDF from `02_Existing_Reviews/pdfs/`. Filenames use the workbook's R01-R27 identifiers, author, year and a shortened title. R28 is excluded from the 27-review comparison and has no local PDF link.
+In the review-comparison workbook, click a title in column D to open its PDF from `review-papers/`. Filenames use the workbook's R01-R27 identifiers, author, year and a shortened title. R28 is excluded from the 27-review comparison and has no local PDF link.
 
 ## Reproduce the atlas
 
