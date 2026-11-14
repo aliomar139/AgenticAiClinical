@@ -1,5 +1,6 @@
-# Earlier versions live outside this repository.
+# Local archives of earlier versions.
 /archive/
+/AgenticAiClinical_Archive/
 
 # Markdown is local unless it is one of the public project guides.
 *.md

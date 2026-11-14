@@ -23,9 +23,10 @@ OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[1]
 PDF = ROOT / "06_For_the_Doctor/Clinical_LLM_Agents_Visual_Atlas_38.pdf"
 STUDIES = ROOT / "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx"
-EXTRACTION = ROOT / "04_Included_Papers/Study_Extraction_38.xlsx"
+EXTRACTION = ROOT / "04_Included_Papers/Study_Feature_Extraction_38.xlsx"
 REVIEWS = ROOT / "02_Existing_Reviews/Existing_Review_Comparison.xlsx"
-SOURCES = [STUDIES, EXTRACTION, REVIEWS]
+COUNTRIES = OUT / "Corresponding_Author_Countries.csv"
+SOURCES = [STUDIES, EXTRACTION, REVIEWS, COUNTRIES]
 HASHES = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in SOURCES}
 NAVY, TEAL, GOLD = "#18364A", "#087F8C", "#D59537"
 TEXT, MUTED, LIGHT, BG = "#253B4A", "#536572", "#DFE6E9", "#FCFBF8"
@@ -42,12 +43,17 @@ assert len(studies) == len(set(ids)) == 38
 included_ids = {str(r[1]) for r in list(wb["Included studies (38)"].values)[1:] if r[1]}
 assert included_ids == {str(r["Paper ID"]) for r in studies}
 ext = list(openpyxl.load_workbook(EXTRACTION, read_only=True, data_only=True)["Extraction"].values)
+with COUNTRIES.open(encoding="utf-8", newline="") as stream:
+    country_rows = list(csv.DictReader(stream))
+country_records = {row["study_id"]: row for row in country_rows}
+assert len(country_rows) == len(country_records) == 38
 country_by_id = {}
 for j, value in enumerate(ext[0]):
     match = re.match(r"(P\d+) \(PMID (\d+)\)", str(value))
     if match:
         assert match[1] not in country_by_id
-        country_by_id[match[1]] = ext[14][j]
+        country_by_id[match[1]] = country_records[match[1]]["country"]
+        assert country_records[match[1]]["pmid"] == match[2]
         study = next(r for r in studies if r["P#"] == match[1])
         assert str(study["Paper ID"]) == match[2]
 assert set(country_by_id) == set(ids)
@@ -542,9 +548,12 @@ appears twice to answer two different questions.
 - `04_Included_Papers/Included_Studies_and_Taxonomy.xlsx`,
   `Included studies (38)` and `Taxonomy (14 dimensions)`, study rows 2-39;
   `New dimensions D10-D14`, rows 2-6 (the sheet name uses an en dash).
-- `04_Included_Papers/Study_Extraction_38.xlsx`,
-  `Extraction!F1:AQ1` (IDs) and `F15:AQ15` (corresponding-author country).
-  The country field explicitly refers to the institution of the corresponding author.
+- `04_Included_Papers/Study_Feature_Extraction_38.xlsx`,
+  `Extraction!F1:AQ1` (IDs) and `F5:AQ5` (checking status).
+- `05_Charts/Visual_Atlas/Corresponding_Author_Countries.csv` preserves the
+  13 Nov 2026 corresponding-author institutional country assignments. These
+  assignments remain provisional; unresolved quotations in the evidence workbook
+  are not used to infer replacement country labels.
 - `02_Existing_Reviews/Existing_Review_Comparison.xlsx`,
   `Systematic reviews!A2:Q28` and `Coverage summary!A2:C10`.
   R28 is historical context and is excluded, leaving 27 reviews.

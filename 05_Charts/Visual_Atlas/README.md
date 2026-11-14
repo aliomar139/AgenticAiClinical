@@ -25,9 +25,12 @@ appears twice to answer two different questions.
 - `04_Included_Papers/Included_Studies_and_Taxonomy.xlsx`,
   `Included studies (38)` and `Taxonomy (14 dimensions)`, study rows 2-39;
   `New dimensions D10-D14`, rows 2-6 (the sheet name uses an en dash).
-- `04_Included_Papers/Study_Extraction_38.xlsx`,
-  `Extraction!F1:AQ1` (IDs) and `F15:AQ15` (corresponding-author country).
-  The country field explicitly refers to the institution of the corresponding author.
+- `04_Included_Papers/Study_Feature_Extraction_38.xlsx`,
+  `Extraction!F1:AQ1` (IDs) and `F5:AQ5` (checking status).
+- `05_Charts/Visual_Atlas/Corresponding_Author_Countries.csv` preserves the
+  13 Nov 2026 corresponding-author institutional country assignments. These
+  assignments remain provisional; unresolved quotations in the evidence workbook
+  are not used to infer replacement country labels.
 - `02_Existing_Reviews/Existing_Review_Comparison.xlsx`,
   `Systematic reviews!A2:Q28` and `Coverage summary!A2:C10`.
   R28 is historical context and is excluded, leaving 27 reviews.
