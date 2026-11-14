@@ -1,6 +1,18 @@
 # Earlier versions live outside this repository.
 /archive/
 
+# Markdown is local unless it is one of the public project guides.
+*.md
+!/README.md
+!/papers/README.md
+!/05_Charts/Visual_Atlas/README.md
+!/07_Proposals/README.md
+
+# Workspace maintenance and duplicate distribution exports (keep local copies).
+/Source_Inventory_*.csv
+/scripts/check_repository.py
+/05_Charts/Clinical_Agents_Visual_Atlas_38.zip
+
 # Local handoff, agent settings and scratch work
 /HANDOFF.md
 /tmp/
