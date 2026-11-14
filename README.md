@@ -1,18 +1,18 @@
 # Clinical LLM agents: systematic literature review
 
-The current review contains **38 primary studies**, selected through the refined clinical-agent filter applied on 13 November 2026. The project files now live directly in this repository. The earlier 130-report workspace and older snapshots are preserved outside the repo; see [archive recovery](ARCHIVE.md).
+The current review contains **38 primary studies**, selected through the refined clinical-agent filter applied on 13 November 2026.
 
 ## Start here
 
 | Folder or file | Purpose |
 | --- | --- |
 | [01_Search_and_PRISMA](01_Search_and_PRISMA/) | Screening of 542 records and the PRISMA flow diagram. |
-| [02_Existing_Reviews](02_Existing_Reviews/) | [Comparison of existing reviews](02_Existing_Reviews/Existing_Review_Comparison.xlsx): 27 clinical reviews plus historical context R28. |
+| [02_Existing_Reviews](02_Existing_Reviews/) | [Comparison workbook](02_Existing_Reviews/Existing_Review_Comparison.xlsx), [27 review PDFs](review-papers/) and a [review index](review-papers/Review_Index.csv). R28 remains historical context only. |
 | [03_Taxonomy](03_Taxonomy/) | Fourteen-dimension taxonomy, diagrams and individual trees. |
 | [04_Included_Papers](04_Included_Papers/) | [Included studies and taxonomy](04_Included_Papers/Included_Studies_and_Taxonomy.xlsx), [filled extraction](04_Included_Papers/Study_Extraction_38.xlsx), template and local PDF checklist. |
 | [05_Charts](05_Charts/) | Charts, editable atlas figures, chart data and reproduction script. |
 | [06_For_the_Doctor](06_For_the_Doctor/) | Explanation, presentation and visual-atlas PDF for Dr Hazimi. |
-| [papers](papers/README.md) | All 38 PDFs and a [paper index](papers/Paper_Index.csv) mapping study IDs and PMIDs to filenames. |
+| [research-papers](research-papers/README.md) | All 38 PDFs and a [paper index](research-papers/Paper_Index.csv) mapping study IDs and PMIDs to filenames. |
 | [07_Proposals](07_Proposals/README.md) | Separate new-dimensions proposal awaiting a team decision. |
 | [Updated manuscript](Clinical_AI_Abstract_and_Introduction_Updated.docx) | Current abstract and introduction. |
 
@@ -38,17 +38,11 @@ Independent screening and extraction checks remain open. The supplied explanatio
 
 ## Local PDF links
 
-The five study workbooks link to `../papers/Pxx_PMIDxxxxxxxx_...pdf`. Keep the folders together when copying or cloning the repo, and open the downloaded workbook in desktop Excel. The links are relative to each workbook, so they do not depend on this computer's username or Desktop path. Existing DOI and PubMed references remain available in the download checklist. Records outside the included set retain their online references when their PDFs are not part of this repo.
+The five study workbooks link to `../research-papers/Pxx_PMIDxxxxxxxx_...pdf`. Keep the folders together when copying or cloning the repo, and open the downloaded workbook in desktop Excel. The links are relative to each workbook, so they do not depend on this computer's username or Desktop path. Existing DOI and PubMed references remain available in the download checklist. Records outside the included set retain their online references when their PDFs are not part of this repo.
 
-The cleanup fixed shifted hyperlink anchors without changing extraction values or formulas. [CHANGELOG.md](CHANGELOG.md) records the changes. P25 was recovered from the preceding library; the archive preserves its original source and the pre-edit workbooks.
+In the review-comparison workbook, click a title in column D to open its PDF from `review-papers/`. Filenames use the workbook's R01-R27 identifiers, author, year and a shortened title. R28 is excluded from the 27-review comparison and has no local PDF link.
 
-## Validate and commit
-
-```powershell
-python scripts/check_repository.py
-```
-
-Requires Python 3.11+ and openpyxl. It checks documentation links, 266 local Excel PDF links, 38 study IDs/PDFs, atlas inputs and the [source inventory](Source_Inventory_2026-11-14.csv). With the sibling archive available, add `--archive` to verify the previous files as well.
+## Reproduce the atlas
 
 The atlas builder uses matplotlib, numpy and openpyxl:
 
@@ -56,4 +50,4 @@ The atlas builder uses matplotlib, numpy and openpyxl:
 python -X utf8 05_Charts/Visual_Atlas/build_visual_atlas.py
 ```
 
-The cleanup refreshed source fingerprints after link-only edits; chart input values remain unchanged. Review intentional source changes before updating the inventory. See [COMMITTING.md](COMMITTING.md) for the commit and push commands.
+See the [atlas guide](05_Charts/Visual_Atlas/README.md) for chart sources, counting rules and interpretation limits.

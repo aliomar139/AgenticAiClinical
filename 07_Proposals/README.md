@@ -1,6 +1,6 @@
 # Separate proposal: New_Dimensions
 
-[New_Dimensions.docx](New_Dimensions.docx) was supplied separately at the repository root. The 14 November 2026 cleanup moved it here unchanged so it remains accessible beside the current project.
+[New_Dimensions.docx](New_Dimensions.docx) describes a separate proposal for extending the review taxonomy.
 
 It proposes clinical personalization and patient-specific reasoning; uncertainty quantification and confidence calibration; temporal robustness and model drift; clinical counterfactual reasoning and evaluation; and clinical memory reliability and longitudinal information integrity.
 

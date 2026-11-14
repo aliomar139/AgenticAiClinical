@@ -118,9 +118,9 @@
     }
   ],
   "source_sha256": {
-    "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx": "a20df4f2bdcbaf6663bb844fe199d5b255953a3b13eeeab59dbbf2ffb4b4064b",
-    "04_Included_Papers/Study_Extraction_38.xlsx": "629af8fa8bf388cec31713369d54f7a99de29327caf92d2d94d6195e9da3e627",
-    "02_Existing_Reviews/Existing_Review_Comparison.xlsx": "29c4832e0b0debe7df2837e904048a3c57466e82f902f5aae71537b5be8398c0"
+    "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx": "dad14aefde4f721d5af1d9065c28e70357eabf7b5f14225f48f55d33f583d0fc",
+    "04_Included_Papers/Study_Extraction_38.xlsx": "84f0197c2c091ae0c55ceae91e6e58bc4d3ffffceba24c6ca6a7e86176f0798c",
+    "02_Existing_Reviews/Existing_Review_Comparison.xlsx": "0e6dee1c9f1c2cbf0d95186266f03af78f8bb98151075acee59757c13919cf05"
   },
   "checks": {
     "study_ids_reconciled": true,
