@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T10:46:38.709991</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #fcfbf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 456.166779 453.766332 
+C 476.967282 431.170961 490.740576 402.997248 495.795562 372.70437 
+C 500.850548 342.411493 496.971524 311.292121 484.634753 283.167123 
+C 472.297982 255.042124 452.0299 231.111653 426.319054 214.313923 
+C 400.608208 197.516193 370.551739 188.568 339.839993 188.568 
+L 339.84 346.68 
+z
+" style="fill: #087f8c; stroke: #fcfbf8; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 195.045256 410.192896 
+C 205.600456 434.256315 221.989665 455.313166 242.725603 471.452596 
+C 263.46154 487.592026 287.897423 498.310575 313.815651 502.635562 
+C 339.733881 506.960548 366.326025 504.757055 391.178895 496.225054 
+C 416.031766 487.693053 438.370121 473.098666 456.166779 453.766332 
+L 339.84 346.68 
+z
+" style="fill: #347da5; stroke: #fcfbf8; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 195.045237 283.167146 
+C 186.262817 303.189049 181.728 324.816642 181.728 346.680024 
+C 181.728 368.543405 186.262835 390.170993 195.045256 410.192896 
+L 339.84 346.68 
+z
+" style="fill: #9b5573; stroke: #fcfbf8; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 242.725603 221.907414 
+C 232.397018 229.946481 223.106453 239.237037 215.067395 249.565622 
+C 207.028337 259.894207 200.302787 271.181135 195.045237 283.167146 
+L 339.84 346.68 
+z
+" style="fill: #987337; stroke: #fcfbf8; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 288.501081 197.134955 
+C 280.25412 199.966139 272.25544 203.474696 264.586956 207.624675 
+C 256.918472 211.774654 249.606435 216.551852 242.725603 221.907414 
+L 339.84 346.68 
+z
+" style="fill: #5e7589; stroke: #fcfbf8; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 339.839926 188.568 
+C 331.120526 188.568 322.416083 189.289282 313.815604 190.724448 
+C 305.215124 192.159613 296.748042 194.303772 288.501081 197.134955 
+L 339.84 346.68 
+z
+" style="fill: #576d45; stroke: #fcfbf8; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="448.436063" y="302.632534" transform="rotate(-0 448.436063 302.632534)">36.8%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="320.321724" y="467.233858" transform="rotate(-0 320.321724 467.233858)">31.6%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="221.256" y="350.267177" transform="rotate(-0 221.256 350.267177)">13.2%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="246.26055" y="277.431402" transform="rotate(-0 246.26055 277.431402)">7.9%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="283.400219" y="245.975691" transform="rotate(-0 283.400219 245.975691)">5.3%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="320.321703" y="233.300521" transform="rotate(-0 320.321703 233.300521)">5.3%</text>
+   </g>
+  </g>
+  <g id="patch_8">
+   <path d="M 668.16 192.456 
+L 681.984 192.456 
+L 681.984 180.792 
+L 668.16 180.792 
+z
+" style="fill: #087f8c; stroke: #087f8c; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 668.16 250.776 
+L 681.984 250.776 
+L 681.984 239.112 
+L 668.16 239.112 
+z
+" style="fill: #347da5; stroke: #347da5; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 668.16 309.096 
+L 681.984 309.096 
+L 681.984 297.432 
+L 668.16 297.432 
+z
+" style="fill: #9b5573; stroke: #9b5573; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 668.16 367.416 
+L 681.984 367.416 
+L 681.984 355.752 
+L 668.16 355.752 
+z
+" style="fill: #987337; stroke: #987337; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 668.16 425.736 
+L 681.984 425.736 
+L 681.984 414.072 
+L 668.16 414.072 
+z
+" style="fill: #5e7589; stroke: #5e7589; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 668.16 484.056 
+L 681.984 484.056 
+L 681.984 472.392 
+L 668.16 472.392 
+z
+" style="fill: #576d45; stroke: #576d45; stroke-linejoin: miter"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 57.6 115.992 
+L 1094.4 115.992 
+" style="fill: none; stroke: #dfe6e9; stroke-linecap: square"/>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="57.6" y="31.104" transform="rotate(-0 57.6 31.104)">CLINICAL LLM AGENTS     38 INCLUDED STUDIES</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536572" x="1094.4" y="31.104" transform="rotate(-0 1094.4 31.104)">05 / 11</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18364a" x="57.6" y="68.688" transform="rotate(-0 57.6 68.688)">Care settings represented by the studies</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="99.144" transform="rotate(-0 57.6 99.144)">Pie chart. One primary care-setting assignment per paper (n = 38). This does not establish real-world deployment.</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="607.824" transform="rotate(-0 57.6 607.824)">Source: File 2, Taxonomy (14 dimensions), study rows 2-39.</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="622.728" transform="rotate(-0 57.6 622.728)">Current extraction snapshot: 13 Nov 2026. Independent check pending.</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b4a" x="702.72" y="188.267188" transform="rotate(-0 702.72 188.267188)">Inpatient hospital</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #253b4a" x="1071.36" y="189.095" transform="rotate(-0 1071.36 189.095)">14</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b4a" x="702.72" y="246.587188" transform="rotate(-0 702.72 246.587188)">Outpatient / primary care</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #253b4a" x="1071.36" y="247.415" transform="rotate(-0 1071.36 247.415)">12</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b4a" x="702.72" y="304.907188" transform="rotate(-0 702.72 304.907188)">Perioperative</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #253b4a" x="1071.36" y="305.735" transform="rotate(-0 1071.36 305.735)">5</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b4a" x="702.72" y="363.227188" transform="rotate(-0 702.72 363.227188)">Emergency / prehospital</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #253b4a" x="1071.36" y="364.055" transform="rotate(-0 1071.36 364.055)">3</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b4a" x="702.72" y="421.547188" transform="rotate(-0 702.72 421.547188)">Home / remote</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #253b4a" x="1071.36" y="422.375" transform="rotate(-0 1071.36 422.375)">2</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253b4a" x="702.72" y="479.867188" transform="rotate(-0 702.72 479.867188)">Intensive care</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #253b4a" x="1071.36" y="480.695" transform="rotate(-0 1071.36 480.695)">2</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="702.72" y="544.32" transform="rotate(-0 702.72 544.32)">Counts total 38. Percentages use all included studies.</text>
+  </g>
+ </g>
+</svg>

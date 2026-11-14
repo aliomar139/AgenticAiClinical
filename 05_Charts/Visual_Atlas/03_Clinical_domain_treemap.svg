@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T10:46:38.110059</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #fcfbf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.6 563.76 
+L 275.873684 563.76 
+L 275.873684 142.56 
+L 57.6 142.56 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #087f8c; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 275.873684 388.26 
+L 603.284211 388.26 
+L 603.284211 142.56 
+L 275.873684 142.56 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #347da5; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 275.873684 563.76 
+L 603.284211 563.76 
+L 603.284211 388.26 
+L 275.873684 388.26 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #9b5573; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 603.284211 353.16 
+L 876.126316 353.16 
+L 876.126316 142.56 
+L 603.284211 142.56 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #987337; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 603.284211 563.76 
+L 876.126316 563.76 
+L 876.126316 353.16 
+L 603.284211 353.16 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #5e7589; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 876.126316 353.16 
+L 1094.4 353.16 
+L 1094.4 142.56 
+L 876.126316 142.56 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #576d45; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 876.126316 511.11 
+L 1094.4 511.11 
+L 1094.4 353.16 
+L 876.126316 353.16 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #77659d; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 876.126316 563.76 
+L 1094.4 563.76 
+L 1094.4 511.11 
+L 876.126316 511.11 
+z
+" clip-path="url(#p8a143526b9)" style="fill: #ba5e42; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(105.216842 317.96975)">Oncology and</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(113.380592 337.834875)">hematology</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(166.736842 357.7)"/>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(127.401842 377.440125)">8 papers</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(138.983092 397.18025)">21.1%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(360.253947 230.34475)">Internal medicine</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(349.887697 250.084875)">and chronic disease</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(439.578947 269.825)"/>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(400.243947 289.565125)">7 papers</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(411.825197 309.30525)">18.4%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(369.996447 440.88225)">Emergency and</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(386.401447 460.747375)">critical care</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(439.578947 480.4875)"/>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(400.243947 500.227625)">5 papers</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(411.825197 519.96775)">13.2%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(684.900263 212.73225)">General and</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(650.169013 232.472375)">multi-specialty care</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(739.705263 252.3375)"/>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(700.370263 272.077625)">5 papers</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(711.951513 291.81775)">13.2%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(683.499013 423.26975)">Imaging and</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(653.045263 443.134875)">diagnostic services</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(739.705263 463)"/>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(700.370263 482.740125)">5 papers</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(711.951513 502.48025)">13.2%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(929.944408 212.73225)">Surgery and</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(901.925658 232.597375)">perioperative care</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(985.263158 252.3375)"/>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(945.928158 272.077625)">4 papers</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(957.509408 291.81775)">10.5%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(935.731283 405.742313)">Neurology and</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(949.814408 420.641156)">psychiatry</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(985.263158 435.54)"/>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(955.761908 450.345094)">3 papers</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(968.622533 465.150188)">7.9%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(931.065345 533.343703)">Women's health</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(935.119095 548.148797)">1 paper (2.6%)</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 57.6 115.992 
+L 1094.4 115.992 
+" style="fill: none; stroke: #dfe6e9; stroke-linecap: square"/>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="57.6" y="31.104" transform="rotate(-0 57.6 31.104)">CLINICAL LLM AGENTS     38 INCLUDED STUDIES</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536572" x="1094.4" y="31.104" transform="rotate(-0 1094.4 31.104)">03 / 11</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18364a" x="57.6" y="68.688" transform="rotate(-0 57.6 68.688)">How the clinical domains divide the sample</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="99.144" transform="rotate(-0 57.6 99.144)">Treemap. Rectangle area represents the number of included papers. One primary domain per study.</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="607.824" transform="rotate(-0 57.6 607.824)">Source: File 2, Taxonomy (14 dimensions), study rows 2-39.</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="622.728" transform="rotate(-0 57.6 622.728)">Current extraction snapshot: 13 Nov 2026. Independent check pending.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8a143526b9">
+   <rect x="57.6" y="142.56" width="1036.8" height="421.2"/>
+  </clipPath>
+ </defs>
+</svg>

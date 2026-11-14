@@ -1,0 +1,39 @@
+study_id,pmid,title,pdf
+P6,42875467,Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance.,P06_PMID42875467_Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf
+P7,42821199,Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting.,P07_PMID42821199_Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf
+P8,42819271,CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study.,P08_PMID42819271_CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf
+P9,42757002,An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings.,P09_PMID42757002_An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf
+P10,42742847,CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction.,P10_PMID42742847_CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf
+P11,42611794,A Multidisciplinary Team-Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study.,P11_PMID42611794_A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf
+P12,42594876,A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients.,P12_PMID42594876_A_large_language_model_driven_multidisciplinary_AI_agent.pdf
+P13,42582763,Swin-Qwen3: a three-stage vision-language framework for automated radiology report generation with multi-agent verification.,P13_PMID42582763_Swin_Qwen3_a_three_stage_vision_language_framework.pdf
+P14,42556343,An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis.,P14_PMID42556343_An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf
+P15,42531250,A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study.,P15_PMID42531250_A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf
+P16,42401677,"Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction.",P16_PMID42401677_Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf
+P17,42380678,Clinical decision support in hematological malignancies using a case-grounded AI agent.,P17_PMID42380678_Clinical_decision_support_in_hematological_malignancies_using_a.pdf
+P18,42364078,Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care.,P18_PMID42364078_Orchestrator_multi_agent_clinical_decision_support_system_for.pdf
+P20,42310463,Towards conversational artificial intelligence for disease management.,P20_PMID42310463_Towards_conversational_artificial_intelligence_for_disease_management.pdf
+P21,42254078,Use of AI agents to assess preoperative frailty in cancer patients.,P21_PMID42254078_Use_of_AI_agents_to_assess_preoperative_frailty.pdf
+P22,42226236,Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management.,P22_PMID42226236_Performance_comparison_of_a_neuro_symbolic_large_language.pdf
+P23,42181426,DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant.,P23_PMID42181426_DR_INFO_at_the_Point_of_Care_A.pdf
+P24,42104391,Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study.,P24_PMID42104391_Agentic_GPT_5_0_system_outperforms_standard_large.pdf
+P25,42101844,Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries.,P25_PMID42101844_Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf
+P26,42004487,"Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients.",P26_PMID42004487_Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf
+P27,41981218,Development and validation of a multimodal AI-agent system for prognosis analysis of bladder urothelial carcinoma.,P27_PMID41981218_Development_and_validation_of_a_multimodal_AI_agent.pdf
+P29,41839979,UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models.,P29_PMID41839979_UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf
+P30,41620749,How do dialysis nurses and AI reason clinically? A scenario-based comparative study.,P30_PMID41620749_How_do_dialysis_nurses_and_AI_reason_clinically.pdf
+P31,41571772,Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems.,P31_PMID41571772_Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf
+P32,41548028,A randomized controlled trial of a WeChat-based artificial intelligence agent for postoperative care in orthopedic patients.,P32_PMID41548028_A_randomized_controlled_trial_of_a_WeChat_based.pdf
+P33,41501128,EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer.,P33_PMID41501128_EvoMDT_a_self_evolving_multi_agent_system_for.pdf
+P34,41284981,A Bilingual On-Premises AI Agent for Clinical Drafting: Implementation Report of Seamless Electronic Health Records Integration in the Y-KNOT Project.,P34_PMID41284981_A_Bilingual_On_Premises_AI_Agent_for_Clinical.pdf
+P35,41244561,ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings.,P35_PMID41244561_ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf
+P36,41236204,Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study.,P36_PMID41236204_Enhancing_Large_Language_Models_With_AI_Agents_for.pdf
+P37,40844612,AI-Based EMG Reporting: A Randomized Controlled Trial.,P37_PMID40844612_AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf
+P38,40510193,"Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems.",P38_PMID40510193_Answering_real_world_clinical_questions_using_large_language.pdf
+P39,41413170,Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent.,P39_PMID41413170_Personalizing_prostate_cancer_education_for_patients_using_an.pdf
+P40,42370370,Med-Diet: evaluation of an LLM-based system for clinically guided nutrition care in chronic diseases.,P40_PMID42370370_Med_Diet_evaluation_of_an_LLM_based_system.pdf
+P41,42572244,Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study.,P41_PMID42572244_Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf
+P42,42698580,Decoding high-order clinical correlations: a knowledge-driven large language model framework for specialized medical decision-making.,P42_PMID42698580_Decoding_high_order_clinical_correlations_a_knowledge_driven.pdf
+P43,42752617,A medically grounded LLM agent-based tool to detect patient safety events in medical records.,P43_PMID42752617_A_medically_grounded_LLM_agent_based_tool_to.pdf
+P44,43002664,PancreaGuide for Computed Tomography Report Interpretation and Perioperative Consultation in Pancreatic Cancer: Development and Retrospective Evaluation of a Knowledge-Augmented Large Language Model Agent.,P44_PMID43002664_PancreaGuide_for_Computed_Tomography_Report_Interpretation_and_Perioperative.pdf
+P45,43015875,MAGR-TCM: a knowledge graph-powered multi-agent model for intelligent home health consultation and triage in TCM gynecology.,P45_PMID43015875_MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf

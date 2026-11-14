@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T10:46:38.409996</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #fcfbf8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 229.273249 453.76637 
+C 247.069917 473.098694 269.408272 487.693063 294.261147 496.225064 
+C 319.11402 504.757064 345.706178 506.960548 371.624411 502.635552 
+C 397.542643 498.310556 421.978488 487.591998 442.714425 471.452567 
+C 463.450363 455.313137 479.839572 434.256258 490.394763 410.19284 
+C 500.949953 386.129419 505.341879 359.810068 503.171965 333.623205 
+C 501.002059 307.436343 492.337997 282.198804 477.966049 260.200908 
+C 463.594101 238.203012 443.962549 220.130903 420.852954 207.624628 
+C 397.74336 195.118353 371.876605 188.568 345.599993 188.568 
+L 345.599995 232.83936 
+C 364.519155 232.83936 383.143219 237.555614 399.782127 246.560132 
+C 416.421035 255.56465 430.555753 268.576569 440.903555 284.415054 
+C 451.251358 300.253539 457.489483 318.424567 459.051814 337.279108 
+C 460.614153 356.133649 457.451966 375.083581 449.852229 392.409245 
+C 442.252492 409.734906 430.452261 424.895859 415.522386 436.516249 
+C 400.592511 448.136638 382.998703 455.854001 364.337576 458.967998 
+C 345.676448 462.081995 326.530094 460.495486 308.636026 454.352446 
+C 290.741956 448.209405 274.65834 437.70146 261.844739 423.782186 
+z
+" style="fill: #087f8c; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 345.600002 188.568 
+C 314.888254 188.568 284.831792 197.516202 259.120946 214.313932 
+C 233.4101 231.111662 213.141999 255.042143 200.805237 283.167146 
+C 188.468476 311.29215 184.589452 342.411542 189.644448 372.704422 
+C 194.699443 402.997305 208.472737 431.171008 229.273249 453.76637 
+L 261.844739 423.782186 
+C 246.86837 407.513526 236.951599 387.228459 233.312002 365.417584 
+C 229.672406 343.60671 232.465303 321.200748 241.347771 300.950745 
+C 250.230239 280.700743 264.823272 263.470797 283.335081 251.376431 
+C 301.84689 239.282066 323.487543 232.83936 345.600001 232.83936 
+z
+" style="fill: #d59537; stroke: #fcfbf8; stroke-width: 4; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 45px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18364a" x="345.6" y="330.8688" transform="rotate(-0 345.6 330.8688)">38</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536572" x="345.6" y="378.3024" transform="rotate(-0 345.6 378.3024)">included papers</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 57.6 115.992 
+L 1094.4 115.992 
+" style="fill: none; stroke: #dfe6e9; stroke-linecap: square"/>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="57.6" y="31.104" transform="rotate(-0 57.6 31.104)">CLINICAL LLM AGENTS     38 INCLUDED STUDIES</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536572" x="1094.4" y="31.104" transform="rotate(-0 1094.4 31.104)">04 / 11</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18364a" x="57.6" y="68.688" transform="rotate(-0 57.6 68.688)">Single-agent systems are more common in this sample</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="99.144" transform="rotate(-0 57.6 99.144)">Donut chart. Agent architecture as currently coded (n = 38).</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="607.824" transform="rotate(-0 57.6 607.824)">Source: File 2, Taxonomy (14 dimensions), study rows 2-39.</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536572" x="57.6" y="622.728" transform="rotate(-0 57.6 622.728)">Architecture labels come from the current extraction. Independent source-paper verification is pending.</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="668.16" y="226.8" transform="rotate(-0 668.16 226.8)">Single agent</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18364a" x="668.16" y="273.456" transform="rotate(-0 668.16 273.456)">24 of 38 papers   (63.2%)</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d59537" x="668.16" y="382.32" transform="rotate(-0 668.16 382.32)">Multi-agent</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18364a" x="668.16" y="428.976" transform="rotate(-0 668.16 428.976)">14 of 38 papers   (36.8%)</text>
+  </g>
+ </g>
+</svg>

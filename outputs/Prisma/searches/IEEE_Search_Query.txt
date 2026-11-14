@@ -1,6 +1,0 @@
-IEEE Xplore Command Search
-Executed: 2026-10-28; 1,092 records.
-Filters: 2023-2026; English; Journals and Conferences.
-
-Exact query:
-(("All Metadata":agentic OR "All Metadata":"multi-agent" OR "All Metadata":"AI agent" OR "All Metadata":"autonomous agent" OR "All Metadata":"retrieval-augmented generation" OR "All Metadata":"retrieval augmented generation") AND ("All Metadata":"large language model" OR "All Metadata":"large language models" OR "All Metadata":LLM OR "All Metadata":"GPT-4" OR "All Metadata":ChatGPT) AND ("All Metadata":clinical OR "All Metadata":clinician OR "All Metadata":patient OR "All Metadata":hospital OR "All Metadata":diagnosis OR "All Metadata":triage OR "All Metadata":"decision support"))

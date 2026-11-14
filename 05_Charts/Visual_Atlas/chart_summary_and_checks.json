@@ -1,0 +1,136 @@
+{
+  "summary": {
+    "studies": 38,
+    "countries_as_extracted": {
+      "Germany": 3,
+      "China": 18,
+      "USA": 10,
+      "Tunisia": 1,
+      "Turkey": 2,
+      "Israel": 2,
+      "South Korea": 1,
+      "China (Hong Kong)": 1
+    },
+    "clinical_domains": {
+      "Oncology and hematology": 8,
+      "Imaging and diagnostic services": 5,
+      "Internal medicine and chronic disease": 7,
+      "Emergency, prehospital and critical care": 5,
+      "General and multi-specialty hospital care": 5,
+      "Surgery and perioperative care": 4,
+      "Neurology and psychiatry": 3,
+      "Women's health": 1
+    },
+    "primary_applications": {
+      "Documentation and reporting": 8,
+      "Patient communication and self-management": 8,
+      "Diagnosis and screening": 5,
+      "Risk prediction and prognosis": 5,
+      "Treatment decision support": 8,
+      "Clinical question answering": 2,
+      "Monitoring and follow-up": 1,
+      "Triage, dispatch and safety surveillance": 1
+    },
+    "care_settings": {
+      "Inpatient hospital": 14,
+      "Outpatient / primary care": 12,
+      "Emergency / prehospital": 3,
+      "Perioperative": 5,
+      "Intensive care": 2,
+      "Home / remote": 2
+    },
+    "architecture": {
+      "Single agent": 24,
+      "Multi-agent": 14
+    },
+    "review_coverage": {
+      "D1 Clinical purpose and users": 24,
+      "D2 Clinical input data": 14,
+      "D3 Outputs and interaction": 5,
+      "D4 LLM model and knowledge": 17,
+      "D5 System and agent design": 12,
+      "D6 Clinical integration and use": 10,
+      "D7 Study and evaluation design": 21,
+      "D8 Evaluation outcomes": 11,
+      "D9 Safety and oversight": 12
+    },
+    "new_dimensions_reported": {
+      "D10": 0,
+      "D11": 0,
+      "D12": 1,
+      "D13": 0,
+      "D14": 0
+    },
+    "safety_tags_provisional": {
+      "Human oversight": 23,
+      "Privacy": 14,
+      "Error analysis": 6,
+      "Bias/fairness": 6,
+      "Hallucination": 18,
+      "Patient safety/harm": 7,
+      "Not reported": 4
+    }
+  },
+  "charts": [
+    {
+      "file": "01_Geographic_concentration_map",
+      "type": "Choropleth map"
+    },
+    {
+      "file": "02_Domain_application_heatmap",
+      "type": "Heatmap"
+    },
+    {
+      "file": "03_Clinical_domain_treemap",
+      "type": "Treemap"
+    },
+    {
+      "file": "04_Agent_architecture_donut",
+      "type": "Donut chart"
+    },
+    {
+      "file": "05_Care_setting_pie",
+      "type": "Pie chart"
+    },
+    {
+      "file": "06_Domain_to_application_alluvial",
+      "type": "Alluvial diagram"
+    },
+    {
+      "file": "07_Publication_year_waffle",
+      "type": "Waffle chart"
+    },
+    {
+      "file": "08_Care_setting_architecture_bubbles",
+      "type": "Bubble matrix"
+    },
+    {
+      "file": "09_Existing_review_coverage_heatmap",
+      "type": "Heatmap"
+    },
+    {
+      "file": "10_Proposed_dimensions_dot_matrix",
+      "type": "Dot matrix"
+    },
+    {
+      "file": "11_Safety_topics_lollipop",
+      "type": "Lollipop chart"
+    }
+  ],
+  "source_sha256": {
+    "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx": "a20df4f2bdcbaf6663bb844fe199d5b255953a3b13eeeab59dbbf2ffb4b4064b",
+    "04_Included_Papers/Study_Extraction_38.xlsx": "629af8fa8bf388cec31713369d54f7a99de29327caf92d2d94d6195e9da3e627",
+    "02_Existing_Reviews/Existing_Review_Comparison.xlsx": "29c4832e0b0debe7df2837e904048a3c57466e82f902f5aae71537b5be8398c0"
+  },
+  "checks": {
+    "study_ids_reconciled": true,
+    "geography_complete": true,
+    "cross_tabs_reconciled": true,
+    "review_summary_reconciled": true,
+    "new_dimension_summary_reconciled": true,
+    "treemap_areas_reconciled": true,
+    "alluvial_flows_reconciled": true,
+    "text_within_canvas": true,
+    "source_files_unchanged": true
+  }
+}
