@@ -1,0 +1,20 @@
+{
+  "baseline_reports": 85,
+  "proposed_reports": 40,
+  "binary_questions_before": 70,
+  "binary_questions_after": 26,
+  "full_text_fields_after": 48,
+  "full_text_values_matched": 1920,
+  "compact_values_matched": 3160,
+  "feature_frequency_totals_verified": 70,
+  "pairwise_matches_verified": 780,
+  "mean_method_profile_agreement": 0.3818910256410256,
+  "minimum_method_profile_agreement": 0.0,
+  "source_workbooks_unchanged": true,
+  "outputs": [
+    "C:\\Users\\user\\Desktop\\AgenticAiClinical\\Agentic_AI_Clinical\\Reduction_Analysis_40.xlsx",
+    "C:\\Users\\user\\Desktop\\AgenticAiClinical\\Agentic_AI_Clinical\\Full_Taxonomy_Reduced_40.xlsx",
+    "C:\\Users\\user\\Desktop\\AgenticAiClinical\\Agentic_AI_Clinical\\Systematic_Review_Reduced_40.xlsx"
+  ],
+  "native_excel_check": "Unavailable: Excel COM startup failed earlier in this session. Values, formulas, dropdown definitions and previews checked with file and artifact tools."
+}

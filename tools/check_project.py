@@ -1,0 +1,149 @@
+"""Check the active project files and baseline consistency, not scientific truth."""
+import collections
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+from urllib.parse import unquote
+import xml.etree.ElementTree as ET
+from zipfile import ZipFile
+
+import openpyxl
+
+root = Path(__file__).resolve().parents[1]
+active = root / 'Agentic_AI_Clinical'
+research = root / 'docs/research'
+
+
+def rows(path):
+    with path.open(encoding='utf-8-sig', newline='') as stream:
+        reader = csv.DictReader(stream)
+        result = list(reader)
+        assert all(None not in row and None not in row.values() for row in result), path
+        return result
+
+
+def sha(path):
+    with path.open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+scope = json.loads((research / 'Project_Scope.json').read_text(encoding='utf-8'))
+assert scope['report_count'] == 40
+assert scope['core_dimensions'] == [f'D{i}' for i in range(1, 10)]
+assert scope['legacy_candidates'] == [f'D{i}' for i in range(10, 15)]
+assert scope['new_dimensions_adopted'] == []
+
+full_path = active / 'Full_taxonomy.xlsx'
+form_path = active / 'Full_taxonomy_Form.xlsx'
+full = openpyxl.load_workbook(full_path, data_only=False)
+form_book = openpyxl.load_workbook(form_path, data_only=False)
+assert len(full.sheetnames) == 10 and len(form_book.sheetnames) == 1
+text, form = full['Full taxonomy'], form_book.active
+ids = [text.cell(1, c).value for c in range(6, 46)]
+assert len(set(ids)) == 40 and all(re.fullmatch(r'P\d+', str(v)) for v in ids)
+assert [form.cell(1, c).value for c in range(6, 46)] == ids
+registry = rows(research / 'Selected_Reports_40.csv')
+assert len(registry) == 40 and [row['Paper ID'] for row in registry] == ids
+pdfs = {p.name for p in (active / 'Research_papers').glob('*.pdf')}
+assert len(pdfs) == 85 and {row['PDF filename'] for row in registry}.issubset(pdfs)
+reviews = {p.name for p in (active / 'paper/SLRs').glob('*.pdf')}
+assert len(reviews) == 27
+assert {row['PDF filename'] for row in rows(research / 'Review_Comparison_Worklist.csv')} == reviews
+
+sources = rows(research / 'Source_Files.csv')
+assert len(sources) == 112
+assert {str((root / r['file']).resolve()) for r in sources} == {
+    str(p.resolve()) for folder in ['Research_papers', 'paper/SLRs'] for p in (active / folder).glob('*.pdf')}
+for record in sources:
+    assert sha(root / record['file']) == record['sha256'], record['file']
+
+links = 0
+for path in [full_path, form_path, active / 'Taxonomy_By_Category.xlsx']:
+    with ZipFile(path) as package:
+        assert package.testzip() is None
+        for name in package.namelist():
+            if not name.endswith('.rels'):
+                continue
+            for rel in ET.fromstring(package.read(name)):
+                if rel.attrib.get('Type', '').endswith('/hyperlink'):
+                    target = unquote(rel.attrib['Target'])
+                    assert target.startswith('Research_papers/'), (path.name, target)
+                    assert (path.parent / target).is_file(), target
+                    links += 1
+assert links == 1310, links
+
+old = b'Target="../Agentic_AI_Clinical/Research_papers/'
+new = b'Target="Research_papers/'
+for record in json.loads((research / 'Workbook_Link_Repair.json').read_text(encoding='utf-8')):
+    current = active / record['file']
+    original = root / 'archive/2026-11-27_before_next_phase/submission' / record['original_file']
+    assert sha(current) == record['relocated_sha256']
+    assert sha(original) == record['original_sha256']
+    with ZipFile(original) as before, ZipFile(current) as after:
+        assert before.namelist() == after.namelist()
+        for name in before.namelist():
+            expected = before.read(name)
+            if name in record['changed_package_entries']:
+                expected = expected.replace(old, new)
+            assert after.read(name) == expected, name
+
+category_checks = 0
+binary_rows = []
+for r in range(13, 120):
+    values = [form.cell(r, c).value for c in range(6, 46)]
+    if all(value in ('Yes', 'No') for value in values):
+        binary_rows.append(r)
+    instruction = str(form.cell(r, 5).value or '')
+    match = re.search(r'primary D(\d+) category', instruction)
+    if match:
+        dimension = int(match.group(1))
+        label = form.cell(r, 3).value
+        for c in range(6, 46):
+            expected = 'Yes' if text.cell(9 + 2 * dimension, c).value == label else 'No'
+            assert form.cell(r, c).value == expected, (r, c)
+            category_checks += 1
+assert len(binary_rows) == 89 and category_checks == 2680
+for c in range(6, 46):
+    letter = openpyxl.utils.get_column_letter(c)
+    assert form.cell(127, c).value == f'=COUNTIF({letter}13:{letter}119,"Yes")+COUNTIF({letter}13:{letter}119,"No")=89'
+
+report = json.loads((research / 'taxonomy_audit.json').read_text(encoding='utf-8'))
+cross = collections.defaultdict(collections.Counter)
+for c in range(6, 46):
+    cross[text.cell(11, c).value][text.cell(15, c).value] += 1
+assert sum(max(counts.values()) for counts in cross.values()) == report['D3']['D1_to_D3_dominant_mapping_correct'] == 39
+coverage = rows(research / 'Dimension_Coverage.csv')
+assert len(coverage) == 14
+for number, entry in enumerate(coverage, 1):
+    values = [text.cell(9 + 2 * number, c).value for c in range(6, 46)]
+    present = sum(bool(v) and not str(v).lower().startswith('not reported') for v in values)
+    assert present == int(entry['classified_reports']), entry
+assert len(rows(research / 'D3_Evidence_Check.csv')) == 40
+assert len(rows(research / 'D3_Source_Pilot.csv')) == 6
+assert len(rows(research / 'Candidate_Dimensions.csv')) == 10
+rows(root / 'docs/manuscript/Claim_Evidence.csv')
+
+for record in json.loads((root / 'archive/2026-11-27_requested_layout/Restored_Files.json').read_text(encoding='utf-8'))['restored_existing_artifacts']:
+    assert sha(root / record['file']) == record['sha256'] == sha(root / record['source'])
+assert sha(active / 'Research_papers/Paper_Titles.txt') == sha(root / 'archive/2026-11-27_before_next_phase/Agentic_AI_Clinical/Research_papers/Paper_Titles.txt')
+assert {p.name for p in active.iterdir() if p.is_dir()} == {'Research_papers', 'paper'}
+
+docs = [root / 'README.md', root / 'archive/README.md', *root.glob('docs/**/*.md'), *active.rglob('*.md')]
+markdown_links = 0
+for path in docs:
+    for target in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf-8-sig')):
+        if target.startswith(('https://', 'http://', '#', 'mailto:')):
+            continue
+        local = unquote(target.split('#', 1)[0].strip('<>'))
+        assert (path.parent / local).exists(), (path, target)
+        markdown_links += 1
+
+print(json.dumps({'result': 'PASS', 'selected_reports': 40, 'source_library_reports': 85, 'background_reviews': 27,
+                  'source_pdf_hashes_checked': len(sources), 'resolved_pdf_hyperlinks': links,
+                  'taxonomy_binary_cells_checked': category_checks,
+                  'binary_questions_per_report': len(binary_rows),
+                  'local_document_links_checked': markdown_links,
+                  'workbook_changes': 'PDF relationship targets only; all other ZIP entries identical',
+                  'limits': 'Scientific source verification, independent coding agreement, and native Excel recalculation remain pending.'}, indent=2))

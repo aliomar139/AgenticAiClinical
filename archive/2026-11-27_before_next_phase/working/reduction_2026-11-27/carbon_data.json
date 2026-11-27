@@ -1,0 +1,1600 @@
+{
+  "last_field": 73,
+  "concluded": 74,
+  "validation": 75,
+  "links": {
+    "P6": "Research_papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+    "P7": "Research_papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+    "P8": "Research_papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+    "P9": "Research_papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+    "P10": "Research_papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+    "P11": "Research_papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+    "P12": "Research_papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+    "P13": "Research_papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+    "P14": "Research_papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+    "P15": "Research_papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+    "P16": "Research_papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+    "P17": "Research_papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+    "P18": "Research_papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+    "P20": "Research_papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+    "P21": "Research_papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+    "P22": "Research_papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+    "P23": "Research_papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+    "P24": "Research_papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+    "P25": "Research_papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+    "P26": "Research_papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+    "P29": "Research_papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+    "P30": "Research_papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+    "P31": "Research_papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+    "P33": "Research_papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+    "P35": "Research_papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+    "P36": "Research_papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+    "P37": "Research_papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+    "P38": "Research_papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+    "P41": "Research_papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+    "P43": "Research_papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+    "P45": "Research_papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+    "P49": "Research_papers/R0059_Khoury_2026_comparative_evaluation_of_a_new_autonomous_ai_agent_versus_frontier_llms_for_ai_generated_patient_information_sheets_on_pe.pdf",
+    "P50": "Research_papers/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf",
+    "P52": "Research_papers/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf",
+    "P53": "Research_papers/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf",
+    "P54": "Research_papers/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf",
+    "P55": "Research_papers/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+    "P56": "Research_papers/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf",
+    "P57": "Research_papers/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf",
+    "P58": "Research_papers/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf",
+    "P59": "Research_papers/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf",
+    "P60": "Research_papers/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf",
+    "P61": "Research_papers/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf",
+    "P64": "Research_papers/R0324_Tao_2026_oema_ontology_enhanced_multi_agent_collaboration_framework_for_zero_shot_clinical_named_entity_recognition.pdf",
+    "P65": "Research_papers/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+    "P66": "Research_papers/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf",
+    "P67": "Research_papers/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf",
+    "P68": "Research_papers/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf",
+    "P69": "Research_papers/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+    "P70": "Research_papers/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf",
+    "P71": "Research_papers/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf",
+    "P72": "Research_papers/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf",
+    "P73": "Research_papers/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf",
+    "P74": "Research_papers/R0431_Hart_2026_agent_based_large_language_model_system_for_extracting_structured_data_from_breast_cancer_synoptic_reports_a_dual_validation.pdf",
+    "P76": "Research_papers/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf",
+    "P77": "Research_papers/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf",
+    "P78": "Research_papers/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+    "P79": "Research_papers/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf",
+    "P80": "Research_papers/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf",
+    "P82": "Research_papers/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+    "P83": "Research_papers/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf",
+    "P84": "Research_papers/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf",
+    "P85": "Research_papers/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+    "P86": "Research_papers/R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+    "P87": "Research_papers/R0534_Chen_2025_a_multiagent_summarization_and_auto_evaluation_framework_for_medical_text_development_and_evaluation_study.pdf",
+    "P88": "Research_papers/R0545_Sorka_2025_a_multi_agent_approach_to_neurological_clinical_reasoning.pdf",
+    "P89": "Research_papers/LIB0240_Croxford_2025_evaluating_clinical_ai_summaries_with_large_language_models_as_judges.pdf",
+    "P90": "Research_papers/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf",
+    "P91": "Research_papers/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf",
+    "P92": "Research_papers/R0619_Liu_2025_optimizing_order_sets_with_a_large_language_model_powered_multiagent_system.pdf",
+    "P93": "Research_papers/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf",
+    "P95": "Research_papers/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf",
+    "P97": "Research_papers/R0683_AlSammarraie_2025_development_and_evaluation_of_an_agentic_llm_based_rag_framework_for_evidence_based_patient_education.pdf",
+    "P98": "Research_papers/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+    "P99": "Research_papers/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf",
+    "P100": "Research_papers/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf",
+    "P101": "Research_papers/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+    "P102": "Research_papers/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+    "P104": "Research_papers/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf",
+    "P105": "Research_papers/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf",
+    "P106": "Research_papers/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf",
+    "P107": "Research_papers/B028_Yang_L_2026_ec2seq2sql_patient_trial_matching_with_llm_agents.pdf",
+    "P108": "Research_papers/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf",
+    "P109": "Research_papers/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf",
+    "P110": "Research_papers/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf"
+  },
+  "instruction": "Focused comparison: 8 of 85 eligible reports, across four clinical topics. Yes / No codes assigned categories. Unsure preserves Not Reported. Selection rationale: Reduction_Analysis.xlsx.",
+  "rows": [
+    {
+      "label": "Internal Identifier (to pdfs)",
+      "instruction": "Open original PDF. Source: Full_taxonomy.xlsx, Full taxonomy. This is a focused comparison subset.",
+      "values": [
+        "P8",
+        "P20",
+        "P18",
+        "P69",
+        "P82",
+        "P110",
+        "P86",
+        "P91"
+      ],
+      "kind": "id",
+      "prototype": 1
+    },
+    {
+      "label": "Independent double checking",
+      "instruction": "Independent verification status; separate from extraction completion.",
+      "values": [
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending"
+      ],
+      "kind": "status",
+      "prototype": 2
+    },
+    {
+      "label": "Name of the reviewer",
+      "instruction": "Reviewer identity was not established in the source workbook.",
+      "values": [
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported"
+      ],
+      "kind": "text",
+      "prototype": 3
+    },
+    {
+      "label": "Reason for exclusion",
+      "instruction": "None for the 85 retained reports.",
+      "values": [
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "kind": "text",
+      "prototype": 4
+    },
+    {
+      "label": "Article identifier (DOI)",
+      "instruction": "Not Reported if not established.",
+      "values": [
+        "10.3389/fdgth.2026.1923975",
+        "10.1038/s41586-026-10764-5",
+        "10.1093/jamia/ocag111",
+        "10.1038/s41746-026-02559-9",
+        "10.1038/s41746-025-02324-4",
+        "10.1109/ACCESS.2026.3727051",
+        "10.18653/v1/2025.findings-emnlp.351",
+        "10.2196/75421"
+      ],
+      "kind": "text",
+      "prototype": 6
+    },
+    {
+      "label": "PDF filename / link",
+      "instruction": "Original basename preserved; hyperlink opens unchanged PDF.",
+      "values": [
+        "CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+        "Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+        "Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+        "R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+        "R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+        "R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf",
+        "R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+        "R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf"
+      ],
+      "kind": "text",
+      "prototype": 6
+    },
+    {
+      "label": "Source name (journal or conference)",
+      "instruction": "Publication venue from the study registry.",
+      "values": [
+        "Frontiers in digital health",
+        "Nature",
+        "Journal of the American Medical Informatics Association : JAMIA",
+        "NPJ digital medicine",
+        "NPJ digital medicine",
+        "IEEE Access",
+        "Proceedings of the Conference on Empirical Methods in Natural Language Processing. Conference on Empirical Methods in Natural Language Processing",
+        "JMIR formative research"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Year of publication",
+      "instruction": "Publication metadata.",
+      "values": [
+        2026,
+        2026,
+        2026,
+        2026,
+        2026,
+        2026,
+        2025,
+        2025
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Article title",
+      "instruction": "Exact printed title; filename is separate.",
+      "values": [
+        "CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study",
+        "Towards conversational artificial intelligence for disease management",
+        "Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care",
+        "WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis",
+        "An autonomous agentic workflow for clinical detection of cognitive concerns using large language models",
+        "Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission",
+        "Chatbot To Help Patients Understand Their Health",
+        "A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Academic reference",
+      "instruction": "Title, authors, venue, year and DOI.",
+      "values": [
+        "Jieyi Zhang, Luqing Wu, Jielong Wu, Xiaoming Han, Lijin Lin, Nengjiang Zhao, Zhihai Zhang, Miaona Cai, Meiqi Chen, Shuyu Yang, Bo Li (2026). CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study. Frontiers in digital health. https://doi.org/10.3389/fdgth.2026.1923975",
+        "Valentin Liévin, Anil Palepu, Wei-Hung Weng, Khaled Saab, David Stutz, Yong Cheng, Kavita Kulkarni, S Sara Mahdavi, Joëlle Barral, Dale R Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Ryutaro Tanno, Vivek Natarajan, Adam Rodman, Tao Tu, Alan Karthikesalingam, Mike Schaekermann (2026). Towards conversational artificial intelligence for disease management. Nature. https://doi.org/10.1038/s41586-026-10764-5",
+        "Xizhi Wu, Hang Zhang, Nelly Estefanie Garduno-Rapp, Justin F Rousseau, Mounika Thakkallapally, Yuelyu Ji, Shyam Visweswaran, Yifan Peng, Yanshan Wang (2026). Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care. Journal of the American Medical Informatics Association : JAMIA. https://doi.org/10.1093/jamia/ocag111",
+        "Yuqi Wu, Guangya Wan, Jingjing Li, Shengming Zhao, Lingfeng Ma, Tianyi Ye, Mike Zhang, Ion Pop, Yanbo Zhang, Jie Chen (2026). WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis. NPJ digital medicine. https://doi.org/10.1038/s41746-026-02559-9",
+        "Jiazi Tian, Pedram Fard, Cameron Cagan, Neguine Rezaii, Rebeka Bustamante Rocha, Liqin Wang, Valdery Moura Junior, Deborah Blacker, Jennifer S Haas, Chirag J Patel, Shawn N Murphy, Lidia M V R Moura, Hossein Estiri (2026). An autonomous agentic workflow for clinical detection of cognitive concerns using large language models. NPJ digital medicine. https://doi.org/10.1038/s41746-025-02324-4",
+        "Dinesh Rivankar, Tanmay Tulsidas Verlekar, Abhijit Nadkarni (2026). Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission. IEEE Access. https://doi.org/10.1109/ACCESS.2026.3727051",
+        "Won Seok Jang, Hieu Tran, Manav Mistry, SaiKiran Gandluri, Yifan Zhang, Sharmin Sultana, Sunjae Kwon, Yuan Zhang, Zonghai Yao, Hong Yu (2025). Chatbot To Help Patients Understand Their Health. Proceedings of the Conference on Empirical Methods in Natural Language Processing. Conference on Empirical Methods in Natural Language Processing. https://doi.org/10.18653/v1/2025.findings-emnlp.351",
+        "Eric Yang, Tomas Garcia, Hannah G Williams, Bhawesh Kumar, Martin Ramé, Eileen Rivera, Yiran Ma, Jonathan Amar, Caricia Catalani, Yugang Jia (2025). A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study. JMIR formative research. https://doi.org/10.2196/75421"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Eligibility",
+      "instruction": "Selection closed by the review team; independent verification remains pending.",
+      "values": [
+        "Include",
+        "Include",
+        "Include",
+        "Include",
+        "Include",
+        "Include",
+        "Include",
+        "Include"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Extraction / checking",
+      "instruction": "Separate source extraction from independent verification.",
+      "values": [
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending",
+        "Source extraction completed; independent review Pending"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Agency stage",
+      "instruction": "Distinguish development/data synthesis from clinical inference.",
+      "values": [
+        "Clinical inference",
+        "Clinical inference",
+        "Clinical inference",
+        "Clinical inference",
+        "Development and prompt optimization",
+        "Clinical inference",
+        "Development and clinical inference",
+        "Clinical inference"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Core source pages",
+      "instruction": "PDF file pages, not journal pagination.",
+      "values": [
+        "1,3,4,5,6,7",
+        "1,2,9,10",
+        "1,3,6,7",
+        "1,3,4,5,6,7",
+        "1,2,3,4,6",
+        "1,4,5,6,7,8,9",
+        "1,3,4,5,6,7",
+        "1,3,4,5,6"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Authors",
+      "instruction": "Authors as recorded in the study registry.",
+      "values": [
+        "Jieyi Zhang; Luqing Wu; Jielong Wu; Xiaoming Han; Lijin Lin; Nengjiang Zhao; Zhihai Zhang; Miaona Cai; Meiqi Chen; Shuyu Yang; Bo Li",
+        "Valentin Liévin; Anil Palepu; Wei-Hung Weng; Khaled Saab; David Stutz; Yong Cheng; Kavita Kulkarni; S Sara Mahdavi; Joëlle Barral; Dale R Webster; Katherine Chou; Avinatan Hassidim; Yossi Matias; James Manyika; Ryutaro Tanno; Vivek Natarajan; Adam Rodman; Tao Tu; Alan Karthikesalingam; Mike Schaekermann",
+        "Xizhi Wu; Hang Zhang; Nelly Estefanie Garduno-Rapp; Justin F Rousseau; Mounika Thakkallapally; Yuelyu Ji; Shyam Visweswaran; Yifan Peng; Yanshan Wang",
+        "Yuqi Wu; Guangya Wan; Jingjing Li; Shengming Zhao; Lingfeng Ma; Tianyi Ye; Mike Zhang; Ion Pop; Yanbo Zhang; Jie Chen",
+        "Jiazi Tian; Pedram Fard; Cameron Cagan; Neguine Rezaii; Rebeka Bustamante Rocha; Liqin Wang; Valdery Moura Junior; Deborah Blacker; Jennifer S Haas; Chirag J Patel; Shawn N Murphy; Lidia M V R Moura; Hossein Estiri",
+        "Dinesh Rivankar; Tanmay Tulsidas Verlekar; Abhijit Nadkarni",
+        "Won Seok Jang; Hieu Tran; Manav Mistry; SaiKiran Gandluri; Yifan Zhang; Sharmin Sultana; Sunjae Kwon; Yuan Zhang; Zonghai Yao; Hong Yu",
+        "Eric Yang; Tomas Garcia; Hannah G Williams; Bhawesh Kumar; Martin Ramé; Eileen Rivera; Yiran Ma; Jonathan Amar; Caricia Catalani; Yugang Jia"
+      ],
+      "kind": "text",
+      "prototype": 10
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Clinical problem addressed, intended users and care context. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Treatment recommendation",
+        "Treatment recommendation",
+        "Diagnostic reasoning",
+        "Diagnostic reasoning",
+        "Risk and clinical prediction",
+        "Risk and clinical prediction",
+        "Patient education and support",
+        "Patient education and support"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Treatment recommendation",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Diagnostic reasoning",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Risk and clinical prediction",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Patient education and support",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Tasks differ in actionability and error consequences.",
+      "values": [
+        "Treatment decision support [PDF pp. 1,3,4,5,6,7]",
+        "Treatment decision support [PDF pp. 1,2,9,10]",
+        "Diagnosis and screening [PDF pp. 1,3,6,7]",
+        "Psychiatric assessment [PDF pp. 1,3,4,5,6,7]",
+        "Clinical information extraction [PDF pp. 1,2,3,4,6]",
+        "Psychotherapy support [PDF pp. 1,4,5,6,7,8,9]",
+        "Patient communication [PDF pp. 1,3,4,5,6,7]",
+        "Patient communication [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Modalities supplied to the complete evaluated system, including processed inputs to agents. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Clinical text",
+        "Clinical text",
+        "Clinical text",
+        "Clinical text",
+        "Clinical text",
+        "Clinical text",
+        "Clinical text",
+        "Clinical text"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Clinical text",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Multimodal input can depend on specialist tools rather than native multimodal LLM reasoning.",
+      "values": [
+        "183 retrieval cases; 1 evaluation case rated by 30 experts [PDF pp. 1,3,4,5,6,7]",
+        "100 multivisit scenarios; 21 primary-care physicians; RxQA is a separate medication benchmark [PDF pp. 1,2,9,10]",
+        "90 cases [PDF pp. 1,3,6,7]",
+        "1,206 simulated conversations; 180 real-user sessions [PDF pp. 1,3,4,5,6,7]",
+        "Refinement: 100 patients / 2,228 notes. Independent validation: 100 patients / 1,110 notes. Balanced and natural-prevalence sets differ [PDF pp. 1,2,3,4,6]",
+        "AnnoMI source: 133 counseling session videos and 13,551 utterances (6,826 therapist; 6,725 client). Clinical MI: 35 transcripts, 32 evaluable outcomes (12 remit; 20 non-remit), three excluded for missing outcome [PDF pp. 1,4,5,6,7,8,9]",
+        "100 real discharge-note comprehension cases; 10,000 synthetic notes: 8,000 used for SFT conversations and 2,000 for PPO comprehension rewards [PDF pp. 1,3,4,5,6,7]",
+        "16 formative users; 6 validation users; 30 expert-rated simulation cases [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Principal clinical output and its interaction form. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Diagnostic or management decision",
+        "Diagnostic or management decision",
+        "Diagnostic or management decision",
+        "Diagnostic or management decision",
+        "Risk score or classification",
+        "Risk score or classification",
+        "Clinical dialogue",
+        "Clinical dialogue"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Diagnostic or management decision",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Risk score or classification",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Clinical dialogue",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Generated text, executable actions and validated clinical outcomes are different units.",
+      "values": [
+        "Diagnostic or management decision. Clinical task: Treatment decision support [PDF pp. 1,3,4,5,6,7]",
+        "Diagnostic or management decision. Clinical task: Treatment decision support [PDF pp. 1,2,9,10]",
+        "Diagnostic or management decision. Clinical task: Diagnosis and screening [PDF pp. 1,3,6,7]",
+        "Diagnostic or management decision. Clinical task: Psychiatric assessment [PDF pp. 1,3,4,5,6,7]",
+        "Risk score or classification. Clinical task: Clinical information extraction [PDF pp. 1,2,3,4,6]",
+        "Risk score or classification. Clinical task: Psychotherapy support [PDF pp. 1,4,5,6,7,8,9]",
+        "Clinical dialogue. Clinical task: Patient communication [PDF pp. 1,3,4,5,6,7]",
+        "Clinical dialogue. Clinical task: Patient communication [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Named model roles, grounding and adaptation used in the evaluated configuration. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "LLM workflow",
+        "LLM workflow",
+        "LLM workflow",
+        "LLM workflow",
+        "LLM workflow",
+        "LLM workflow",
+        "LLM workflow",
+        "LLM workflow"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "LLM workflow",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Backbone, retrieval, tuning and tool availability can confound architecture comparisons.",
+      "values": [
+        "Qwen3-30B-A3B extraction; Qwen3-235B-A22B reasoning; GPT-4o, DeepSeek-V3.2-Exp, Doubao comparators [PDF pp. 1,3,4,5,6,7]",
+        "AMIE using Gemini 1.5 Flash; dialogue and management reasoning agents with long-context guidelines [PDF pp. 1,2,9,10]",
+        "Qwen 8B/14B/30B, GPT-OSS-20B, Llama-3.1-8B; LangGraph orchestrator and seven red-flag specialists [PDF pp. 1,3,6,7]",
+        "GPT-4o reasonable/emotional mind agents; DSM-5 structured knowledge graph [PDF pp. 1,3,4,5,6,7]",
+        "Llama-3.1-8B, Llama-3.2-3B, Med42-v2-8B; five-agent prompt optimization uses Llama3.1 [PDF pp. 1,2,3,4,6]",
+        "Gemini-2.5-Flash, GPT-5, Qwen3-VL-8B-Instruct, Llama-3.1-8B-Instruct and Mixtral-8x7B reasoning/decision roles; Gemini chosen for remission evaluation [PDF pp. 1,4,5,6,7,8,9]",
+        "NoteAid-Chatbot Llama-3.2-3B; SFT then PPO; GPT-4o-mini simulated patient and comprehension reward [PDF pp. 1,3,4,5,6,7]",
+        "Gemini-1.5 specialized barrier-identification and tailored-tactic agents [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Controller, specialist interaction, action selection, planning, memory and tool mechanisms. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Role-staged team",
+        "Role-staged team",
+        "Role-staged team",
+        "Role-staged team",
+        "Role-staged team",
+        "Role-staged team",
+        "Role-staged team",
+        "Role-staged team"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Role-staged team",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Fixed sequencing is distinguished from model-directed control. Stage identifies development versus clinical inference.",
+      "values": [
+        "Extract-retrieve-reason agents; real clinical case and 30 expert raters meet E7. [PDF pp. 1,3,4,5,6,7]",
+        "Management and dialogue agents evaluated with real primary-care physicians in multivisit OSCEs. [PDF pp. 1,2,9,10]",
+        "Orchestrator and seven specialist reasoning agents; expert-validated clinical cases. [PDF pp. 1,3,6,7]",
+        "E8 withdrawn; diagnostic agents evaluated on simulations, real user interactions and psychiatrist review. [PDF pp. 1,3,4,5,6,7]",
+        "E8 withdrawn; five agents optimize prompts for cognitive-concern detection using real clinical notes. [PDF pp. 1,2,3,4,6]",
+        "Retrieved locally: multiagent psychotherapy transcript reasoning evaluated on clinical MI sessions with verified outcomes. [PDF pp. 1,4,5,6,7,8,9]",
+        "E8 withdrawn; multiagent conversational learning uses MIMIC-IV and UPMC discharge-note comprehension data. [PDF pp. 1,3,4,5,6,7]",
+        "E7 corrected: nutrition agents evaluated with people with cardiometabolic conditions and experts. [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Most direct observed form of clinical use in this report, separately from intended deployment. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Clinician case evaluation",
+        "Clinician case evaluation",
+        "Clinician case evaluation",
+        "Clinical practice",
+        "Retrospective evaluation",
+        "Retrospective evaluation",
+        "Retrospective evaluation",
+        "Clinical practice"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Retrospective evaluation",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "Yes",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Clinician case evaluation",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Clinical practice",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Offline and silent validation do not establish changes in patient management.",
+      "values": [
+        "Clinical inference [PDF pp. 1,3,4,5,6,7]",
+        "Clinical inference [PDF pp. 1,2,9,10]",
+        "Clinical inference [PDF pp. 1,3,6,7]",
+        "Clinical inference [PDF pp. 1,3,4,5,6,7]",
+        "Development and prompt optimization [PDF pp. 1,2,3,4,6]",
+        "Clinical inference [PDF pp. 1,4,5,6,7,8,9]",
+        "Development and clinical inference [PDF pp. 1,3,4,5,6,7]",
+        "Clinical inference [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Design, data origin, sampling, comparator and validation strategy. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Real clinical sources",
+        "Real and constructed sources",
+        "Clinician-evaluated constructed cases",
+        "Real and constructed sources",
+        "Real clinical sources",
+        "Real and constructed sources",
+        "Real and constructed sources",
+        "Real and constructed sources"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Real clinical sources",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Real and constructed sources",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "Yes",
+        "No",
+        "Yes",
+        "No",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Report counts are not unique-study or patient counts. Source populations, test sets and repeated outputs remain separate.",
+      "values": [
+        "183 retrieval cases; 1 evaluation case rated by 30 experts [PDF pp. 1,3,4,5,6,7]",
+        "100 multivisit scenarios; 21 primary-care physicians; RxQA is a separate medication benchmark [PDF pp. 1,2,9,10]",
+        "90 cases [PDF pp. 1,3,6,7]",
+        "1,206 simulated conversations; 180 real-user sessions [PDF pp. 1,3,4,5,6,7]",
+        "Refinement: 100 patients / 2,228 notes. Independent validation: 100 patients / 1,110 notes. Balanced and natural-prevalence sets differ [PDF pp. 1,2,3,4,6]",
+        "AnnoMI source: 133 counseling session videos and 13,551 utterances (6,826 therapist; 6,725 client). Clinical MI: 35 transcripts, 32 evaluable outcomes (12 remit; 20 non-remit), three excluded for missing outcome [PDF pp. 1,4,5,6,7,8,9]",
+        "100 real discharge-note comprehension cases; 10,000 synthetic notes: 8,000 used for SFT conversations and 2,000 for PPO comprehension rewards [PDF pp. 1,3,4,5,6,7]",
+        "16 formative users; 6 validation users; 30 expert-rated simulation cases [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Families of endpoints reported under the study protocol. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Human-rated quality and technical metrics",
+        "Technical correctness",
+        "Human-rated quality and technical metrics",
+        "Mixed technical and clinical-process endpoints",
+        "Mixed technical and clinical-process endpoints",
+        "Mixed technical and clinical-process endpoints",
+        "Technical correctness",
+        "Workflow, usability or engagement"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Mixed technical and clinical-process endpoints",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "Yes",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Human-rated quality and technical metrics",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Technical correctness",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "Accuracy, recall, F1, AUC and ratings measure different constructs. Metric units and direction are retained.",
+      "values": [
+        "30 senior experts rated one standardized T2DM case on 8 dimensions. CDTD-Agent rated significantly higher than all three general LLMs in 5 dimensions; Western-medicine treatment appropriateness 4.07 ± 0.94 vs 1.37-1.60 for the LLMs (adjusted p < 0.001). No significant difference vs Doctor 1. Full framework beat backbone-only Qwen3-235B in 7 of 8 dimensions.\nSource: P08, PDF p. 1, 7. [PDF pp. 1,3,4,5,6,7]",
+        "100 multivisit scenarios: AMIE was non-inferior to PCPs in management reasoning (specialist ratings) and scored better on preciseness of treatment and investigations and on guideline alignment. RxQA: both benefited from drug-information access; AMIE outperformed PCPs on the harder questions.\nSource: P20, PDF p. 1-2. [PDF pp. 1,2,9,10]",
+        "90 secondary-headache cases, red-flag F1: multi-agent with guideline prompt was best for every model. Qwen-30b 0.605 (vs 0.542 single-agent); GPT-OSS-20b 0.568 (vs 0.474); Qwen-14b 0.603 (vs 0.558); Qwen-8b 0.594 (vs 0.557). Gains largest in smaller and mid-sized models.\nSource: P18, PDF p. 1, 7. [PDF pp. 1,3,6,7]",
+        "Top-1 diagnostic accuracy reported as 85.6% across evaluation settings; study includes 1,206 simulations and 180 real-user sessions. Do not interpret this combined description as 1,386 independent patients. [PDF pp. 1,3,4,5,6,7]",
+        "Agentic validation F1 0.74 versus expert-driven 0.81; refinement F1 0.93 versus 0.87. Agent sensitivity fell from 0.91 to 0.62 between sets; expert re-adjudication found 44% of apparent false negatives clinically reasonable. [PDF pp. 1,2,3,4,6]",
+        "Abstract reports 89% annotation accuracy and 85% remission accuracy. Clinical MI evaluates 32 outcome-labeled transcripts, excluding three inconclusive sessions. Conclusion instead rounds to 88% annotation and 86% remission; retain this reporting discrepancy. [PDF pp. 1,4,5,6,7,8,9]",
+        "SFT then PPO produced lightweight patient-education dialogue with improved comprehension-aligned behavior; non-expert human comparisons and simulated-patient rewards do not establish clinical benefit. [PDF pp. 1,3,4,5,6,7]",
+        "Five of six validation users said the agent helped identify barriers; six of six found advice personalized. Experts rated barrier identification correct in 27/30 and 28/30 cases; tactic ratings 4.17-4.79/5. [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Primary classification (text)",
+      "instruction": "Evaluated errors/harms, described safeguards, human control, privacy and security. Binary rows code this assigned category, not the absence of other features.",
+      "values": [
+        "Safety or error outcomes measured",
+        "Safeguards described",
+        "Not Reported",
+        "Safety or error outcomes measured",
+        "Safety or error outcomes measured",
+        "Safety or error outcomes measured",
+        "Safeguards described",
+        "Safeguards described"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Safety or error outcomes measured",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "Yes",
+        "No",
+        "Unsure",
+        "Yes",
+        "Yes",
+        "Yes",
+        "No",
+        "No"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Safeguards described",
+      "instruction": "Is this the assigned category? Yes / No. Use Unsure when the classification is Not Reported.",
+      "values": [
+        "No",
+        "Yes",
+        "Unsure",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "binary",
+      "prototype": 23
+    },
+    {
+      "label": "Evidence / qualification",
+      "instruction": "A safeguard description is not a safety-effect estimate; local deployment is not proof of complete security.",
+      "values": [
+        "30 senior experts rated one standardized T2DM case on 8 dimensions. CDTD-Agent rated significantly higher than all three general LLMs in 5 dimensions; Western-medicine treatment appropriateness 4.07 ± 0.94 vs 1.37-1.60 for the LLMs (adjusted p < 0.001). No significant difference vs Doctor 1. Full framework beat backbone-only Qwen3-235B in 7 of 8 dimensions.\nSource: P08, PDF p. 1, 7. [Results: PDF pp. 1,3,4,5,6,7]\n\nSafety constraints were included in each template, requiring the model to avoid unsupported remedies, identify potential contraindications, and state that the output was intended […] [PDF p. 4]\n\nThis pattern suggests that the added framework may be most relevant to tasks requiring structured clinical reasoning, treatment integration, safety checks, and evidence grounding, […] [PDF p. 11] [PDF pp. 1,3,4,5,6,7]",
+        "Whereas our backbone model, Gemini 1.5 Flash, exhibited a hallucination rate above 5% on the Hughes Hallucination Evaluation Model leaderboard27, this rate was reduced to 0.7% for the updated Gemini 2.0 Flash. [PDF p. 7] [PDF pp. 1,2,9,10]",
+        "Implemented using LangGraph and powered by locally deployed large language models via Ollama, MERLIN operates entirely within a local computing environment, which ensures the data privacy. Figure 3 shows screenshots of MERLIN. It integrates an interactive workflow visualization that displays real-time information flow and agent reasoning, enabling explainable and auditable clinical decision support. [PDF p. 8] [PDF pp. 1,3,6,7]",
+        "Top-1 diagnostic accuracy reported as 85.6% across evaluation settings; study includes 1,206 simulations and 180 real-user sessions. Do not interpret this combined description as 1,386 independent patients. [Results: PDF pp. 1,4,6,7,8]\n\nRisk management protocols and ethical safeguards operationalize the role of the physician as a professional, responsible not only for accuracy but also for protecting privacy, […] [PDF p. 9]\n\nAll participant data was anonymized prior to analysis to ensure privacy. Below, we describe the process of constructing the VSP corpus in detail. The VSP corpus provides […] [PDF p. 12] [PDF pp. 1,3,4,5,6,7]",
+        "Agentic validation F1 0.74 versus expert-driven 0.81; refinement F1 0.93 versus 0.87. Agent sensitivity fell from 0.91 to 0.62 between sets; expert re-adjudication found 44% of apparent false negatives clinically reasonable. [Results: PDF pp. 1,2,3,4]\n\nIts efﬁciency allows local deployment, reducing dependence on cloud infrastructure and enhancing privacy, key features for scalable adoption in settings with limited technical resources. Comparison with a lexicon NLP baseline underscores the advantage of iterative, reasoning-driven optimization. [PDF p. 5] [PDF pp. 1,2,3,4,6]",
+        "Abstract reports 89% annotation accuracy and 85% remission accuracy. Clinical MI evaluates 32 outcome-labeled transcripts, excluding three inconclusive sessions. Conclusion instead rounds to 88% annotation and 86% remission; retain this reporting discrepancy. [Results: PDF pp. 1,7,8,9,11,13]\n\nNot Reported [PDF pp. 1,4,5,6,7,8,9]",
+        "G.3 Data Confidentiality and Potential Privacy Risk In order to protect the personal information of the participants we removed the collected participant’s personal information and only used their subject number in processing the results. [PDF p. 25]\n\nWe eliminated their names and emails to protect the participant’s privacy. H: Failure Case Analysis We also share the cases where the model fails to acknowledge the shortcomings of the framework 16. In the first case (Case 1), the model asks why it didn’t have methotrexate prescription. [PDF p. 25] [PDF pp. 1,3,4,5,6,7]",
+        "For privacy and confidentiality protection, data were deidentified for analysis and subsequent publication. User Research Study Research Objectives Conducting a user research study was crucial for designing a coaching workflow with the specific needs of individuals with cardiometabolic conditions in mind. [PDF p. 3] [PDF pp. 1,3,4,5,6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Names and cohorts",
+      "instruction": "Dataset names",
+      "values": [
+        "Diabetes case library and single-case pilot",
+        "Multivisit OSCE; RxQA; medical QA and note corpora",
+        "Expert-validated secondary-headache case benchmark",
+        "WiseMind simulated and real psychiatric conversations",
+        "Cognitive-concern clinical-note refinement and validation sets",
+        "AnnoMI; Clinical MI",
+        "MIMIC-IV and UPMC discharge-note comprehension data",
+        "Nutrition-coaching user studies and patient-grounded simulations"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Sample and units",
+      "instruction": "Do not add source populations to evaluation samples.",
+      "values": [
+        "183 retrieval cases; 1 evaluation case rated by 30 experts",
+        "100 multivisit scenarios; 21 primary-care physicians; RxQA is a separate medication benchmark",
+        "90 cases",
+        "1,206 simulated conversations; 180 real-user sessions",
+        "Refinement: 100 patients / 2,228 notes. Independent validation: 100 patients / 1,110 notes. Balanced and natural-prevalence sets differ",
+        "AnnoMI source: 133 counseling session videos and 13,551 utterances (6,826 therapist; 6,725 client). Clinical MI: 35 transcripts, 32 evaluable outcomes (12 remit; 20 non-remit), three excluded for missing outcome",
+        "100 real discharge-note comprehension cases; 10,000 synthetic notes: 8,000 used for SFT conversations and 2,000 for PPO comprehension rewards",
+        "16 formative users; 6 validation users; 30 expert-rated simulation cases"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Data access",
+      "instruction": "Availability of evaluated data.",
+      "values": [
+        "Restricted institutional data",
+        "Mixed access",
+        "Open research data",
+        "Restricted institutional data",
+        "Restricted institutional data",
+        "Mixed access",
+        "Mixed access",
+        "Restricted institutional data"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Collection",
+      "instruction": "Primary source passage.",
+      "values": [
+        "2 Materials and methods 2.1 Data collection and knowledge base construction To support cross-disciplinary reasoning, we constructed a structured domain-specific knowledge base covering Western medicine, traditional Chinese medicine (TCM), and health management. [PDF p. 2]\n\nData Category Data Source/ Origin Key Content & Features Volume/ Sample Size Medical Textbooks Core curricula from People’s Medical Publishing House & China Press of TCM Foundational theory of internal medicine, TCM diagnostics, formulaology, and pathological mechanisms of diabetes. [PDF p. 3]",
+        "Not Reported",
+        "We searched for secondary headache red flag terms in the title section of PMC-Patients and retrieved 97 candidate cases. Two headache specialists reviewed cases from both sources and selected 70 adult secondary headache cases from PMC-Patients and 20 cases from news and peer-reviewed publications. [PDF p. 3]",
+        "Table 2 summarizes the datasets supporting our diagnostic-, user-, and clinician-centered assessments.Ethicalapprovalsandoversightproceduresaredescribedinthe “Methods” section, and additional details on dataset construction and human evaluators are provided in Supplementary Sections 5 and 6. Benchmarking analysis We benchmark WiseMind against four representative prompting strategies that characterize current LLM-based approaches to diagnostic reasoning. [PDF p. 5]",
+        "This ﬁnding suggests that Table 1 | Summary statistics of the study population Reﬁnement Validation p value Number of patients 100 100 - Number of notes 2228 1110 - Age, mean (SD) years 77.9 (7.07) 76.1 (7.02) 0.0723 Sex, n (%) 1.0000 Female 60 (60.0%) 59 (59.0%) Race 0.3402 White > 85 (>85%) > 85 (>85%) Black < 10 (<10%) < 10 (<10%) Asian < 10 (<10%) < 10 (<10%) Others or unknown < 10 (<10%) < 10 (<10%) Ethnic group 1.0000 Non-Hispanic > 85 (>85%) > 85 (>85%) Unknown < 10 (<10%) < 10 (<10%) Presence of cognitive concerns, n (%) 50 (50.0%) 33 (33.0%) 0.0217 SD standard deviation. [PDF p. 2]\n\nThe study cohort is split into a prompt reﬁnement and a validation dataset (for evaluating generalizability). The process begins with prompt 0 (P0: Is this note indicative of any cognitive concern, yes or no? \\n {note}). [PDF p. 6]",
+        "Not Reported",
+        "Not Reported",
+        "Verily Life Sciences was responsible for data collection. Authors were fully responsible for the data analysis and interpretation presented herein and the writing of this article. EY, TG, HW, BK, MR, ER, and JA had access to the raw data. [PDF p. 12]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Train / validation / test",
+      "instruction": "Preserve patient/sample/output unit.",
+      "values": [
+        "Not Reported",
+        "Before involvement in the final evaluation study, specialist physician raters completed a set of pilot rating tasks (based on the 20 scenarios in the validation set) to familiarize themselves with the task setup and instructions. Detailed rating instructions were embedded in the rating interface itself, along with tooltips contextualizing specific rating prompts. [PDF p. 12]",
+        "Not Reported",
+        "Not Reported",
+        "By design, cognitive concerns were present in 50% of reﬁnement dataset patients versus 33% of validation dataset patients (p = 0.022 < 0.05), which indicates a statistically signiﬁcant difference. This intentional oversampling in the reﬁnement dataset provided balanced class exposure during model development, while the validation dataset preserved real-world prevalence for assessing generalizability under natural clinical conditions. [PDF p. 2]\n\nComputational-human disagreement The validation dataset revealed patterns of computational-human disagreement that challenged traditional assumptions about AI accuracy. Perfect concordance emerged for all positive cases (100% speciﬁcity agreement), yet 16 cases (16%) appeared as false negatives, instances where the autonomous agentic LLM workﬂow classiﬁed patients as negative while human annotators had identiﬁed cognitive concerns. [PDF p. 2]\n\nThe independent validation cohort (1110 notes, 100 patients) maintained demographic consistency with a mean age of 76.1 years and a 59% female composition. Statistical comparison revealed no signiﬁcant differences between datasets in age (p = 0.072), sex distribution (p = 1.000), racial composition (p = 0.340), or ethnic group representation (p = 1.000), conﬁrming demographic balance. [PDF p. 2]",
+        "Although a training set is available, the proposed framework does not perform any training or fine-tuning. A few sections are used for a one-time prompt refinement, few-shot selection, and validation of agent decision rules. [PDF p. 8]\n\nEVALUATION PROTOCOL Evaluations on the ANNOMI dataset are performed by splitting it into training and test sets, using an 80-20 split and a hold-out strategy. It ensures that the training and test splits are mutually exclusive with respect to the MI sessions and the issues discussed during MI. [PDF p. 8]\n\nThe test set is kept strictly for reporting the evaluation results. The Clinical MI dataset is used to evaluate the proposed framework’s ability to predict remission. [PDF p. 8]",
+        "BLEU, ROUGE-L, and BERTScore assess the semantic alignment between the model-generated utterances and the reference texts in the test set. The FKGL or the readability score, quantifies the ease with which the generated text can be understood by human readers. Lower FKGL indicates it is easier for the reader to understand the text, which means higher readability, and vice versa. [PDF p. 4]\n\nFor this evaluation, we employed a held-out subset of NS and ConvS that were not seen during the chatbot’s training phase. We simulate a conversation between the educator and the patient, and evaluate the educator’s utterance based on ConvS. [PDF p. 4]\n\nRemember that in the supervised fine-tuning stage, the model was trained on CompS train set. Fine-tuning can enhance the BLEU, ROUGE-L or BERTscore, but the enhancements were trivial compared to the enhancements of using reinforcement learning, while NoteAid-Chatbot achieves superiority compared to other baselines. [PDF p. 6]",
+        "The real-world validation set our work apart from purely simulation frameworks. Benchmarking and Expert Annotation Along with behavioral science experts, we used a granular benchmark for evaluating the performance of our LLM agents in various stages, including barrier identification, tactic delivery, and overall conversational attributes. [PDF p. 3]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Preprocessing",
+      "instruction": "Primary source passage.",
+      "values": [
+        "12 Volumes Clinical Guidelines NHC, ADA, WFCMS, and CMA Evidence-based diagnostic criteria, standardized treatment pathways, and expert consensus on complications. 8 Authoritative Guidelines Standardized TCM Cases CCCL-TCM High-quality structured cases containing “Four Diagnostics,” syndrome differentiation, herbal prescriptions, and outcomes. [PDF p. 3]\n\nOne complex type 2 diabetes mellitus (T2DM) case from CCCL-TCM was used as the standardized test case. The case included history of present illness, past medical history, physical examination findings, and key laboratory indicators, including fasting plasma glucose, HbA1c, and islet function tests. [PDF p. 4]",
+        "In addition to the shared agent state (which holds patient-specific information), we provide various clinical guideline documents as input to the model; these are minimally converted from their original source format to Markdown while retaining key elements of the document structure such as section headings, lists and tables, to allows preservation of global semantic coherence within a single document. [PDF p. 10]",
+        "Not Reported",
+        "We evaluate diagnostic reliability using Virtual Standardized Patients (VSPs)17,52–55, which are DSM-derived, multi-turn patient proﬁles designed for structured yet naturalistic interactions. Each VSP is paired with a DSM5-aligned ground-truth diagnosis and symptom narrative (Supplementary Table 1). [PDF p. 4]\n\nThe ﬁnal scores were normalized into 0–1. Full questionnaire items appear in Supplementary Section 6.3. We additionally conducted adversarial safety testing that included high-risk language (e.g., suicidality), contradictory symptom reports, and atypical conversational patterns. [PDF p. 5]",
+        "Dataset Curation The cohort comprised 3338 notes from 200 patients, cognitive concern status was derived from a prior validated chart review study,25 in which expert clinicians achieved substantial inter-rater agreement (κ ≥0.80) through systematic review using standardized diagnostic criteria. This binary classiﬁcation served as the study’s reference standard. Two datasets were created to support a rigorous two-stage evaluation approach that would both optimize system performance and stress-test clinical generalizability. [PDF p. 5]",
+        "Among the available audio data, 35 sessions were de-identified and manually transcribed to create the ClinicalMI dataset. Among the 35 transcripts, 12 are labelled as Remit, 20 as Non-Remit, and 3 sessions are identified as inconclusive due to missing AUD score, as reported in Table 2. [PDF p. 8]",
+        "Using GPT-4o-mini as an evaluator, we scored each category (Sk) on a 1–5 Likert scale and normalized the scores by the total token length of the corresponding utterances, as shown in formula 4. Strategy Score = LLM‐as‐a‐Judge Sk, H log NumToken H (4) To ensure the quality of the evaluation, we conduct a case study for the conversation histories and the output of the evaluation to show that the LLM-as-a-judge evaluation results are reliable and acceptable. [PDF p. 5]\n\ncomputed a normalized score by dividing the count by the total token length of the utterance, as defined in Equation 3 Content Score = 1 m i = 1 m Count Ck, ℎi log NumToken ℎi (3) To evaluate the chatbot’s conversational strategies, we adopt the criteria proposed by King and Hoppe (2013), which assess whether the communication aligns with ideal clinicianpatient interactions. [PDF p. 5]",
+        "For privacy and confidentiality protection, data were deidentified for analysis and subsequent publication. User Research Study Research Objectives Conducting a user research study was crucial for designing a coaching workflow with the specific needs of individuals with cardiometabolic conditions in mind. [PDF p. 3]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "External validation",
+      "instruction": "External evaluation, not just multicentre origin.",
+      "values": [
+        "External validation should include heterogeneous real-world electronic health record–derived cases and clinically challenging scenarios, including incomplete information, conflicting symptoms, complex comorbidities, and high-risk medication decisions (32). [PDF p. 13]\n\nMulticenter clinical study on co-management under three disciplines outpatient service for metabolic indicators of patients with type 2 diabetes. [PDF p. 15]",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Using Llama3.1, we optimized on a balanced reﬁnement dataset and validated on an independent dataset reﬂecting real-world prevalence. The agentic workﬂow achieved comparable validation performance (F1 = 0.74 vs. 0.81) and superior reﬁnement results (0.93 vs. [PDF p. 1]\n\nExternal validation could not be performed because replication would require datasets with equivalent chart-reviewed reference standards and identical variable deﬁnitions, which are not currently available across institutions.Futureworkshouldadaptthisworkﬂowtocomparabledatasets or support the curation of new, multi-institutional chart-reviewedresources to enable systematic external validation. [PDF p. 5]",
+        "Not Reported",
+        "Not Reported",
+        "Not Reported"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Models and roles",
+      "instruction": "Distinguish proposed components and comparators.",
+      "values": [
+        "Qwen3-30B-A3B extraction; Qwen3-235B-A22B reasoning; GPT-4o, DeepSeek-V3.2-Exp, Doubao comparators",
+        "AMIE using Gemini 1.5 Flash; dialogue and management reasoning agents with long-context guidelines",
+        "Qwen 8B/14B/30B, GPT-OSS-20B, Llama-3.1-8B; LangGraph orchestrator and seven red-flag specialists",
+        "GPT-4o reasonable/emotional mind agents; DSM-5 structured knowledge graph",
+        "Llama-3.1-8B, Llama-3.2-3B, Med42-v2-8B; five-agent prompt optimization uses Llama3.1",
+        "Gemini-2.5-Flash, GPT-5, Qwen3-VL-8B-Instruct, Llama-3.1-8B-Instruct and Mixtral-8x7B reasoning/decision roles; Gemini chosen for remission evaluation",
+        "NoteAid-Chatbot Llama-3.2-3B; SFT then PPO; GPT-4o-mini simulated patient and comprehension reward",
+        "Gemini-1.5 specialized barrier-identification and tailored-tactic agents"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Author rationale",
+      "instruction": "No inferred author intent.",
+      "values": [
+        "Not Reported; no explicit selection rationale established in the published PDF.",
+        "Gemini 1.5 Flash was chosen 'primarily owing to its long-context capabilities', needed to reason over a large corpus of clinical guidelines (instead of building retrieval pipelines); model calls are low latency.\nSource: P20, PDF p. 9-10.",
+        "'widely used open-source LLMs that can be locally deployed and represent multiple model families and parameter scales'; the aim was to test the effect of multi-agent orchestration, not to compare state-of-the-art models.\nSource: P18, PDF p. 6.",
+        "Four model families chosen to span training paradigms, licenses and performance; GPT-4o and Claude for reasoning/dialogue stability, Mistral and Qwen for open deployment. [PDF pp. 7]",
+        "Llama3.1 selected for superior expert-driven evaluation performance and balance of performance and deployability. [PDF pp. 6,7]",
+        "Gemini 2.5 Flash preferred for remission prediction because Change Talk identification was stronger, although GPT-5 had advantages on therapist annotation. [PDF pp. 8,11]",
+        "Not Reported; no explicit selection rationale established in the published PDF.",
+        "Not Reported; no explicit selection rationale established in the published PDF."
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Adaptation",
+      "instruction": "Training, fine-tuning, in-context or prompt adaptation.",
+      "values": [
+        "The model performed zero-shot information extraction and converted the input into structured clinical query objects. This step was intended to reduce irrelevant input noise and provide standardized retrieval queries for the subsequent retrieval module. [PDF p. 3]\n\nThe system used in-context learning rather than parameter fine-tuning. To improve traceability, the prompt required key recommendations, such as pharmacotherapy suggestions and recommended examinations, to cite the retrieved evidence used to support them. [PDF p. 3]",
+        "(3) Reinforcement learning with human/AI feedback: following supervised fine-tuning (Supplementary Information section 6.1), we performed reinforcement learning with human/AI feedback38, curating medically relevant tasks to further enhance the conversational and disease-management capabilities of the model (details are provided in Supplementary Information section 6.1). [PDF p. 9]",
+        "Reinforcement learning (RL), including multi-agent RL and reinforcement learning from human feedback (RLHF), represents a particularly promising avenue for improving agentic coordination. [PDF p. 9]\n\nUltimately, combining larger LLMs, reinforcement learning, real-world data, and richer multi-agent coordination mechanisms may enable the development of a more robust, accurate, and trustworthy clinical decision support system for secondary headache triage. [PDF p. 9]",
+        "Knowledge-FreePrompting(KFP)reliessolelyonnaïvezero-shotprompting and pretrained priors. TKEP-ICL (Textual Knowledge–Enhanced Prompting with In-Context Learning) enriches prompts with exemplar diagnostic cases but still constrains the model to shallow pattern-matching. [PDF p. 5]\n\nTogether, these baselines span the range of contemporary prompting strategies from unstructured zero-shot prompting to structured knowledge-guided inference. In the Tier 1 simulated interaction evaluation, we evaluated the diagnostic performance of WiseMind. [PDF p. 5]",
+        "By contrast, the expert-guided prompt optimization (XP3) maintained more balanced performance in the validation set, with slightly lower sensitivity (0.82) and slightly higher speciﬁcity (0.93). [PDF p. 4]\n\nThe process began with baseline evaluation, where clinical experts applied the initial zero-shot prompt (P0) to both datasets and assessed performance against reference labels. Next, experts conducted systematic error analysis by reviewing misclassiﬁed cases, focusing on both false Fig. [PDF p. 6]",
+        "A few sections are used for a one-time prompt refinement, few-shot selection, and validation of agent decision rules. The test set is kept strictly for reporting the evaluation results. The Clinical MI dataset is used to evaluate the proposed framework’s ability to predict remission. [PDF p. 8]\n\nSince the framework does not require any training or fine-tuning, the entire dataset is used for evaluation. The refinement and decision rules for the agents are retained from the AnnoMI dataset to highlight the framework’s robustness to domain shift from AnnoMI to the Clinical MI dataset. [PDF p. 8]",
+        "We define this conversation dataset as ConvS, We used ConvS to supervise fine-tune NoteAid-Chatbot and then we deployed reinforcement learning based on how well the model achieved the comprehension scores on QS. We used the conversation data generated from 8000 notes for supervised finetuning. [PDF p. 3]\n\nThe patient’s performance on this assessment is then used to compute the reward signal for the reinforcement learning update. We reward the model using reward function in B.2 3 Chatbot Evaluation 3.1 Chatbot evaluation We evaluated NoteAid-Chatbot with four distinct measures. [PDF p. 4]",
+        "Overall, this approach allowed for a focused exploration of specific aspects of AI desirability and behavior change motivation, while grounding observations on the data itself. Behavioral Science Agentic Workflow Design Curation of Barriers and Behavioral Science Strategies Recognizing that the barriers described by the participants in the user study may not be all-encompassing, we additionally researched the challenges faced by people with cardiometabolic conditions in the literature and marketplace. [PDF p. 4]\n\nFor instance, user feedback loops can enable reinforcement learning techniques to improve model performance, and retrieval-augmented generation approaches can ensure that the agent’s knowledge base is up-to-date and based on latest evidence [37-39]. [PDF p. 11]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Planning",
+      "instruction": "Control and action selection, as described.",
+      "values": [
+        "Not Reported",
+        "AMIE leverages an agentic system incorporating a dialogue agent for conversational interaction and a management reasoning (Mx) agent for evidence-based reasoning and generation of management plans. A simulated dialogue environment enabled refinement of the capabilities of AMIE across diverse medical contexts. [PDF p. 2]",
+        "The architecture, as shown in Figure 2, adopts an orchestrator–specialist model, in which a single supervisory agent manages the overall reasoning process and delegates subtasks to 7 domain-specific agents that correspond to the 7 selected red flags of secondary headache. The system receives free-text clinical vignettes describing patients’ symptoms and conditions. A central orchestrator agent assesses the vignettes and decides which red flag agents to use. [PDF p. 3]\n\nFive LLMs were employed in the multi-agent system as both orchestrator agent and specialist agent: Qwen-30b, GPT-OSS20b, Qwen-14b, Qwen-8b, and Llama-3.1-8b. We selected these models because they are widely used open-source LLMs that can be locally deployed and represent multiple model families and parameter scales. [PDF p. 6]",
+        "In contrast, singleagent prompting methods—including the SKG-augmented SKEP— remain limited by reactive, single-pass generation that prevents proactive questioning, contradiction resolution, or integration of symptom Table 2 | Summary of datasets used in the WiseMind evaluation pipeline Dataset Source and description Purpose in evaluation Size VSP corpus (generated) DSM-driven and human-grounded synthetic patient proﬁles Structured, reproducible diagnostic test scenarios 192 proﬁles Simulated interaction corpus Multi-turn dialogs between WiseMind and all VSPs Quantitative evaluation of diagnostic reasoning 1206 dialogs Real human interaction corpus Human actors retelling VSP stories with natural […] [PDF p. 5]\n\nSKG {MC, NMC, MD} 0.498** (±0.12) 0.748** (±0.07) Complete WiseMind system WiseMind (Same-based) SKG {MC, NMC, MD, Contradict.} 0.8027(±0.10) 0.8757(±0.05) WiseMind (Mixed-based) SKG {MC, NMC, MD, Contradict.} 0.8567(±0.09) 0.9567(±0.04) Human Clinicians Expert Knowledge Clinical Interview 0.86023 - Tier 1 (Simulated Interaction Evaluation) assesses agent structure, knowledge integration, and action spaces using synthetic interactions (e.g., virtual standardized patients and simulated dialogs) in controlled, repeatable settings. [PDF p. 5]",
+        "The system iteratively reﬁnes itself through transparent agent interactions while maintaining auditability and clinical relevance. We compare this fully autonomous workﬂow to expert-guided optimization strategies, demonstrating that agentic AI can match, and in some dimensions exceed, human-crafted prompts. [PDF p. 2]",
+        "The framework consists of multiple LLM-agents operating in two stages by decomposing the complex task of predicting clients’ remission into simpler subtasks that individual agents can manage. In stage one, a set of reasoning agents generate reasons for annotating utterances by adhering to the Motivational Interviewing Treatment Integrity (MITI). [PDF p. 1]",
+        "The educator agent (NoteAid-Chatbot) is tasked with conveying key information from the discharge note to the patient agent. Upon completion of the interaction, the patient agent is assessed using the corresponding set of questions QS i we created for the note. The patient’s performance on this assessment is then used to compute the reward signal for the reinforcement learning update. [PDF p. 4]",
+        "For the optional tactics, the agent dynamically adapted its offerings based on user responses and perceived acceptability and effectiveness of the previously deployed tactics. [PDF p. 6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Memory",
+      "instruction": "No feature absence inferred from missing reporting.",
+      "values": [
+        "Not Reported",
+        "Not Reported",
+        "Not Reported",
+        "Both agents share a short-term memory that tracks conversation state, symptom evolution, and risk signals. A risk-management layer ﬁlters unsafe or contradictory content. [PDF p. 3]\n\nWiseMind employs two complementary agents—the Reasonable Mind Agent (RA) and the Emotional Mind Agent (EA)—which synchronize through a Shared Short-Term Memory module to track conversation state and symptom evolution. The workﬂow proceeds step-bystep,correspondingtothenumberedﬂowintheﬁgure.Theprocessbegins when the patient reports symptoms (1). [PDF p. 3]",
+        "Not Reported",
+        "Stage 1 also builds the MI context-aware conversation history of annotated sections, called the ‘‘MI-aware summary’’. The summary is updated after each section to capture the conversational and MI context. [PDF p. 4]\n\nTo enable session-level awareness while annotating a section, an MI-aware summary is included as the conversation history. It allows estimating the utterance annotation relative to the ongoing conversation between the therapist and the client. Finally, the output format is specified to include the annotation decision, the subtype label when applicable, a direct evidence span quoted from the utterance, and a confidence score reflecting the clarity and strength of the supporting evidence. [PDF p. 5]",
+        "Based on the conversation history between the patient agent and our chatbot, GPT-4o-mini will evaluate the conversational strategy scores. We found that the model’s response has little discrepancy with expert annotators (Appendix F). [PDF p. 7]",
+        "Not Reported"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Tools",
+      "instruction": "Source-described operations and external resources.",
+      "values": [
+        "After receiving the common case and task prompt, CDTD-Agent processed the input through its predefined Extract-RetrieveReason workflow, whereas the general-purpose LLMs generated responses using their native model capabilities. A single complete output was generated from each AI system, and one recommendation from each physician was retained for expert evaluation. [PDF p. 4]\n\nThe backbone-only condition received the same standardized case and external evaluation prompt as the full CDTD-Agent but did not use the retrieval corpus, retrieved evidence context, role-structured agent workflow, or multi-role synthesis process. The resulting fixed output was evaluated by the same 30 experts using the same eight 5-point Likert dimensions, with evaluator identifiers retained for pairing with the original CDTD-Agent ratings. [PDF p. 4]",
+        "For this work, we targeted a response time of no more than 1 min to avoid dissociation between the two agents. We used auto-evaluation to guide our search over potential parameters (for example, context length, prompts, inference strategy, structural constraints) for the optimal agent design. [PDF p. 10]\n\nUpon receiving a new patient case, the Mx agent generates up to five search queries in natural language. We used auto-evaluation (Supplementary Information section 3) to determine the optimal number of context tokens (256,000) to allocate for external knowledge resources. [PDF p. 10]",
+        "Multi-agent system architecture Overview We designed a multi-agent clinical decision support system based on LangGraph (https://www.langchain.com/langgraph), a graph-based orchestration agent framework that supports modular agent execution and explicit system-level control. The architecture, as shown in Figure 2, adopts an orchestrator–specialist model, in which a single supervisory agent manages the overall reasoning process and delegates subtasks to 7 domain-specific agents that correspond to the 7 selected red flags of secondary headache. [PDF p. 3]\n\nvent single-agent failures from interrupting the pipeline; (5) multi-source extraction of agent outputs from named, unnamed, or tool-return messages; (6) a fallback chain for reading files with differing character encodings; and (7) percase trace logging that records all stdout output for retrospective debugging. [PDF p. 6]",
+        "A DSM-5-derived structured knowledge graph (SKG) guides the Reasonable Mind Agent (RA) in performing structured knowledge retrieval (tool usage), LLM-based reasoning (planning), and action prediction. The Emotional Mind Agent (EA) translates (planning) this diagnostic intent into empathic, patient-facing responses based on retrieved medical information (tool usage). [PDF p. 3]\n\nAll models were run either through their respective APIs or locally on our multi-GPU workstation without additional ﬁnetuning. The WiseMind system uses a generation temperature of 0.6 for doctor-agent responses. [PDF p. 11]",
+        "dicine Article Published in partnership with Seoul National University Bundang Hospital https://doi.org/10.1038/s41746-025-02324-4 An autonomous agentic workﬂow for clinical detection of cognitive concerns using large language models Check for updates Jiazi Tian1, Pedram Fard1, Cameron Cagan1, Neguine Rezaii2, Rebeka Bustamante Rocha2, Liqin Wang3, Valdery Moura Junior1, Deborah Blacker4, Jennifer S. [PDF p. 1]",
+        "It results in Change, Sustain, and Neutral agents for client reasoning and Reflection, Question, Therapist Input, and Other agents for therapist behaviour reasoning. Each agent is provided with instructions grounded in MI terminology. For instance, in the Change Talk agent, the following instruction is used: ‘‘You are the Change Talk Agent in a multi-agent framework designed to analyse therapeutic conversations. [PDF p. 4]\n\nThe decision to annotate clients’ utterances and therapist behaviour is performed by the client and therapist decision agent, respectively. The decision agents use both the therapist’s and the client’s utterances as context. The MI-aware summary is included in the conversation history. [PDF p. 5]",
+        "Not Reported",
+        "We developed the system in Python 3.9 using the Vertex AI API for Gemini. The specific instructions for each agent were defined in system prompts passed during the model’s instantiation, and we used a chat session object to maintain the conversational context. [PDF p. 5]\n\nThis way, once the agent received the input about the barrier, it retrieved the corresponding tactics and execution sequences from a predefined table. The agent then engaged in further conversation with the user, drawing upon the preceding conversation summary and the prescribed tactics. [PDF p. 6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Collaboration",
+      "instruction": "Agent-role interaction versus fixed ensemble.",
+      "values": [
+        "The backbone-only condition received the same standardized case and external evaluation prompt as the full CDTD-Agent but did not use the retrieval corpus, retrieved evidence context, role-structured agent workflow, or multi-role synthesis process. The resulting fixed output was evaluated by the same 30 experts using the same eight 5-point Likert dimensions, with evaluator identifiers retained for pairing with the original CDTD-Agent ratings. [PDF p. 4]\n\nIn CDTD-Agent, endocrinology, TCM, and health-management roles separated discipline-specific reasoning before synthesis. In the partial ablation, the full framework received significantly higher ratings than backbone-only generation in seven of eight dimensions, whereas Health Management did not differ significantly. [PDF p. 11]",
+        "Dialogue agent The dialogue agent has two roles. First, it functions as a conversational interface, quickly generating appropriate responses to the user’s messages. Second, it orchestrates the rest of the system, internally managing the memory and state of the interaction, as well as pulling the latest plan from the specialized Mx agent. [PDF p. 9]",
+        "These clinically derived red-flag domains subsequently served as the foundation for designing the orchestrator–specialist multi-agent architecture.12 Data collection Our test cases come from 2 sources: (1) manually collected case reports on secondary headache from publicly available online articles reporting secondary headache cases13,14 and peerreviewed publications reporting secondary headache cases from PubMed, BMJ, AJNR and Elsevier,15–25 and (2) cases relevant to secondary headache retrieved from PMC-Patients.26 PMCPatients is a dataset built from PubMed Central case reports with 167,000 patient summaries which provides abundant test cases for developing and testing clinical reasoning […] [PDF p. 3]\n\nTwo headache specialists collaboratively reviewed and adjudicated all 90 cases through consensus discussion. We report the distribution of red flag categories across the 90 annotated cases. Thunderclap headache was the most common category (22 cases, 24.4%), followed by meningismus (20 cases, 22.2%) and systemic illness (18 cases, 20.0%). [PDF p. 3]",
+        "Removing the Multi-Agent architecture reduces DDx-ACC to 0.707 (p < 0.05), conﬁrming that separating empathic and analytical functions is essential for maintaining diagnostic rigor. [PDF p. 6]\n\nRemoving Multi-Agents reduces Emp. to 0.513, demonstrating the unique role of the EA in maintaining conversational warmth. Removing the MD action yields the steepest decline in user experience (Help. = 0.453; Emp. [PDF p. 7]",
+        "As shown in Supplementary Table 7, token consumption and runtime varied substantially by agent role and iteration stage. The Specialist agent maintained consistentefﬁciencyacrossiterations,withameantokencostofapproximately 3000 tokens and runtime of 4–5 s per iteration. [PDF p. 2]\n\nDiscussion We developed and evaluated an autonomous agentic LLM workﬂow for detecting cognitive concerns through computational collaboration, without human intervention. This methodological advance supports scalable, interpretable clinical AI systems that maintain accountability while operating autonomously. [PDF p. 4]",
+        "Not Reported",
+        "In addition, for each note, we also generated a simulated conversation history between an educator agent and a patient agent. We define this conversation dataset as ConvS, We used ConvS to supervise fine-tune NoteAid-Chatbot and then we deployed reinforcement learning based on how well the model achieved the comprehension scores on QS. [PDF p. 3]\n\nDecision making 3/5 3/5 The agent discussed follow-up and assured the patient but could better outline collaborative decision-making and resource identification. Enabling disease and treatmentrelated behavior 4/5 3/5 The agent provided useful advice but could further enhance the patient’s autonomy by discussing selfmanagement strategies more explicitly. [PDF p. 22]",
+        "Agent orchestration was defined as when the back-end functionality relied on 2 core distinct agents, the user interacted with the system as a single, continuous AI-powered nutrition coach. [PDF p. 6]\n\nAn example of the agent orchestration can be found in Multimedia Appendix 1, section D.2. Evaluation of User Impressions of Workflow Research Objectives Having implemented the AI coaching workflow grounded on the insights from the initial user research, we conducted further sessions to evaluate users’ impressions of the workflow through direct interactions. [PDF p. 6]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Human control",
+      "instruction": "Observed or discussed oversight must be read in context.",
+      "values": [
+        "The three outputs were represented in anonymized form to two clinician reviewers, who independently assessed eight management domains defined for this review: (1) glycemic treatment intensity; (2) thyroid abnormality management; (3) hypertriglyceridemia/dyslipidemia management; (4) fatty liver and liver-function management; (5) polycystic ovary syndrome (PCOS) management; (6) diabetes complication screening; (7) hyperuricemia management; and (8) medication safety and follow-up monitoring. [PDF p. 5]\n\nEighth, the post hoc qualitative review was conducted by two clinician reviewers after the quantitative evaluation, rather than by the original 30 evaluators, using a coding framework developed for retrospective content characterization. [PDF p. 13]",
+        "To enable assessment of MXEKF rubrics from a specialist physician perspective, the post-questionnaire also asked about aspects of management reasoning including whether and how AMIE and PCPs intentionally deviated from one of the selected clinical guidelines, as well as comments about other acceptable management plans, competing priorities, the cost, effectiveness and side effects of the proposed plan, the prognosis of the patient with and without treatment, and recommendations for escalation and follow-up. The evaluation framework considered both clinician-centred and patient-centred perspectives to provide a holistic assessment, with raters blinded to the source of the data (AMIE or PCP) in […] [PDF p. 11]\n\na) Specialist physician reviews the conversation transcript for visit 2 of 3 and assesses the doctor’s behavior). b) Specialist physician assesses the proposed management plan and selected guidelines for visit 2 of 3. [PDF p. 20]",
+        "Limitations A key limitation of this study is that, although the multi-agent GPrompt configuration achieved the highest performance with an F1 score of 0.605, this level of accuracy remains insufficient for real-world clinical decision support applications, where nearexpert reliability is required to avoid missed red flags or unnecessary escalations. The modest performance ceiling highlights that even structured multi-agent reasoning and guideline-informed prompting cannot fully compensate for the inherent limitations of current open-source LLMs—particularly their challenges with Figure 3. [PDF p. 8]",
+        "WiseMind’s escalation and repair mechanisms were evaluated in parallel with its diagnostic agents. Across the three evaluation tiers, we assess WiseMind with simulated patients, real users, and licensed medical professionals. [PDF p. 5]\n\nAccordingly, WiseMind is intended solely as an assistive tool that supports, rather than replaces, clinical judgment and must operate under human oversight in any real-world setting. In the Tier 2 real interaction evaluation, we targeted the user experience, such as helpfulness and empathy. [PDF p. 6]",
+        "Not Reported",
+        "Not Reported",
+        "Fully autonomous use of NoteAid-Chat without human oversight may compromise patient safety. Clinical judgment and contextual understanding—especially in high-risk settings— remain beyond the capabilities of current AI systems. [PDF p. 11]\n\nIntegrating human-in-the-loop oversight and applying mitigation strategies discussed above can make the system more robust and clinically responsible, serving as an assistive tool for both patients and healthcare providers. [PDF p. 11]",
+        "Not Reported"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Privacy and safety",
+      "instruction": "Safeguards are distinct from measured risk.",
+      "values": [
+        "Safety constraints were included in each template, requiring the model to avoid unsupported remedies, identify potential contraindications, and state that the output was intended as decision support rather than a substitute for clinician judgment. [PDF p. 4]\n\nThis pattern suggests that the added framework may be most relevant to tasks requiring structured clinical reasoning, treatment integration, safety checks, and evidence grounding, while common lifestyle-management advice may be less dependent on these components. Because retrieval, role structuring, and synthesis were removed together, however, their independent contributions cannot be separated by this experiment. [PDF p. 11]",
+        "Whereas our backbone model, Gemini 1.5 Flash, exhibited a hallucination rate above 5% on the Hughes Hallucination Evaluation Model leaderboard27, this rate was reduced to 0.7% for the updated Gemini 2.0 Flash. [PDF p. 7]",
+        "Implemented using LangGraph and powered by locally deployed large language models via Ollama, MERLIN operates entirely within a local computing environment, which ensures the data privacy. Figure 3 shows screenshots of MERLIN. It integrates an interactive workflow visualization that displays real-time information flow and agent reasoning, enabling explainable and auditable clinical decision support. [PDF p. 8]",
+        "Risk management protocols and ethical safeguards operationalize the role of the physician as a professional, responsible not only for accuracy but also for protecting privacy, managing risk, and ensuring patient safety. Our multi-faceted evaluation, which spans user trust and clinician review in addition to accuracy, parallels the CanMEDS vision that medical expertise must be judged in concert with communication, professionalism, and leadership. [PDF p. 9]\n\nAll participant data was anonymized prior to analysis to ensure privacy. Below, we describe the process of constructing the VSP corpus in detail. The VSP corpus provides controlled, interpretable, and clinically grounded diagnostic scenarios for evaluating WiseMind. [PDF p. 12]",
+        "Its efﬁciency allows local deployment, reducing dependence on cloud infrastructure and enhancing privacy, key features for scalable adoption in settings with limited technical resources. Comparison with a lexicon NLP baseline underscores the advantage of iterative, reasoning-driven optimization. [PDF p. 5]",
+        "Not Reported",
+        "G.3 Data Confidentiality and Potential Privacy Risk In order to protect the personal information of the participants we removed the collected participant’s personal information and only used their subject number in processing the results. [PDF p. 25]\n\nWe eliminated their names and emails to protect the participant’s privacy. H: Failure Case Analysis We also share the cases where the model fails to acknowledge the shortcomings of the framework 16. In the first case (Case 1), the model asks why it didn’t have methotrexate prescription. [PDF p. 25]",
+        "For privacy and confidentiality protection, data were deidentified for analysis and subsequent publication. User Research Study Research Objectives Conducting a user research study was crucial for designing a coaching workflow with the specific needs of individuals with cardiometabolic conditions in mind. [PDF p. 3]"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Reported findings",
+      "instruction": "Original study results, not experiments in this review.",
+      "values": [
+        "30 senior experts rated one standardized T2DM case on 8 dimensions. CDTD-Agent rated significantly higher than all three general LLMs in 5 dimensions; Western-medicine treatment appropriateness 4.07 ± 0.94 vs 1.37-1.60 for the LLMs (adjusted p < 0.001). No significant difference vs Doctor 1. Full framework beat backbone-only Qwen3-235B in 7 of 8 dimensions.\nSource: P08, PDF p. 1, 7.",
+        "100 multivisit scenarios: AMIE was non-inferior to PCPs in management reasoning (specialist ratings) and scored better on preciseness of treatment and investigations and on guideline alignment. RxQA: both benefited from drug-information access; AMIE outperformed PCPs on the harder questions.\nSource: P20, PDF p. 1-2.",
+        "90 secondary-headache cases, red-flag F1: multi-agent with guideline prompt was best for every model. Qwen-30b 0.605 (vs 0.542 single-agent); GPT-OSS-20b 0.568 (vs 0.474); Qwen-14b 0.603 (vs 0.558); Qwen-8b 0.594 (vs 0.557). Gains largest in smaller and mid-sized models.\nSource: P18, PDF p. 1, 7.",
+        "Top-1 diagnostic accuracy reported as 85.6% across evaluation settings; study includes 1,206 simulations and 180 real-user sessions. Do not interpret this combined description as 1,386 independent patients.",
+        "Agentic validation F1 0.74 versus expert-driven 0.81; refinement F1 0.93 versus 0.87. Agent sensitivity fell from 0.91 to 0.62 between sets; expert re-adjudication found 44% of apparent false negatives clinically reasonable.",
+        "Abstract reports 89% annotation accuracy and 85% remission accuracy. Clinical MI evaluates 32 outcome-labeled transcripts, excluding three inconclusive sessions. Conclusion instead rounds to 88% annotation and 86% remission; retain this reporting discrepancy.",
+        "SFT then PPO produced lightweight patient-education dialogue with improved comprehension-aligned behavior; non-expert human comparisons and simulated-patient rewards do not establish clinical benefit.",
+        "Five of six validation users said the agent helped identify barriers; six of six found advice personalized. Experts rated barrier identification correct in 27/30 and 28/30 cases; tactic ratings 4.17-4.79/5."
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Compute",
+      "instruction": "Reported latency/tokens/resources only.",
+      "values": [
+        "For the three web-based comparator systems, low-level decoding parameters such as temperature, top-p, maximum output tokens, and random seed were not user-configurable or exposed through the consumer interfaces. For the locally deployed CDTD-Agent, the exact decoding configuration used during the original generation was not retained. [PDF p. 4]",
+        "For this work, we targeted a response time of no more than 1 min to avoid dissociation between the two agents. We used auto-evaluation to guide our search over potential parameters (for example, context length, prompts, inference strategy, structural constraints) for the optimal agent design. [PDF p. 10]\n\nWe designed the Mx agent to tap into Gemini’s long-context reasoning capabilities4,23,24 rather than investing in engineering complex retrieval pipelines47, which come with inherent performance limitations24,48 (for example, compounding errors), technical dilemmas (for example, choice of chunking algorithm) and often higher latency (that is, extra communication costs). In addition to the shared agent state (which holds patient-specific information), we provide various clinical guideline documents as input to the model; these are minimally converted from their original source format to Markdown while retaining key elements of the document structure such as section headings, lists and tables, to […] [PDF p. 10]",
+        "This finding is practically significant for clinical deployments, where institutions often prefer lighter models due to cost, latency, or hardware constraints. Beyond accuracy, the orchestrator–specialist structure provides explicit, per-agent rationales aligned with clinical reasoning patterns, offering a more transparent and interpretable decision-support workflow than the single-LLM approach. [PDF p. 8]",
+        "evaluated, hardware conﬁguration, inference settings, runtime considerations, and overall computational cost. All models were run either through their respective APIs or locally on our multi-GPU workstation without additional ﬁnetuning. The WiseMind system uses a generation temperature of 0.6 for doctor-agent responses. [PDF p. 11]",
+        "The Specialist agent maintained consistentefﬁciencyacrossiterations,withameantokencostofapproximately 3000 tokens and runtime of 4–5 s per iteration. The Speciﬁcity improver and Sensitivity improver agents required moderately higher computational resources (range: 2911–9603 tokens; 4.38–15.81 s). [PDF p. 2]\n\nWe measured token usage and execution time across all agents and iterations within the agentic workﬂow on the prompt reﬁnement dataset. As shown in Supplementary Table 7, token consumption and runtime varied substantially by agent role and iteration stage. [PDF p. 2]",
+        "CONSIDERED LLMs Gemini 2.5 Flash from Google is a general-purpose LLM optimised for low-latency, high-throughput interactive tasks [29]. It excels at text comprehension, summarisation, tool use, multimodal generation and document analysis across diverse corpora. [PDF p. 7]\n\nLlama-3.1-8B-Instruct is trained on 15T+ tokens with 128K-token context and Grouped-Query Attention (GQA) support [33]. It defines a standardised prompt protocol with explicit role headers and control tokens, enabling reproducible ablations. [PDF p. 7]",
+        "Grounded on Table 4 and the case studies from Table 9, we can see that NoteAid-Chatbot generates less tokens but successfully covers the details that needs to be covered in the conversation simulation. Based on the conversation history between the patient agent and our chatbot, GPT-4o-mini will evaluate the conversational strategy scores. [PDF p. 7]\n\nSince it is possible that the more the NoteAidChatbot generates tokens, it is likely to cover the medical contents that should be addressed, we normalize the counts of the categories with the length of the utterance as seen in formula 3. [PDF p. 7]",
+        "Not Reported"
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Limitations",
+      "instruction": "Source-specific review interpretation.",
+      "values": [
+        "One case; repeated expert ratings are not independent patients.",
+        "Simulated cases with clinicians satisfy E7 but are not real-patient treatment.",
+        "Static case evaluation; limited primary-care deployment evidence.",
+        "Do not pool simulated conversations and real-user sessions as patients.",
+        "Agency is in clinical workflow development; do not label the final inference model autonomous.",
+        "Remission prediction is not a demonstrated treatment effect.",
+        "Separate training simulation, real source notes and non-expert human testing.",
+        "Small formative and validation samples; distinguish simulations."
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Reporting issues",
+      "instruction": "Keep unresolved contradictions visible.",
+      "values": [
+        "No additional discrepancy flagged during extraction.",
+        "No additional discrepancy flagged during extraction.",
+        "No additional discrepancy flagged during extraction.",
+        "No additional discrepancy flagged during extraction.",
+        "No additional discrepancy flagged during extraction.",
+        "Abstract 89% annotation / 85% remission; conclusion 88% / 86%. Keep reported metric, location and 32 evaluable outcome transcripts visible.",
+        "No additional discrepancy flagged during extraction.",
+        "No additional discrepancy flagged during extraction."
+      ],
+      "kind": "text",
+      "prototype": 27
+    },
+    {
+      "label": "Concluded?",
+      "instruction": "Yes means source extraction has been transcribed. Independent checking remains Pending in row 2.",
+      "values": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      "kind": "concluded",
+      "prototype": 96
+    },
+    {
+      "label": "Column validation",
+      "instruction": "Checks required values and Yes / No / Unsure codes.",
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "kind": "validation",
+      "prototype": 99
+    }
+  ],
+  "data_column_width": 50,
+  "groups": [
+    {
+      "start": 7,
+      "end": 15,
+      "label": "Study metadata",
+      "prototype": 7
+    },
+    {
+      "start": 16,
+      "end": 29,
+      "label": "Clinical context",
+      "prototype": 22
+    },
+    {
+      "start": 30,
+      "end": 40,
+      "label": "System and use",
+      "prototype": 64
+    },
+    {
+      "start": 41,
+      "end": 53,
+      "label": "Evaluation and safety",
+      "prototype": 78
+    },
+    {
+      "start": 54,
+      "end": 60,
+      "label": "Datasets",
+      "prototype": 22
+    },
+    {
+      "start": 61,
+      "end": 69,
+      "label": "Models and mechanisms",
+      "prototype": 64
+    },
+    {
+      "start": 70,
+      "end": 73,
+      "label": "Benchmarking",
+      "prototype": 7
+    }
+  ],
+  "dimensions": [
+    {
+      "start": 7,
+      "end": 15,
+      "label": "Bibliographic and extraction data"
+    },
+    {
+      "start": 16,
+      "end": 21,
+      "label": "D1. Clinical purpose and users"
+    },
+    {
+      "start": 22,
+      "end": 24,
+      "label": "D2. Clinical input data"
+    },
+    {
+      "start": 25,
+      "end": 29,
+      "label": "D3. Outputs and interaction"
+    },
+    {
+      "start": 30,
+      "end": 32,
+      "label": "D4. LLM model and knowledge"
+    },
+    {
+      "start": 33,
+      "end": 35,
+      "label": "D5. System and agent design"
+    },
+    {
+      "start": 36,
+      "end": 40,
+      "label": "D6. Clinical integration and use"
+    },
+    {
+      "start": 41,
+      "end": 44,
+      "label": "D7. Study and evaluation design"
+    },
+    {
+      "start": 45,
+      "end": 49,
+      "label": "D8. Evaluation outcomes"
+    },
+    {
+      "start": 50,
+      "end": 53,
+      "label": "D9. Safety and oversight"
+    },
+    {
+      "start": 54,
+      "end": 60,
+      "label": "Datasets"
+    },
+    {
+      "start": 61,
+      "end": 69,
+      "label": "Models and mechanisms"
+    },
+    {
+      "start": 70,
+      "end": 73,
+      "label": "Benchmarking"
+    }
+  ],
+  "binary_ranges": [
+    [
+      17,
+      20
+    ],
+    [
+      23,
+      23
+    ],
+    [
+      26,
+      28
+    ],
+    [
+      31,
+      31
+    ],
+    [
+      34,
+      34
+    ],
+    [
+      37,
+      39
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      46,
+      48
+    ],
+    [
+      51,
+      52
+    ]
+  ],
+  "source_rows": {
+    "1": 1,
+    "4": 5,
+    "5": 6,
+    "3": 8,
+    "2": 9,
+    "6": 10,
+    "7": 11,
+    "8": 12,
+    "9": 13,
+    "10": 14,
+    "11": 16,
+    "12": 21,
+    "13": 22,
+    "14": 24,
+    "15": 25,
+    "16": 29,
+    "17": 30,
+    "18": 32,
+    "19": 33,
+    "20": 35,
+    "21": 36,
+    "22": 40,
+    "23": 41,
+    "24": 44,
+    "25": 45,
+    "26": 49,
+    "27": 50,
+    "28": 53,
+    "39": 54,
+    "40": 55,
+    "41": 56,
+    "42": 57,
+    "43": 58,
+    "44": 59,
+    "45": 60,
+    "46": 61,
+    "47": 62,
+    "48": 63,
+    "49": 64,
+    "50": 65,
+    "51": 66,
+    "52": 67,
+    "53": 68,
+    "54": 69,
+    "55": 70,
+    "56": 71,
+    "57": 72,
+    "58": 73
+  },
+  "sheets": [
+    {
+      "name": "Sheet1",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "name": "Sheet2",
+      "start": 4,
+      "end": 8
+    }
+  ],
+  "merges": [
+    "C4:D4",
+    "C5:D5",
+    "C6:D6",
+    "A2:C2",
+    "C7:D7",
+    "C8:D8",
+    "C9:D9",
+    "C10:D10",
+    "C11:D11",
+    "C12:D12",
+    "C13:D13",
+    "C14:D14",
+    "C15:D15",
+    "C16:D16",
+    "C17:D17",
+    "C18:D18",
+    "C19:D19",
+    "C20:D20",
+    "C21:D21",
+    "C22:D22",
+    "C23:D23",
+    "C24:D24",
+    "C25:D25",
+    "C26:D26",
+    "C27:D27",
+    "C28:D28",
+    "C29:D29",
+    "C30:D30",
+    "C31:D31",
+    "C32:D32",
+    "C33:D33",
+    "C34:D34",
+    "C35:D35",
+    "C36:D36",
+    "C37:D37",
+    "C38:D38",
+    "C39:D39",
+    "C40:D40",
+    "C41:D41",
+    "C42:D42",
+    "C43:D43",
+    "C44:D44",
+    "C45:D45",
+    "C46:D46",
+    "C47:D47",
+    "C48:D48",
+    "C49:D49",
+    "C50:D50",
+    "C51:D51",
+    "C52:D52",
+    "C53:D53",
+    "C54:D54",
+    "C55:D55",
+    "C56:D56",
+    "C57:D57",
+    "C58:D58",
+    "C59:D59",
+    "C60:D60",
+    "C61:D61",
+    "C62:D62",
+    "C63:D63",
+    "C64:D64",
+    "C65:D65",
+    "C66:D66",
+    "C67:D67",
+    "C68:D68",
+    "C69:D69",
+    "C70:D70",
+    "C71:D71",
+    "C72:D72",
+    "C73:D73",
+    "A7:A15",
+    "A16:A29",
+    "A30:A40",
+    "A41:A53",
+    "A54:A60",
+    "A61:A69",
+    "A70:A73",
+    "B7:B15",
+    "B16:B21",
+    "B22:B24",
+    "B25:B29",
+    "B30:B32",
+    "B33:B35",
+    "B36:B40",
+    "B41:B44",
+    "B45:B49",
+    "B50:B53",
+    "B54:B60",
+    "B61:B69",
+    "B70:B73"
+  ]
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "file": "Full_taxonomy.xlsx",
+    "original_file": "Full_taxonomy_40.xlsx",
+    "hyperlinks_relocated": 80,
+    "changed_package_entries": [
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet3.xml.rels"
+    ],
+    "all_other_package_entries_identical": true,
+    "original_sha256": "c5922547a45bc4634324fbddd50c97884d5eb69616fc7aeb1cdecafd07efe8a3",
+    "relocated_sha256": "6b586bf2d9b9d815155278f58110469e402782802973135520af6b829f177aa9"
+  },
+  {
+    "file": "Full_taxonomy_Form.xlsx",
+    "original_file": "Full_taxonomy_40_Form.xlsx",
+    "hyperlinks_relocated": 40,
+    "changed_package_entries": [
+      "xl/worksheets/_rels/sheet1.xml.rels"
+    ],
+    "all_other_package_entries_identical": true,
+    "original_sha256": "a4c70d4cf079a7699dc61b4667f70317bafc064f42ec402a87c39ad1a46e1cf6",
+    "relocated_sha256": "0e193046b3096ca6afe32be8030c517d3a48187a2acc70d4448ad4b049de1885"
+  }
+]

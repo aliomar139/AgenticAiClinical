@@ -1,0 +1,42 @@
+[
+  {
+    "old": "Agentic_AI_Clinical\\research",
+    "new": "docs\\research",
+    "files_verified_unchanged_at_move": 22
+  },
+  {
+    "old": "Agentic_AI_Clinical\\manuscript",
+    "new": "docs\\manuscript",
+    "files_verified_unchanged_at_move": 2
+  },
+  {
+    "old": "Agentic_AI_Clinical\\tools\\reorganize_repository.py",
+    "new": "archive\\2026-11-27_requested_layout\\previous_reorganization.py",
+    "files_verified_unchanged_at_move": 1
+  },
+  {
+    "old": "Agentic_AI_Clinical\\tools",
+    "new": "tools",
+    "files_verified_unchanged_at_move": 3
+  },
+  {
+    "old": "Agentic_AI_Clinical\\Review_papers",
+    "new": "Agentic_AI_Clinical\\Paper\\SLRs",
+    "files_verified_unchanged_at_move": 28
+  },
+  {
+    "old": "Agentic_AI_Clinical\\submission\\README.md",
+    "new": "docs\\Submission_Baseline.md",
+    "files_verified_unchanged_at_move": 1
+  },
+  {
+    "old": "Agentic_AI_Clinical\\submission\\Full_taxonomy_40.xlsx",
+    "new": "Agentic_AI_Clinical\\Research_papers\\Full_taxonomy_40.xlsx",
+    "files_verified_unchanged_at_move": 1
+  },
+  {
+    "old": "Agentic_AI_Clinical\\submission\\Full_taxonomy_40_Form.xlsx",
+    "new": "Agentic_AI_Clinical\\Research_papers\\Full_taxonomy_40_Form.xlsx",
+    "files_verified_unchanged_at_move": 1
+  }
+]

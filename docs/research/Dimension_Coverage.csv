@@ -1,0 +1,15 @@
+﻿dimension,name,scope,classified_reports,total_reports,observed_categories
+D1,Clinical purpose and users,Core,40,40,10
+D2,Clinical input data,Core,40,40,6
+D3,Outputs and interaction,Core,40,40,8
+D4,LLM model and knowledge,Core,40,40,3
+D5,System and agent design,Core,40,40,6
+D6,Clinical integration and use,Core,40,40,4
+D7,Study and evaluation design,Core,40,40,3
+D8,Evaluation outcomes,Core,40,40,4
+D9,Safety and oversight,Core,30,40,2
+D10,Clinical meaning preservation,Candidate for reassessment,4,40,2
+D11,Human-AI error complementarity,Candidate for reassessment,0,40,0
+D12,Model-provider diversity,Candidate for reassessment,2,40,1
+D13,Scoring-method dependence,Candidate for reassessment,2,40,2
+D14,Evaluator-context dependence,Candidate for reassessment,0,40,0

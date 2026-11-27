@@ -1,0 +1,24 @@
+{
+  "restored_existing_artifacts": [
+    {
+      "source": "archive\\2026-11-27_before_next_phase\\Agentic_AI_Clinical\\Taxonomy_By_Category.xlsx",
+      "file": "Agentic_AI_Clinical\\Taxonomy_By_Category.xlsx",
+      "sha256": "2463389e178e8310e00b3c7c1cd20656d5b118491edf59fb712b99b9fa5dbfb4"
+    },
+    {
+      "source": "archive\\2026-11-27_before_next_phase\\Agentic_AI_Clinical\\Prisma.pdf",
+      "file": "Agentic_AI_Clinical\\Prisma.pdf",
+      "sha256": "aade700574ad83a28fc21cb6ca3521721132f9d04f6650b68abed27ec4628691"
+    },
+    {
+      "source": "archive\\2026-11-27_before_next_phase\\Agentic_AI_Clinical\\paper\\paper.docx",
+      "file": "Agentic_AI_Clinical\\paper\\paper.docx",
+      "sha256": "56693f8fcc0e04c42593e6041da3f490c1a5305d2bb2a4a6c10e4e120fff3304"
+    }
+  ],
+  "primary_pdf_library": 85,
+  "selected_reports": 40,
+  "additional_sources_restored": 45,
+  "title_file_restored_unchanged": true,
+  "note": "Workbook PDF hyperlinks require a location-only repair."
+}

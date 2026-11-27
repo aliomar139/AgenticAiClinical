@@ -1,0 +1,11 @@
+Proposed claim,Current evidence,Status,Required before paper
+The comparative corpus contains forty reports,Submitted Registry and Selected_Reports_40.csv,Supported as report count,Verify cohort and independent-study linkage
+The project baseline has nine core dimensions,Project_Scope.json and project owner decision,Agreed project scope,Freeze revised codebook before results
+D3 requires clearer separation from clinical purpose,D1_D3_Cross_Tab.csv and taxonomy_audit.json plus source pilot,Supported as descriptive coding concern,Complete revised-field pilot and full source verification
+D9 is coded with qualifying information for thirty of forty reports,Dimension_Coverage.csv and submitted Full taxonomy row 27,Supported as current extraction count,Verify source evidence; do not infer absence for ten Not Reported records
+D10-D14 are validated additions to the taxonomy,Current candidate coding is sparse or absent,Unsupported,Review constructs and sources; document adoption merge gap or retirement decision
+Multiple providers improve agent performance,Two mixed-provider records do not isolate provider effect,Unsupported,Require controlled comparison with relevant confounders addressed
+Agentic systems improve patient outcomes,Current categories mix technical and process evidence,Not established by this audit,Use outcome-specific source evidence and appropriate comparators before any such claim
+The forty reports are the strongest or highest-quality studies,Selection uses available extraction information,Unsupported quality claim,Report information-rich selection and conduct design-appropriate appraisal
+The final dimensions are novel relative to existing reviews,Review_Comparison_Worklist.csv is pending,Not established,Read and map frameworks with page evidence before asserting novelty
+The review excludes forty-five otherwise eligible reports for scientific reasons,Forty are selected from the earlier eighty-five extraction pool,Unsupported exclusion claim,Reconcile selection and screening methods without inventing exclusion decisions

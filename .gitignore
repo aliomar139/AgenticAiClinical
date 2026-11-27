@@ -1,15 +1,4 @@
-# Preserved local checkpoints and archives. Never edit during repository cleanup.
-/version_pre_edit/
-/AgenticAiClinical_Archive/
-/archive/
-[Aa]rchive/
-[Aa]rchives/
-*_[Aa]rchive/
-*_[Aa]rchives/
-
-# PDFs outside Agentic_AI_Clinical stay local; the exception is at the end.
-# Other large source documents and rendered figures stay outside Git.
-# Keep indexes, checksums, editable SVGs, workbooks and generators in Git.
+# Historical binary sources remain local; active PDFs are included below.
 *.[pP][dD][fF]
 *.png
 *.PNG
@@ -22,23 +11,25 @@
 *.[gG][zZ]
 *.[bB][zZ]2
 *.[xX][zZ]
+!/Agentic_AI_Clinical/Research_papers/*.pdf
+!/Agentic_AI_Clinical/paper/SLRs/*.pdf
+!/Agentic_AI_Clinical/Prisma.pdf
 
-# Local full-text notes, handoff instructions and scratch exports.
-/paper-notes/
-/HANDOFF.md
-/Prompt.md
-/outputs/
-/tmp/
-/output/
-
-# Dated research records remain tracked; backups and rendering caches do not.
-/working/**/backup/
-/working/**/pdf_text/
-/working/**/source_text/
-/working/**/retrieval/
-/working/**/artifact_edits/
-/working/**/previews/
-/working/**/*_roundtrip.xlsx
+# Frozen local checkpoints and historical scratch material.
+/archive/local_snapshots/
+/archive/2026-11-27_before_next_phase/tmp/
+/archive/2026-11-27_before_next_phase/outputs/
+/archive/2026-11-27_before_next_phase/paper-notes/
+/archive/2026-11-27_before_next_phase/Prompt.md
+**/backup/
+**/pdf_text/
+**/source_text/
+**/source_checks/
+**/retrieval/
+**/artifact_edits/
+**/previews/
+**/*_roundtrip.xlsx
+**/carbon_values.xlsx
 
 # Agent settings, credentials and editor state.
 /.agents/
@@ -50,7 +41,7 @@
 .env.*
 !.env.example
 
-# Dependencies, generated inspection output and tool caches.
+# Dependencies, inspection output and caches.
 node_modules/
 .venv/
 venv/
@@ -64,7 +55,10 @@ __pycache__/
 *.inspect.ndjson
 *.log
 
-# Temporary and Office lock files.
+# Scratch output and Office lock files.
+/tmp/
+/output/
+/outputs/
 ~$*
 *.tmp
 *.temp
@@ -74,9 +68,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 [Dd]esktop.ini
-
-# Track the complete submission package, including PDFs and other binary files.
-# Re-include directories too so broader rules cannot hide their contents.
-!/Agentic_AI_Clinical/
-!/Agentic_AI_Clinical/**/
-!/Agentic_AI_Clinical/**

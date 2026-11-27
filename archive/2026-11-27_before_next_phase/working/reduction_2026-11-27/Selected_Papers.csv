@@ -1,0 +1,9 @@
+﻿paper_id,title,task,populated_fields,missing_fields
+P82,An autonomous agentic workflow for clinical detection of cognitive concerns using large language models,Risk and clinical prediction,16,Memory; Human control
+P69,WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis,Diagnostic reasoning,16,Train / validation / test; External validation
+P20,Towards conversational artificial intelligence for disease management,Treatment recommendation,15,Collection; External validation; Memory
+P8,CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study,Treatment recommendation,14,Train / validation / test; Author rationale; Planning; Memory
+P86,Chatbot To Help Patients Understand Their Health,Patient education and support,14,Collection; External validation; Author rationale; Tools
+P18,Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care,Diagnostic reasoning,14,Train / validation / test; Preprocessing; External validation; Memory
+P110,Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission,Risk and clinical prediction,13,Collection; External validation; Collaboration; Human control; Privacy and safety
+P91,A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study,Patient education and support,13,External validation; Author rationale; Memory; Human control; Compute

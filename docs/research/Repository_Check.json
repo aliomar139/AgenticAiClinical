@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "result": "PASS",
+  "selected_reports": 40,
+  "source_library_reports": 85,
+  "background_reviews": 27,
+  "source_pdf_checksums_verified": 112,
+  "pdf_hyperlinks_resolved": 1310,
+  "taxonomy_binary_cells_consistent": 2680,
+  "local_document_links_resolved": 79,
+  "relocated_tracked_files_found_in_manifest": 256,
+  "original_workbook_non_relationship_entries_unchanged": true,
+  "pending": [
+    "Full source verification",
+    "Independent coding review",
+    "Native Excel recalculation",
+    "D3 codebook revision",
+    "D10-D14 reassessment",
+    "Manuscript drafting"
+  ]
+}

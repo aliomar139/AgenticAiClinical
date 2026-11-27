@@ -1,0 +1,16 @@
+# Preserved project history
+
+The active work is in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). This archive preserves the project before reorientation on 27 November 2026.
+
+- [2026-11-27_before_next_phase](2026-11-27_before_next_phase): prior numbered folders, scripts, research records, earlier workbooks, original larger PDF libraries, and the old manuscript. Paths below this folder mirror their former repository paths.
+- `local_snapshots/`: the earlier `AgenticAiClinical_Archive` and `version_pre_edit` folders, relocated intact. These large local checkpoints remain ignored by Git.
+- [Move_Manifest.csv](Move_Manifest.csv): old and new locations, file sizes, SHA-256 checksums, and recorded junctions.
+- [reorganization_state.json](reorganization_state.json): completed move plan and source-copy records.
+
+The cleanup verified 5,984 entries across 41 moves, with no unreadable entries. Junctions were recorded without traversing their targets. The 40 active primary PDFs and 27 active review PDFs were copied from archived libraries and verified against their source checksums. Submitted workbooks were copied here before their hyperlinks were relocated.
+
+Previous reductions to eight or forty reports, earlier 85-report taxonomies, the PRISMA figure, and the old manuscript are historical artifacts. Their presence does not make them current results. The old manuscript is [paper.docx](2026-11-27_before_next_phase/Agentic_AI_Clinical/paper/paper.docx).
+
+The later requested SLR layout is recorded in [2026-11-27_requested_layout](2026-11-27_requested_layout/). Supporting plans and audits moved to root-level docs, and tools moved to the repository root. The original category workbook, PRISMA, manuscript, source-title file, and complete 85-PDF library were restored to the active project without changing their content. The accepted full taxonomy and form remain the selected forty-report versions. Their PDF hyperlinks were adjusted for their new locations.
+
+Nothing was intentionally deleted. Archived tools may depend on their historical layout and should not be run against the active submission without review. Large PDFs outside the active project, old caches, and local checkpoints remain local under the ignore rules; archiving is not a remote backup or a Git commit.

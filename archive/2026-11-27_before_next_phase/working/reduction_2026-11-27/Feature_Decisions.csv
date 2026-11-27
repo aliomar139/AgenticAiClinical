@@ -1,0 +1,71 @@
+﻿feature_id,dimension,feature,full_yes,full_unknown,selected_yes,selected_unknown,decision
+F01,D1,Documentation and report quality,8,0,0,0,Supplement: fewer than 9 of 85 reports
+F02,D1,Treatment recommendation,12,0,2,0,Retain in focused comparison
+F03,D1,Diagnostic reasoning,16,0,2,0,Retain in focused comparison
+F04,D1,Risk and clinical prediction,14,0,2,0,Retain in focused comparison
+F05,D1,Patient education and support,12,0,2,0,Retain in focused comparison
+F06,D1,Clinical queries and calculations,7,0,0,0,Supplement: fewer than 9 of 85 reports
+F07,D1,Clinical trial matching,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F08,D1,Medication safety,3,0,0,0,Supplement: fewer than 9 of 85 reports
+F09,D1,Radiotherapy planning,4,0,0,0,Supplement: fewer than 9 of 85 reports
+F10,D1,Workflow and imaging assistance,5,0,0,0,Supplement: fewer than 9 of 85 reports
+F11,D1,Clinical information extraction,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F12,D2,Clinical text and tables,20,0,0,0,Supplement: outside shared profile or fewer than 2 selected examples
+F13,D2,Images and structured clinical data,6,0,0,0,Supplement: fewer than 9 of 85 reports
+F14,D2,Clinical text,40,0,8,0,Retain in focused comparison
+F15,D2,Structured clinical data,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F16,D2,Images and clinical text,11,0,0,0,Supplement: outside shared profile or fewer than 2 selected examples
+F17,D2,Voice and clinical text,3,0,0,0,Supplement: fewer than 9 of 85 reports
+F18,D2,"Clinical text, phenotypes and genetics",1,0,0,0,Supplement: fewer than 9 of 85 reports
+F19,D2,Clinical text and microbiome tables,1,0,0,0,Supplement: fewer than 9 of 85 reports
+F20,D2,Clinical text and numbers,1,0,0,0,Supplement: fewer than 9 of 85 reports
+F21,D3,"Evidence answer, query or calculation",7,0,0,0,Supplement: fewer than 9 of 85 reports
+F22,D3,Clinical report or summary,7,0,0,0,Supplement: fewer than 9 of 85 reports
+F23,D3,Diagnostic or management decision,31,0,4,0,Retain in focused comparison
+F24,D3,Risk score or classification,14,0,2,0,Retain in focused comparison
+F25,D3,Clinical dialogue,11,0,2,0,Retain in focused comparison
+F26,D3,Structured eligibility result,1,0,0,0,Supplement: fewer than 9 of 85 reports
+F27,D3,Patient education material,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F28,D3,Executable treatment plan,4,0,0,0,Supplement: fewer than 9 of 85 reports
+F29,D3,Imaging assessment or QA,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F30,D3,Structured clinical information,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F31,D3,Quality rating,1,0,0,0,Supplement: fewer than 9 of 85 reports
+F32,D3,Workflow assessment or recommendation,1,0,0,0,Supplement: fewer than 9 of 85 reports
+F33,D3,Executable query or code,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F34,D4,LLM workflow,54,0,8,0,Retain in focused comparison
+F35,D4,LLM plus specialized models,25,0,0,0,Supplement: outside shared profile or fewer than 2 selected examples
+F36,D4,Neuro-symbolic workflow,6,0,0,0,Supplement: fewer than 9 of 85 reports
+F37,D5,Single tool-using agent,22,0,0,0,Supplement: outside shared profile or fewer than 2 selected examples
+F38,D5,Role-staged team,36,0,8,0,Retain in focused comparison
+F39,D5,Dynamic team,16,0,0,0,Supplement: outside shared profile or fewer than 2 selected examples
+F40,D5,Single conversational agent,3,0,0,0,Supplement: fewer than 9 of 85 reports
+F41,D5,Hybrid symbolic team,6,0,0,0,Supplement: fewer than 9 of 85 reports
+F42,D5,Architecture incompletely reported,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F43,D6,Retrospective evaluation,45,0,3,0,Retain in focused comparison
+F44,D6,Clinician case evaluation,26,0,3,0,Retain in focused comparison
+F45,D6,Prospective silent evaluation,2,0,0,0,Supplement: fewer than 9 of 85 reports
+F46,D6,Clinical practice,12,0,2,0,Retain in focused comparison
+F47,D7,Real clinical sources,49,0,2,0,Retain in focused comparison
+F48,D7,Clinician-evaluated constructed cases,12,0,1,0,Supplement: outside shared profile or fewer than 2 selected examples
+F49,D7,Real and constructed sources,23,0,5,0,Retain in focused comparison
+F50,D7,Clinical question and knowledge corpora,1,0,0,0,Supplement: fewer than 9 of 85 reports
+F51,D8,Mixed technical and clinical-process endpoints,30,0,3,0,Retain in focused comparison
+F52,D8,Human-rated quality and technical metrics,15,0,2,0,Retain in focused comparison
+F53,D8,Technical correctness,35,0,2,0,Retain in focused comparison
+F54,D8,"Workflow, usability or engagement",5,0,1,0,Supplement: fewer than 9 of 85 reports
+F55,D9,Safety or error outcomes measured,38,18,4,1,Retain in focused comparison
+F56,D9,Safeguards described,29,18,3,1,Retain in focused comparison
+F57,D10,Quantitative meaning-error analysis,2,77,0,8,Supplement: fewer than 9 of 85 reports
+F58,D10,Preservation mechanism described,2,77,0,8,Supplement: fewer than 9 of 85 reports
+F59,D10,Preservation limitation discussed,2,77,0,8,Supplement: fewer than 9 of 85 reports
+F60,D10,Qualitative preservation examples,1,77,0,8,Supplement: fewer than 9 of 85 reports
+F61,D10,Qualitative meaning-error analysis,1,77,0,8,Supplement: fewer than 9 of 85 reports
+F62,D11,Qualifying paired error partition,0,85,0,8,Supplement: fewer than 9 of 85 reports
+F63,D12,"Mixed-provider design, effect not isolated",5,80,0,8,Supplement: fewer than 9 of 85 reports
+F64,D12,Qualifying controlled diversity test,0,80,0,8,Supplement: fewer than 9 of 85 reports
+F65,D13,Paired scoring comparison,1,78,0,7,Supplement: fewer than 9 of 85 reports
+F66,D13,Alternative matching rules compared,1,78,0,7,Supplement: fewer than 9 of 85 reports
+F67,D13,Reference-label re-adjudication,1,78,1,7,Supplement: fewer than 9 of 85 reports
+F68,D13,Judge methods compared,3,78,0,7,Supplement: fewer than 9 of 85 reports
+F69,D13,Automated and expert ranking compared,1,78,0,7,Supplement: fewer than 9 of 85 reports
+F70,D14,Qualifying context comparison,0,85,0,8,Supplement: fewer than 9 of 85 reports

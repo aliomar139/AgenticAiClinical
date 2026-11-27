@@ -1,0 +1,14 @@
+[
+  {
+    "sheet": "Sheet1",
+    "valid_before": true,
+    "invalid_code_detected": true,
+    "valid_after_restore": true
+  },
+  {
+    "sheet": "Sheet2",
+    "valid_before": true,
+    "invalid_code_detected": true,
+    "valid_after_restore": true
+  }
+]

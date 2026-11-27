@@ -1,0 +1,259 @@
+{
+  "corpus_size": 40,
+  "core_dimensions": [
+    {
+      "dimension": "D1",
+      "name": "Clinical purpose and users",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 10,
+      "counts": {
+        "Documentation and report quality": 6,
+        "Treatment recommendation": 9,
+        "Diagnostic reasoning": 9,
+        "Risk and clinical prediction": 4,
+        "Patient education and support": 5,
+        "Clinical queries and calculations": 3,
+        "Clinical trial matching": 1,
+        "Medication safety": 1,
+        "Radiotherapy planning": 1,
+        "Workflow and imaging assistance": 1
+      }
+    },
+    {
+      "dimension": "D2",
+      "name": "Clinical input data",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 6,
+      "counts": {
+        "Clinical text and tables": 11,
+        "Images and structured clinical data": 3,
+        "Clinical text": 17,
+        "Structured clinical data": 2,
+        "Images and clinical text": 5,
+        "Voice and clinical text": 2
+      }
+    },
+    {
+      "dimension": "D3",
+      "name": "Outputs and interaction",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 8,
+      "counts": {
+        "Evidence answer, query or calculation": 4,
+        "Clinical report or summary": 5,
+        "Diagnostic or management decision": 19,
+        "Risk score or classification": 4,
+        "Clinical dialogue": 5,
+        "Structured eligibility result": 1,
+        "Executable treatment plan": 1,
+        "Workflow assessment or recommendation": 1
+      }
+    },
+    {
+      "dimension": "D4",
+      "name": "LLM model and knowledge",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 3,
+      "counts": {
+        "LLM workflow": 24,
+        "LLM plus specialized models": 12,
+        "Neuro-symbolic workflow": 4
+      }
+    },
+    {
+      "dimension": "D5",
+      "name": "System and agent design",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 6,
+      "counts": {
+        "Single tool-using agent": 12,
+        "Role-staged team": 13,
+        "Dynamic team": 7,
+        "Single conversational agent": 2,
+        "Hybrid symbolic team": 4,
+        "Architecture incompletely reported": 2
+      }
+    },
+    {
+      "dimension": "D6",
+      "name": "Clinical integration and use",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 4,
+      "counts": {
+        "Retrospective evaluation": 15,
+        "Clinician case evaluation": 13,
+        "Prospective silent evaluation": 2,
+        "Clinical practice": 10
+      }
+    },
+    {
+      "dimension": "D7",
+      "name": "Study and evaluation design",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 3,
+      "counts": {
+        "Real clinical sources": 28,
+        "Clinician-evaluated constructed cases": 4,
+        "Real and constructed sources": 8
+      }
+    },
+    {
+      "dimension": "D8",
+      "name": "Evaluation outcomes",
+      "scope": "Core",
+      "classified_reports": 40,
+      "total_reports": 40,
+      "observed_categories": 4,
+      "counts": {
+        "Mixed technical and clinical-process endpoints": 20,
+        "Human-rated quality and technical metrics": 6,
+        "Technical correctness": 11,
+        "Workflow, usability or engagement": 3
+      }
+    },
+    {
+      "dimension": "D9",
+      "name": "Safety and oversight",
+      "scope": "Core",
+      "classified_reports": 30,
+      "total_reports": 40,
+      "observed_categories": 2,
+      "counts": {
+        "Safety or error outcomes measured": 20,
+        "Safeguards described": 10,
+        "Not Reported": 10
+      }
+    }
+  ],
+  "candidate_dimensions": [
+    {
+      "dimension": "D10",
+      "name": "Clinical meaning preservation",
+      "scope": "Candidate for reassessment",
+      "classified_reports": 4,
+      "total_reports": 40,
+      "observed_categories": 2,
+      "counts": {
+        "Not Reported": 36,
+        "Quantitative meaning-error analysis": 2,
+        "Preservation mechanism described": 2
+      }
+    },
+    {
+      "dimension": "D11",
+      "name": "Human-AI error complementarity",
+      "scope": "Candidate for reassessment",
+      "classified_reports": 0,
+      "total_reports": 40,
+      "observed_categories": 0,
+      "counts": {
+        "Not Reported": 40
+      }
+    },
+    {
+      "dimension": "D12",
+      "name": "Model-provider diversity",
+      "scope": "Candidate for reassessment",
+      "classified_reports": 2,
+      "total_reports": 40,
+      "observed_categories": 1,
+      "counts": {
+        "Not Reported": 38,
+        "Mixed-provider design, effect not isolated": 2
+      }
+    },
+    {
+      "dimension": "D13",
+      "name": "Scoring-method dependence",
+      "scope": "Candidate for reassessment",
+      "classified_reports": 2,
+      "total_reports": 40,
+      "observed_categories": 2,
+      "counts": {
+        "Not Reported": 38,
+        "Paired scoring comparison": 1,
+        "Judge methods compared": 1
+      }
+    },
+    {
+      "dimension": "D14",
+      "name": "Evaluator-context dependence",
+      "scope": "Candidate for reassessment",
+      "classified_reports": 0,
+      "total_reports": 40,
+      "observed_categories": 0,
+      "counts": {
+        "Not Reported": 40
+      }
+    }
+  ],
+  "D3": {
+    "classified_reports": 40,
+    "total_reports": 40,
+    "observed_categories": 8,
+    "category_counts": {
+      "Evidence answer, query or calculation": 4,
+      "Clinical report or summary": 5,
+      "Diagnostic or management decision": 19,
+      "Risk score or classification": 4,
+      "Clinical dialogue": 5,
+      "Structured eligibility result": 1,
+      "Executable treatment plan": 1,
+      "Workflow assessment or recommendation": 1
+    },
+    "D1_to_D3_dominant_mapping_correct": 39,
+    "D1_to_D3_dominant_mapping_fraction": 0.975,
+    "D3_entropy_bits": 2.3236805022798186,
+    "D3_conditional_entropy_given_D1_bits": 0.09750336324725312,
+    "D3_information_explained_by_D1_fraction": 0.9580392557618871,
+    "notes_echo_output_label": 40,
+    "notes_include_clinical_task_template": 40,
+    "cross_tab": {
+      "Documentation and report quality": {
+        "Evidence answer, query or calculation": 1,
+        "Clinical report or summary": 5
+      },
+      "Treatment recommendation": {
+        "Diagnostic or management decision": 9
+      },
+      "Diagnostic reasoning": {
+        "Diagnostic or management decision": 9
+      },
+      "Risk and clinical prediction": {
+        "Risk score or classification": 4
+      },
+      "Patient education and support": {
+        "Clinical dialogue": 5
+      },
+      "Clinical queries and calculations": {
+        "Evidence answer, query or calculation": 3
+      },
+      "Clinical trial matching": {
+        "Structured eligibility result": 1
+      },
+      "Medication safety": {
+        "Diagnostic or management decision": 1
+      },
+      "Radiotherapy planning": {
+        "Executable treatment plan": 1
+      },
+      "Workflow and imaging assistance": {
+        "Workflow assessment or recommendation": 1
+      }
+    }
+  }
+}

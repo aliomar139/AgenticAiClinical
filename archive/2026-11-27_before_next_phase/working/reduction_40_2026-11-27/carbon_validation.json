@@ -1,0 +1,20 @@
+{
+  "sheets": [
+    "Sheet1",
+    "Sheet2"
+  ],
+  "reports_per_sheet": [
+    20,
+    20
+  ],
+  "source_cells_matched": 1920,
+  "binary_questions": 26,
+  "binary_cells": {
+    "Yes": 315,
+    "No": 707,
+    "Unsure": 18
+  },
+  "pdf_links": 80,
+  "all_column_checks": true,
+  "template_styles_preserved": true
+}

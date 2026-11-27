@@ -1,0 +1,11 @@
+Candidate,Origin,Current qualifying reports,Denominator,Potential overlap,Next check,Provisional disposition
+D10 Clinical meaning preservation,Submitted legacy dimension,4,40,D8 outcomes; D9 safety,Separate measured meaning errors from mechanisms and generic accuracy,Reassess as candidate; pilot first
+D11 Human-AI error complementarity,Submitted legacy dimension,0,40,D8 outcomes; D9 error analysis,Find paired case-level human-only AI-only and shared errors,Research-gap question pending source verification
+D12 Model-provider diversity,Submitted legacy dimension,2,40,D4 model roles; D5 architecture,Separate mixed composition from a controlled provider-diversity effect,Consider composition subfeature; no isolated effect established
+D13 Scoring-method dependence,Submitted legacy dimension,2,40,D7 evaluation methods; D8 outcomes,Verify same-output scoring comparison and impact on conclusions,Reassess as candidate; pilot first
+D14 Evaluator-context dependence,Submitted legacy dimension,0,40,D7 evaluation design; D8 human ratings,Require tested context explanation rather than rater disagreement,Research-gap question pending source verification
+Clinical personalization and patient-specific reasoning,Archived proposal,,,D1 purpose; D3 output; D5 design,Distinguish patient input from evaluated personalization and test unique construct,Unadopted idea; counts not extracted
+Uncertainty and calibration,Archived proposal,,,D8 outcomes; D9 safety,Distinguish confidence statements from evaluated calibration or uncertainty handling,Unadopted idea; counts not extracted
+Temporal robustness and model drift,Archived proposal,,,D7 validation; D9 safety,Require temporal evaluation or monitored change rather than update plans,Unadopted idea; counts not extracted
+Clinical counterfactual reasoning,Archived proposal,,,D5 reasoning design; D8 evaluation,Define counterfactual task and source-verifiable evaluation,Unadopted idea; counts not extracted
+Memory reliability and longitudinal integrity,Archived proposal,,,D5 memory; D10 meaning preservation,Separate storage from evaluated longitudinal consistency and memory failure,Unadopted idea; counts not extracted

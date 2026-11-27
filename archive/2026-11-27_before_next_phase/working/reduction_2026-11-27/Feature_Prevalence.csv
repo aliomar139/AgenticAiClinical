@@ -1,0 +1,71 @@
+﻿feature_id,dimension,feature,full_yes,full_no,full_unknown,prevalence,decision,original_row
+F01,D1,Documentation and report quality,8,77,0,0.09411764705882353,Keep in supplementary extraction,17
+F02,D1,Treatment recommendation,12,73,0,0.1411764705882353,Core comparison,18
+F03,D1,Diagnostic reasoning,16,69,0,0.18823529411764706,Core comparison,19
+F04,D1,Risk and clinical prediction,14,71,0,0.16470588235294117,Core comparison,20
+F05,D1,Patient education and support,12,73,0,0.1411764705882353,Core comparison,21
+F06,D1,Clinical queries and calculations,7,78,0,0.08235294117647059,Keep in supplementary extraction,22
+F07,D1,Clinical trial matching,2,83,0,0.023529411764705882,Keep in supplementary extraction,23
+F08,D1,Medication safety,3,82,0,0.03529411764705882,Keep in supplementary extraction,24
+F09,D1,Radiotherapy planning,4,81,0,0.047058823529411764,Keep in supplementary extraction,25
+F10,D1,Workflow and imaging assistance,5,80,0,0.058823529411764705,Keep in supplementary extraction,26
+F11,D1,Clinical information extraction,2,83,0,0.023529411764705882,Keep in supplementary extraction,27
+F12,D2,Clinical text and tables,20,65,0,0.23529411764705882,Core comparison,30
+F13,D2,Images and structured clinical data,6,79,0,0.07058823529411765,Keep in supplementary extraction,31
+F14,D2,Clinical text,40,45,0,0.47058823529411764,Core comparison,32
+F15,D2,Structured clinical data,2,83,0,0.023529411764705882,Keep in supplementary extraction,33
+F16,D2,Images and clinical text,11,74,0,0.12941176470588237,Core comparison,34
+F17,D2,Voice and clinical text,3,82,0,0.03529411764705882,Keep in supplementary extraction,35
+F18,D2,"Clinical text, phenotypes and genetics",1,84,0,0.011764705882352941,Keep in supplementary extraction,36
+F19,D2,Clinical text and microbiome tables,1,84,0,0.011764705882352941,Keep in supplementary extraction,37
+F20,D2,Clinical text and numbers,1,84,0,0.011764705882352941,Keep in supplementary extraction,38
+F21,D3,"Evidence answer, query or calculation",7,78,0,0.08235294117647059,Keep in supplementary extraction,41
+F22,D3,Clinical report or summary,7,78,0,0.08235294117647059,Keep in supplementary extraction,42
+F23,D3,Diagnostic or management decision,31,54,0,0.36470588235294116,Core comparison,43
+F24,D3,Risk score or classification,14,71,0,0.16470588235294117,Core comparison,44
+F25,D3,Clinical dialogue,11,74,0,0.12941176470588237,Core comparison,45
+F26,D3,Structured eligibility result,1,84,0,0.011764705882352941,Keep in supplementary extraction,46
+F27,D3,Patient education material,2,83,0,0.023529411764705882,Keep in supplementary extraction,47
+F28,D3,Executable treatment plan,4,81,0,0.047058823529411764,Keep in supplementary extraction,48
+F29,D3,Imaging assessment or QA,2,83,0,0.023529411764705882,Keep in supplementary extraction,49
+F30,D3,Structured clinical information,2,83,0,0.023529411764705882,Keep in supplementary extraction,50
+F31,D3,Quality rating,1,84,0,0.011764705882352941,Keep in supplementary extraction,51
+F32,D3,Workflow assessment or recommendation,1,84,0,0.011764705882352941,Keep in supplementary extraction,52
+F33,D3,Executable query or code,2,83,0,0.023529411764705882,Keep in supplementary extraction,53
+F34,D4,LLM workflow,54,31,0,0.6352941176470588,Core comparison,56
+F35,D4,LLM plus specialized models,25,60,0,0.29411764705882354,Core comparison,57
+F36,D4,Neuro-symbolic workflow,6,79,0,0.07058823529411765,Keep in supplementary extraction,58
+F37,D5,Single tool-using agent,22,63,0,0.25882352941176473,Core comparison,61
+F38,D5,Role-staged team,36,49,0,0.4235294117647059,Core comparison,62
+F39,D5,Dynamic team,16,69,0,0.18823529411764706,Core comparison,63
+F40,D5,Single conversational agent,3,82,0,0.03529411764705882,Keep in supplementary extraction,64
+F41,D5,Hybrid symbolic team,6,79,0,0.07058823529411765,Keep in supplementary extraction,65
+F42,D5,Architecture incompletely reported,2,83,0,0.023529411764705882,Keep in supplementary extraction,66
+F43,D6,Retrospective evaluation,45,40,0,0.5294117647058824,Core comparison,69
+F44,D6,Clinician case evaluation,26,59,0,0.3058823529411765,Core comparison,70
+F45,D6,Prospective silent evaluation,2,83,0,0.023529411764705882,Keep in supplementary extraction,71
+F46,D6,Clinical practice,12,73,0,0.1411764705882353,Core comparison,72
+F47,D7,Real clinical sources,49,36,0,0.5764705882352941,Core comparison,75
+F48,D7,Clinician-evaluated constructed cases,12,73,0,0.1411764705882353,Core comparison,76
+F49,D7,Real and constructed sources,23,62,0,0.27058823529411763,Core comparison,77
+F50,D7,Clinical question and knowledge corpora,1,84,0,0.011764705882352941,Keep in supplementary extraction,78
+F51,D8,Mixed technical and clinical-process endpoints,30,55,0,0.35294117647058826,Core comparison,81
+F52,D8,Human-rated quality and technical metrics,15,70,0,0.17647058823529413,Core comparison,82
+F53,D8,Technical correctness,35,50,0,0.4117647058823529,Core comparison,83
+F54,D8,"Workflow, usability or engagement",5,80,0,0.058823529411764705,Keep in supplementary extraction,84
+F55,D9,Safety or error outcomes measured,38,29,18,0.4470588235294118,Core comparison,87
+F56,D9,Safeguards described,29,38,18,0.3411764705882353,Core comparison,88
+F57,D10,Quantitative meaning-error analysis,2,6,77,0.023529411764705882,Keep in supplementary extraction,91
+F58,D10,Preservation mechanism described,2,6,77,0.023529411764705882,Keep in supplementary extraction,92
+F59,D10,Preservation limitation discussed,2,6,77,0.023529411764705882,Keep in supplementary extraction,93
+F60,D10,Qualitative preservation examples,1,7,77,0.011764705882352941,Keep in supplementary extraction,94
+F61,D10,Qualitative meaning-error analysis,1,7,77,0.011764705882352941,Keep in supplementary extraction,95
+F62,D11,Qualifying paired error partition,0,0,85,0.0,Keep in supplementary extraction,98
+F63,D12,"Mixed-provider design, effect not isolated",5,0,80,0.058823529411764705,Keep in supplementary extraction,101
+F64,D12,Qualifying controlled diversity test,0,5,80,0.0,Keep in supplementary extraction,102
+F65,D13,Paired scoring comparison,1,6,78,0.011764705882352941,Keep in supplementary extraction,105
+F66,D13,Alternative matching rules compared,1,6,78,0.011764705882352941,Keep in supplementary extraction,106
+F67,D13,Reference-label re-adjudication,1,6,78,0.011764705882352941,Keep in supplementary extraction,107
+F68,D13,Judge methods compared,3,4,78,0.03529411764705882,Keep in supplementary extraction,108
+F69,D13,Automated and expert ranking compared,1,6,78,0.011764705882352941,Keep in supplementary extraction,109
+F70,D14,Qualifying context comparison,0,0,85,0.0,Keep in supplementary extraction,112

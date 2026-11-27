@@ -1,0 +1,13 @@
+{
+  "decision_date": "2026-11-27",
+  "baseline": "Submitted 40-report taxonomy",
+  "report_count": 40,
+  "prior_extraction_pool": 85,
+  "core_dimensions": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9"],
+  "legacy_candidates": ["D10", "D11", "D12", "D13", "D14"],
+  "new_dimensions_adopted": [],
+  "submission_scientific_codes_changed_during_cleanup": false,
+  "source_verification": "Pending complete 40-report review",
+  "independent_coding_review": "Pending",
+  "manuscript": "Preparation outline; previous manuscript archived"
+}
