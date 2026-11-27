@@ -1,0 +1,50 @@
+[
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "range": "A1:G6",
+    "image": "previews/Included_Studies_and_Taxonomy_Included_studies__85_.png"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Taxonomy (14 dimensions)",
+    "range": "A1:F5",
+    "image": "previews/Included_Studies_and_Taxonomy_Taxonomy__14_dimensions_.png"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "New dimensions D10-D14",
+    "range": "A1:C6",
+    "image": "previews/Included_Studies_and_Taxonomy_New_dimensions_D10_D14.png"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "range": "B1:G10",
+    "image": "previews/Study_Feature_Extraction_38_Extraction.png"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "How to fill",
+    "range": "A1:B8",
+    "image": "previews/Study_Feature_Extraction_38_How_to_fill.png"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Category matrix (85)",
+    "range": "A1:G7",
+    "image": "previews/Study_Taxonomy_Matrix_38_Category_matrix__85_.png"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "range": "A1:E6",
+    "image": "previews/Study_Taxonomy_Matrix_38_Papers.png"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "range": "A1:J8",
+    "image": "previews/Included_Paper_PDF_Links_38_85_included_reports.png"
+  }
+]

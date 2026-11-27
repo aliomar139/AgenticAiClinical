@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import re
+import sys
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
@@ -15,6 +16,8 @@ import openpyxl
 
 ROOT = Path(__file__).resolve().parents[2]
 WORK = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / 'scripts'))
+from historical_sources import historical_source
 
 
 def rows(path):
@@ -126,6 +129,14 @@ def main():
             for rel, value in baseline.items():
                 if digest(ROOT / rel) == value:
                     continue
+                if name == 'completed_artifact_hashes.json':
+                    frozen = historical_source(ROOT / rel)
+                    if frozen != ROOT / rel:
+                        assert digest(frozen) == value, rel
+                        refresh = json.loads((ROOT / 'working/legacy_refresh_2026-11-27/refresh_manifest.json').read_text(encoding='utf-8'))
+                        entry = next(r for r in refresh if r['path'] == rel)
+                        assert digest(ROOT / rel) == entry['updated_sha256'], rel
+                        continue
                 # Phase 6 changes only PDF relationship targets for standalone packaging.
                 changes_path = ROOT / 'working/phase5_6_2026-11-27/Workbook_Link_Changes.json'
                 assert changes_path.is_file(), rel

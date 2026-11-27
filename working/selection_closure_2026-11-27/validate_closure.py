@@ -5,6 +5,8 @@ from zipfile import ZipFile
 from collections import Counter
 import openpyxl
 ROOT=Path(__file__).resolve().parents[2];WORK=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT/'scripts'))
+from historical_sources import historical_source
 def rows(p):return list(csv.DictReader(p.open(encoding='utf-8-sig',newline='')))
 closed=rows(WORK/'Closed_Reports.csv');assert len(closed)==len({r['source_id'] for r in closed})==132
 assert Counter(r['closure_code'] for r in closed)=={'C1':104,'C2':28}
@@ -29,7 +31,7 @@ if packaging_manifest.exists():
     assert package_check.workbook_preservation()==1360
     packaging={r['workbook']:r for r in json.loads(packaging_manifest.read_text(encoding='utf-8'))}
 for rel,change in patches.items():
-    f=ROOT/rel;before=WORK/'backup'/rel
+    f=historical_source(ROOT/rel);before=WORK/'backup'/rel
     old=openpyxl.load_workbook(before,data_only=False);new=openpyxl.load_workbook(f,data_only=False);cache=openpyxl.load_workbook(f,data_only=True)
     assert old.sheetnames==new.sheetnames
     with ZipFile(before) as z1,ZipFile(f) as z2:

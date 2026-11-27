@@ -1,0 +1,3530 @@
+[
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G3",
+    "target": "../Agentic_AI_Clinical/Research_papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G4",
+    "target": "../Agentic_AI_Clinical/Research_papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G5",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G6",
+    "target": "../Agentic_AI_Clinical/Research_papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G7",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G8",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G9",
+    "target": "../Agentic_AI_Clinical/Research_papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G10",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G11",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G12",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G13",
+    "target": "../Agentic_AI_Clinical/Research_papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G14",
+    "target": "../Agentic_AI_Clinical/Research_papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G15",
+    "target": "../Agentic_AI_Clinical/Research_papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G16",
+    "target": "../Agentic_AI_Clinical/Research_papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G17",
+    "target": "../Agentic_AI_Clinical/Research_papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G18",
+    "target": "../Agentic_AI_Clinical/Research_papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G19",
+    "target": "../Agentic_AI_Clinical/Research_papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G20",
+    "target": "../Agentic_AI_Clinical/Research_papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G21",
+    "target": "../Agentic_AI_Clinical/Research_papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G22",
+    "target": "../Agentic_AI_Clinical/Research_papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G23",
+    "target": "../Agentic_AI_Clinical/Research_papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G24",
+    "target": "../Agentic_AI_Clinical/Research_papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G25",
+    "target": "../Agentic_AI_Clinical/Research_papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G26",
+    "target": "../Agentic_AI_Clinical/Research_papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G27",
+    "target": "../Agentic_AI_Clinical/Research_papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G28",
+    "target": "../Agentic_AI_Clinical/Research_papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G29",
+    "target": "../Agentic_AI_Clinical/Research_papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G30",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G31",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G32",
+    "target": "../Agentic_AI_Clinical/Research_papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G33",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Khoury_2026_comparative_evaluation_of_a_new_autonomous_ai_agent_versus_frontier_llms_for_ai_generated_patient_information_sheets_on_pe.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G34",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G35",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G36",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G37",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G38",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G39",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G40",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G41",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G42",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G43",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G44",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G45",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0324_Tao_2026_oema_ontology_enhanced_multi_agent_collaboration_framework_for_zero_shot_clinical_named_entity_recognition.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G46",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G47",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G48",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G49",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G50",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G51",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G52",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G53",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G54",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G55",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0431_Hart_2026_agent_based_large_language_model_system_for_extracting_structured_data_from_breast_cancer_synoptic_reports_a_dual_validation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G56",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G57",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G58",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G59",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G60",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G61",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G62",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G63",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G64",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G65",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G66",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0534_Chen_2025_a_multiagent_summarization_and_auto_evaluation_framework_for_medical_text_development_and_evaluation_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G67",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0545_Sorka_2025_a_multi_agent_approach_to_neurological_clinical_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G68",
+    "target": "../Agentic_AI_Clinical/Research_papers/LIB0240_Croxford_2025_evaluating_clinical_ai_summaries_with_large_language_models_as_judges.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G69",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G70",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G71",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0619_Liu_2025_optimizing_order_sets_with_a_large_language_model_powered_multiagent_system.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G72",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G73",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G74",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0683_AlSammarraie_2025_development_and_evaluation_of_an_agentic_llm_based_rag_framework_for_evidence_based_patient_education.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G75",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G76",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G77",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G78",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G79",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G80",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G81",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G82",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G83",
+    "target": "../Agentic_AI_Clinical/Research_papers/B028_Yang_L_2026_ec2seq2sql_patient_trial_matching_with_llm_agents.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G84",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G85",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Studies_and_Taxonomy.xlsx",
+    "sheet": "Included studies (85)",
+    "cell": "G86",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "F2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "G2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "H2",
+    "target": "../Agentic_AI_Clinical/Research_papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "I2",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "J2",
+    "target": "../Agentic_AI_Clinical/Research_papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "K2",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "L2",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "M2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "N2",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "O2",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "P2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "Q2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "R2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "S2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "T2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "U2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "V2",
+    "target": "../Agentic_AI_Clinical/Research_papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "W2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "X2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "Y2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "Z2",
+    "target": "../Agentic_AI_Clinical/Research_papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AA2",
+    "target": "../Agentic_AI_Clinical/Research_papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AB2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AC2",
+    "target": "../Agentic_AI_Clinical/Research_papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AD2",
+    "target": "../Agentic_AI_Clinical/Research_papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AE2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AF2",
+    "target": "../Agentic_AI_Clinical/Research_papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AG2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AH2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AI2",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AJ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AK2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Khoury_2026_comparative_evaluation_of_a_new_autonomous_ai_agent_versus_frontier_llms_for_ai_generated_patient_information_sheets_on_pe.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AL2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AM2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AN2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AO2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AP2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AQ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AR2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AS2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AT2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AU2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AV2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AW2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0324_Tao_2026_oema_ontology_enhanced_multi_agent_collaboration_framework_for_zero_shot_clinical_named_entity_recognition.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AX2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AY2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "AZ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BA2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BB2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BC2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BD2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BE2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BF2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BG2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0431_Hart_2026_agent_based_large_language_model_system_for_extracting_structured_data_from_breast_cancer_synoptic_reports_a_dual_validation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BH2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BI2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BJ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BK2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BL2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BM2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BN2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BO2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BP2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BQ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BR2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0534_Chen_2025_a_multiagent_summarization_and_auto_evaluation_framework_for_medical_text_development_and_evaluation_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BS2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0545_Sorka_2025_a_multi_agent_approach_to_neurological_clinical_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BT2",
+    "target": "../Agentic_AI_Clinical/Research_papers/LIB0240_Croxford_2025_evaluating_clinical_ai_summaries_with_large_language_models_as_judges.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BU2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BV2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BW2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0619_Liu_2025_optimizing_order_sets_with_a_large_language_model_powered_multiagent_system.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BX2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BY2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "BZ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0683_AlSammarraie_2025_development_and_evaluation_of_an_agentic_llm_based_rag_framework_for_evidence_based_patient_education.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CA2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CB2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CC2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CD2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CE2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CF2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CG2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CH2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CI2",
+    "target": "../Agentic_AI_Clinical/Research_papers/B028_Yang_L_2026_ec2seq2sql_patient_trial_matching_with_llm_agents.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CJ2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CK2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Feature_Extraction_38.xlsx",
+    "sheet": "Extraction",
+    "cell": "CL2",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K2",
+    "target": "../Agentic_AI_Clinical/Research_papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K3",
+    "target": "../Agentic_AI_Clinical/Research_papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K4",
+    "target": "../Agentic_AI_Clinical/Research_papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K5",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K6",
+    "target": "../Agentic_AI_Clinical/Research_papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K7",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K8",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K9",
+    "target": "../Agentic_AI_Clinical/Research_papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K10",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K11",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K12",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K13",
+    "target": "../Agentic_AI_Clinical/Research_papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K14",
+    "target": "../Agentic_AI_Clinical/Research_papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K15",
+    "target": "../Agentic_AI_Clinical/Research_papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K16",
+    "target": "../Agentic_AI_Clinical/Research_papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K17",
+    "target": "../Agentic_AI_Clinical/Research_papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K18",
+    "target": "../Agentic_AI_Clinical/Research_papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K19",
+    "target": "../Agentic_AI_Clinical/Research_papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K20",
+    "target": "../Agentic_AI_Clinical/Research_papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K21",
+    "target": "../Agentic_AI_Clinical/Research_papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K22",
+    "target": "../Agentic_AI_Clinical/Research_papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K23",
+    "target": "../Agentic_AI_Clinical/Research_papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K24",
+    "target": "../Agentic_AI_Clinical/Research_papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K25",
+    "target": "../Agentic_AI_Clinical/Research_papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K26",
+    "target": "../Agentic_AI_Clinical/Research_papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K27",
+    "target": "../Agentic_AI_Clinical/Research_papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K28",
+    "target": "../Agentic_AI_Clinical/Research_papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K29",
+    "target": "../Agentic_AI_Clinical/Research_papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K30",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K31",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K32",
+    "target": "../Agentic_AI_Clinical/Research_papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K33",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Khoury_2026_comparative_evaluation_of_a_new_autonomous_ai_agent_versus_frontier_llms_for_ai_generated_patient_information_sheets_on_pe.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K34",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K35",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K36",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K37",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K38",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K39",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K40",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K41",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K42",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K43",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K44",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K45",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0324_Tao_2026_oema_ontology_enhanced_multi_agent_collaboration_framework_for_zero_shot_clinical_named_entity_recognition.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K46",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K47",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K48",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K49",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K50",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K51",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K52",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K53",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K54",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K55",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0431_Hart_2026_agent_based_large_language_model_system_for_extracting_structured_data_from_breast_cancer_synoptic_reports_a_dual_validation.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K56",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K57",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K58",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K59",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K60",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K61",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K62",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K63",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K64",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K65",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K66",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0534_Chen_2025_a_multiagent_summarization_and_auto_evaluation_framework_for_medical_text_development_and_evaluation_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K67",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0545_Sorka_2025_a_multi_agent_approach_to_neurological_clinical_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K68",
+    "target": "../Agentic_AI_Clinical/Research_papers/LIB0240_Croxford_2025_evaluating_clinical_ai_summaries_with_large_language_models_as_judges.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K69",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K70",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K71",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0619_Liu_2025_optimizing_order_sets_with_a_large_language_model_powered_multiagent_system.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K72",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K73",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K74",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0683_AlSammarraie_2025_development_and_evaluation_of_an_agentic_llm_based_rag_framework_for_evidence_based_patient_education.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K75",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K76",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K77",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K78",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K79",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K80",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K81",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K82",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K83",
+    "target": "../Agentic_AI_Clinical/Research_papers/B028_Yang_L_2026_ec2seq2sql_patient_trial_matching_with_llm_agents.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K84",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K85",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Study_Taxonomy_Matrix_38.xlsx",
+    "sheet": "Papers",
+    "cell": "K86",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf",
+    "label": "Open PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G5",
+    "target": "https://doi.org/10.1038/s41698-026-01733-2",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H5",
+    "target": "https://doi.org/10.1038/s41698-026-01733-2",
+    "label": "10.1038/s41698-026-01733-2"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I5",
+    "target": "../Agentic_AI_Clinical/Research_papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G6",
+    "target": "https://doi.org/10.1007/s10916-026-02463-5",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H6",
+    "target": "https://doi.org/10.1007/s10916-026-02463-5",
+    "label": "10.1007/s10916-026-02463-5"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I6",
+    "target": "../Agentic_AI_Clinical/Research_papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G7",
+    "target": "https://doi.org/10.3389/fdgth.2026.1923975",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H7",
+    "target": "https://doi.org/10.3389/fdgth.2026.1923975",
+    "label": "10.3389/fdgth.2026.1923975"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I7",
+    "target": "../Agentic_AI_Clinical/Research_papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G8",
+    "target": "https://doi.org/10.1016/j.isci.2026.117503",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H8",
+    "target": "https://doi.org/10.1016/j.isci.2026.117503",
+    "label": "10.1016/j.isci.2026.117503"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I8",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G9",
+    "target": "https://doi.org/10.1007/s10916-026-02460-8",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H9",
+    "target": "https://doi.org/10.1007/s10916-026-02460-8",
+    "label": "10.1007/s10916-026-02460-8"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I9",
+    "target": "../Agentic_AI_Clinical/Research_papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G10",
+    "target": "https://doi.org/10.2196/91257",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H10",
+    "target": "https://doi.org/10.2196/91257",
+    "label": "10.2196/91257"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I10",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G11",
+    "target": "https://doi.org/10.1016/j.xcrm.2026.102986",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H11",
+    "target": "https://doi.org/10.1016/j.xcrm.2026.102986",
+    "label": "10.1016/j.xcrm.2026.102986"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I11",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G12",
+    "target": "https://doi.org/10.3389/fradi.2026.1875905",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H12",
+    "target": "https://doi.org/10.3389/fradi.2026.1875905",
+    "label": "10.3389/fradi.2026.1875905"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I12",
+    "target": "../Agentic_AI_Clinical/Research_papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G13",
+    "target": "https://doi.org/10.1016/j.xcrm.2026.102969",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H13",
+    "target": "https://doi.org/10.1016/j.xcrm.2026.102969",
+    "label": "10.1016/j.xcrm.2026.102969"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I13",
+    "target": "../Agentic_AI_Clinical/Research_papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G14",
+    "target": "https://doi.org/10.2196/96304",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H14",
+    "target": "https://doi.org/10.2196/96304",
+    "label": "10.2196/96304"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I14",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G15",
+    "target": "https://doi.org/10.1038/s41746-026-02959-x",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H15",
+    "target": "https://doi.org/10.1038/s41746-026-02959-x",
+    "label": "10.1038/s41746-026-02959-x"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I15",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G16",
+    "target": "https://doi.org/10.1038/s41591-026-04494-4",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H16",
+    "target": "https://doi.org/10.1038/s41591-026-04494-4",
+    "label": "10.1038/s41591-026-04494-4"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I16",
+    "target": "../Agentic_AI_Clinical/Research_papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G17",
+    "target": "https://doi.org/10.1093/jamia/ocag111",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H17",
+    "target": "https://doi.org/10.1093/jamia/ocag111",
+    "label": "10.1093/jamia/ocag111"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I17",
+    "target": "../Agentic_AI_Clinical/Research_papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G18",
+    "target": "https://doi.org/10.1038/s41586-026-10764-5",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H18",
+    "target": "https://doi.org/10.1038/s41586-026-10764-5",
+    "label": "10.1038/s41586-026-10764-5"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I18",
+    "target": "../Agentic_AI_Clinical/Research_papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G19",
+    "target": "https://doi.org/10.1038/s44484-026-00012-8",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H19",
+    "target": "https://doi.org/10.1038/s44484-026-00012-8",
+    "label": "10.1038/s44484-026-00012-8"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I19",
+    "target": "../Agentic_AI_Clinical/Research_papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G20",
+    "target": "https://doi.org/10.1186/s12911-026-03593-z",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H20",
+    "target": "https://doi.org/10.1186/s12911-026-03593-z",
+    "label": "10.1186/s12911-026-03593-z"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I20",
+    "target": "../Agentic_AI_Clinical/Research_papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G21",
+    "target": "https://doi.org/10.7759/cureus.107449",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H21",
+    "target": "https://doi.org/10.7759/cureus.107449",
+    "label": "10.7759/cureus.107449"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I21",
+    "target": "../Agentic_AI_Clinical/Research_papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G22",
+    "target": "https://doi.org/10.1186/s12911-026-03555-5",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H22",
+    "target": "https://doi.org/10.1186/s12911-026-03555-5",
+    "label": "10.1186/s12911-026-03555-5"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I22",
+    "target": "../Agentic_AI_Clinical/Research_papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G23",
+    "target": "https://doi.org/10.1001/jamanetworkopen.2026.16556",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H23",
+    "target": "https://doi.org/10.1001/jamanetworkopen.2026.16556",
+    "label": "10.1001/jamanetworkopen.2026.16556"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I23",
+    "target": "../Agentic_AI_Clinical/Research_papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G24",
+    "target": "https://doi.org/10.1016/j.esmorw.2026.100706",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H24",
+    "target": "https://doi.org/10.1016/j.esmorw.2026.100706",
+    "label": "10.1016/j.esmorw.2026.100706"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I24",
+    "target": "../Agentic_AI_Clinical/Research_papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G25",
+    "target": "https://doi.org/10.1038/s41598-026-41439-w",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H25",
+    "target": "https://doi.org/10.1038/s41598-026-41439-w",
+    "label": "10.1038/s41598-026-41439-w"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I25",
+    "target": "../Agentic_AI_Clinical/Research_papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G26",
+    "target": "https://doi.org/10.1186/s12912-026-04348-x",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H26",
+    "target": "https://doi.org/10.1186/s12912-026-04348-x",
+    "label": "10.1186/s12912-026-04348-x"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I26",
+    "target": "../Agentic_AI_Clinical/Research_papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G27",
+    "target": "https://doi.org/10.1038/s41746-026-02372-4",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H27",
+    "target": "https://doi.org/10.1038/s41746-026-02372-4",
+    "label": "10.1038/s41746-026-02372-4"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I27",
+    "target": "../Agentic_AI_Clinical/Research_papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G28",
+    "target": "https://doi.org/10.1038/s41746-025-02304-8",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H28",
+    "target": "https://doi.org/10.1038/s41746-025-02304-8",
+    "label": "10.1038/s41746-025-02304-8"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I28",
+    "target": "../Agentic_AI_Clinical/Research_papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G29",
+    "target": "https://doi.org/10.1016/j.isci.2025.113768",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H29",
+    "target": "https://doi.org/10.1016/j.isci.2025.113768",
+    "label": "10.1016/j.isci.2025.113768"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I29",
+    "target": "../Agentic_AI_Clinical/Research_papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G30",
+    "target": "https://doi.org/10.2196/73857",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H30",
+    "target": "https://doi.org/10.2196/73857",
+    "label": "10.2196/73857"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I30",
+    "target": "../Agentic_AI_Clinical/Research_papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G31",
+    "target": "https://doi.org/10.1007/s00415-025-13261-3",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H31",
+    "target": "https://doi.org/10.1007/s00415-025-13261-3",
+    "label": "10.1007/s00415-025-13261-3"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I31",
+    "target": "../Agentic_AI_Clinical/Research_papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G32",
+    "target": "https://doi.org/10.1177/20552076251348850",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H32",
+    "target": "https://doi.org/10.1177/20552076251348850",
+    "label": "10.1177/20552076251348850"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I32",
+    "target": "../Agentic_AI_Clinical/Research_papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G33",
+    "target": "https://doi.org/10.2196/100442",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H33",
+    "target": "https://doi.org/10.2196/100442",
+    "label": "10.2196/100442"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I33",
+    "target": "../Agentic_AI_Clinical/Research_papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G34",
+    "target": "https://doi.org/10.1371/journal.pdig.0001174",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H34",
+    "target": "https://doi.org/10.1371/journal.pdig.0001174",
+    "label": "10.1371/journal.pdig.0001174"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I34",
+    "target": "../Agentic_AI_Clinical/Research_papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G35",
+    "target": "https://doi.org/10.1186/s13020-026-01485-y",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H35",
+    "target": "https://doi.org/10.1186/s13020-026-01485-y",
+    "label": "10.1186/s13020-026-01485-y"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I35",
+    "target": "../Agentic_AI_Clinical/Research_papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G36",
+    "target": "https://doi.org/10.3390/cancers18183047",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H36",
+    "target": "https://doi.org/10.3390/cancers18183047",
+    "label": "10.3390/cancers18183047"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I36",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Khoury_2026_comparative_evaluation_of_a_new_autonomous_ai_agent_versus_frontier_llms_for_ai_generated_patient_information_sheets_on_pe.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G37",
+    "target": "https://doi.org/10.1038/s41591-026-04609-x",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H37",
+    "target": "https://doi.org/10.1038/s41591-026-04609-x",
+    "label": "10.1038/s41591-026-04609-x"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I37",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G38",
+    "target": "https://doi.org/10.1002/mp.70665",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H38",
+    "target": "https://doi.org/10.1002/mp.70665",
+    "label": "10.1002/mp.70665"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I38",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G39",
+    "target": "https://doi.org/10.1002/mp.70657",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H39",
+    "target": "https://doi.org/10.1002/mp.70657",
+    "label": "10.1002/mp.70657"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I39",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G40",
+    "target": "https://doi.org/10.1038/s44401-026-00077-0",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H40",
+    "target": "https://doi.org/10.1038/s44401-026-00077-0",
+    "label": "10.1038/s44401-026-00077-0"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I40",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G41",
+    "target": "https://doi.org/10.1038/s44401-026-00085-0",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H41",
+    "target": "https://doi.org/10.1038/s44401-026-00085-0",
+    "label": "10.1038/s44401-026-00085-0"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I41",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G42",
+    "target": "https://doi.org/10.1088/3049-477X/ae7978",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H42",
+    "target": "https://doi.org/10.1088/3049-477X/ae7978",
+    "label": "10.1088/3049-477X/ae7978"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I42",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G43",
+    "target": "https://doi.org/10.1007/s11596-026-00219-3",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H43",
+    "target": "https://doi.org/10.1007/s11596-026-00219-3",
+    "label": "10.1007/s11596-026-00219-3"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I43",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G44",
+    "target": "https://pubmed.ncbi.nlm.nih.gov/42317861/",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I44",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G45",
+    "target": "https://pubmed.ncbi.nlm.nih.gov/42317840/",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I45",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G46",
+    "target": "https://doi.org/10.2967/jnumed.126.272362",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H46",
+    "target": "https://doi.org/10.2967/jnumed.126.272362",
+    "label": "10.2967/jnumed.126.272362"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I46",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G47",
+    "target": "https://doi.org/10.1038/s41746-026-02869-y",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H47",
+    "target": "https://doi.org/10.1038/s41746-026-02869-y",
+    "label": "10.1038/s41746-026-02869-y"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I47",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G48",
+    "target": "https://doi.org/10.1093/jamiaopen/ooag049",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H48",
+    "target": "https://doi.org/10.1093/jamiaopen/ooag049",
+    "label": "10.1093/jamiaopen/ooag049"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I48",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0324_Tao_2026_oema_ontology_enhanced_multi_agent_collaboration_framework_for_zero_shot_clinical_named_entity_recognition.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G49",
+    "target": "https://pubmed.ncbi.nlm.nih.gov/42125632/",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I49",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G50",
+    "target": "https://doi.org/10.1038/s41746-026-02674-7",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H50",
+    "target": "https://doi.org/10.1038/s41746-026-02674-7",
+    "label": "10.1038/s41746-026-02674-7"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I50",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G51",
+    "target": "https://doi.org/10.1038/s41467-026-71928-5",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H51",
+    "target": "https://doi.org/10.1038/s41467-026-71928-5",
+    "label": "10.1038/s41467-026-71928-5"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I51",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G52",
+    "target": "https://doi.org/10.1117/12.3087567",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H52",
+    "target": "https://doi.org/10.1117/12.3087567",
+    "label": "10.1117/12.3087567"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I52",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G53",
+    "target": "https://doi.org/10.1038/s41746-026-02559-9",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H53",
+    "target": "https://doi.org/10.1038/s41746-026-02559-9",
+    "label": "10.1038/s41746-026-02559-9"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I53",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G54",
+    "target": "https://doi.org/10.3389/fdgth.2026.1759690",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H54",
+    "target": "https://doi.org/10.3389/fdgth.2026.1759690",
+    "label": "10.3389/fdgth.2026.1759690"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I54",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G55",
+    "target": "https://doi.org/10.1186/s12873-026-01540-9",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H55",
+    "target": "https://doi.org/10.1186/s12873-026-01540-9",
+    "label": "10.1186/s12873-026-01540-9"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I55",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G56",
+    "target": "https://doi.org/10.3390/jcm15051730",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H56",
+    "target": "https://doi.org/10.3390/jcm15051730",
+    "label": "10.3390/jcm15051730"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I56",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G57",
+    "target": "https://doi.org/10.1002/phar.70131",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H57",
+    "target": "https://doi.org/10.1002/phar.70131",
+    "label": "10.1002/phar.70131"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I57",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G58",
+    "target": "https://doi.org/10.1093/jamiaopen/ooag016",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H58",
+    "target": "https://doi.org/10.1093/jamiaopen/ooag016",
+    "label": "10.1093/jamiaopen/ooag016"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I58",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0431_Hart_2026_agent_based_large_language_model_system_for_extracting_structured_data_from_breast_cancer_synoptic_reports_a_dual_validation.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G59",
+    "target": "https://pubmed.ncbi.nlm.nih.gov/41726540/",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I59",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G60",
+    "target": "https://pubmed.ncbi.nlm.nih.gov/41726403/",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I60",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G61",
+    "target": "https://doi.org/10.1038/s41586-025-10097-9",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H61",
+    "target": "https://doi.org/10.1038/s41586-025-10097-9",
+    "label": "10.1038/s41586-025-10097-9"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I61",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G62",
+    "target": "https://doi.org/10.1038/s41746-026-02443-6",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H62",
+    "target": "https://doi.org/10.1038/s41746-026-02443-6",
+    "label": "10.1038/s41746-026-02443-6"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I62",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G63",
+    "target": "https://doi.org/10.1007/s41666-025-00217-5",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H63",
+    "target": "https://doi.org/10.1007/s41666-025-00217-5",
+    "label": "10.1007/s41666-025-00217-5"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I63",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G64",
+    "target": "https://doi.org/10.1038/s41746-025-02324-4",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H64",
+    "target": "https://doi.org/10.1038/s41746-025-02324-4",
+    "label": "10.1038/s41746-025-02324-4"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I64",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G65",
+    "target": "https://doi.org/10.3389/fmed.2025.1716327",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H65",
+    "target": "https://doi.org/10.3389/fmed.2025.1716327",
+    "label": "10.3389/fmed.2025.1716327"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I65",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G66",
+    "target": "https://doi.org/10.1016/j.patter.2025.101364",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H66",
+    "target": "https://doi.org/10.1016/j.patter.2025.101364",
+    "label": "10.1016/j.patter.2025.101364"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I66",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G67",
+    "target": "https://doi.org/10.3389/frai.2025.1683322",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H67",
+    "target": "https://doi.org/10.3389/frai.2025.1683322",
+    "label": "10.3389/frai.2025.1683322"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I67",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G68",
+    "target": "https://doi.org/10.18653/v1/2025.findings-emnlp.351",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H68",
+    "target": "https://doi.org/10.18653/v1/2025.findings-emnlp.351",
+    "label": "10.18653/v1/2025.findings-emnlp.351"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I68",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G69",
+    "target": "https://doi.org/10.2196/75932",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H69",
+    "target": "https://doi.org/10.2196/75932",
+    "label": "10.2196/75932"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I69",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0534_Chen_2025_a_multiagent_summarization_and_auto_evaluation_framework_for_medical_text_development_and_evaluation_study.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G70",
+    "target": "https://doi.org/10.1371/journal.pdig.0001106",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H70",
+    "target": "https://doi.org/10.1371/journal.pdig.0001106",
+    "label": "10.1371/journal.pdig.0001106"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I70",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0545_Sorka_2025_a_multi_agent_approach_to_neurological_clinical_reasoning.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G71",
+    "target": "https://doi.org/10.1038/s41746-025-02005-2",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H71",
+    "target": "https://doi.org/10.1038/s41746-025-02005-2",
+    "label": "10.1038/s41746-025-02005-2"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I71",
+    "target": "../Agentic_AI_Clinical/Research_papers/LIB0240_Croxford_2025_evaluating_clinical_ai_summaries_with_large_language_models_as_judges.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G72",
+    "target": "https://doi.org/10.1109/access.2025.3599857",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H72",
+    "target": "https://doi.org/10.1109/access.2025.3599857",
+    "label": "10.1109/access.2025.3599857"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I72",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G73",
+    "target": "https://doi.org/10.2196/75421",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H73",
+    "target": "https://doi.org/10.2196/75421",
+    "label": "10.2196/75421"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I73",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G74",
+    "target": "https://doi.org/10.1001/jamanetworkopen.2025.33277",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H74",
+    "target": "https://doi.org/10.1001/jamanetworkopen.2025.33277",
+    "label": "10.1001/jamanetworkopen.2025.33277"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I74",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0619_Liu_2025_optimizing_order_sets_with_a_large_language_model_powered_multiagent_system.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G75",
+    "target": "https://doi.org/10.1002/aisy.202400840",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H75",
+    "target": "https://doi.org/10.1002/aisy.202400840",
+    "label": "10.1002/aisy.202400840"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I75",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G76",
+    "target": "https://doi.org/10.1038/s41746-025-01940-4",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H76",
+    "target": "https://doi.org/10.1038/s41746-025-01940-4",
+    "label": "10.1038/s41746-025-01940-4"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I76",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G77",
+    "target": "https://doi.org/10.1136/bmjhci-2025-101570",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H77",
+    "target": "https://doi.org/10.1136/bmjhci-2025-101570",
+    "label": "10.1136/bmjhci-2025-101570"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I77",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0683_AlSammarraie_2025_development_and_evaluation_of_an_agentic_llm_based_rag_framework_for_evidence_based_patient_education.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G78",
+    "target": "https://doi.org/10.1038/s43018-025-00991-6",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H78",
+    "target": "https://doi.org/10.1038/s43018-025-00991-6",
+    "label": "10.1038/s43018-025-00991-6"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I78",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G79",
+    "target": "https://doi.org/10.1038/s41746-025-01475-8",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H79",
+    "target": "https://doi.org/10.1038/s41746-025-01475-8",
+    "label": "10.1038/s41746-025-01475-8"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I79",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G80",
+    "target": "https://doi.org/10.1038/s41746-025-01550-0",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H80",
+    "target": "https://doi.org/10.1038/s41746-025-01550-0",
+    "label": "10.1038/s41746-025-01550-0"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I80",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G81",
+    "target": "https://doi.org/10.18653/v1/2024.emnlp-main.1245",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H81",
+    "target": "https://doi.org/10.18653/v1/2024.emnlp-main.1245",
+    "label": "10.18653/v1/2024.emnlp-main.1245"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I81",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G82",
+    "target": "https://doi.org/10.2196/59439",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H82",
+    "target": "https://doi.org/10.2196/59439",
+    "label": "10.2196/59439"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I82",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G83",
+    "target": "https://doi.org/10.1038/s41598-024-58514-9",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H83",
+    "target": "https://doi.org/10.1038/s41598-024-58514-9",
+    "label": "10.1038/s41598-024-58514-9"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I83",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G84",
+    "target": "https://pubmed.ncbi.nlm.nih.gov/40417470/",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I84",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G85",
+    "target": "https://doi.org/10.1038/s41746-025-02219-4",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H85",
+    "target": "https://doi.org/10.1038/s41746-025-02219-4",
+    "label": "10.1038/s41746-025-02219-4"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I85",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G86",
+    "target": "https://doi.org/10.1371/journal.pone.0341827",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H86",
+    "target": "https://doi.org/10.1371/journal.pone.0341827",
+    "label": "10.1371/journal.pone.0341827"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I86",
+    "target": "../Agentic_AI_Clinical/Research_papers/B028_Yang_L_2026_ec2seq2sql_patient_trial_matching_with_llm_agents.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G87",
+    "target": "https://doi.org/10.1002/mp.70592",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H87",
+    "target": "https://doi.org/10.1002/mp.70592",
+    "label": "10.1002/mp.70592"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I87",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G88",
+    "target": "https://doi.org/10.1109/ACCESS.2026.3704838",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H88",
+    "target": "https://doi.org/10.1109/ACCESS.2026.3704838",
+    "label": "10.1109/ACCESS.2026.3704838"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I88",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf",
+    "label": "Open local PDF"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "G89",
+    "target": "https://doi.org/10.1109/ACCESS.2026.3727051",
+    "label": "Source record"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "H89",
+    "target": "https://doi.org/10.1109/ACCESS.2026.3727051",
+    "label": "10.1109/ACCESS.2026.3727051"
+  },
+  {
+    "workbook": "Included_Paper_PDF_Links_38.xlsx",
+    "sheet": "85 included reports",
+    "cell": "I89",
+    "target": "../Agentic_AI_Clinical/Research_papers/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf",
+    "label": "Open local PDF"
+  }
+]

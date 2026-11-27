@@ -1,0 +1,26 @@
+[
+  {
+    "path": "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx",
+    "backup": "working/legacy_refresh_2026-11-27/backup/04_Included_Papers/Included_Studies_and_Taxonomy.xlsx",
+    "original_sha256": "04ade368b47552acd0516ac79657191578738d79e69b0005a51b51ca39fa6c4d",
+    "updated_sha256": "79da9995a1826a55861797c794b17a87e3fd2d9c96fdf176956ee7a54bc4e4be"
+  },
+  {
+    "path": "04_Included_Papers/Study_Feature_Extraction_38.xlsx",
+    "backup": "working/legacy_refresh_2026-11-27/backup/04_Included_Papers/Study_Feature_Extraction_38.xlsx",
+    "original_sha256": "248518c60baea75c20e171bf9314300615ea2a47c934c35d53e8c980bf84747b",
+    "updated_sha256": "b7ff72c17bb5958fa6ade2fee1555fd6e92bc97fe09af8cf7cbcebd624402a2c"
+  },
+  {
+    "path": "04_Included_Papers/Study_Taxonomy_Matrix_38.xlsx",
+    "backup": "working/legacy_refresh_2026-11-27/backup/04_Included_Papers/Study_Taxonomy_Matrix_38.xlsx",
+    "original_sha256": "7555697eb9defbf0362b36db8bd7234a2530c8836ed0c31c7e0a8d77f633a916",
+    "updated_sha256": "719f16907d393d01307be2a70060957967eeff4425f96793ae45fe8849f68883"
+  },
+  {
+    "path": "04_Included_Papers/Included_Paper_PDF_Links_38.xlsx",
+    "backup": "working/legacy_refresh_2026-11-27/backup/04_Included_Papers/Included_Paper_PDF_Links_38.xlsx",
+    "original_sha256": "f3093dd2d23d157ac2351b9c1aeb8f61ae93101372a43110d07d94902724662e",
+    "updated_sha256": "e77157ab21f4ce70d44cb3f59f495ebee015a7e595c4e40bc06ea326380a226b"
+  }
+]

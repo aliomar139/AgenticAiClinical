@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import textwrap
+import sys
 
 import matplotlib
 matplotlib.use("Agg")
@@ -21,13 +22,15 @@ import openpyxl
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from historical_sources import historical_source
 PDF = ROOT / "06_For_the_Doctor/Clinical_LLM_Agents_Visual_Atlas_38.pdf"
 STUDIES = ROOT / "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx"
 EXTRACTION = ROOT / "04_Included_Papers/Study_Feature_Extraction_38.xlsx"
 REVIEWS = ROOT / "02_Existing_Reviews/Existing_Review_Comparison.xlsx"
 COUNTRIES = OUT / "Corresponding_Author_Countries.csv"
 SOURCES = [STUDIES, EXTRACTION, REVIEWS, COUNTRIES]
-HASHES = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in SOURCES}
+HASHES = {str(p.relative_to(ROOT)): hashlib.sha256(historical_source(p).read_bytes()).hexdigest() for p in SOURCES}
 NAVY, TEAL, GOLD = "#18364A", "#087F8C", "#D59537"
 TEXT, MUTED, LIGHT, BG = "#253B4A", "#536572", "#DFE6E9", "#FCFBF8"
 COLORS = [TEAL, "#347DA5", "#9B5573", "#987337", "#5E7589", "#576D45", "#77659D", "#BA5E42"]
@@ -35,14 +38,14 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "text.color"
                      "axes.labelcolor": TEXT, "xtick.color": MUTED, "ytick.color": MUTED,
                      "svg.fonttype": "none", "pdf.fonttype": 42, "axes.edgecolor": LIGHT})
 
-wb = openpyxl.load_workbook(STUDIES, read_only=True, data_only=True)
+wb = openpyxl.load_workbook(historical_source(STUDIES), read_only=True, data_only=True)
 raw = list(wb["Taxonomy (14 dimensions)"].values)
 studies = [dict(zip(raw[0], r)) for r in raw[1:] if re.fullmatch(r"P\d+", str(r[0]))]
 ids = [r["P#"] for r in studies]
 assert len(studies) == len(set(ids)) == 38
 included_ids = {str(r[1]) for r in list(wb["Included studies (38)"].values)[1:] if r[1]}
 assert included_ids == {str(r["Paper ID"]) for r in studies}
-ext = list(openpyxl.load_workbook(EXTRACTION, read_only=True, data_only=True)["Extraction"].values)
+ext = list(openpyxl.load_workbook(historical_source(EXTRACTION), read_only=True, data_only=True)["Extraction"].values)
 with COUNTRIES.open(encoding="utf-8", newline="") as stream:
     country_rows = list(csv.DictReader(stream))
 country_records = {row["study_id"]: row for row in country_rows}
