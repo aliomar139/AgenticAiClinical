@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-27",
+  "change": "D10-D14 candidate rows replaced by the adopted dimensions D10-D13; P98 author rationale corrected",
+  "description": "docs/research/New_Dimensions.md",
+  "files": [
+    {
+      "file": "Full_taxonomy.xlsx",
+      "before_file": "archive/2026-11-27_before_new_dimensions/Full_taxonomy.xlsx",
+      "before_sha256": "6b586bf2d9b9d815155278f58110469e402782802973135520af6b829f177aa9",
+      "after_sha256": "44702a11f3d4e2e8bbd0a43b37a0dd2366b523cf382aab57e1607d82a6e07724",
+      "changes": [
+        "Full taxonomy: rows 29-38 (D10-D14) replaced by rows 29-36 (D10-D13); section label A29 'Model and comparison reporting'",
+        "Full taxonomy: rows 39-58 moved to rows 37-56 with values, styles, heights and merges unchanged",
+        "Full taxonomy AS45 and Models D45: P98 author rationale (was Not Reported)",
+        "Definitions: rows 15-18 redefined as D10-D13; row 19 cleared; table T_Definitions A5:G18",
+        "Extraction method: A16, B16, B17"
+      ]
+    },
+    {
+      "file": "Full_taxonomy_Form.xlsx",
+      "before_file": "archive/2026-11-27_before_new_dimensions/Full_taxonomy_Form.xlsx",
+      "before_sha256": "0e193046b3096ca6afe32be8030c517d3a48187a2acc70d4448ad4b049de1885",
+      "after_sha256": "5eb2e5fd873b3e865034c0df4ca1429b4efee3e90e2aa45ad89c1071c0437647",
+      "changes": [
+        "Rows 83-98 (D10-D14) replaced by rows 83-99 (D10-D13: 13 Yes/No rows and 4 notes rows)",
+        "Rows 99-131 moved to rows 100-132 unchanged except the column check",
+        "Row 128 column check: 91 Yes/No rows in rows 13-120 (was 89 in rows 13-119); note in D130",
+        "AS111: P98 model-choice reason stated, No -> Yes"
+      ]
+    }
+  ]
+}

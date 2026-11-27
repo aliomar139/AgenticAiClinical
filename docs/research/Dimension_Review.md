@@ -1,6 +1,6 @@
 # Nine-dimension baseline review
 
-Reviewed 27 November 2026. Scope: the submitted 40-report extraction. D1–D9 remain core; D10–D14 are candidates. Counts below describe existing coding, rather than an independent re-extraction of all source papers.
+Reviewed 27 November 2026. Scope: the submitted 40-report extraction. D1–D9 remain core. The former candidates D10–D14 were later replaced by four new dimensions, D10–D13; see [New_Dimensions.md](New_Dimensions.md). Counts below describe existing coding, rather than an independent re-extraction of all source papers.
 
 ## D3 still needs revision
 
@@ -56,30 +56,31 @@ Coverage is an availability measure. It is not a score of study quality, constru
 
 ## Full-text versus Yes/No consistency
 
-The form's 2,680 taxonomy category-membership cells match the full workbook's assigned categories. Its thirteen reporting indicators also track populated supporting fields. That agreement does not prove the excerpts support the indicators scientifically.
+The form's 2,760 taxonomy category-membership cells match the full workbook's assigned categories (2,680 before D10–D13 replaced D10–D14). Its thirteen reporting indicators also track populated supporting fields. That agreement does not prove the excerpts support the indicators scientifically.
 
 | Report | Cells | Issue to resolve |
 | --- | --- | --- |
-| P7 | Full taxonomy G45; form G108 | External-validation flag is Yes, but the extracted text proposes future multisite validation and includes a bibliographic reference. Check the methods/results for performed external validation. |
-| P8 | Full taxonomy H45; form H108 | Flag is Yes, but the excerpt proposes future heterogeneous validation and includes reference text. Separate performed evaluation from future work. |
-| P6 | Full taxonomy F52; form F115 | Collaboration flag is Yes, while the excerpt describes error adjudication. Check whether it supports agent collaboration rather than evaluator activity. |
+| P7 | Full taxonomy G43; form G109 | External-validation flag is Yes, but the extracted text proposes future multisite validation and includes a bibliographic reference. Check the methods/results for performed external validation. |
+| P8 | Full taxonomy H43; form H109 | Flag is Yes, but the excerpt proposes future heterogeneous validation and includes reference text. Separate performed evaluation from future work. |
+| P6 | Full taxonomy F50; form F116 | Collaboration flag is Yes, while the excerpt describes error adjudication. Check whether it supports agent collaboration rather than evaluator activity. |
 
 No scientific cells were changed during repository cleanup. The next revision should require direct evidence of the construct rather than merely a populated excerpt. The form also uses No when a primary classification is Not Reported; preserve that qualification when interpreting results.
 
-## Candidate dimensions
+## Dimensions D10–D13
 
-| Candidate | Existing qualifying coding | Recommendation for reassessment |
+The five earlier candidates applied to few reports (clinical meaning preservation 4/40, human–AI error complementarity 0/40, model-provider diversity 2/40, scoring-method dependence 2/40, evaluator-context dependence 0/40). They were retired on 27 November 2026 and replaced by four dimensions. Each covers an aspect that the background reviews do not code per study, and each is present in at least 20 of the 40 reports.
+
+| Dimension | Present in | Main pattern |
 | --- | ---: | --- |
-| D10 Clinical meaning preservation | 4/40 | Pilot further. Separate a preservation mechanism from a measured meaning-error result; examine overlap with D8 and D9. |
-| D11 Human-AI error complementarity | 0/40 | Keep as a research-gap question pending source checks. Human/AI average performance comparisons do not establish paired error complementarity. |
-| D12 Model-provider diversity | 2/40 | Both are mixed-provider designs with no isolated effect. Consider a D4/D5 composition subfeature; do not claim diversity improves performance. |
-| D13 Scoring-method dependence | 2/40 | Pilot further. Both records describe method comparison. Test whether it adds a distinct evaluation-method construct beyond D7/D8. |
-| D14 Evaluator-context dependence | 0/40 | Keep as a research-gap question pending source checks. Rater disagreement alone is insufficient evidence of a context effect. |
+| D10 Attribution of agentic gain | 31/40 | 23 hold the model constant; 8 compare only with a different or unreported model; 9 have no baseline without the agent design |
+| D11 Backbone model comparison | 27/40 | 16 run the same system on several LLMs; 11 use several LLMs without swapping them |
+| D12 Model hosting | 26/40 | 12 local, 11 cloud API, 1 web interface, 2 mixed; 14 do not state hosting |
+| D13 Model choice and configuration reporting | 27/40 | 12 report both rationale and configuration; 13 report neither |
 
-See [Candidate_Dimensions.csv](Candidate_Dimensions.csv). Rare occurrence alone is insufficient grounds to remove a scientifically useful construct, and zero qualifying records cannot validate one. The selected corpus favors available information, so these frequencies should not be presented as prevalence across the entire field.
+Definitions, coding rules and the review-coverage screen are in [New_Dimensions.md](New_Dimensions.md) and [Review_Coverage_Scan.csv](Review_Coverage_Scan.csv). Every candidate's disposition is in [Candidate_Dimensions.csv](Candidate_Dimensions.csv). The selected corpus favors available information, so these frequencies should not be presented as prevalence across the entire field.
 
 ## Reproducible inputs
 
-- [Full workbook](../../Agentic_AI_Clinical/Full_taxonomy.xlsx): Full taxonomy F11:AS38 and Definitions A6:G19.
+- [Full workbook](../../Agentic_AI_Clinical/Full_taxonomy.xlsx): Full taxonomy F11:AS36 and Definitions A6:G18.
 - [Dimension coverage](Dimension_Coverage.csv), [D1–D3 cross-tab](D1_D3_Cross_Tab.csv), and [audit calculations](taxonomy_audit.json).
 - Run `python tools/review_taxonomy.py` from the repository root to regenerate the baseline descriptive tables. The separately maintained source pilot is not overwritten.

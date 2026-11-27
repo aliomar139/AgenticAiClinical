@@ -139,65 +139,61 @@
       }
     }
   ],
-  "candidate_dimensions": [
+  "added_dimensions": [
     {
       "dimension": "D10",
-      "name": "Clinical meaning preservation",
-      "scope": "Candidate for reassessment",
-      "classified_reports": 4,
+      "name": "Attribution of agentic gain",
+      "scope": "Added 2026-11-27",
+      "classified_reports": 40,
       "total_reports": 40,
-      "observed_categories": 2,
+      "observed_categories": 3,
       "counts": {
-        "Not Reported": 36,
-        "Quantitative meaning-error analysis": 2,
-        "Preservation mechanism described": 2
+        "Same-model baseline or ablation": 23,
+        "No baseline without the agent design": 9,
+        "Baseline uses a different or unreported model": 8
       }
     },
     {
       "dimension": "D11",
-      "name": "Human-AI error complementarity",
-      "scope": "Candidate for reassessment",
-      "classified_reports": 0,
+      "name": "Backbone model comparison",
+      "scope": "Added 2026-11-27",
+      "classified_reports": 38,
       "total_reports": 40,
-      "observed_categories": 0,
+      "observed_categories": 3,
       "counts": {
-        "Not Reported": 40
+        "Same system run on several LLMs": 16,
+        "Several LLMs, not swapped within one system": 11,
+        "Single LLM": 11,
+        "Not Reported": 2
       }
     },
     {
       "dimension": "D12",
-      "name": "Model-provider diversity",
-      "scope": "Candidate for reassessment",
-      "classified_reports": 2,
+      "name": "Model hosting",
+      "scope": "Added 2026-11-27",
+      "classified_reports": 26,
       "total_reports": 40,
-      "observed_categories": 1,
+      "observed_categories": 4,
       "counts": {
-        "Not Reported": 38,
-        "Mixed-provider design, effect not isolated": 2
+        "Local / on-premise": 12,
+        "Cloud API": 11,
+        "Not Reported": 14,
+        "Mixed hosting": 2,
+        "Web chat interface": 1
       }
     },
     {
       "dimension": "D13",
-      "name": "Scoring-method dependence",
-      "scope": "Candidate for reassessment",
-      "classified_reports": 2,
+      "name": "Model choice and configuration reporting",
+      "scope": "Added 2026-11-27",
+      "classified_reports": 27,
       "total_reports": 40,
-      "observed_categories": 2,
+      "observed_categories": 3,
       "counts": {
-        "Not Reported": 38,
-        "Paired scoring comparison": 1,
-        "Judge methods compared": 1
-      }
-    },
-    {
-      "dimension": "D14",
-      "name": "Evaluator-context dependence",
-      "scope": "Candidate for reassessment",
-      "classified_reports": 0,
-      "total_reports": 40,
-      "observed_categories": 0,
-      "counts": {
-        "Not Reported": 40
+        "Rationale and configuration reported": 12,
+        "Configuration only": 8,
+        "Not Reported": 13,
+        "Rationale only": 7
       }
     }
   ],

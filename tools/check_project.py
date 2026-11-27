@@ -32,8 +32,8 @@ def sha(path):
 scope = json.loads((research / 'Project_Scope.json').read_text(encoding='utf-8'))
 assert scope['report_count'] == 40
 assert scope['core_dimensions'] == [f'D{i}' for i in range(1, 10)]
-assert scope['legacy_candidates'] == [f'D{i}' for i in range(10, 15)]
-assert scope['new_dimensions_adopted'] == []
+assert scope['legacy_candidates'] == []
+assert scope['new_dimensions_adopted'] == [f'D{i}' for i in range(10, 14)]
 
 full_path = active / 'Full_taxonomy.xlsx'
 form_path = active / 'Full_taxonomy_Form.xlsx'
@@ -76,10 +76,13 @@ assert links == 1310, links
 
 old = b'Target="../Agentic_AI_Clinical/Research_papers/'
 new = b'Target="Research_papers/'
+update = {r['file']: r for r in json.loads((research / 'Dimension_Update.json').read_text(encoding='utf-8'))['files']}
 for record in json.loads((research / 'Workbook_Link_Repair.json').read_text(encoding='utf-8')):
-    current = active / record['file']
+    # The link repair is checked on the archived copy taken before D10-D14 were replaced by D10-D13.
+    current = root / update[record['file']]['before_file']
     original = root / 'archive/2026-11-27_before_next_phase/submission' / record['original_file']
-    assert sha(current) == record['relocated_sha256']
+    assert sha(current) == record['relocated_sha256'] == update[record['file']]['before_sha256']
+    assert sha(active / record['file']) == update[record['file']]['after_sha256'], record['file']
     assert sha(original) == record['original_sha256']
     with ZipFile(original) as before, ZipFile(current) as after:
         assert before.namelist() == after.namelist()
@@ -91,7 +94,7 @@ for record in json.loads((research / 'Workbook_Link_Repair.json').read_text(enco
 
 category_checks = 0
 binary_rows = []
-for r in range(13, 120):
+for r in range(13, 121):
     values = [form.cell(r, c).value for c in range(6, 46)]
     if all(value in ('Yes', 'No') for value in values):
         binary_rows.append(r)
@@ -104,10 +107,10 @@ for r in range(13, 120):
             expected = 'Yes' if text.cell(9 + 2 * dimension, c).value == label else 'No'
             assert form.cell(r, c).value == expected, (r, c)
             category_checks += 1
-assert len(binary_rows) == 89 and category_checks == 2680
+assert len(binary_rows) == 91 and category_checks == 2760
 for c in range(6, 46):
     letter = openpyxl.utils.get_column_letter(c)
-    assert form.cell(127, c).value == f'=COUNTIF({letter}13:{letter}119,"Yes")+COUNTIF({letter}13:{letter}119,"No")=89'
+    assert form.cell(128, c).value == f'=COUNTIF({letter}13:{letter}120,"Yes")+COUNTIF({letter}13:{letter}120,"No")=91'
 
 report = json.loads((research / 'taxonomy_audit.json').read_text(encoding='utf-8'))
 cross = collections.defaultdict(collections.Counter)
@@ -115,14 +118,15 @@ for c in range(6, 46):
     cross[text.cell(11, c).value][text.cell(15, c).value] += 1
 assert sum(max(counts.values()) for counts in cross.values()) == report['D3']['D1_to_D3_dominant_mapping_correct'] == 39
 coverage = rows(research / 'Dimension_Coverage.csv')
-assert len(coverage) == 14
+assert len(coverage) == 13
 for number, entry in enumerate(coverage, 1):
     values = [text.cell(9 + 2 * number, c).value for c in range(6, 46)]
     present = sum(bool(v) and not str(v).lower().startswith('not reported') for v in values)
     assert present == int(entry['classified_reports']), entry
 assert len(rows(research / 'D3_Evidence_Check.csv')) == 40
 assert len(rows(research / 'D3_Source_Pilot.csv')) == 6
-assert len(rows(research / 'Candidate_Dimensions.csv')) == 10
+assert len(rows(research / 'Candidate_Dimensions.csv')) == 25
+assert len(rows(research / 'Review_Coverage_Scan.csv')) == 15
 rows(root / 'docs/manuscript/Claim_Evidence.csv')
 
 for record in json.loads((root / 'archive/2026-11-27_requested_layout/Restored_Files.json').read_text(encoding='utf-8'))['restored_existing_artifacts']:
@@ -145,5 +149,5 @@ print(json.dumps({'result': 'PASS', 'selected_reports': 40, 'source_library_repo
                   'taxonomy_binary_cells_checked': category_checks,
                   'binary_questions_per_report': len(binary_rows),
                   'local_document_links_checked': markdown_links,
-                  'workbook_changes': 'PDF relationship targets only; all other ZIP entries identical',
+                  'workbook_changes': 'Link repair verified on the archived pre-dimension copies; current workbooks match Dimension_Update.json',
                   'limits': 'Scientific source verification, independent coding agreement, and native Excel recalculation remain pending.'}, indent=2))

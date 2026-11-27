@@ -6,16 +6,18 @@
   "background_reviews": 27,
   "source_pdf_checksums_verified": 112,
   "pdf_hyperlinks_resolved": 1310,
-  "taxonomy_binary_cells_consistent": 2680,
-  "local_document_links_resolved": 79,
+  "taxonomy_binary_cells_consistent": 2760,
+  "local_document_links_resolved": 107,
   "relocated_tracked_files_found_in_manifest": 256,
   "original_workbook_non_relationship_entries_unchanged": true,
   "pending": [
     "Full source verification",
-    "Independent coding review",
+    "Independent coding review, including D10-D13",
     "Native Excel recalculation",
     "D3 codebook revision",
-    "D10-D14 reassessment",
+    "Page-level review framework mapping",
     "Manuscript drafting"
-  ]
+  ],
+  "binary_questions_per_report": 91,
+  "current_workbooks_match_dimension_update_record": true
 }

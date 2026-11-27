@@ -1,11 +1,26 @@
 Candidate,Origin,Current qualifying reports,Denominator,Potential overlap,Next check,Provisional disposition
-D10 Clinical meaning preservation,Submitted legacy dimension,4,40,D8 outcomes; D9 safety,Separate measured meaning errors from mechanisms and generic accuracy,Reassess as candidate; pilot first
-D11 Human-AI error complementarity,Submitted legacy dimension,0,40,D8 outcomes; D9 error analysis,Find paired case-level human-only AI-only and shared errors,Research-gap question pending source verification
-D12 Model-provider diversity,Submitted legacy dimension,2,40,D4 model roles; D5 architecture,Separate mixed composition from a controlled provider-diversity effect,Consider composition subfeature; no isolated effect established
-D13 Scoring-method dependence,Submitted legacy dimension,2,40,D7 evaluation methods; D8 outcomes,Verify same-output scoring comparison and impact on conclusions,Reassess as candidate; pilot first
-D14 Evaluator-context dependence,Submitted legacy dimension,0,40,D7 evaluation design; D8 human ratings,Require tested context explanation rather than rater disagreement,Research-gap question pending source verification
+D10 Attribution of agentic gain,Added 2026-11-27,31,40,D4 model roles; D7 comparators,Independent second coding,Adopted; same-model baseline or ablation in 23 reports
+D11 Backbone model comparison,Added 2026-11-27,27,40,D4 model roles,Independent second coding,Adopted; same system run on several LLMs in 16 reports
+D12 Model hosting,Added 2026-11-27,26,40,D9 privacy and safety,Independent second coding,Adopted; hosting not stated in 14 reports
+D13 Model choice and configuration reporting,Added 2026-11-27,27,40,D4 model roles; Models sheet author rationale,Independent second coding,Adopted; rationale in 19 and configuration in 20 reports
+Clinical meaning preservation (former D10),Retired legacy dimension,4,40,D8 outcomes; D9 safety,None,Retired 2026-11-27: applies to too few of the 40 reports; replaced by D10-D13
+Human-AI error complementarity (former D11),Retired legacy dimension,0,40,D8 outcomes; D9 error analysis,None,Retired 2026-11-27: applies to too few of the 40 reports; replaced by D10-D13
+Model-provider diversity (former D12),Retired legacy dimension,2,40,D4 model roles; D5 architecture,None,Retired 2026-11-27: applies to too few of the 40 reports; replaced by D10-D13
+Scoring-method dependence (former D13),Retired legacy dimension,2,40,D7 evaluation methods; D8 outcomes,None,Retired 2026-11-27: applies to too few of the 40 reports; replaced by D10-D13
+Evaluator-context dependence (former D14),Retired legacy dimension,0,40,D7 evaluation design; D8 human ratings,None,Retired 2026-11-27: applies to too few of the 40 reports; replaced by D10-D13
 Clinical personalization and patient-specific reasoning,Archived proposal,,,D1 purpose; D3 output; D5 design,Distinguish patient input from evaluated personalization and test unique construct,Unadopted idea; counts not extracted
 Uncertainty and calibration,Archived proposal,,,D8 outcomes; D9 safety,Distinguish confidence statements from evaluated calibration or uncertainty handling,Unadopted idea; counts not extracted
 Temporal robustness and model drift,Archived proposal,,,D7 validation; D9 safety,Require temporal evaluation or monitored change rather than update plans,Unadopted idea; counts not extracted
 Clinical counterfactual reasoning,Archived proposal,,,D5 reasoning design; D8 evaluation,Define counterfactual task and source-verifiable evaluation,Unadopted idea; counts not extracted
 Memory reliability and longitudinal integrity,Archived proposal,,,D5 memory; D10 meaning preservation,Separate storage from evaluated longitudinal consistency and memory failure,Unadopted idea; counts not extracted
+Explainability or traceable reasoning,Tested 2026-11-27,about 26,40,D5 design; D9 safety,None,Not adopted: Covered by existing reviews; see Review_Coverage_Scan.csv
+Clinician evaluation of outputs,Tested 2026-11-27,24,40,D7 design; D8 outcomes,None,Not adopted: Covered by existing reviews; see Review_Coverage_Scan.csv
+Open-source versus proprietary model,Tested 2026-11-27,Not counted,40,D4 model roles,None,Not adopted: Covered by existing reviews; see Review_Coverage_Scan.csv
+Prompting technique,Tested 2026-11-27,about 26,40,D4 adaptation,None,Not adopted: Covered by existing reviews and D4; see Review_Coverage_Scan.csv
+Synthetic or simulated data or patients,Tested 2026-11-27,about 16,40,D7 design,None,Not adopted: Covered by existing reviews; below 20 of 40; see Review_Coverage_Scan.csv
+Run-to-run stability or robustness testing,Tested 2026-11-27,about 12,40,D8 outcomes,None,Not adopted: Below 20 of 40; discuss as a reporting gap; see Review_Coverage_Scan.csv
+Error or failure-mode analysis,Tested 2026-11-27,about 16,40,D8 outcomes; D9 safety,None,Not adopted: Below 20 of 40; see Review_Coverage_Scan.csv
+Computational cost or latency,Tested 2026-11-27,about 13,40,Benchmarking compute field,None,Not adopted: Below 20 of 40; see Review_Coverage_Scan.csv
+External validation,Tested 2026-11-27,about 10,40,D7 design; Datasets external validation field,None,Not adopted: Below 20 of 40; see Review_Coverage_Scan.csv
+LLM-as-judge evaluation,Tested 2026-11-27,about 8,40,D7 design; D8 outcomes,None,Not adopted: Below 20 of 40; see Review_Coverage_Scan.csv
+Code or prompt release,Tested 2026-11-27,about 10 to 12,40,Reproducibility,None,Not adopted: Below 20 of 40; see Review_Coverage_Scan.csv

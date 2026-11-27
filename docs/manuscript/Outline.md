@@ -1,6 +1,6 @@
 # Paper outline: forty-report taxonomy analysis
 
-Status: preparation outline, not a completed manuscript. D1–D9 form the current baseline; revised D3 and candidate decisions are pending. A working title is **Agentic AI in clinical care: a taxonomy-based comparison of forty selected reports**. Revisit the title when the review design and final contribution are fixed.
+Status: preparation outline, not a completed manuscript. The taxonomy has thirteen dimensions: D1–D9 and the added D10–D13 ([New_Dimensions.md](../research/New_Dimensions.md)). The D3 revision is pending. Draft research questions are in [Research_Questions.md](Research_Questions.md). A working title is **Agentic AI in clinical care: a taxonomy-based comparison of forty selected reports**. Revisit the title when the review design and final contribution are fixed.
 
 ## Abstract
 
@@ -8,7 +8,7 @@ State the clinical comparison problem, evidence-selection method, finalized taxo
 
 ## Introduction
 
-Explain the difficulty of comparing systems that differ in clinical purpose, agency, integration, and evaluation. Establish the problem with sources. State the review questions and what the final taxonomy enables the reader to compare. Avoid asserting a missing literature or a novel dimension until the existing-review mapping supports that claim.
+Explain the difficulty of comparing systems that differ in clinical purpose, agency, integration, and evaluation. Establish the problem with sources. State the four research questions ([Research_Questions.md](Research_Questions.md)) and what the taxonomy enables the reader to compare. The review-coverage screen supports saying that D10–D13 are not coded per study in the 27 reviews; qualify this until the page-level mapping is complete.
 
 ## Related work
 
@@ -20,7 +20,7 @@ Describe search dates and sources, eligibility, screening, report/cohort linkage
 
 ## Results
 
-Present the reconciled evidence flow and report characteristics. Explain each finalized dimension with definitions and examples. Compare system profiles across clinical topics, separating purpose, output, architecture, integration, and evidence maturity. Report missing evidence explicitly. Any candidate dimension analysis must reflect its final disposition and verified source coding. Performance tables should preserve task, comparator, units, and uncertainty.
+Present the reconciled evidence flow and report characteristics. Explain each finalized dimension with definitions and examples. Compare system profiles across clinical topics, separating purpose, output, architecture, integration, and evidence maturity. Report missing evidence explicitly. Organise results by RQ1–RQ4. Report D10–D13 with their category counts and source evidence, and give within-report contrasts for the attribution question (RQ3c, RQ3d). Performance tables should preserve task, comparator, units, and uncertainty.
 
 ## Discussion
 
@@ -35,7 +35,8 @@ Answer the review questions at the level supported by the verified evidence. Sta
 | Artifact | Required source or decision |
 | --- | --- |
 | Study flow | Reconciled screening and selection records; forty/85 distinction |
-| Dimension definitions | Final codebook, with D3 repair and candidate decisions |
+| Dimension definitions | Final codebook D1–D13, with D3 repair |
+| Attribution table | D10 by D11 for the 40 reports, with within-report contrasts |
 | Evidence map | Verified report-level codes and missing statuses |
 | Cross-topic profiles | Same codebook applied to all forty; clear descriptive scope |
 | Performance comparisons | Matched tasks, outcomes, comparators, denominators, and uncertainty |

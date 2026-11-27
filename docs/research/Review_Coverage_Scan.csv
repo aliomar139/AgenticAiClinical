@@ -1,0 +1,16 @@
+Aspect,Reviews mentioning it (of 27),Reviews with 3+ mentions,Reviews with 5+ mentions,Reports in the 40,Basis of report count,Decision,Reason
+Attribution of agentic gain (same-model baseline or ablation),10,5,2,31 with a baseline without the agent design; 23 hold the model constant,Coded from full text,Adopted as D10,"Reviews report agent-versus-LLM gains (e.g. AI Agents in Clinical Medicine), but none codes whether the comparison holds the model constant"
+Same system run on several LLMs,5,0,0,27 use two or more LLMs; 16 run the same system on several,Coded from full text,Adopted as D11,Not coded per study in any review
+Model hosting (local / cloud API / web interface),6,1,0,26 state where the model ran,Coded from full text,Adopted as D12,Discussed as a privacy theme; not coded per study
+Model choice rationale and configuration (decoding settings or dated version),"0 (rationale), 3 (decoding settings)",0,0,27 report a rationale or configuration (19 rationale; 20 configuration),Coded from full text,Adopted as D13,Not coded per study in any review
+Explainability or traceable reasoning,23,18,14,about 26,Keyword screen with passage reading,Not adopted,Already a framework construct in several reviews
+Clinician evaluation of outputs,16,7,6,24,Keyword screen with passage reading,Not adopted,Human versus automatic evaluation is coded in existing reviews
+Open-source versus proprietary model,11,4,3,Not counted,Not counted,Not adopted,Model openness is coded in existing reviews; overlaps D4
+Prompting technique (chain-of-thought or few-shot),17,13,10,about 26,Keyword screen,Not adopted,Covered by reviews and by D4 adaptation
+Synthetic or simulated data or patients,19,11,8,about 16,Keyword screen,Not adopted,Covered by reviews; below 20 of 40
+Run-to-run stability or robustness testing,1,0,0,about 12,Keyword screen with passage reading,Not adopted,Below 20 of 40; reported as a reporting gap
+Error or failure-mode analysis,8,5,4,about 16,Keyword screen,Not adopted,Below 20 of 40; partly covered by reviews
+Computational cost or latency,11,8,5,about 13,Keyword screen with passage reading,Not adopted,Below 20 of 40; covered by reviews
+External validation,7,3,1,about 10,Passage reading,Not adopted,Below 20 of 40
+LLM-as-judge evaluation,5,3,0,about 8,Keyword screen,Not adopted,Below 20 of 40
+Code or prompt release,7,2,2,about 10 to 12,Keyword screen,Not adopted,Below 20 of 40

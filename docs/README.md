@@ -3,10 +3,11 @@
 The working PDFs, workbooks, PRISMA, and manuscript are in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). These supporting records stay at the repository root:
 
 - [Submitted baseline notes](Submission_Baseline.md): which files represent the accepted forty-report extraction.
-- [Scope decision](research/Project_Scope.json): nine core dimensions and five candidates.
+- [Scope decision](research/Project_Scope.json): nine core dimensions and four added dimensions (D10–D13).
+- [New dimensions D10–D13](research/New_Dimensions.md) and the [review-coverage screen](research/Review_Coverage_Scan.csv).
 - [Selected forty-report registry](research/Selected_Reports_40.csv) and [selection explanation](research/Selection_40.md).
 - [Dimension review](research/Dimension_Review.md), [candidate ledger](research/Candidate_Dimensions.csv), and [D3 source pilot](research/D3_Source_Pilot.csv).
-- [Next-phase plan](research/Next_Phase.md), [paper outline](manuscript/Outline.md), and [claim checks](manuscript/Claim_Evidence.csv).
+- [Next-phase plan](research/Next_Phase.md), [draft research questions](manuscript/Research_Questions.md), [paper outline](manuscript/Outline.md), and [claim checks](manuscript/Claim_Evidence.csv).
 - [Source-file manifest](research/Source_Files.csv) and [latest repository check](research/Repository_Check.json).
 
 The original category workbook, PRISMA, manuscript, and complete PDF library were restored unchanged for the requested structure. Their historical scope differs from the selected forty-report baseline. Scientific values in the accepted workbooks were preserved; only their PDF hyperlink targets were repaired for the new locations.

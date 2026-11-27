@@ -1,6 +1,6 @@
 # Next phase: evidence, dimensions, then paper
 
-The accepted starting point is the submitted forty reports and nine core dimensions. D10–D14 remain candidates. This phase should produce a defensible codebook and a paper whose claims can be traced to the sources.
+The accepted starting point is the submitted forty reports, nine core dimensions (D1–D9) and four added dimensions (D10–D13). This phase should produce a defensible codebook and a paper whose claims can be traced to the sources.
 
 ## 1. Repair D3 and complete the source audit
 
@@ -12,17 +12,13 @@ In parallel, verify reporting flags against methods/results, starting with P7/P8
 
 **Exit condition:** every revised classification has source evidence or an explicit missing/uncertain status, disagreements are recorded, and the full workbook and form agree under the revised codebook.
 
-## 2. Reassess candidate dimensions
+## 2. Candidate dimensions (decided 27 November 2026)
 
-[Candidate_Dimensions.csv](Candidate_Dimensions.csv) separates the five legacy candidates from additional ideas preserved in earlier proposals. Give each a precise construct, an explanation of what D1–D9 fail to capture, and evidence that it can be coded consistently.
+The five legacy candidates (former D10–D14) applied to 0–4 of the 40 reports and were retired. They were replaced by D10 attribution of agentic gain, D11 backbone model comparison, D12 model hosting, and D13 model choice and configuration reporting. Each was required to be uncoded per study in the 27 background reviews and present in at least 20 of the 40 reports. All forty reports are coded with source pages in both workbooks. See [New_Dimensions.md](New_Dimensions.md), [Review_Coverage_Scan.csv](Review_Coverage_Scan.csv) and the decision log in [Candidate_Dimensions.csv](Candidate_Dimensions.csv), which also records the aspects tested and not adopted.
 
-Pilot D10 meaning preservation and D13 scoring-method dependence first because the current extraction contains qualifying examples. Reassess D12 as a composition field unless a controlled diversity comparison is found. Treat D11/D14 as gap questions until qualifying paired/context evidence is located. Examine proposed personalization, calibration, drift, counterfactual reasoning, and memory reliability for overlap before giving any of them a new dimension number.
+Remaining work: a second reader codes D10–D13 for a sample of reports and disagreements are resolved. The review-coverage screen used keyword search and passage reading. Page-level framework mapping in [Review_Comparison_Worklist.csv](Review_Comparison_Worklist.csv) is still needed before the paper states novelty without qualification. Personalization, calibration, drift, counterfactual reasoning and memory reliability remain unadopted ideas.
 
-Use the 27 background reviews in [Review_Comparison_Worklist.csv](Review_Comparison_Worklist.csv) to map existing constructs and definitions. Record the actual framework pages, rather than assuming a review lacks a construct because its abstract omits it. The worklist is uncompleted; it does not establish novelty.
-
-A candidate can become a separate dimension if it addresses the review question, adds a distinct construct, has defensible categories and missing-data rules, and survives source coding and reviewer checks. Otherwise keep it as a subfeature, discuss it as a gap, or retire it with a reason. Do not choose a target dimension count first. This iterative approach is consistent with [Nickerson et al.'s taxonomy-development method](https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/93439/file/93439.pdf); it does not by itself validate the proposed taxonomy.
-
-**Exit condition:** a decision log gives an evidence-based disposition for every candidate, including rejected and merged candidates, and fixes the codebook version used by the paper.
+**Exit condition:** second-reader agreement on D10–D13 is recorded and the codebook version used by the paper is fixed.
 
 ## 3. Reconcile review methods and denominators
 

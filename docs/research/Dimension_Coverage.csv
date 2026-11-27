@@ -8,8 +8,7 @@ D6,Clinical integration and use,Core,40,40,4
 D7,Study and evaluation design,Core,40,40,3
 D8,Evaluation outcomes,Core,40,40,4
 D9,Safety and oversight,Core,30,40,2
-D10,Clinical meaning preservation,Candidate for reassessment,4,40,2
-D11,Human-AI error complementarity,Candidate for reassessment,0,40,0
-D12,Model-provider diversity,Candidate for reassessment,2,40,1
-D13,Scoring-method dependence,Candidate for reassessment,2,40,2
-D14,Evaluator-context dependence,Candidate for reassessment,0,40,0
+D10,Attribution of agentic gain,Added 2026-11-27,40,40,3
+D11,Backbone model comparison,Added 2026-11-27,38,40,3
+D12,Model hosting,Added 2026-11-27,26,40,4
+D13,Model choice and configuration reporting,Added 2026-11-27,27,40,3

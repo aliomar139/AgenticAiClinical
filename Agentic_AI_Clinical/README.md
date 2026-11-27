@@ -11,6 +11,6 @@
 
 This layout follows the supplied SLR example. Existing scientific content has been preserved. The full taxonomy and form are the selected forty-report baseline; the category workbook, PRISMA, and manuscript still describe the earlier larger corpus and will need reconciliation in the next phase.
 
-The agreed scope remains D1–D9 core and D10–D14 candidates. The extra rows in existing workbooks are preserved. The selected forty are listed in [the registry](../docs/research/Selected_Reports_40.csv).
+The taxonomy has thirteen dimensions: D1–D9 core and D10–D13 added on 27 November 2026 ([definitions and counts](../docs/research/New_Dimensions.md)). In the full taxonomy and the form, D10–D13 replace the rows of the earlier candidates D10–D14. The selected forty are listed in [the registry](../docs/research/Selected_Reports_40.csv).
 
 Supporting material is outside this folder: [documents and plans](../docs/README.md), [dimension review](../docs/research/Dimension_Review.md), [paper outline](../docs/manuscript/Outline.md), and [archive](../archive/README.md). From the repository root, run `python tools/check_project.py` to check file integrity and links.
