@@ -1,0 +1,79 @@
+• Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance
+
+• Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting
+
+• CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study
+
+• An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings
+
+• CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction
+
+• A Multidisciplinary Team–Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study
+
+• A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients
+
+• Swin-Qwen3: a three-stage vision–language framework for automated radiology report generation with multi-agent verification
+
+• An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis
+
+• A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study
+
+• Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction
+
+• Clinical decision support in hematological malignancies using a case-grounded AI agent
+
+• Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care
+
+• Towards conversational artificial intelligence for disease management
+
+• Use of AI agents to assess preoperative frailty in cancer patients
+
+• Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management
+
+• DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant
+
+• Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study
+
+• Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries
+
+• Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients
+
+• UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models
+
+• How do dialysis nurses and AI reason clinically? A scenario-based comparative study
+
+• Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems
+
+• EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer
+
+• ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings
+
+• Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study
+
+• AI‐Based EMG Reporting: A Randomized Controlled Trial
+
+• Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems
+
+• Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study
+
+• A medically grounded LLM agent–based tool to detect patient safety events in medical records
+
+• MAGR‐TCM: a knowledge graph‐powered multi‐agent model for intelligent home health consultation and triage in TCM gynecology
+
+• On-premise medical AI agents for reliable clinical decision-making
+
+• Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform
+
+• Real‐World Analysis of Organ Transplantation‐Specific Agent Based on Large Language Model in Post‐Transplant Self‐Management During Off‐Hours: A Mixed‐Methods Study
+
+• DxDirector: an agentic large language model driving the full-process clinical diagnosis
+
+• Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework
+
+• WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis
+
+• A self-correcting Agentic Graph RAG for clinical decision support in hepatology
+
+• Optimizing Order Sets With a Large Language Model–Powered Multiagent System
+
+• Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology
