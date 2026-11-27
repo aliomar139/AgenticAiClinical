@@ -1,0 +1,61 @@
+PHASE 4: PRISMA AND REVIEW METHODOLOGY
+27 November 2026
+
+Reporting deliverable: Agentic_AI_Clinical/Prisma.pdf (7 pages).
+Editable diagram: 01_Search_and_PRISMA/PRISMA_Current_85_Reports.svg.
+The current screening workbook already contained the correct closure counts and was not modified.
+The original PRISMA PDF and PNG remain historical snapshots, unchanged.
+
+RECONCILIATION
+542 identified = 339 PubMed + 203 IEEE; three duplicates; 539 title-screened;
+277 title exclusions; 262 abstracts; 25 abstract exclusions; 237 reports sought;
+104 not retrieved; 133 recorded at full-text assessment; 48 exclusions and 85 selected reports.
+The 48 comprise E1 9, E3 7, E4 2, E5 1, E7 1, and C2 28.
+C2 is user-directed closure with unresolved eligibility, not an E1-E7 failure.
+All 542 records have one terminal stage in PRISMA_Record_Ledger.csv.
+Abstract transitions: 80 prior exclusions reopened and one prior include excluded; net 79.
+The 28 historical Pending full-text cells in the closure CSV remain preserved; final
+closure overrides come from Closed_Reports.csv. They were not silently rewritten.
+
+METHODS OUTLINE AND REVERSE OUTLINE
+1. Diagram: recorded flow, exclusion categories and units/verification limits.
+2. Objectives/eligibility: existing RQs, operational scope, E8 and C2 amendments.
+3. Search: verbatim strings, documented date and limits, no new identification counts.
+4. Selection: historical versus amended stages, row-level transitions and reasons.
+5. Extraction/taxonomy/synthesis: existing source evidence, missing states, comparability.
+6. Appraisal/gaps: descriptive evidence is distinct from completed formal assessment.
+7. Provenance: local audit files, reporting references and Phase 5 integration dependency.
+Each section supports the review objective without claiming new experiments or independent review.
+
+FIVE-DIMENSION SELF-REVIEW
+Contribution: Are the review direction and taxonomy preserved? Yes. No unrelated dimensions added.
+Writing: Do counts, report units and closure semantics stay consistent? Yes; historical outputs labeled.
+Evidence strength: Does arithmetic imply scientific verification? No. Source locator gaps remain explicit.
+Evaluation completeness: Is appraisal or second review invented? No. Both remain documented gaps.
+Method soundness: Are amendments and cohort linkage explicit? Yes. E8/C2 are post hoc; cohorts unresolved.
+
+REMAINING SCIENTIFIC LIMITS
+All Reviewer 2 fields are blank. The 20 criterion exclusions include six abstract-only
+locators and three missing locators; 12 C2 exclusions cite abstracts only.
+Search run receipts, deduplication workflow/version, human reviewer identities/agreement,
+prospective registration and completed design-specific appraisal are not established.
+The 85 reports are not 85 independently verified studies or cohorts.
+These are substantive limits, not gaps that can be fixed through formatting.
+
+SCOPE
+Only Phase 4 was undertaken. Phase 5 manuscript drafting and Phase 6 packaging have not started.
+The existing abstract/introduction remains historical and must be revised in Phase 5.
+The new diagram is ready to insert into the methodology section then.
+No published PDF, existing workbook, taxonomy result or source decision was changed.
+version_pre_edit/ remains untouched; baseline hashes are in the ignored backup folder.
+PDFs remain ignored according to the repository policy; the SVG and audit files are trackable.
+
+REPRODUCE AND VERIFY
+python working/phase4_2026-11-27/reconcile_phase4.py
+python working/phase4_2026-11-27/build_report.py
+python working/phase4_2026-11-27/validate_phase4.py --local
+python scripts/check_repository.py --local
+The first command corroborates queries against local archive files. The second requires
+Windows Arial/Consolas fonts and updates the new PDF/SVG fingerprints in both asset inventories.
+The default Phase 4 validator works without ignored PDFs; --local checks the PDF, original
+source PDF hashes, completed artifact hashes and the protected checkpoint against backups.

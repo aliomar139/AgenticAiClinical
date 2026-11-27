@@ -1,0 +1,107 @@
+{
+  "D1": {
+    "Documentation and report quality": 8,
+    "Treatment recommendation": 12,
+    "Diagnostic reasoning": 16,
+    "Risk and clinical prediction": 14,
+    "Patient education and support": 12,
+    "Clinical queries and calculations": 7,
+    "Clinical trial matching": 2,
+    "Medication safety": 3,
+    "Radiotherapy planning": 4,
+    "Workflow and imaging assistance": 5,
+    "Clinical information extraction": 2
+  },
+  "data_access": {
+    "Restricted institutional data": 36,
+    "Mixed access": 15,
+    "Open research data": 15,
+    "Credentialed clinical data": 9,
+    "Not Reported": 10
+  },
+  "D10_D14_recorded_categories": {
+    "D10": 8,
+    "D11": 0,
+    "D12": 5,
+    "D13": 7,
+    "D14": 0
+  },
+  "comparison_panels": [
+    [
+      "P6 Expert concordance",
+      [
+        "Simple\nRAG",
+        "Iterative\nRAG",
+        "Full\ncontext",
+        "Skill\nRAG",
+        "Agent"
+      ],
+      [
+        71.5,
+        75.7,
+        75.8,
+        79.0,
+        80.1
+      ],
+      "Concordance (%)",
+      [
+        0,
+        100
+      ]
+    ],
+    [
+      "P13 Clinical report accuracy",
+      [
+        "One\nstage",
+        "Two\nstages",
+        "Three\nstages"
+      ],
+      [
+        0.7154,
+        0.7123,
+        0.7038
+      ],
+      "CheXpert F1",
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      "P11 Internal validation",
+      [
+        "Random\nforest",
+        "GPT-5 MDT\nand context"
+      ],
+      [
+        0.7857,
+        0.8419
+      ],
+      "AUC",
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      "P99 Calculation errors",
+      [
+        "Llama\nbase",
+        "Llama\ntools",
+        "GPT\nbase",
+        "GPT\ntools"
+      ],
+      [
+        88,
+        16,
+        64,
+        4.8
+      ],
+      "Incorrect responses (%)",
+      [
+        0,
+        100
+      ]
+    ]
+  ]
+}

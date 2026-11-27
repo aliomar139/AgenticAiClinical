@@ -1,0 +1,54 @@
+{
+  "selected_reports": 85,
+  "collected_review_pdfs": 27,
+  "dimensions": 14,
+  "task_groups": 11,
+  "cited_references": 114,
+  "in_text_reference_numbers": "All present and in first-citation order",
+  "figures": 6,
+  "tables": 3,
+  "editable_docx": "Valid OOXML; native text/tables; no protection",
+  "risk_of_bias_and_independent_review": "Outstanding and explicitly disclosed",
+  "working_packaged_pdf_hyperlinks": 1360,
+  "required_files": 117,
+  "published_pdfs_copied_without_changes": 112,
+  "checkpoint_files_unchanged": 171,
+  "native_excel": "Both workbooks opened and summary counts checked",
+  "native_recalculation": {
+    "sheet": "D1 Clinical purpose",
+    "frequency_cell": "C7",
+    "changed": 7,
+    "before": 8,
+    "scope": "Disposable copy only; packaged files opened read-only",
+    "restored": 8,
+    "changed_input": "C23"
+  },
+  "native_word_pdf_pages": 32,
+  "visual_review": {
+    "pages": 32,
+    "renderer": "Native Microsoft Word",
+    "all_pages_inspected": true,
+    "final_copy_sha256": "56693f8fcc0e04c42593e6041da3f490c1a5305d2bb2a4a6c10e4e120fff3304",
+    "changed_pages_rechecked": [
+      5,
+      6,
+      10,
+      24,
+      25
+    ]
+  },
+  "additional_checks": {
+    "repository_local": "Passed: 288 local assets, 233 source fingerprints, 95 portable documentation links and 385 historical Excel PDF links",
+    "phase3": "Passed: 1190 classifications, 1360 links, 11 native charts and 19 existing PDF pages",
+    "phase4": "Passed: 542 records, 48 exclusions, 119 original PDFs and 171 checkpoint files",
+    "selection_closure": "Passed; later packaging hyperlink changes verified separately",
+    "git_diff_check": "Passed; line-ending notices only",
+    "phase4_local": "Passed: 542 records, 119 original PDFs, 30 completed artifacts scientifically preserved, 7 PRISMA pages",
+    "visual_review": "All 32 native Word-rendered pages reviewed; five updated pages rechecked against final rendered copy"
+  },
+  "clone_without_ignored_assets": {
+    "candidate_files": 171,
+    "repository_default": "Passed",
+    "submission_default": "Passed"
+  }
+}

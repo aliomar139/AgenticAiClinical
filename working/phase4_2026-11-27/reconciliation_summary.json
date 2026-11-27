@@ -1,0 +1,57 @@
+{
+  "reporting_date": "2026-11-27",
+  "search_date_documented": "2026-11-13",
+  "abstract_decision_changes": {
+    "reopened_exclusions": 80,
+    "new_exclusions": 1,
+    "net_reduction_in_exclusions": 79
+  },
+  "counts": {
+    "identified_pubmed": 339,
+    "identified_ieee": 203,
+    "identified": 542,
+    "duplicates_removed": 3,
+    "titles_screened": 539,
+    "title_excluded": 277,
+    "abstracts_screened": 262,
+    "abstract_excluded": 25,
+    "reports_sought": 237,
+    "not_retrieved": 104,
+    "full_text_assessed_recorded": 133,
+    "full_text_excluded": 48,
+    "included_reports": 85,
+    "pending": 0
+  },
+  "full_text_exclusion_reasons": {
+    "C2": 28,
+    "E1": 9,
+    "E3": 7,
+    "E4": 2,
+    "E5": 1,
+    "E7": 1
+  },
+  "unique_studies": "Unresolved: related reports/cohorts not fully linked",
+  "independent_screening": "Not documented: all 542 Reviewer 2 cells blank",
+  "formal_risk_of_bias_appraisal": "Not documented as completed",
+  "evidence_locator_limits": {
+    "criterion_exclusions_abstract_only": 6,
+    "criterion_exclusions_without_locator": 3,
+    "closure_exclusions_abstract_only": 12
+  },
+  "source_inputs": {
+    "working/selection_closure_2026-11-27/Screening_Register.csv": "b21c1e5620a1362e950322fa5a8769e56af4b198420a72232bbe19fcded2b840",
+    "working/selection_closure_2026-11-27/Closed_Reports.csv": "a1d0d5cff0b630555ec9fb5a9508dbd7c5113adbb9df1e9dfa21062f5df0ce42",
+    "working/selection_closure_2026-11-27/selection_summary.json": "0c7a1a5ceff1b51c10d5d717c9f7ba5cf883c9be9111ee1dfc6be18980439dd7",
+    "working/phase2_2026-11-26/Paper_Registry.csv": "ae16f91e810c45101dcdee8fe07caebae6643d2a6ebb945a000a2e80a8b27e50",
+    "working/phase2_2026-11-26/screening_original.json": "30063bf23895f6a29d083454bf139eb9e31f7492d20af48074c200c11e6a1615",
+    "working/phase2_2026-11-26/ELIGIBILITY_AMENDMENT.txt": "b6e7191512b9630295d55189da8c1be53ae4c0fcfb227735047a521a9f7c380e",
+    "working/phase3_2026-11-26/analysis.json": "ed20e390f86342ce9d75ce73409e575ce41a959f0ace1e84fdb48080c0a9299b",
+    "working/phase3_2026-11-26/Verified_Extraction.csv": "0f1df96c1b6a66c28630029d0c0d123b77607df668bf5658a28bd388692842cd",
+    "working/phase3_2026-11-26/Evidence_Ledger.csv": "f9e42dc7593b361787dfc9acafce36f08199b6045839e8f2e9e92bcdebc8e1c7",
+    "01_Search_and_PRISMA/Screening_Records_542.xlsx": "df2111a94274bdc5a06abb128867f73d72f1342942ce7b45f19a0f2c3570fd6a",
+    "Clinical_AI_Abstract_and_Introduction_Updated.docx": "d7a726b9e37e263b3fa5fd85dd6179ba358ba4e629cbc9e875e816c2126c69bc",
+    "06_For_the_Doctor/Explanation_for_Dr_Hazimi.docx": "f91571c4410d5fa050b60217257d4ab30af006bb38474291ad8563ff7de6b935"
+  },
+  "phase5_started": false,
+  "phase6_started": false
+}

@@ -19,6 +19,9 @@ python scripts/check_repository.py
 python scripts/check_repository.py --local
 python working/selection_closure_2026-11-27/validate_closure.py
 python working/phase3_2026-11-26/validate_phase3.py
+python working/phase4_2026-11-27/validate_phase4.py --local
+python working/phase5_6_2026-11-27/validate_submission.py
+python working/phase5_6_2026-11-27/validate_submission.py --local
 git diff --check
 git add -A
 git diff --cached --check
@@ -26,7 +29,7 @@ git diff --cached --stat
 git status --short
 ```
 
-Only the first validator works on a clone without restored local assets. The Phase 3 audit additionally needs the ignored PDF text caches. Install Python dependencies with `python -m pip install -r requirements.txt`. The historical Phase 2 validator predates closure and is not the final-count check.
+The repository and submission validators' default modes work on a clone without restored local assets. Local checks need the ignored PDFs, backups and render previews; the Phase 3 audit additionally needs its PDF text caches. Install Python dependencies with `python -m pip install -r requirements.txt`. The historical Phase 2 validator predates closure and is not the final-count check.
 
 Inspect the staged summary: expect the binary removals described above and additions of current research records, workbooks, SVGs and guides. Confirm no archive, checkpoint, source PDF, PNG, preview, dependency folder or credential file is staged. When ready, commit and push on the existing `main` branch:
 

@@ -1,0 +1,15 @@
+stage,code,reason,count
+Title exclusion,E1,Outside clinical-care scope,208
+Title exclusion,E3,Evaluated agent behavior not established,17
+Title exclusion,E4,Not primary research,52
+Abstract exclusion,E1,Outside clinical-care scope,9
+Abstract exclusion,E2,Proposed system not LLM-based,1
+Abstract exclusion,E3,Evaluated agent behavior not established,5
+Abstract exclusion,E4,Not primary research,2
+Abstract exclusion,E5,No evaluation of the system,8
+Full-text exclusion,C2,User-directed closure: eligibility unresolved,28
+Full-text exclusion,E1,Outside clinical-care scope,9
+Full-text exclusion,E3,Evaluated agent behavior not established,7
+Full-text exclusion,E4,Not primary research,2
+Full-text exclusion,E5,No evaluation of the system,1
+Full-text exclusion,E7,Neither real clinical data nor participating clinicians established,1

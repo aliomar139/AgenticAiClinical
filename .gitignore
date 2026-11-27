@@ -2,6 +2,10 @@
 /version_pre_edit/
 /AgenticAiClinical_Archive/
 /archive/
+[Aa]rchive/
+[Aa]rchives/
+*_[Aa]rchive/
+*_[Aa]rchives/
 
 # Large source documents and rendered figures stay on disk, outside Git.
 # Keep indexes, checksums, editable SVGs, workbooks and generators in Git.
@@ -11,6 +15,13 @@
 *.PNG
 *.zip
 *.ZIP
+*.7[zZ]
+*.[rR][aA][rR]
+*.[tT][aA][rR]
+*.[tT][gG][zZ]
+*.[gG][zZ]
+*.[bB][zZ]2
+*.[xX][zZ]
 
 # Local full-text notes, handoff instructions and scratch exports.
 /paper-notes/
@@ -23,6 +34,7 @@
 # Dated research records remain tracked; backups and rendering caches do not.
 /working/**/backup/
 /working/**/pdf_text/
+/working/**/source_text/
 /working/**/retrieval/
 /working/**/artifact_edits/
 /working/**/previews/

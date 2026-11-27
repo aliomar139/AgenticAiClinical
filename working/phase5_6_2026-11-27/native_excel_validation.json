@@ -1,0 +1,28 @@
+{
+    "native_excel_version":  "16.0",
+    "workbooks":  [
+                      {
+                          "workbook":  "Full_taxonomy.xlsx",
+                          "pending":  0,
+                          "sheets":  10,
+                          "opened_in_native_excel":  true,
+                          "included_reports":  85
+                      },
+                      {
+                          "workbook":  "Taxonomy_By_Category.xlsx",
+                          "pending":  0,
+                          "sheets":  15,
+                          "opened_in_native_excel":  true,
+                          "included_reports":  85
+                      }
+                  ],
+    "formula_test":  {
+                         "sheet":  "D1 Clinical purpose",
+                         "frequency_cell":  "C7",
+                         "changed":  7,
+                         "before":  8,
+                         "scope":  "Disposable copy only; packaged files opened read-only",
+                         "restored":  8,
+                         "changed_input":  "C23"
+                     }
+}

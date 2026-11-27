@@ -1,0 +1,2140 @@
+[
+  {
+    "review_id": "R01",
+    "published_title": "Large language models in real-world clinical workflows: a systematic review of applications and implementation",
+    "pdf_filename": "Large_language_models_in_real_world_clinical_workflows.pdf",
+    "authors": "Yaara Artsi; Vera Sorin; Benjamin S. Glicksberg; Panagiotis Korfiatis; Girish N. Nadkarni; Eyal Klang",
+    "year": "2025",
+    "doi": "10.3389/fdgth.2025.1659134",
+    "journal": "Frontiers in Digital Health",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Yaara Artsi, Vera Sorin, Benjamin S. Glicksberg, Panagiotis Korfiatis, Girish N. Nadkarni, Eyal Klang (2025). Large language models in real-world clinical workflows: a systematic review of applications and implementation. Frontiers in Digital Health. https://doi.org/10.3389/fdgth.2025.1659134",
+    "source_url": "https://doi.org/10.3389/fdgth.2025.1659134",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "8d2eb511312672658e19bbfb9453be09de6e10c0db90572e603433dae1913b7f",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Large_language_models_in_real_world_clinical_workflows.pdf",
+    "pages": 9,
+    "abstract_excerpt": "EDITED BY Seedahmed S. Mahmoud, Shantou University, China REVIEWED BY Katherine Blondon, Hôpitaux universitaires de Genève (HUG), Switzerland Urs Fisch, University Hospital of Basel, Switzerland *CORRESPONDENCE Yaara Artsi yaara.artsi77@gmail.com RECEIVED 03 July 2025 ACCEPTED 11 September 2025 PUBLISHED 30 September 2025 CITATION Artsi Y, Sorin V, Glicksberg BS, Korﬁatis P, Nadkarni GN and Klang E (2025) Large language models in real-world clinical workﬂows: a systematic review of applications and implementation. Front. Digit. Health 7:1659134. doi: 10.3389/fdgth.2025.1659134 COPYRIGHT © 2025 Artsi, Sorin, Glicksberg, Korﬁatis, Nadkarni and Klang. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms. Large language models in real- world clinical workﬂows: a systematic review of applications and implementation Yaara Artsi 1*, Vera Sorin 2, Benjamin S. Glicksberg 3,4,5, Panagiotis Korﬁatis 2, Girish N. Nadkarni 3,4,5 and Eyal Klang 3,4,5 1Azrieli Faculty of Medicine, Bar-Ilan University, Zefat, Israel, 2Department of Radiology, Mayo Clinic, Rochester, MN, United States, 3The Charles Bronfman Institute of Personalized Medicine, Icahn School of Medicine at Mount Sinai, New York, NY, United States, 4The Windreich Department of Artiﬁcial Intelligence and Human Health, Mount Sinai Medical Center, New York, NY, United States, 5The Hasso Plattner Institute for Digital Health at Mount Sinai, Icahn School of Medicine at Mount Sinai, New York, NY, United States Background: Large language mod",
+    "count_passages": [
+      {
+        "page": 2,
+        "text": "as evaluated using the PROBAST tool (Figures 2, 3). A detailed assessment of the studies using the PROBAST tool is detailed in the Supplementary Material. Fundamental c"
+      },
+      {
+        "page": 3,
+        "text": "ection and characteristics Four studies were included in this review, published between March 2024 and March 2025. All studies utilized generative pre-trained transformers (GPT) (100%). Two stu"
+      },
+      {
+        "page": 3,
+        "text": "d generative pre-trained transformers (GPT) (100%). Two studies focused on patient services, including LLM-supported communication during outpa"
+      },
+      {
+        "page": 3,
+        "text": "ent intake and response to patient messages (50%). Two studies’ focus areas were on data extraction (50%), one applied LLM as a support tool ("
+      },
+      {
+        "page": 3,
+        "text": "on (50%), one applied LLM as a support tool (25%) (Table 1). The results of the studies are summarized in Table 2. Figure 4 provides an overview of the characteristics"
+      },
+      {
+        "page": 3,
+        "text": "es an overview of the characteristics of the included studies. Descriptive summary of results Wang et al. (12) evaluated ChatGLM2-6B for real-world data extraction, and did not report a pat"
+      },
+      {
+        "page": 4,
+        "text": "y. Enrolled 197 clinicians, of whom 162 were included in the ﬁnal analysis; draft utilization averaged 20%, with 75% of messages receiving AI-generated replies. While time spent on inbox tasks di"
+      },
+      {
+        "page": 4,
+        "text": " and challenges discussed or inferred in the reviewed studies are presented in Table 3. FIGURE 2 PROBAST risk of bias assessment. FIGURE 3 PROBAST assessment for applicability."
+      },
+      {
+        "page": 5,
+        "text": "s clinical domains with key results from the reviewed studies (Figure 5). However, their implementation remains early-stage and context- dependent. Our"
+      },
+      {
+        "page": 5,
+        "text": "orkﬂow ﬁt, a bounded task, appropriate TABLE 1 General features of reviewed studies. Study Setting Population Intervention (LLM task) Comparator/ design LLM speciﬁ"
+      }
+    ]
+  },
+  {
+    "review_id": "R02",
+    "published_title": "Agentic AI and Multi-Agent Collaboration in Healthcare: A Comprehensive Survey of Architectures, Clinical Safety, and Future Directions",
+    "pdf_filename": "Agentic_AI_and_Multi_Agent_Collaboration_in_Healthcare.pdf",
+    "authors": "Subir Biswas; Rajib Mondal; Manob Jyoti Saikia",
+    "year": "2026",
+    "doi": "10.3390/fi18080391",
+    "journal": "Future Internet",
+    "type": "Survey/background review",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Subir Biswas, Rajib Mondal, Manob Jyoti Saikia (2026). Agentic AI and Multi-Agent Collaboration in Healthcare: A Comprehensive Survey of Architectures, Clinical Safety, and Future Directions. Future Internet. https://doi.org/10.3390/fi18080391",
+    "source_url": "https://doi.org/10.3390/fi18080391",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "e2c65c98e4c64d2b86757ebffec1887584aa0cd483d83f086dac590a07472474",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Agentic_AI_and_Multi_Agent_Collaboration_in_Healthcare.pdf",
+    "pages": 35,
+    "abstract_excerpt": " In the healthcare and clinical domain, artificial intelligence (AI) is evolving from earlier models that primarily predicted outcomes or generated content toward agentic AI systems that demonstrate the capability to make decisions and complete tasks autonomously. Pre- vious research on AI has contributed significantly to disease identification, deep learning applications, large language models (LLMs), and generative AI. These systems primarily function as assistive tools, as they generate text or predictions without directly interacting with clinical infrastructures. Therefore, recent research trends are increasingly oriented toward agentic AI systems that extend beyond traditional predictive and generative model performance. This manuscript provides a detailed review of the current state of agentic AI, starting with the evolution of AI and the concept of a medical agent. A medical agent refers to an intelligent AI system designed to assist in clinical or administrative tasks by analyzing data, supporting decision making, and interacting with healthcare environments. Its under- lying agentic AI architecture integrates planning, memory, reasoning, and environmental interaction to enable autonomous tool use, multi-agent collaboration, and continuous per- ception decision action loops across diverse healthcare applications and clinical workflows. The review further examines safety mechanisms, including human-in-the-loop oversight, self-verification strategies, and regulatory alignment frameworks, which are designed to ensure reliability, accountability, compliance, and safe deployment in regulated healthcare environments. Our findings indicate that a large number of AI agents have been introduced in various manuscripts for healthcare applications; however, fully autonomou",
+    "count_passages": [
+      {
+        "page": 6,
+        "text": "-focused agentic AI applications. A total of 307 full-text articles were assessed for eligibility. During full-text screening, 207 articles were ex"
+      },
+      {
+        "page": 6,
+        "text": "for eligibility. During full-text screening, 207 articles were excluded for the following reasons: • Non-healthcare domain (n = 26) • Abs"
+      },
+      {
+        "page": 6,
+        "text": "stracts without full paper availability (n = 38) Finally, 100 studies were included in the qualitative synthesis. All screening and selection process"
+      },
+      {
+        "page": 7,
+        "text": "y selection process. The dataset consists of 100 research papers, primarily indexed in IEEE, Springer, Elsevier, PubMed, arXiv, MDPI, and ACM, w"
+      },
+      {
+        "page": 7,
+        "text": "rXiv, MDPI, ACM, and other sources, totaling 100 papers. Table 2. Number of papers by major databases/sources (Total = 100). Database/Source References Number of "
+      },
+      {
+        "page": 8,
+        "text": "blication year distribution of the collected 100 papers (2018–2026). 5% 11% 11% 6% 20% 4% 4% 39% IEEE Xplore Springer Elsevier PubMed &"
+      },
+      {
+        "page": 8,
+        "text": "istribution of collected references (Total = 100 papers). From a study-type perspective, the collection includes surveys, technical stu"
+      },
+      {
+        "page": 8,
+        "text": "porary healthcare AI research. Approximately 65% of existing publications are limited to conceptual taxonomies or literature surveys, while 80% remain en"
+      },
+      {
+        "page": 8,
+        "text": "ntegration, and safety mechanisms across the reviewed studies. Table 3. (Part A) Clinical Risk, Evaluation Method, Deployment Status, and Study-Type C"
+      },
+      {
+        "page": 20,
+        "text": "tasks From a broader perspective, Xu et al. [39] review more than 200 studies on agentic AI in healthcare and categorize administrative agents as a core stak"
+      },
+      {
+        "page": 26,
+        "text": "executed. Consistent with this perspective, [32] summarizes prior studies advocating that agents should be restricted to semi-autonomous roles for high-s"
+      }
+    ]
+  },
+  {
+    "review_id": "R03",
+    "published_title": "Artificial Intelligence (AI) – Powered Documentation Systems in Healthcare: A Systematic Review",
+    "pdf_filename": "Artificial_Intelligence_AI_Powered_Documentation_Systems_in_Healthcare.pdf",
+    "authors": "Aisling Bracken; Clodagh Reilly; Aoife Feeley; Eoin Sheehan; Khalid Merghani; Iain Feeley",
+    "year": "2025",
+    "doi": "10.1007/s10916-025-02157-4",
+    "journal": "Journal of Medical Systems",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Aisling Bracken, Clodagh Reilly, Aoife Feeley, Eoin Sheehan, Khalid Merghani, Iain Feeley (2025). Artificial Intelligence (AI) – Powered Documentation Systems in Healthcare: A Systematic Review. Journal of Medical Systems. https://doi.org/10.1007/s10916-025-02157-4",
+    "source_url": "https://doi.org/10.1007/s10916-025-02157-4",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "4c7e23f89ac6d981a2640c277a6db448d488bd61ed303f423177d30b9359be81",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Artificial_Intelligence_AI_Powered_Documentation_Systems_in_Healthcare.pdf",
+    "pages": 10,
+    "abstract_excerpt": " Artificial Intelligence (AI) driven documentation systems are positioned to enhance documentation efficiency and reduce documentation burden in the healthcare setting. The administrative burden associated with clinical documentation has been identified as a major contributor to health care professional (HCP) burnout. The current systematic review aims to evaluate the efficiency, quality, and stakeholder opinion regarding the use of AI-driven documentation systems. Using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines a comprehensive search was conducted across PubMed, Embase and Cochrane library. Two independent reviewers applied inclusion and exclusion criteria to iden- tify eligible studies. Details of AI technology, document type, document quality and stakeholder experience were extracted. The review included 11 studies. All included studies utilised Chat generated pretrained transformer (Chat GPT, Open AI, CA, USA) or an ambient AI technology. Both forms of AI demonstrated significant potential to improve documentation efficiency. Despite efficiency gains, the quality of AI-generated documentation varied across studies. The heterogeneity of methods utilised to assess document quality influenced interpretation of results. HCP opinion was generally positive, users highlighted ease of use and reduced task load as primary benefits. However, HCPs also expressed concerns about the reli- ability and validity of AI-generated documentation. Chat GPT and ambient AI show promise in enhancing the efficiency and quality of clinical documentation. While the efficiency benefits are clear, the challenges associated with accuracy and consistency need to be addressed. HCP experiences indicate a cautious optimism towards AI integration, howe",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "holder experience were extracted. The review included 11 studies. All included studies utilised Chat generated pretrained transformer (C"
+      },
+      {
+        "page": 2,
+        "text": "dy design and setting (PICOSS) criteria were included in the review (Table 2) [14]. The systematic review was conducted according to the Preferred Reporting Item"
+      },
+      {
+        "page": 3,
+        "text": "Journal of Medical Systems (2025) 49:28 Page 3 of 10 28 Fig. 1 PRISMA Flowchart Studies identified from databases (n=3,696) PubMed (n = 2,688) Cochrane Library (n = 24"
+      },
+      {
+        "page": 3,
+        "text": "e 3 of 10 28 Fig. 1 PRISMA Flowchart Studies identified from databases (n=3,696) PubMed (n = 2,688) Cochrane Library (n = 241) Embase (n = 767) Duplicates removed (n = 258) Title"
+      },
+      {
+        "page": 3,
+        "text": "ved (n = 258) Title and abstract review (n = 3,438) Excluded studies (n = 3,386) Full text screening (n=52) Excluded studies (n = 41) Non-English re"
+      },
+      {
+        "page": 3,
+        "text": "d studies (n = 3,386) Full text screening (n=52) Excluded studies (n = 41) Non-English records (n=2) Editorial or Commentary (n=9) Conference pro"
+      },
+      {
+        "page": 3,
+        "text": "to AI (n=11) Did not meet scope of review (n=14) Studies included in review (n=11) n oita cifitn e d I Screening Included Table 2 PICOSS"
+      },
+      {
+        "page": 3,
+        "text": " Did not meet scope of review (n=14) Studies included in review (n=11) n oita cifitn e d I Screening Included Table 2 PICOSS Criteria PICOSS Inclusion Criteria Exclusion Criteria Population Health "
+      },
+      {
+        "page": 4,
+        "text": "ta Extraction and Quality Assessment Studies included for review were compiled in Microsoft Excel (Version 16.84, 2024) and the following data was extracted: year of publication; study design; popul"
+      },
+      {
+        "page": 4,
+        "text": "eligible studies. Results Characteristics of Included Studies A total of 3,969 studies were identified following a search of included databases, following ini"
+      },
+      {
+        "page": 4,
+        "text": "tudies were identified following a search of included databases, following initial and full text screen- ing 11 studies were deemed eligible for inclusion (Fig. 1). The majority of the 3,386 "
+      },
+      {
+        "page": 4,
+        "text": "ies were deemed eligible for inclusion (Fig. 1). The majority of the 3,386 studies excluded during title and abstract screening did not include AI technologies in"
+      },
+      {
+        "page": 4,
+        "text": "umentation practices was assessed in five of 11 studies (Table 5). Use of AI technologies resulted in more efficient documentation in a"
+      },
+      {
+        "page": 4,
+        "text": "t (Table 7) [21, 26]. Quality Assessment The included 11 studies were assessed using the mixed method appraisal tool (Table 8). Studies "
+      },
+      {
+        "page": 4,
+        "text": "using the mixed method appraisal tool (Table 8). Studies using either quantitative or qualitative methods were assessed out of five crit"
+      },
+      {
+        "page": 4,
+        "text": " not exceed the individual lowest component [29]. Five of the 11 included studies meet 100% (5/5) of assessed criteria. Four of the 11 studies meet only 60% (3/5"
+      }
+    ]
+  },
+  {
+    "review_id": "R04",
+    "published_title": "LLM-assisted systematic review of large language models in clinical medicine",
+    "pdf_filename": "LLM_assisted_systematic_review_of_large_language_models.pdf",
+    "authors": "Sully F. Chen; Anton Alyakin; Andreas Seas; Eunice Yang; Joanne J. Choi; Jin Vivian Lee; Amelia L. Chen; Pranav I. Warman; Rochelle T. Bitolas; Robert J. Steele; Daniel A. Alber; Eric K. Oermann",
+    "year": "2026",
+    "doi": "10.1038/s41591-026-04229-5",
+    "journal": "Nature Medicine",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Sully F. Chen, Anton Alyakin, Andreas Seas, Eunice Yang, Joanne J. Choi, Jin Vivian Lee, Amelia L. Chen, Pranav I. Warman, Rochelle T. Bitolas, Robert J. Steele, Daniel A. Alber, Eric K. Oermann (2026). LLM-assisted systematic review of large language models in clinical medicine. Nature Medicine. https://doi.org/10.1038/s41591-026-04229-5",
+    "source_url": "https://doi.org/10.1038/s41591-026-04229-5",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "78277a65c4937b0c92bd47e3a57b94c340d24324bff4e2aba5a30d21b9aaa682",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/LLM_assisted_systematic_review_of_large_language_models.pdf",
+    "pages": 17,
+    "abstract_excerpt": " inference abilities that were not explicitly programmed—alongside in-context learning, in which models adapt to new tasks by lever- aging examples or information provided within the prompt, and instruction-following, which is the capacity to interpret and execute natural language commands as intended by the user1. These capabilities have sparked widespread interest in LLM applications in clinical medi- cine. Use cases are broad; LLMs can be used to answer patient medical questions, summarize clinical notes and literature2 or even aid in clinical decision-making in complex cases3,4. Some have started to use LLMs to streamline medical documentation2, aid in medical education5,6 and perform operative healthcare tasks7. Early studies illustrated that general-purpose LLMs such as GPT- 3.5, GPT-4 and PaLM-2 could perform at or near passing levels on stand- ardized medical examinations, including the United States Medical Received: 3 August 2025 Accepted: 14 January 2026 Published online: 3 March 2026 Check for updates 1Duke University School of Medicine, Durham, NC, USA. 2Washington University School of Medicine, Saint Louis, MO, USA. 3Department of Neurosurgery, NYU Langone Health, New York, NY, USA. 4Global AI Frontier Lab, New York University, New York, NY, USA. 5Columbia University Vagelos College of Physicians and Surgeons, New York, NY, USA. 6Augusta University/University of Georgia Medical Partnership, Athens, GA, USA. 7UQ Ochsner, New Orleans, LA, USA. 8Department of Neurosurgery, Johns Hopkins University, Baltimore, MD, USA. 9Department of General Surgery, NYU Langone Health, New York, NY, USA. 10New York University Grossman School of Medicine, New York, NY, USA. 11Department of Radiology, NYU Langone Health, New York, NY, USA. 12Courant Institute School of Mathemat",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "wing evidence base. This LLM-assisted review identified 4,609 peer-reviewed studies in clinical medicine between January 2022 and September 2"
+      },
+      {
+        "page": 1,
+        "text": "is LLM-assisted review identified 4,609 peer-reviewed studies in clinical medicine between January 2022 and September 2025, equating to roughly 3.2 papers per day. Only 1,048 studies used real-world pat"
+      },
+      {
+        "page": 1,
+        "text": "2022 and September 2025, equating to roughly 3.2 papers per day. Only 1,048 studies used real-world patient data and of these only 19 were prospective randomized t"
+      },
+      {
+        "page": 1,
+        "text": "task realism and level of training. At least 25% of studies had sample sizes less than 30. Despite the growth of LLMs in medicine, rigorous"
+      },
+      {
+        "page": 2,
+        "text": "ice. From the tiering procedure run on these included studies, we found an inter-rater Cohen’s κ of 0.645 (95% CI 0.560–0.726) between human reviewers, indicating good agreement. GPT-5 (reasoning eff"
+      },
+      {
+        "page": 2,
+        "text": "ion matrix can be seen in Extended Data Fig. 1. We found no Tier S studies in our human screening process, though the LLM found 21 Tier S studies out of t"
+      },
+      {
+        "page": 2,
+        "text": "uman screening process, though the LLM found 21 Tier S studies out of the 4,609 total studies tiered by the LLM (less than 0.5% of the studies"
+      },
+      {
+        "page": 2,
+        "text": "h the LLM found 21 Tier S studies out of the 4,609 total studies tiered by the LLM (less than 0.5% of the studies). We reviewed those studies ma"
+      },
+      {
+        "page": 2,
+        "text": "9 total studies tiered by the LLM (less than 0.5% of the studies). We reviewed those studies manually and found 19 of them to be true positives."
+      },
+      {
+        "page": 2,
+        "text": " the LLM (less than 0.5% of the studies). We reviewed those studies manually and found 19 of them to be true positives. As a result, we group Tier S studies into Tier I "
+      },
+      {
+        "page": 2,
+        "text": "insuf- ficient sample size. The LLM detected 1,094 Tier I studies, 1,767 Tier II studies and 1,727 Tier III studies. After constructing a Bayesian model using our prior"
+      },
+      {
+        "page": 2,
+        "text": "94 Tier I studies, 1,767 Tier II studies and 1,727 Tier III studies. After constructing a Bayesian model using our prior human-validated screens, o"
+      },
+      {
+        "page": 2,
+        "text": "d screens, our model predicts that there are 1,048 (95% CI 847–1,252) Tier S/I studies, 1,857 (95% CI 1,427–2,280) Tier II studies and 1,704 (95% CI 1,273–2,134) Tier"
+      },
+      {
+        "page": 2,
+        "text": "e 1,048 (95% CI 847–1,252) Tier S/I studies, 1,857 (95% CI 1,427–2,280) Tier II studies and 1,704 (95% CI 1,273–2,134) Tier III studies. Trends across time, tiers, tas"
+      },
+      {
+        "page": 2,
+        "text": "857 (95% CI 1,427–2,280) Tier II studies and 1,704 (95% CI 1,273–2,134) Tier III studies. Trends across time, tiers, tasks and specialties We found a significant differ"
+      },
+      {
+        "page": 2,
+        "text": " number of Tier I and III studies (P = 6.6 × 10−33) as well as Tier I and Tier II studies (P = 1.6 × 10−36). There were significantly fewer Tier S studies than all other"
+      }
+    ]
+  },
+  {
+    "review_id": "R05",
+    "published_title": "Large language models for clinical artificial intelligence in healthcare a systematic review",
+    "pdf_filename": "Large_language_models_for_clinical_artificial_intelligence_in.pdf",
+    "authors": "Rawan Ghnemat; Amro Saleh",
+    "year": "2026",
+    "doi": "10.1007/s44163-025-00784-x",
+    "journal": "Discover Artificial Intelligence",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Rawan Ghnemat, Amro Saleh (2026). Large language models for clinical artificial intelligence in healthcare a systematic review. Discover Artificial Intelligence. https://doi.org/10.1007/s44163-025-00784-x",
+    "source_url": "https://doi.org/10.1007/s44163-025-00784-x",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "2ae228ce7fffd26442b81dcfc212ecd479943b03b84f18a820ffa6b7b5594d17",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Large_language_models_for_clinical_artificial_intelligence_in.pdf",
+    "pages": 33,
+    "abstract_excerpt": " Large Language Models (LLMs) have demonstrated the capacity to process, reason, and generate extensive volumes of data, providing a novel paradigm for integrating generative artificial intelligence (GenAI) into the medical field. Multimodal LLMs (MLLMs) extend these capabilities by incorporating diverse data modalities into unified representations, including genomics, medical imaging, and clinical text. This systematic review synthesizes advancements from 246 records identified between January 2020 and September 2025, of which 90 studies were included after full-text screening, to address critical gaps in understanding the clinical role of LLM and MLLM in healthcare. We trace the evolution from classical natural language processing (NLP) approaches to modern transformer-based architectures, summarize their technical foundations, and examine their construction, evaluation, and deployment in medical workflows. Key contributions include highlighting multimodal integration (e.g., imaging-genomics-text fusion), ethical governance frameworks, and validated domain-specific fine-tuning in clinical settings. We also highlight advances in Prompting, Retrieval-Augmented Generation (RAG), and Multi-Agent (agentic) workflows, providing a critical assessment of their benefits and limitations. In addition, we analyze challenges such as hallucinations, bias, and privacy risks, while providing actionable guidelines for clinicians, developers, and policymakers to improve regulatory compliance. By consolidating the nomenclature and systematically evaluating GenAI in medicine, this review offers evidence-based recommendations and directions for the safe and effective integration of generative AI into healthcare. The findings are intended as an authoritative guide for researchers and pract",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "ew synthesizes advancements from 246 records identified between January 2020 and September 2025, of which 90 studies were included after full-text screening, to address critical gaps in un"
+      },
+      {
+        "page": 3,
+        "text": " clinical set­ ting for specific challenges [15].Some studies have explored how to adapt large language models for clinical Information Extra"
+      },
+      {
+        "page": 9,
+        "text": "tes. By synthesizing insights from more than 1000 recent medical studies, we trace the trajectory of LLM adoption in healthcare, explore domain-specific"
+      },
+      {
+        "page": 13,
+        "text": "176 records remained for analysis. Of these, 110 full-text articles were evaluated and 20 were excluded (nonmedical focus, insufficient quantitativ"
+      },
+      {
+        "page": 13,
+        "text": "valuation, or inac­ cessibility). A total of 90 studies were included in the final synthesis. Figure 4 shows the PRISMA 2020 flow diagr"
+      },
+      {
+        "page": 13,
+        "text": "ac­ cessibility). A total of 90 studies were included in the final synthesis. Figure 4 shows the PRISMA 2020 flow diagram. Table 3 Summary of multimodal medical LLMs (2023–2024) Model name"
+      },
+      {
+        "page": 13,
+        "text": "llowing PRISMA 2020 [111]. Final counts: 246 identified; 70 dupli­ cates; 176 screened; 110 full texts; 90 included "
+      },
+      {
+        "page": 14,
+        "text": "wo reviewers independently rated each of the 90 included studies in five domains. Transparency, Dataset Representativeness, Evaluation Risk, Rep"
+      },
+      {
+        "page": 14,
+        "text": "transparency and reproducibility. Across the 90 included studies, overall Risk of Bias (RoB) was Low in 18 (20.0%), Mod­ erate in 65 (72.2%), an"
+      },
+      {
+        "page": 15,
+        "text": "rces of biomedical literature, like PubMed’s 32 million articles. So far, multimodal models have shown great promise in different applications. "
+      },
+      {
+        "page": 16,
+        "text": "A tasks. 5.5 Structured synthesis Across the 90 included studies, domains were distributed across general healthcare LLMs, bioinformatics, medic"
+      },
+      {
+        "page": 16,
+        "text": "c VQA corpora. Representative model families included variants of GPT-4 / Med-PaLM for text-heavy tasks and LLaVA-Med/MedCLIP families for vision–langu"
+      },
+      {
+        "page": 17,
+        "text": " and Saleh Discover Artificial Intelligence (2026) 6:156 predominated, with fewer studies reporting external multisite validation, and only a minority reporting prospect"
+      },
+      {
+        "page": 17,
+        "text": "r completeness, PRISMA screening yielded n = 90 included studies (from 246 screened after deduplication); see Fig. 4. We assigned evidence level"
+      },
+      {
+        "page": 17,
+        "text": "ng yielded n = 90 included studies (from 246 screened after deduplication); see Fig. 4. We assigned evidence levels per domain using the following rubric: Internal va"
+      },
+      {
+        "page": 17,
+        "text": "18.5K MIMIC-III [86] EHR (Clinical Notes) De-identified clinical notes. 73K MIMIC-IV [87] EHR (Clinical Notes) Medical records for 300K patients. 300K CPRD [88] EHR (El"
+      }
+    ]
+  },
+  {
+    "review_id": "R06",
+    "published_title": "AI Agents in Clinical Medicine: A Systematic Review",
+    "pdf_filename": "AI_Agents_in_Clinical_Medicine_A_Systematic_Review.pdf",
+    "authors": "Alon Gorenshtein; Mahmud Omar; Benjamin S Glicksberg; Girish N Nadkarni; Eyal Klang",
+    "year": "2025",
+    "doi": "10.1101/2025.08.22.25334232",
+    "journal": "",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Preprint in version consulted",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Alon Gorenshtein, Mahmud Omar, Benjamin S Glicksberg, Girish N Nadkarni, Eyal Klang (2025). AI Agents in Clinical Medicine: A Systematic Review. . https://doi.org/10.1101/2025.08.22.25334232",
+    "source_url": "https://doi.org/10.1101/2025.08.22.25334232",
+    "pdf_title_verification": "Printed title manually delimited before Short Title and Author Block",
+    "sha256": "3cc9b9e62f772618facdb3a3331417676d1ffeaece6e8833fc70cb9fa13b3e1a",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/AI_Agents_in_Clinical_Medicine_A_Systematic_Review.pdf",
+    "pages": 42,
+    "abstract_excerpt": " Background: AI agents built on large language models (LLMs) can plan tasks, use external tools, and coordinate with other agents. Unlike standard LLMs, agents can execute multi-step processes, access real-time clinical information, and integrate multiple data sources. There has been interest in using such agents for clinical and administrative tasks, however, there is limited knowledge on their performance and whether multi-agent systems function better than a single agent for healthcare tasks. Purpose: To evaluate the performance of AI agents in healthcare, compare AI agent systems vs. standard LLMs and catalog the tools used for task completion Data Sources: PubMed, Web of Science, and Scopus from October 1, 2022, through August 5, 2025. Study Selection: Peer-reviewed studies implementing AI agents for clinical tasks with quantitative performance comparisons. Data Extraction: Two reviewers (A.G., M.O.) independently extracted data on architectures, performance metrics, and clinical applications. Discrepancies were resolved by discussion, with a third reviewer (E.K.) consulted when consensus could not be reached. Data Synthesis Twenty studies met inclusion criteria. Across studies, all agent systems outperformed their baseline LLMs in accuracy performance. Improvements ranged from small gains to increases of over 60 percentage points, with a median improvement of 53 percentage points in single-agent tool-calling studies. These systems were particularly . CC-BY-NC-ND 4.0 International license It is made available under a is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity. (which was not certified by peer review) The copyright holder for this preprint this version posted August 26, 2025. ; https://doi.org/10.1101/2025.08.22.253",
+    "count_passages": [
+      {
+        "page": 3,
+        "text": "opus from October 1, 2022, through August 5, 2025. Study Selection: Peer-reviewed studies implementing AI agents for clinical tasks with quantitative performance compari"
+      },
+      {
+        "page": 5,
+        "text": " expert performance on medical examinations1,2,3. Recent studies have begun to implement these LLMs in clinical settings, showing improvements i"
+      },
+      {
+        "page": 7,
+        "text": "eview criteria. Study Selection Studies were included if they met all of the following criteria: (1) described an AI agent system, defined as an LLM that autonomously determines w"
+      },
+      {
+        "page": 7,
+        "text": "ormance, or established clinical standard); (4) were published as peer-reviewed articles in English. We excluded: (1) studies using single-pass LLMs without agentic cap"
+      },
+      {
+        "page": 7,
+        "text": "-reviewed articles in English. We excluded: (1) studies using single-pass LLMs without agentic capabilities; (2) purely technical paper"
+      },
+      {
+        "page": 7,
+        "text": "gle-pass LLMs without agentic capabilities; (2) purely technical papers without clinical applications; (3) simulation or benchmark studies lacking real"
+      },
+      {
+        "page": 7,
+        "text": "nical papers without clinical applications; (3) simulation or benchmark studies lacking real-world validation or clinical tasks; (4) review articles, editorial"
+      },
+      {
+        "page": 7,
+        "text": "ng real-world validation or clinical tasks; (4) review articles, editorials, conference abstracts, and preprints not yet accepted for publicati"
+      },
+      {
+        "page": 8,
+        "text": "lved through discussion. Extracted variables included: 1. Study characteristics: First author, publication year, country, clinical domai"
+      },
+      {
+        "page": 9,
+        "text": "search questions. We stratified analyses by: 1) Architecture type: Studies were categorized as single AI agent using tool-calling only, multi-agent only, "
+      },
+      {
+        "page": 9,
+        "text": "ools) based on their primary implementation. 2) Clinical domain: We grouped studies into diagnosis/prognosis, evidence synthesis, treatment planning, clinical oper"
+      },
+      {
+        "page": 10,
+        "text": " 10 For studies reporting comparable outcomes, we calculated median performance improvements wi"
+      },
+      {
+        "page": 10,
+        "text": "gy across PubMed, Web of Science, and Scopus identified 6,023 records after removal of duplicates. Following title and abstract screening, 25"
+      },
+      {
+        "page": 10,
+        "text": "tes. Following title and abstract screening, 254 articles underwent full-text assessment for eligibility. After applying inclusion criter"
+      },
+      {
+        "page": 10,
+        "text": "r applying inclusion criteria requiring peer-reviewed AI agent LLM implementations for clinical tasks, 20 studies met all criteria and were included in the final analysis.35–53,54 Reaso"
+      },
+      {
+        "page": 10,
+        "text": " tasks, 20 studies met all criteria and were included in the final analysis.35–53,54 Reasons for exclusion included: non-AI agent single-pass LLM implementations (n"
+      }
+    ]
+  },
+  {
+    "review_id": "R07",
+    "published_title": "Clinical Implementation of Artificial Intelligence Scribes in Health Care: A Systematic Review",
+    "pdf_filename": "Clinical_Implementation_of_Artificial_Intelligence_Scribes_in_Health.pdf",
+    "authors": "Hadeel Hassan; Amy R. Zipursky; Naveed Rabbani; Jacqueline G. You; Gabriel Tse; Evan Orenstein; Mondira Ray; Chase Parsons; Stella Shin; Gregory Lawton; Karim Jessa; Lillian Sung; Adam P. Yan",
+    "year": "2025",
+    "doi": "10.1055/a-2597-2017",
+    "journal": "Applied Clinical Informatics",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Hadeel Hassan, Amy R. Zipursky, Naveed Rabbani, Jacqueline G. You, Gabriel Tse, Evan Orenstein, Mondira Ray, Chase Parsons, Stella Shin, Gregory Lawton, Karim Jessa, Lillian Sung, Adam P. Yan (2025). Clinical Implementation of Artificial Intelligence Scribes in Health Care: A Systematic Review. Applied Clinical Informatics. https://doi.org/10.1055/a-2597-2017",
+    "source_url": "https://doi.org/10.1055/a-2597-2017",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "fa1d58b18188ea0107079b5bba59b68c2dc427882b0714789b1f1df886b7477e",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Clinical_Implementation_of_Artificial_Intelligence_Scribes_in_Health.pdf",
+    "pages": 15,
+    "abstract_excerpt": " Background Artiﬁcial intelligence (AI) scribes use advanced speech recognition and natural language processing to automate clinical documentation and ease administra- tive burden. However, little is known about the effect of AI scribes on clinicians, patients, and organizations. Objectives This study aimed to (1) propose an evaluation framework to guide future AI scribe implementations, (2) describe the effect of AI scribes along the domains proposed in the developed evaluation framework, and (3) identify gaps in the AI scribe implementation literature to be evaluated in future studies. Methods Databases including Embase, Embase Classic, and Ovid Medline were searched, and a manual review was conducted of the New England Journal of Medicine AI. Studies published after 2021 that reported on the implementation of AI scribes in health care were included. Descriptive analysis was undertaken. Quality assessment was undertaken using the Newcastle–Ottawa Scale. The nominal group technique was used to develop an evaluation framework. Results Eleven studies met the inclusion criteria, with 10 published in 2024. The most frequently used AI scribe was Dragon Ambient eXperience (n ¼ 7, 64%). While clinicians often reported improved documentation quality, AI scribe accuracy varied, frequently requiring manual edits and raising occasional concerns about errors. Nine of 10 studies reported improvements in at least one efﬁciency metric, and seven of ten studies highlighted positive effects on clinician wellness and burnout. Patient experience was assessed in three studies, all reporting favorable outcomes. received February 18, 2025 accepted after revision April 29, 2025 accepted manuscript online April 30, 2025 © 2026. Thieme. All rights reserved. Georg Thieme Verlag KG, Oswald-Hesse",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "ng occasional concerns about errors. Nine of 10 studies reported improvements in at least one efﬁciency metric, and seven of ten studie"
+      },
+      {
+        "page": 2,
+        "text": "plemented by examining the bibliographies of included studies. Studies published from January 1, 2021, to December 16, 2024 were included. Study Selection Study inclusion criteria were deﬁned a pri"
+      },
+      {
+        "page": 2,
+        "text": "ud- ed. Exclusion criteria were as follows: (1) review articles, (2) studies not published in English, (3) studies that evaluated non-AI based scribes, (4) "
+      },
+      {
+        "page": 2,
+        "text": "cles, (2) studies not published in English, (3) studies that evaluated non-AI based scribes, (4) studies that evaluated non-AI based di"
+      },
+      {
+        "page": 2,
+        "text": "tudies that evaluated non-AI based scribes, (4) studies that evaluated non-AI based dictation software (e.g., tools that generate direc"
+      },
+      {
+        "page": 2,
+        "text": "ate direct transcripts of the interaction), (5) studies that reported on the technical development of AI scribes, (6) studies that asse"
+      },
+      {
+        "page": 2,
+        "text": "on the technical development of AI scribes, (6) studies that assessed opinion of AI scribes prior to AI scribe deployment, and (7) simu"
+      },
+      {
+        "page": 2,
+        "text": " scribes prior to AI scribe deployment, and (7) simulation studies. Studies that solely evaluate large language models such as ChatGPT were not included be"
+      },
+      {
+        "page": 2,
+        "text": "were excluded as a prior review performed in 2021 did not identify any studies of deployed AI scribes meeting this systematic review’s inclusion criteria, and"
+      },
+      {
+        "page": 2,
+        "text": "scribe technology was not available prior to 2021.11 To identify appropriate articles, title and abstract screen- ing and full-text screening was performed independe"
+      },
+      {
+        "page": 3,
+        "text": "Of those, 27 underwent full-text review, and 12 studies of 11 AI scribe implementations met ﬁnal inclusion criteria (►Fig. 1). Interrat"
+      },
+      {
+        "page": 3,
+        "text": "ost perfect strength of agreement (kappa ¼ 0.84). Quality Assessment of Included Studies Quality assessment highlights varying levels of quality (range: 4/8 to 9/9 on N"
+      },
+      {
+        "page": 3,
+        "text": "strong comparability, and outcome assessment.18–21 Five studies were classiﬁed as moderate quality, demonstrating good selection processes but "
+      },
+      {
+        "page": 3,
+        "text": "onfounding factors and/or follow-up adequacy.22–26 Three studies were categorized as low quality due to inade- quate reporting on adjustment for"
+      },
+      {
+        "page": 4,
+        "text": "s ►Table 2 summarizes the characteristics of included studies. Most studies (91%, n ¼ 10) were published in 2024,9,18–20,22–27 and all studies were performed in the United States.9,18–20,22–28 The studie"
+      },
+      {
+        "page": 4,
+        "text": "%, n ¼ 10) were published in 2024,9,18–20,22–27 and all studies were performed in the United States.9,18–20,22–28 The studies predominantly inc"
+      }
+    ]
+  },
+  {
+    "review_id": "R08",
+    "published_title": "LLMs, RAG, and agentic workflow in clinical decision support systems: bibliometric and systematic analysis",
+    "pdf_filename": "LLMs_RAG_and_agentic_workflow_in_clinical_decision.pdf",
+    "authors": "Suheda Kara; Abdullah Ammar Karcioglu",
+    "year": "2026",
+    "doi": "10.1007/s00521-026-12279-6",
+    "journal": "Neural Computing and Applications",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Suheda Kara, Abdullah Ammar Karcioglu (2026). LLMs, RAG, and agentic workflow in clinical decision support systems: bibliometric and systematic analysis. Neural Computing and Applications. https://doi.org/10.1007/s00521-026-12279-6",
+    "source_url": "https://doi.org/10.1007/s00521-026-12279-6",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "c5e495cdd18cbc7e0e3221033fb1b812fd4a2f79eec322644bcfd9b1d96193cb",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/LLMs_RAG_and_agentic_workflow_in_clinical_decision.pdf",
+    "pages": 33,
+    "abstract_excerpt": " Clinical decision support systems (CDSSs) have undergone significant transformation with the development of artificial intelligence-based methods in areas such as guideline interpretation, medication safety, risk clas­ sification, and the management of complex clinical workflows. Despite the rapid expansion of Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic Workflow approaches in healthcare, comprehensive evaluations of their reliability, effectiveness across clinical contexts, and developmental trends remain limited. This study investigates how LLM, RAG, and Agentic Workflow-based CDSSs produce reli­ able and effective results across different clinical contexts, architectural approaches, and evaluation criteria, and how key limitations (hallucination risk, data heterogeneity, and lack of explainability) are addressed in the literature. Accordingly, the study aims to systematically examine usage trends, their impact on clinical accuracy and contextual consistency, and the methodological gaps affecting safe clinical integration. A structured search covering 2024–2025 was conducted in the Web of Science database following PRISMA 2020 guidelines, and 60 eligible studies were analyzed using both quantitative and qualitative approaches. The findings indicate a marked increase in publications in 2025, with a focus on LLM accuracy, RAG-based knowledge enhancement, and Agentic Workflow design. Despite these advances, challenges such as data heterogeneity, hallucination risks, and limited explainability persist, highlighting the need for further improvements to ensure safe, reliable, and clinically feasible integration into CDSSs. Keywords Clinical decision support systems · LLMs · RAG · Agentic workflow 1 Introduction In recent years, the digita",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "the Web of Science database following PRISMA 2020 guidelines, and 60 eligible studies were analyzed using both quantitative and qualitative approaches. The findings "
+      },
+      {
+        "page": 2,
+        "text": "rly during risky decision- making processes [19–27]. Studies conducted in different geographies have shown that LLM performance varies acros"
+      },
+      {
+        "page": 2,
+        "text": " [58]. Furthermore, a multi-sector review of 1273 publications from 4824 bibliographic records identified explain­ able artificial intelligenc"
+      },
+      {
+        "page": 3,
+        "text": "evance, and 93.73% accuracy on a database of 25 clinical guidelines and 40 articles [68]. However, a large-scale evaluation in the same field reported that the Cha"
+      },
+      {
+        "page": 3,
+        "text": "f bipolar depression, the guided GPT-4 model selected the same most appropriate treatment as the experts in 50.8% of 1000 clinical scenarios and showed significant agreement with 0.31 Cohen’s kappa val"
+      },
+      {
+        "page": 4,
+        "text": "xclusion criteria Articles published between 2024 and 2025 Articles that do not include LLM, RAG, or Agentic Workflow approaches Articles written i"
+      },
+      {
+        "page": 4,
+        "text": "ches Articles that are closed to access Peer-reviewed journal articles Conference proceedings Table 2 The inclusion and exclusion criteria Keywords of Systematic Analysis and Biblio"
+      },
+      {
+        "page": 5,
+        "text": "rieved from the WoS database were reduced to 229 studies based on English language, document type, and publication year. The systematic "
+      },
+      {
+        "page": 5,
+        "text": "sult of this multistage screening pro­ cess, 60 studies met the eligibility criteria and were included in the detailed review. The PRIS"
+      },
+      {
+        "page": 5,
+        "text": "tudies met the eligibility criteria and were included in the detailed review. The PRISMA 2020 flowchart is presented in Fig. 1. These 60 studies, required for bibliometric a"
+      },
+      {
+        "page": 5,
+        "text": "e PRISMA 2020 flowchart is presented in Fig. 1. These 60 studies, required for bibliometric analysis, were converted into structured data entrie"
+      },
+      {
+        "page": 5,
+        "text": "the-art designs in CDSS development: Records identified from: Databases (n = 799) Records screened (n = 229) Reports assessed for eligibility (n =60) Studies included in review (n = 60) R"
+      },
+      {
+        "page": 5,
+        "text": " = 229) Reports assessed for eligibility (n =60) Studies included in review (n = 60) Records removed before screening: Duplicate records"
+      },
+      {
+        "page": 5,
+        "text": "rts assessed for eligibility (n =60) Studies included in review (n = 60) Records removed before screening: Duplicate records removed (n = 0) Records ma"
+      },
+      {
+        "page": 7,
+        "text": " average of ten times. The most common terms included “Performance” (99), “Challenge” (69), “Response” (50), “Clinical decision support systems” (45), “Safety” (30), and “Clinical Workfl"
+      },
+      {
+        "page": 7,
+        "text": "ly, the most frequently used keywords in the reviewed studies are visualized. This analysis reveals that a total of 48 core keywords, such as Artificial Intelligence, Large Language Models, Clinical"
+      }
+    ]
+  },
+  {
+    "review_id": "R09",
+    "published_title": "Multi-Agent Retrieval Augmented Generation for Clinical Decision Support: A Systematic Review and Integrative Conceptual Framework",
+    "pdf_filename": "Multi_Agent_Retrieval_Augmented_Generation_for_Clinical_Decision.pdf",
+    "authors": "Tarisai Mugambiwa; Belinda Ndlovu",
+    "year": "2026",
+    "doi": "",
+    "journal": "Journal of Applied Informatics and Computing",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Tarisai Mugambiwa, Belinda Ndlovu (2026). Multi-Agent Retrieval Augmented Generation for Clinical Decision Support: A Systematic Review and Integrative Conceptual Framework. Journal of Applied Informatics and Computing. https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/11900",
+    "source_url": "https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/11900",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "c6c1947a879495ed0c03fa8fd1dd694829d58d9cb6817e9b5cc339ba87da2881",
+    "bibliographic_status": "PDF title checked; source/version metadata noted; full bibliography may require checking",
+    "pdf": "review-papers/Multi_Agent_Retrieval_Augmented_Generation_for_Clinical_Decision.pdf",
+    "pages": 13,
+    "abstract_excerpt": " Article history: Received 2025-11-30 Revised 2026-01-06 Accepted 2026-01-17 Multi agent retrieval augmented generation (RAG) systems are increasingly explored as advanced architectures for clinical decision support combining information retrieval, reasoning and verification through coordinated agent interactions. This study systematically reviews applications of agentic and multi agent RAG in clinical decision support systems (CDSS) and synthesizes an integrative conceptual framework linking technical design to technology adoption considerations. Following PRISMA guidelines, searches were conducted from PubMed, IEEE Xplore and ScienceDirect using structured Boolean strings combining terms for multi agent architectures, RAG and CDSS.The search yielded 12 studies published between 2020 and 2025 that met the inclusion criteria. The review synthesises evidence on multi agent role configurations retrieval and reasoning strategies, verification mechanisms and reported clinical contexts. Across studies, dominant challenges include data and corpus limitations retrieval quality dependency, limited clinical validation and computational overhead, alongside governance concerns such as privacy, bias and accountability. Building on the synthesis, we propose a four-agent CDSS framework retriever, reasoner, verifier, safety and map its deployment determinants to Technology Acceptance Model constructs perceived usefulness, perceived ease of use, trust and diffusion of Innovations attributes. The review concludes with design-oriented recommendations for safer, explainable, and adoption-ready multi-agent RAG CDSS, particularly for low-resource contexts. Keywords: Retrieval Augmented Generation (RAG), Multi agent systems, Agentic AI Clinical decision support (CDSS), Transparency, Safety. ",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "chitectures, RAG and CDSS.The search yielded 12 studies published between 2020 and 2025 that met the inclusion criteria. The review syn"
+      },
+      {
+        "page": 2,
+        "text": " support relevance. Title and abstracts were screened first, followed by full text eligibility assessment. Figure 1 summarises the PRISMA flow and selection decisions. B. Inclusion and Exclusion "
+      },
+      {
+        "page": 2,
+        "text": "Identification The database search retrieved 191 research papers, 145 from ScienceDirect, 50 from IEE Xplore and 6 from PubMed. The research pap"
+      },
+      {
+        "page": 2,
+        "text": "5 from ScienceDirect, 50 from IEE Xplore and 6 from PubMed. The research papers were exported in RIS format and imported into Mendeley Reference Manager to rem"
+      },
+      {
+        "page": 3,
+        "text": "isai Mugambiwa, Belinda Ndlovu) E. Screening 191 research papers were imported into Mendeley Reference Manager for screening. Screening was then"
+      },
+      {
+        "page": 3,
+        "text": "ision-support context, and published between 2020 and 2025. Papers were tagged as Exclude_TA if they lacked a retrieval component, did not involve"
+      },
+      {
+        "page": 3,
+        "text": "c frameworks. The screening process excluded 156 papers, leaving 35 studies for full-text eligibility assessment. F.Eligibility Full text eligibility asses"
+      },
+      {
+        "page": 3,
+        "text": "eligibility assessment was conducted for the 35 studies from the screening stage. Each paper was read carefully to see if it explained "
+      },
+      {
+        "page": 3,
+        "text": "r decision support focus. After a full text, 12 studies met all eligibility criteria and were included, while 23 studies were excluded "
+      },
+      {
+        "page": 3,
+        "text": "tudies met all eligibility criteria and were included, while 23 studies were excluded because they did not meet the eligibility criteria. G.Inc"
+      },
+      {
+        "page": 3,
+        "text": "hey did not meet the eligibility criteria. G.Included After applying the screening and eligibility criteria, 12 studies were included in this systematic literature review. The included studie"
+      },
+      {
+        "page": 3,
+        "text": "PRISMA flowchart by [15] in Figure 1: Figure 1: PRISMA results TABLE II PAPERS THAT MET THE INCLUSION CRITERIA AUTHOR/ YEAR ORIGIN DATASET AIM OF STUDY ALGORI"
+      },
+      {
+        "page": 5,
+        "text": "inda Ndlovu) A. Geographical Distribution of Included Studies Figure 2 shows the geographical distribution of 12 studies on continents from 2020 to 2025 Figure 2: Distribution of Continents Fi"
+      },
+      {
+        "page": 5,
+        "text": "igure 2 shows the geographic distribution of 12 of the included studies. The number of publications was highest in North America, with five papers, ind"
+      },
+      {
+        "page": 5,
+        "text": "f the algorithm categories and types used in 12 studies. Vector-based RAG techniques are also the most prevalent and appear in 11 studi"
+      },
+      {
+        "page": 5,
+        "text": "es are also the most prevalent and appear in 11 studies, emphasizing their relevance in the system design of clinical RAG at present. T"
+      }
+    ]
+  },
+  {
+    "review_id": "R10",
+    "published_title": "Governing Agentic AI in Healthcare: A Systematic Review of Autonomous Decision-Making, Clinical Safety, and Public Accountability",
+    "pdf_filename": "Governing_Agentic_AI_in_Healthcare_A_Systematic_Review.pdf",
+    "authors": "Muqoddam Muqoddam; Fransiskus Kwas Setitit; Isai Ibrani Obinaru; Muhammad Aksen Sultra; Riski Aditya Permana; Fidela Anindya Indrasari; Andrian Andrian; Ilham Dwi Rahayu; Arifah Lailatul Isthi'anah; Yermias Ramandei; Akbar Syah Rianto; Eri Dwi Suyanti",
+    "year": "2026",
+    "doi": "10.12688/f1000research.190729.1",
+    "journal": "F1000Research",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Muqoddam Muqoddam, Fransiskus Kwas Setitit, Isai Ibrani Obinaru, Muhammad Aksen Sultra, Riski Aditya Permana, Fidela Anindya Indrasari, Andrian Andrian, Ilham Dwi Rahayu, Arifah Lailatul Isthi'anah, Yermias Ramandei, Akbar Syah Rianto, Eri Dwi Suyanti (2026). Governing Agentic AI in Healthcare: A Systematic Review of Autonomous Decision-Making, Clinical Safety, and Public Accountability. F1000Research. https://doi.org/10.12688/f1000research.190729.1",
+    "source_url": "https://doi.org/10.12688/f1000research.190729.1",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "dd7e1086a6b6a0da5ad41ce7e76b0fe5f5928fe100721c606545e8eddc5aa767",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Governing_Agentic_AI_in_Healthcare_A_Systematic_Review.pdf",
+    "pages": 39,
+    "abstract_excerpt": " Background Agentic artificial intelligence systems capable of autonomous reasoning, planning, tool invocation, and clinical action are entering health services faster than existing governance instruments can accommodate. Whether empirical evaluations document the institutional arrangements these systems require has not been systematically examined across clinical domains. Methods Following PRISMA 2020, we searched OpenAlex, PubMed/MEDLINE, Scopus, and IEEE Xplore on 8 September 2026 for empirical studies of agentic artificial intelligence in clinical tasks, benchmarks, and Open Peer Review Approval Status AWAITING PEER REVIEW Any reports and responses or comments on the article can be found at the end of the article. Page 1 of 39 F1000Research 2026, 15:1653 Last updated: 05 OCT 2026 deployment settings. Eligibility under the SPIDER framework required a clinical sample and evidence in the full text of at least three of four agentic capabilities: multi-step reasoning, planning, runtime tool- calling, and autonomous execution. Accountability findings reflect documentation within empirical evaluations rather than legal or regulatory literature. Two reviewers independently screened 1,793 records and assessed 81 full texts, with all eligibility disagreements formally adjudicated against source texts. Appraisal used a custom eight-domain codebook. Extraction covered 24 fields across four research questions addressing architecture, clinical safety, safeguards, and accountability. Results Fifty-two studies met inclusion criteria; 34 peer reviewed, 18 preprints, 32 from 2026. Across the predefined reporting domains, documentation was highest for architecture (96 per cent) and progressively less frequent for clinical safety (78 per cent), safeguards (62 per cent), and accountabil",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": ", PubMed/MEDLINE, Scopus, and IEEE Xplore on 8 September 2026 for empirical studies of agentic artificial intelligence in clinical tasks, benchmarks, and Open Peer"
+      },
+      {
+        "page": 2,
+        "text": "tory literature. Two reviewers independently screened 1,793 records and assessed 81 full texts, with all eligibility disagreements formally adjudicated against sou"
+      },
+      {
+        "page": 2,
+        "text": "-two studies met inclusion criteria; 34 peer reviewed, 18 preprints, 32 from 2026. Across the predefined reporting domains, documentation was highest for archite"
+      },
+      {
+        "page": 2,
+        "text": "s evaluated in five studies. Twenty-seven of 52 studies did not report a fail-safe protocol. Conclusions The evidence base describes ag"
+      },
+      {
+        "page": 9,
+        "text": "reening within reasonable effort. The search identified 3,664 records: 1,743 from OpenAlex, 1,226 from Scopus, 349 from PubMed/MEDLINE, and 346 from IEEE Xplore. Table 2 reports the query as run"
+      },
+      {
+        "page": 9,
+        "text": "26 from Scopus, 349 from PubMed/MEDLINE, and 346 from IEEE Xplore. Table 2 reports the query as run, the filters and limits applied, the timestamp of execution, a"
+      },
+      {
+        "page": 9,
+        "text": "tional boundaries. Review and survey records identified during search execution (n = 36) were excluded from the primary empirical synthesis and retained in a competito"
+      },
+      {
+        "page": 9,
+        "text": "moved 1,361 duplicate records from the 3,664 identified, leaving 2,303 unique records. Two records were flagged as non-English by database metadata at"
+      },
+      {
+        "page": 9,
+        "text": "metadata screening. The reduction from 3,664 identified to 1,793 screened is reconciled item by item in the PRISMA flow diagram. Table 2. Search"
+      },
+      {
+        "page": 9,
+        "text": "The reduction from 3,664 identified to 1,793 screened is reconciled item by item in the PRISMA flow diagram. Table 2. Search strategy, filters, and records retrieved by database. Database Query Fi"
+      },
+      {
+        "page": 9,
+        "text": "ote) 2023–2026 2026-09-08 (manual) 346 Total identified 3,664 Removed before screening Duplicates by DOI and normalised title (n = 1,361); no"
+      },
+      {
+        "page": 9,
+        "text": "luded document types (n = 508) 1,871 Records screened 1,793 Note: The composite query was identical across databases and combined two conce"
+      },
+      {
+        "page": 10,
+        "text": "s for exclusion at full-text assessment (n = 29). Primary reason Studies (n) Detail Phenomenon criterion not met 19 Passive predictive model, retrieval-"
+      },
+      {
+        "page": 10,
+        "text": "h no clinical anchor Total excluded 29 Table 4. Composition of the 52 included studies. Characteristic Category Studies (n) Studies (%) Year of publication 2026 32 61"
+      },
+      {
+        "page": 10,
+        "text": "5 17 32.7 2024 3 5.8 Peer review status Peer reviewed 34 65.4 Preprint 18 34.6 Architectural pattern Single-agent orchestration 22 42.3 Flat multi-agent colla"
+      },
+      {
+        "page": 11,
+        "text": "using all of them. Reviewer A and Reviewer B screened all 1,793 records independently and while blinded to each other’s decisions. Agreement wa"
+      }
+    ]
+  },
+  {
+    "review_id": "R11",
+    "published_title": "Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Adaptation of Language Models for Clinical Decision-Making in Health Care: Systematic Review",
+    "pdf_filename": "Fine_Tuning_Retrieval_Augmented_Generation_and_Hybrid_Adaptation.pdf",
+    "authors": "Anshum Patel; Yugant Khand; Sai Krishna Vallamchetla; Pengze Li; Cui Tao; Joseph Cheung",
+    "year": "2026",
+    "doi": "10.2196/104092",
+    "journal": "Journal of Medical Internet Research",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Anshum Patel, Yugant Khand, Sai Krishna Vallamchetla, Pengze Li, Cui Tao, Joseph Cheung (2026). Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Adaptation of Language Models for Clinical Decision-Making in Health Care: Systematic Review. Journal of Medical Internet Research. https://doi.org/10.2196/104092",
+    "source_url": "https://doi.org/10.2196/104092",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "7f13316c67e0bd8535d68e17f795a77b58e44585edc11913a25ec56e8291e946",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Fine_Tuning_Retrieval_Augmented_Generation_and_Hybrid_Adaptation.pdf",
+    "pages": 13,
+    "abstract_excerpt": " Background: Large language models (LLMs) demonstrate strong performance on medical knowledge benchmarks, but their safe and effective use in clinical practice depends on posttraining adaptation rather than raw model capability. Fine-tuning, retrieval-augmented generation (RAG), and hybrid approaches are principal strategies for grounding language models in clinical evidence, yet their comparative effectiveness remains unclear. Objective: This systematic review aims to synthesize evidence on fine-tuning, RAG, and hybrid posttraining strategies for clinical diagnosis and decision-support tasks and to identify strategy-task alignments and methodological features associated with improved performance. Methods: We conducted a systematic review in accordance with PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) 2020 guidelines. PubMed/MEDLINE, Scopus, and Web of Science were searched from January 2018 through May 2026. Eligible studies evaluated transformer-based language models that underwent posttraining adaptation, retrieval augmentation, or both for clinical decision support, diagnosis, triage, risk stratification, or related health care applications. Studies evaluating nonadapted models, non–language-model AI systems, prompt engineering without perform- ance evaluation, or nonclinical applications were excluded. Data extracted included model architecture, adaptation strategy, clinical domain, validation approach, and performance outcomes. Risk of bias was assessed using PROBAST+AI (Prediction model Risk of Bias Assessment Tool for AI). Studies were grouped according to the primary enhancement strategy (fine-tun- ing or parameter-efficient fine-tuning, RAG, or hybrid approaches), and findings were synthesized descriptively. Results: Of 1890 iden",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "nd Web of Science were searched from January 2018 through May 2026. Eligible studies evaluated transformer-based language models that underwent posttraining adaptat"
+      },
+      {
+        "page": 1,
+        "text": " were synthesized descriptively. Results: Of 1890 identified records, 35 studies published between 2024 and 2026 met eligibility criteria. Enhancement strategie"
+      },
+      {
+        "page": 1,
+        "text": "eligibility criteria. Enhancement strategies included RAG (17/35, 48.6%), fine-tuning or parameter-efficient fine-tuning (7/35, 20%), and hybrid appro"
+      },
+      {
+        "page": 1,
+        "text": "e-tuning (7/35, 20%), and hybrid approaches (11/35, 31.4%). Studies included diverse specialties from oncology, neurology, radiology, mental health"
+      },
+      {
+        "page": 1,
+        "text": "cology applications. Risk-of-bias assessment identified substantial methodological limitations, with 25 studies judged as high risk, 9 as unclear risk, and only 1 as low JOURNAL OF ME"
+      },
+      {
+        "page": 2,
+        "text": "ical experts in 45% of cases and superior in 36% of cases [9]. Together, these studies established that LLMs can encode substantial clinical knowledge and perform wel"
+      },
+      {
+        "page": 2,
+        "text": "complex diagnostic challenge, GPT-4 (OpenAI) included the final diagnosis in its differential in 64% of cases and ranked it first in 39% of cases [14]. In another physician-compar"
+      },
+      {
+        "page": 3,
+        "text": "clinical language model studies were identified, yet only 1048 used real-world patient data and only 19 were prospec- tive randomized trials [11]. This gap is especially important for"
+      },
+      {
+        "page": 3,
+        "text": "anguage models. Specifically, our objectives included (1) for which clinical task types does each adaptation strategy produce the larges"
+      },
+      {
+        "page": 3,
+        "text": " provided in Table S1 in Multimedia Appendix 1. Eligibility Criteria Studies were included if they met all the following crite- ria: (1) studies were requir"
+      },
+      {
+        "page": 3,
+        "text": "ppendix 1. Eligibility Criteria Studies were included if they met all the following crite- ria: (1) studies were required to involve clinical datasets derived from electronic hea"
+      },
+      {
+        "page": 4,
+        "text": "icability concerns and the reasoning for any identified bias [23]. The ROB is summarized in Table S2 in Multimedia Appendix 1. Synthesis Approac"
+      },
+      {
+        "page": 4,
+        "text": "on and automated filtering, 998 records were screened by title and abstract, of which 925 were excluded as off topic. Full texts were sought for 73 reports; of these, 38"
+      },
+      {
+        "page": 4,
+        "text": "ded as off topic. Full texts were sought for 73 reports; of these, 38 were excluded (28 wrong study design and 10 wrong outcome). The r"
+      },
+      {
+        "page": 4,
+        "text": " 38 were excluded (28 wrong study design and 10 wrong outcome). The remaining 35 studies published between 2024 and 2026 met inclusion criteria (Figure 1) [24-58]. Key "
+      },
+      {
+        "page": 4,
+        "text": "d 2026 met inclusion criteria (Figure 1) [24-58]. Key characteristics of included studies are summarized in Table S3 in Multimedia Appendix 1. JOURNAL OF MEDICAL INTERNE"
+      }
+    ]
+  },
+  {
+    "review_id": "R12",
+    "published_title": "Large Language Models and Responsible AI in Clinical Decision Support Systems: A Systematic Literature Review",
+    "pdf_filename": "Large_Language_Models_and_Responsible_AI_in_Clinical.pdf",
+    "authors": "Dennis Paulino; André T.C. Netto; Rafael Ris-Ala; Artur Rocha; Hugo Paredes",
+    "year": "2026",
+    "doi": "10.1080/10447318.2026.2690095",
+    "journal": "International Journal of Human–Computer Interaction",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Dennis Paulino, André T.C. Netto, Rafael Ris-Ala, Artur Rocha, Hugo Paredes (2026). Large Language Models and Responsible AI in Clinical Decision Support Systems: A Systematic Literature Review. International Journal of Human–Computer Interaction. https://doi.org/10.1080/10447318.2026.2690095",
+    "source_url": "https://doi.org/10.1080/10447318.2026.2690095",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "78a5666d8b93f345db8cf85ab5203310296e4a99e7cfd3a426fad262eb48193b",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Large_Language_Models_and_Responsible_AI_in_Clinical.pdf",
+    "pages": 30,
+    "abstract_excerpt": " The incorporation of large language models (LLMs) into clinical decision support sys­ tems (CDSS) offers potential for enhancing the quality of healthcare. Nevertheless, there is a dearth of comprehensive standards and understanding about the applica­ tion of explainable and responsible AI practices in this context. The objective of this study is to present an overview of the literature on the utilization of LLMs in CDSSs, with an emphasis on Explainable AI (XAI) techniques and responsible AI principles. The present study was conducted through a systematic literature review analyzed of 36 studies on the application of LLMs in CDSS, with a focus on XAI and responsible AI. Human-centered AI is essential to design CDSSs that not only provide accurate rec­ ommendations but also align with clinicians’ trust and workflow realities. The results suggest that while LLM-based CDSSs demonstrate potential in enhancing clinical deci­ sion-making, concerns regarding model interpretation into healthcare workflows per­ sist as challenges. KEYWORDS Clinical decision support systems; responsible AI; trustworthy AI; large language models; human– computer interaction (HCI) 1. Introduction Decision Support Systems (DSS) are computer-based tools that assist organizations in making informed decisions by analyzing large volumes of data (Alasiri & Salameh, 2020; Broby, 2022; Dastres & Soori, 2021; Mumali, 2022; Rahman et al., 2021), with significant applications in healthcare (Mahiddin et al., 2022; Spoladore & Pessot, 2021). Extract-Transform-Load (ETL) processes are indispensable for con­ verting unstructured data into structured formats suitable for analysis. These processes are also of great importance for harmonizing raw data sources into standardized formats, which can enhance the accur­",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": " your article to this journal Article views: 942 View related articles View Crossmark data Full Terms & Conditions of access and use can be found at h"
+      },
+      {
+        "page": 2,
+        "text": "h a systematic literature review analyzed of 36 studies on the application of LLMs in CDSS, with a focus on XAI and responsible AI. Hum"
+      },
+      {
+        "page": 3,
+        "text": "ports without prior retraining (Fink et al., 2023; Hu et al., 2024). These studies underscore the impor­ tance of human supervision when deploying LLMs in medical"
+      },
+      {
+        "page": 4,
+        "text": "etable in healthcare set­ tings (Kim et al., 2024). In one systematic review, studies employing XAI techniques in healthcare AI models were examined, and three princ"
+      },
+      {
+        "page": 6,
+        "text": "owed in this study are presented as follows: 1. Articles that include generative AI applied on CDSSs having in consideration some of the"
+      },
+      {
+        "page": 6,
+        "text": "ation some of the Responsible AI principles; 2. Studies published between 2017 and 31 December 2024. 2.4. Exclusion criteria The exclus"
+      },
+      {
+        "page": 6,
+        "text": "fol­ lowing exclusion criteria were defined: 1. Duplicate reports of the same study (when several reports appeared, it was only accepted the most"
+      },
+      {
+        "page": 6,
+        "text": "orials, dissertations or theses; 5. Not peer-reviewed; Table 1. Search string used in the primary search phase. Scope String Large language mo"
+      },
+      {
+        "page": 7,
+        "text": " topics addressed in the research questions; 7. Studies without an empirical validation or experimental results; and 8. Studies publish"
+      },
+      {
+        "page": 7,
+        "text": "ical validation or experimental results; and 8. Studies published before January 1, 2017 and after 31 December 2024. 2.5. Data collecti"
+      },
+      {
+        "page": 7,
+        "text": "necessary, leading to the final inclusion of 36 studies. Figure 1 presents the flow diagram of the search process. A total of 1,207 rec"
+      },
+      {
+        "page": 7,
+        "text": "d for title and abstract screening, of which 1,028 were excluded. A total of 78 articles were assessed for full-text eligibility, and 42 were excluded based on relevanc"
+      },
+      {
+        "page": 7,
+        "text": "alid­ ation. This resulted in a final set of 36 studies included in the review. Additionally, the flowchart of the article selection pr"
+      },
+      {
+        "page": 7,
+        "text": " moderate (n ¼ 23), and higher-maturity (n ¼ 7). A detailed map­ ping of studies to evidence levels is provided in the supplementary material. Exploratory studi"
+      },
+      {
+        "page": 8,
+        "text": "ng in Medicine and Surgery (AME Publishing) (5.6%), Scientific Reports (Springer Nature) (5.6%), and the Conference on Human Factors in Computing Syst"
+      },
+      {
+        "page": 8,
+        "text": "on Human Factors in Computing Systems (CHI) (5.6%). Notably, the majority of studies were published in journals and conferences with a primary focus on health and m"
+      }
+    ]
+  },
+  {
+    "review_id": "R13",
+    "published_title": "A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework",
+    "pdf_filename": "A_Systematic_Review_of_Agentic_AI_in_Healthcare.pdf",
+    "authors": "Chandra Prakash; Avneesh Sisodia; Mary Lind",
+    "year": "2026",
+    "doi": "10.62411/jcta.16171",
+    "journal": "Journal of Computing Theories and Applications",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Chandra Prakash, Avneesh Sisodia, Mary Lind (2026). A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework. Journal of Computing Theories and Applications. https://doi.org/10.62411/jcta.16171",
+    "source_url": "https://doi.org/10.62411/jcta.16171",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "a010a4775fc6aa6bbe5f6c816465db1e0b5c3c910c4cc50d6c5ed968411bee86",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/A_Systematic_Review_of_Agentic_AI_in_Healthcare.pdf",
+    "pages": 31,
+    "abstract_excerpt": ": Agentic artificial intelligence (AI) systems capable of autonomous goal-directed behavior, multi-step planning, tool use, multi-agent coordination, and iterative self-correction represent a transi- tion from passive clinical AI tools toward systems that can participate in complex healthcare work- flows. However, empirical evidence remains fragmented across clinical decision support, patient mon- itoring, and administrative applications, and no systematic synthesis has evaluated which agentic prin- ciples have been technically demonstrated and which have accumulated sufficient evidence to support responsible clinical deployment. We conducted a PRISMA-informed systematic review of peer-re- viewed empirical studies published between January 2025 and April 2026. Searches across five biblio- graphic databases and Google Scholar, supplemented by citation tracking, identified 443 unique rec- ords for screening, of which 25 met the predefined PICOS and quality appraisal criteria. Evidence was synthesized using an evidence-informed seven-principle framework derived from the integration of agentic AI, clinical AI, and healthcare governance literature. This framework provides a structured lens for examining how agentic principles are evaluated individually and in combination, enabling a deploy- ment-readiness perspective that extends beyond capability-focused assessments alone. The evidence base was concentrated on technical capability principles, whereas human oversight, safety, compliance, and equity-related evaluation received comparatively limited attention. Most studies remained at the laboratory, benchmark, or proof-of-concept stage, and none reported demographic-stratified perfor- mance outcomes. Overall, the findings suggest a structural asymmetry in agentic healthcare A",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": " Scholar, supplemented by citation tracking, identified 443 unique rec- ords for screening, of which 25 met the predefined PICOS and quality appraisal criteria. Evidence was synthesiz"
+      },
+      {
+        "page": 2,
+        "text": "et al. [16] conducted a systematic review of 90 peer-re- viewed studies and organized the literature according to application areas and architectural p"
+      },
+      {
+        "page": 2,
+        "text": "clinical deployment. Similarly, Njei et al. [17] categorized 43 included studies into functional arche- types such as conversational agents, workflow assistants"
+      },
+      {
+        "page": 3,
+        "text": ", Prakash, et al. 45 This review synthesizes 25 empirical studies that met predefined PICOS eligibility crite- ria and a custom quality appraisal"
+      },
+      {
+        "page": 3,
+        "text": " PRISMA 2020-guided systematic review of 443 screened records, resulting in a curated corpus of 25 empirical studies spanning Clinical De- cision Support (CDS), Patient Monitorin"
+      },
+      {
+        "page": 5,
+        "text": " Conference proceedings and journal articles included; early- access articles included if DOI-registered. Scopus 15 April 2026 102 7 95 Subject area filter: Medicine + Computer Science; document "
+      },
+      {
+        "page": 6,
+        "text": "were excluded. Additional exclusion criteria included publications outside the January 2025–April 2026 review window, studies outside the three target healthcare domains, publication"
+      },
+      {
+        "page": 6,
+        "text": " Exclusion Criteria Inclusion Exclusion Peer-reviewed empirical studies published between January 1, 2025, and April 15, 2026 Editorials, viewpoints, commentaries, frame- works, and purely conceptual"
+      },
+      {
+        "page": 6,
+        "text": "n and empirical-study requirements. In Stage 2, full-text articles were assessed for eligibility, outcome validity, and methodological quality us-"
+      },
+      {
+        "page": 8,
+        "text": " limitations. The maximum possible score was 10. Studies scoring 8–10 were classified as high quality and retained for direct evidence s"
+      },
+      {
+        "page": 8,
+        "text": "quency and co-occurrence patterns across the 25 included studies. Coding was conducted using the predefined "
+      },
+      {
+        "page": 12,
+        "text": "e empirical distribution observed across the included studies. Among the 25 studies reviewed, none evaluated all seven principles simultaneously. Furthermo"
+      },
+      {
+        "page": 13,
+        "text": "a broader governance and safety frame- work. 5. Characteristics of Included Studies This section summarizes the characteristics of the 25 empirical studies that sa"
+      },
+      {
+        "page": 13,
+        "text": "ection summarizes the characteristics of the 25 empirical studies that satisfied all PICOS eligibility requirements and quality-assessment criter"
+      },
+      {
+        "page": 13,
+        "text": "d in Table 7. 5.1. Temporal Distribution The included studies were published between January 2025 and April 2026, comprising 19 studies published in 2025 and 6 studies published during the fir"
+      },
+      {
+        "page": 13,
+        "text": "ween January 2025 and April 2026, comprising 19 studies published in 2025 and 6 studies published during the first four months of 2026. When normalized by time, this c"
+      }
+    ]
+  },
+  {
+    "review_id": "R14",
+    "published_title": "A systematic review of large language model (LLM) evaluations in clinical medicine",
+    "pdf_filename": "A_systematic_review_of_large_language_model_LLM.pdf",
+    "authors": "Sina Shool; Sara Adimi; Reza Saboori Amleshi; Ehsan Bitaraf; Reza Golpira; Mahmood Tara",
+    "year": "2025",
+    "doi": "10.1186/s12911-025-02954-4",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Sina Shool, Sara Adimi, Reza Saboori Amleshi, Ehsan Bitaraf, Reza Golpira, Mahmood Tara (2025). A systematic review of large language model (LLM) evaluations in clinical medicine. BMC Medical Informatics and Decision Making. https://doi.org/10.1186/s12911-025-02954-4",
+    "source_url": "https://doi.org/10.1186/s12911-025-02954-4",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "035d91124fda070e92971f08d213ddbfa350724a7597779120e71700e12825be",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/A_systematic_review_of_large_language_model_LLM.pdf",
+    "pages": 11,
+    "abstract_excerpt": " Background Large Language Models (LLMs), advanced AI tools based on transformer architectures, demonstrate significant potential in clinical medicine by enhancing decision support, diagnostics, and medical education. However, their integration into clinical workflows requires rigorous evaluation to ensure reliability, safety, and ethical alignment. Objective This systematic review examines the evaluation parameters and methodologies applied to LLMs in clinical medicine, highlighting their capabilities, limitations, and application trends. Methods A comprehensive review of the literature was conducted across PubMed, Scopus, Web of Science, IEEE Xplore, and arXiv databases, encompassing both peer-reviewed and preprint studies. Studies were screened against predefined inclusion and exclusion criteria to identify original research evaluating LLM performance in medical contexts. Results The results reveal a growing interest in leveraging LLM tools in clinical settings, with 761 studies meeting the inclusion criteria. While general-domain LLMs, particularly ChatGPT and GPT-4, dominated evaluations (93.55%), medical-domain LLMs accounted for only 6.45%. Accuracy emerged as the most commonly assessed parameter (21.78%). Despite these advancements, the evidence base highlights certain limitations and biases across the included studies, emphasizing the need for careful interpretation and robust evaluation frameworks. Conclusions The exponential growth in LLM research underscores their transformative potential in healthcare. However, addressing challenges such as ethical risks, evaluation variability, and underrepresentation of critical specialties will be essential. Future efforts should prioritize standardized frameworks to ensure safe, effective, and equitable LLM integration ",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "eraging LLM tools in clinical settings, with 761 studies meeting the inclusion criteria. While general-domain LLMs, particularly ChatGPT"
+      },
+      {
+        "page": 3,
+        "text": "g. 1). This resulted in 22,074 records being screened by title and abstract, leading to the exclusion of 20,198 for not meeting inclusion criteria. Following this, data extraction was perform"
+      },
+      {
+        "page": 3,
+        "text": "owing this, data extraction was performed on 1876 articles that passed the initial screening. Of these, 586 articles were excluded due to "
+      },
+      {
+        "page": 3,
+        "text": "that passed the initial screening. Of these, 586 articles were excluded due to reasons such as inaccessible abstracts or full texts, lack"
+      },
+      {
+        "page": 3,
+        "text": "g a detailed full-text review, an additional 529 articles were excluded. Ultimately, this rigorous and meticulous effort culminated in 76"
+      },
+      {
+        "page": 3,
+        "text": "rigorous and meticulous effort culminated in 761 articles from which data was fully extracted, as documented in Appendix Table (Table S2)"
+      },
+      {
+        "page": 3,
+        "text": "ng to 160 in 2023. This trend continued into 2024, with 557 articles published, fol­ lowed by 27 articles in early 2025, highlighting a marked growt"
+      },
+      {
+        "page": 3,
+        "text": ", with 557 articles published, fol­ lowed by 27 articles in early 2025, highlighting a marked growth in research activity over this peri"
+      },
+      {
+        "page": 4,
+        "text": "5) 25:117 in 58 records (4.3%). Other models included Meta Llama 2 (46 records, 3.4%), Microsoft Copilot/Bing (44 records, 3.3%), Meta Llama 3 (41 records, 3.1%), and Anthropic Claude (39 recor"
+      },
+      {
+        "page": 4,
+        "text": "(39 records, 2.9%). Smaller groups of models included Mistral (27 records, 2.0%), Qwen (2.5-72b) (20 records, 1.5%), GPT-3.5 Turbo (19 records, 1.4%), GPT-4o (14 records, 1.0%), ChatGPT- 4o and"
+      },
+      {
+        "page": 5,
+        "text": "h assessed in 4 records (5.1%). Other models included MMed-Llama, which was eval­ uated in 3 records (3.8%), and several models, including DocOA, ChatMed, BianQue, BenTsao, and BioMedLM"
+      },
+      {
+        "page": 5,
+        "text": "2 records (5.5%). Less common subspecialties included obstetrics and gynecology with 6 records (2.7%), neurosurgery and bariatric surgery with 5 records each (2.3%), hand surgery "
+      },
+      {
+        "page": 6,
+        "text": "analysis of evaluation parameters across the 761 studies, as summarized in Table S2 (col­ umn Q11), revealed 2,239 instances of paramete"
+      },
+      {
+        "page": 8,
+        "text": "ture systematic evaluations. Our analysis of 761 studies provides a comprehensive over­ view of the evaluation parameters and applicatio"
+      },
+      {
+        "page": 8,
+        "text": " models. Medical-domain LLMs, accounting for 6.45% of studies, demonstrated early but promising specialization, with models such as Meditron "
+      },
+      {
+        "page": 8,
+        "text": "frequently evaluated specialty, representing 28.2% of all studies, reflecting its prominent role in healthcare. How­ ever, critical specialties s"
+      }
+    ]
+  },
+  {
+    "review_id": "R15",
+    "published_title": "Large Language Models in Colorectal Cancer Care and Clinical Decision Support: Systematic Review",
+    "pdf_filename": "Large_Language_Models_in_Colorectal_Cancer_Care_and.pdf",
+    "authors": "Jinglei Tian; Qifeng Lou; Xue Wang; Hangying Xu; Huiting Mei; Yanli Yu",
+    "year": "2026",
+    "doi": "10.2196/89862",
+    "journal": "Journal of Medical Internet Research",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Jinglei Tian, Qifeng Lou, Xue Wang, Hangying Xu, Huiting Mei, Yanli Yu (2026). Large Language Models in Colorectal Cancer Care and Clinical Decision Support: Systematic Review. Journal of Medical Internet Research. https://doi.org/10.2196/89862",
+    "source_url": "https://doi.org/10.2196/89862",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "96f87995c9baf829001248b98e34998937fb5de6fe4e5e4b824a8fc547f1fef9",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Large_Language_Models_in_Colorectal_Cancer_Care_and.pdf",
+    "pages": 18,
+    "abstract_excerpt": " Background: Colorectal cancer (CRC) is a leading cause of cancer morbidity and mortality worldwide. The complexity of guideline-concordant care and unstructured clinical data has driven demand for decision-support tools. Large language models (LLMs) show promise for processing clinical data and patient–provider communication, yet evidence is fragmented, and a CRC-specific synthesis across the full care continuum is lacking. Objective: This systematic review evaluates the current applications, performance determinants, and clinical implications of LLMs across the continuum of CRC care. Methods: Following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses), we searched 6 databases (PubMed, Embase, Web of Science, Scopus, CINAHL, Cochrane) through April 1, 2026. Eligible studies were peer-reviewed original investigations of LLMs on CRC tasks with extractable outcomes; reviews, editorials, and abstracts were excluded. Two reviewers assessed quality with QUADAS-2 (Quality Assessment of Diagnostic Accuracy Studies-2), PROBAST (prediction model risk of bias assessment tool), and ROBINS-I (Risk of Bias in Nonrandomized Studies - of Interventions). Data on model types, applications, prompts, input/output formats, and outcomes were analyzed descriptively, with narrative synthesis per synthesis without meta-analysis (SWiM) guidelines. Results: Of 8880 records, 37 studies met inclusion criteria (2023‐2026), mostly from China and the United States, with GPT series most frequently evaluated. Overall risk of bias was low in 10/37 studies (27.0%), moderate in 14/37 (37.8%), unclear in 7/37 (18.9%), and high or serious in 6/37 (16.2%). Problematic domains included outcome measurement, intervention classification, patient selection, and lack of blinded assessment",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "nce, Scopus, CINAHL, Cochrane) through April 1, 2026. Eligible studies were peer-reviewed original investigations of LLMs on CRC tasks with extractabl"
+      },
+      {
+        "page": 1,
+        "text": "meta-analysis (SWiM) guidelines. Results: Of 8880 records, 37 studies met inclusion criteria (2023‐2026), mostly from China and the United States, wi"
+      },
+      {
+        "page": 1,
+        "text": "y evaluated. Overall risk of bias was low in 10/37 studies (27.0%), moderate in 14/37 (37.8%), unclear in 7/37 (18.9%), and high or seriou"
+      },
+      {
+        "page": 2,
+        "text": "history triage for hereditary CRC syndromes [11,12], while multiple studies have also explored the clinical utility of LLM-based tools, notably ChatGPT (Op"
+      },
+      {
+        "page": 2,
+        "text": " studies. Model selection is one key factor [24]. Published studies have compared various general-pur- pose and medically fine-tuned models, with c"
+      },
+      {
+        "page": 2,
+        "text": "fferent accuracy on identical CRC questions [14,25-28], with several studies reporting accuracy gains when few-shot or RAG approaches replace naive zero-sho"
+      },
+      {
+        "page": 2,
+        "text": "cs, question fram- ing, and prompt language [31,32]. Consequently, 2 studies addressing apparently similar questions can reach opposing conclusions. Amini e"
+      },
+      {
+        "page": 2,
+        "text": "ng on GPT-series models [9]. Omar et al [15] reviewed 57 natural language processing (NLP) and LLM studies in gastroenterology and hepat"
+      },
+      {
+        "page": 3,
+        "text": "t engineer- ing and fine-tuning strategies; (3) classify included studies according to their research design and apply corresponding quality appraisal to"
+      },
+      {
+        "page": 3,
+        "text": "and narrative synthesis per SWiM guidelines [38]. Information Sources Relevant studies were identified by systematically searching 6 electronic databases: PubMed, Web"
+      },
+      {
+        "page": 3,
+        "text": "]. Information Sources Relevant studies were identified by systematically searching 6 electronic databases: PubMed, Web of Science, Embase, Cochrane Library, CINAHL,"
+      },
+      {
+        "page": 3,
+        "text": "ch was established and updated through April 1, 2026, to capture the most recent publications prior to data synthesis. Regarding the PRISMA-S checklist, certain items were n"
+      },
+      {
+        "page": 4,
+        "text": "ias Assessment Following Omar and Levkovich [39], the included studies were classified and evaluated based on the assessment design and outcome indica"
+      },
+      {
+        "page": 4,
+        "text": "diction model risk of bias assessment tool) [41] was applied for prediction model studies focusing on the development and validation of LLM-based predictive models. ROBI"
+      },
+      {
+        "page": 4,
+        "text": "ng tools are detailed in Multimedia Appendix 2. Given that LLM studies differ from conventional clinical trials, 2 oncology experts (QF) made minor fr"
+      },
+      {
+        "page": 4,
+        "text": "rendering pooled estimates uninterpretable; (2) a high proportion of studies rated at moderate, serious, or high risk of bias; (3) fewer than 5 studies with"
+      }
+    ]
+  },
+  {
+    "review_id": "R16",
+    "published_title": "Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions",
+    "pdf_filename": "Agentic_AI_in_Healthcare_Opportunities_Challenges_and_Future.pdf",
+    "authors": "Mourad Gridach; Jay Nanavati; Khaldoun Zine El Abidine; Calum Yacoubian; Christina Mack",
+    "year": "2026",
+    "doi": "10.1145/3809164",
+    "journal": "ACM Computing Surveys",
+    "type": "Survey/background review",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Mourad Gridach, Jay Nanavati, Khaldoun Zine El Abidine, Calum Yacoubian, Christina Mack (2026). Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions. ACM Computing Surveys. https://doi.org/10.1145/3809164",
+    "source_url": "https://doi.org/10.1145/3809164",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "8432e5614c904bdfbfae84a95a0174448c0d4e9bb9f3490954442d8477f82a48",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Agentic_AI_in_Healthcare_Opportunities_Challenges_and_Future.pdf",
+    "pages": 30,
+    "abstract_excerpt": "Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions MOURAD GRIDACH, Applied AI Science, IQVIA, Cambridge, United Kingdom of Great Britain and Northern Ireland JAY NANAVATI, Applied AI Science, IQVIA, Cambridge, United Kingdom of Great Britain and Northern Ireland KHALDOUN ZINE EL ABIDINE, Applied AI Science, IQVIA, Ottawa, Canada CALUM YACOUBIAN, Applied AI Science, IQVIA, Cambridge, United Kingdom of Great Britain and Northern Ireland CHRISTINA MACK, Applied AI Science, IQVIA, Durham, United States of America The integration of Agentic AI into healthcare marks a new era in medical automation and decision support. Leveraging autonomous reasoning, planning, and collaboration, these AI systems are transforming clinical workflows, diagnostics, and patient management. Recent advancements have led Agentic AI to evolve from single-agent decision-making to multi-agent systems, enabling more sophisticated problem-solving in complex medical environments. In this survey, we provide an in-depth discussion on the core aspects and challenges of Agentic AI in healthcare, including its applications in electronic health records (EHR) interactions, clinical triage, medical question-answering, and disease diagnosis. We categorize existing single-agent and multi-agent frameworks, explore key evaluation metrics, implementation strategies, and commonly used benchmarks, and examine the communication, reasoning, and decision-making processes of these AI agents. Additionally, we address critical challenges such as model reliability, interoperability, ethical considerations, and regulatory constraints. To support further research, we summarize relevant datasets and benchmarks and we outline future research directions that emphasize human-AI collaboration, transparency, and the safe deployment of AI-driven medical systems. CCS Concepts: • Applied computing →Health care i",
+    "count_passages": [
+      {
+        "page": 3,
+        "text": "c AI [21, 38, 60, 71, 127], however, we have identified several limitations in these works: (1) the major literature review focused on general Agentic AI with applications to"
+      },
+      {
+        "page": 18,
+        "text": "radiographs. This dataset was collected from 227,827 imaging studies sourced from the BIDMC between 2011–2016 [51]. 5.2 Evaluation Metrics Performan"
+      },
+      {
+        "page": 20,
+        "text": "harply compared with static QA: AgentClinic [101] reports order-of-magnitude declines in diagnostic accuracy under interactive, multimoda"
+      },
+      {
+        "page": 20,
+        "text": " limited: ToolEmu shows that 69% of emulator-identified failures manifest with real tools [99], while R-Judge finds leading agents underperform humans on risk awareness, ind"
+      },
+      {
+        "page": 27,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers). 15174–15186. [90] Chen Qian, Wei Liu, Hongzhang Liu, Nuo Chen, Yufan Dang, Ji"
+      }
+    ]
+  },
+  {
+    "review_id": "R17",
+    "published_title": "A comprehensive survey of AI agents in healthcare",
+    "pdf_filename": "A_Comprehensive_Survey_of_AI_Agents_in_Healthcare.pdf",
+    "authors": "Gelei Xu; Xueyang Li; Yixiong Chen; Yuying Duan; Shuqing Wu; Haoxinran Yu; Ching-Hao Chiu; Juntong Ni; Ningzhi Tang; Toby Jia-Jun Li; Alan Yuille; Wei Jin; Yiyu Shi",
+    "year": "2026",
+    "doi": "10.1016/j.jbi.2026.105045",
+    "journal": "Journal of Biomedical Informatics",
+    "type": "Survey/background review",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Gelei Xu, Xueyang Li, Yixiong Chen, Yuying Duan, Shuqing Wu, Haoxinran Yu, Ching-Hao Chiu, Juntong Ni, Ningzhi Tang, Toby Jia-Jun Li, Alan Yuille, Wei Jin, Yiyu Shi (2026). A comprehensive survey of AI agents in healthcare. Journal of Biomedical Informatics. https://doi.org/10.1016/j.jbi.2026.105045",
+    "source_url": "https://doi.org/10.1016/j.jbi.2026.105045",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "0e32b5596df789a25d44ebe74aa81f59811225a9db17661006afdecf00243948",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/A_Comprehensive_Survey_of_AI_Agents_in_Healthcare.pdf",
+    "pages": 65,
+    "abstract_excerpt": " Objective: This survey aims to systematically map the rapidly evolving landscape of AI agents in healthcare. It addresses the critical need to adapt general-purpose agentic frameworks characterized by autonomy, planning, and tool use to the high-stakes, safety-critical constraints of medical decision-making and patient care. Methods: We conducted a comprehensive review of over 200 recent studies, synthesizing literature from major academic databases. We developed a holistic taxonomy that traces the full lifecycle of healthcare agents, analyzing perception modalities, core technical architectures, and evaluation protocols specific to autonomous systems. Results: The review presents a quantitative landscape analysis showing exponential growth in the field. We structure the domain into three pillars: (1) Perception of multi-modal clinical data (e.g., EHR, imaging, genomics); (2) Agent Capabilities, including tool use, reasoning, memory, and multi-agent collaboration; and (3) an Application Ecosystem organized by stakeholder roles (clinicians, patients, researchers, and administrators). Additionally, we categorize evaluation This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/). *Corresponding author: gxu4@nd.edu (G. Xu). 1These authors contributed equally to this work. CRediT authorship contribution statement Gelei Xu: Writing – review & editing, Writing – original draft, Validation, Supervision, Project administration, Methodology, Conceptualization. Xueyang Li: Writing – review & editing, Writing – original draft, Methodology, Investigation, Conceptualization. Yixiong Chen: Writing – review & editing, Writing – original draft, Visualization, Validation, Supervision, Methodology. Yuying Duan: Writing – original draft, Visual",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": " We conducted a comprehensive review of over 200 recent studies, synthesizing literature from major academic databases. We developed a holistic"
+      },
+      {
+        "page": 3,
+        "text": "irst comprehensive synthesis, analyzing over 200 recent studies and integrating perspectives across perception, agent capabilities, and applica"
+      },
+      {
+        "page": 3,
+        "text": "ributions, this survey synthesizes more than 200 recent studies and introduces a taxonomy connecting perception modalities, agent capabilities,"
+      },
+      {
+        "page": 6,
+        "text": "ter deduplication and preliminary filtering, 682 articles remained for detailed assessment, yielding 223 studies in the final corpus. Mul"
+      },
+      {
+        "page": 6,
+        "text": "s remained for detailed assessment, yielding 223 studies in the final corpus. Multi-label annotation procedure. Annotation was carried o"
+      },
+      {
+        "page": 6,
+        "text": "ore large-scale labeling, annotators jointly reviewed a pilot subset of papers (N = 10) to calibrate interpretation, refine category boundaries, and clarify borderlin"
+      },
+      {
+        "page": 13,
+        "text": "iven reflection closes the loop: GEMA-Score [89] parses generated radiology reports and provides explanatory feedback, while AutoCT [90] applies search-based refin"
+      },
+      {
+        "page": 16,
+        "text": "9] to synthetic medical dialogue generation [120]. Comparative studies indicate advantages over single-agent baselines on complex tasks that benefit f"
+      },
+      {
+        "page": 24,
+        "text": "novel associations. PRISM2 [152], trained on 700,000 whole-slide images and paired reports, provides a foundation for pathology research by enabling zero-shot classificat"
+      },
+      {
+        "page": 27,
+        "text": "trics, and documented error types across the 223 reviewed studies. 7.1. Task and agentic performance metrics Traditional task metrics—accuracy/F1"
+      },
+      {
+        "page": 28,
+        "text": "ion in multi-agent pipelines. MedAgentBoard [206], for example, reports collaboration gain and planning stability when comparing with alternative appro"
+      },
+      {
+        "page": 28,
+        "text": "[212] as well as clinician-rated usefulness [213]. Clinically integrated studies use guideline concordance [214] and expert agreement on real-world EHR data [21"
+      },
+      {
+        "page": 30,
+        "text": "st without proportional gains in robustness [230]. Observational studies of deployed systems report constrained autonomy such as capped step counts and "
+      },
+      {
+        "page": 30,
+        "text": "tion setting, with the result shown in Table 7. Most studies were conducted in benchmark or simulation environments. Specifically, 103 relie"
+      },
+      {
+        "page": 30,
+        "text": "cal data, while only 6 pilot deployments and 6 prospective studies were identified. This distribution suggests that the majority of reported perfo"
+      },
+      {
+        "page": 34,
+        "text": " healthcare through an analysis of more than 200 recent studies. We proposed a taxonomy spanning perception of clinical modalities, agent capab"
+      }
+    ]
+  },
+  {
+    "review_id": "R18",
+    "published_title": "LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals",
+    "pdf_filename": "LLM_Based_Multi_Agent_Systems_for_Clinical_Workflows.pdf",
+    "authors": "Zonghai Yao; Hong Yu",
+    "year": "2026",
+    "doi": "10.18653/v1/2026.acl-long.2123",
+    "journal": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics",
+    "type": "Survey/background review",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Zonghai Yao, Hong Yu (2026). LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics. https://aclanthology.org/2026.acl-long.2123/",
+    "source_url": "https://aclanthology.org/2026.acl-long.2123/",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "7bc0d0c8f25d054487c6f31afb197a96c9963f13167e0548d05cedc414af6920",
+    "bibliographic_status": "PDF title checked; source/version metadata noted; full bibliography may require checking",
+    "pdf": "review-papers/LLM_Based_Multi_Agent_Systems_for_Clinical_Workflows.pdf",
+    "pages": 22,
+    "abstract_excerpt": " This survey reviews LLM-based multi-agent systems for clinical and healthcare workflows, including diagnosis, triage, consultation, dis- charge, mental health, and EHR-linked de- cision support. We define AI hospitals as workflow-level clinical systems in which agents take explicit roles, hand off shared state, use EHR- or guideline-grounded tools, and operate with safety gates and audit-ready logs. We ar- gue that these systems should be compared at the workflow level, rather than only by model components or end-task accuracy, because clin- ical action, evidence, and accountability are ex- pressed through state transitions and handoffs. We organize the literature through a workflow- level taxonomy covering roles and handoffs, memory and evidence, tools, and reasoning, control, and escalation. We further synthe- size major workflow settings and task families, introduce a four-layer evaluation stack span- ning safety, process, outcome, and operations, and connect model capabilities to workflow observables relevant to deployment. Finally, we present Integration Readiness Levels (IRL1- IRL6), task-level instrumentation requirements, and recurring workflow failure modes as a prac- tical framework for comparing, evaluating, and deploying clinical LLM agents and AI hospi- tals. 1 1 Introduction Large Language Models (LLMs) are moving from isolated text generation toward agentic work in- side clinical workflows. This shift is visible in medicine, where systems are increasingly evaluated on interactive patient tasks, conversational diagno- sis, and workflow-grounded virtual-EHR settings rather than only on exam-style or static QA bench- marks (Johri et al., 2025; Tu et al., 2025; Jiang 1To appear in the proceedings of the Main Conference on the 64th Annual Meeting of the Assoc",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 45772–45793 July 2-7, 2026 ©2026 Association for Computational Linguist"
+      },
+      {
+        "page": 6,
+        "text": "angeable (Bean et al., 2026; Machcha et al., 2026; Asadi et al., 2026). Many studies still eval- uate simplified settings and do not report the logs needed for repl"
+      },
+      {
+        "page": 11,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 17278–17306. Rahma Elkamouchi, Abdelaziz Daaif, and Kamal Elguemmat. 20"
+      },
+      {
+        "page": 11,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 9878–9919. Mauro Giuffré and Dennis L. Shung. 2023. Harnessing the powe"
+      },
+      {
+        "page": 12,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 6153–6182, Rabat, Morocco. Association for Computational Linguistics. N"
+      },
+      {
+        "page": 13,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 13803– 13826. Samuel Schmidgall, Rojin Ziaei, Carl Harris, Eduardo Reis"
+      },
+      {
+        "page": 13,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 18305–18330. Tao Tu, Mike Schaekermann, Anil Palepu, Khaled Saab, Jan F"
+      },
+      {
+        "page": 14,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 28443– 28467. Yuqi Wu, Guangya Wan, Jingjing Li, Shengming Zhao, Lingfe"
+      },
+      {
+        "page": 15,
+        "text": "iation for Computational Linguistics (Volume 1: Long Papers), pages 6183–6257, Rabat, Morocco. Association for Computational Linguistics. Z"
+      },
+      {
+        "page": 15,
+        "text": "uistics: Human Language Technologies (Volume 2: Short Papers), pages 539–549. Shuang Zhou, Wenya Xie, Jiaxi Li, Zaifu Zhan, Meijia Song, Han"
+      }
+    ]
+  },
+  {
+    "review_id": "R19",
+    "published_title": "Clinical decision support using large language models in otolaryngology: a systematic review",
+    "pdf_filename": "Clinical_decision_support_using_large_language_models_in.pdf",
+    "authors": "Rania Filali Ansary; Jerome R. Lechien",
+    "year": "2025",
+    "doi": "10.1007/s00405-025-09504-8",
+    "journal": "European Archives of Oto-Rhino-Laryngology",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Rania Filali Ansary, Jerome R. Lechien (2025). Clinical decision support using large language models in otolaryngology: a systematic review. European Archives of Oto-Rhino-Laryngology. https://doi.org/10.1007/s00405-025-09504-8",
+    "source_url": "https://doi.org/10.1007/s00405-025-09504-8",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "063ad6831c646484836862f99e51b92f34a3034bff78cdf8446b7c88a9fcbf52",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Clinical_decision_support_using_large_language_models_in.pdf",
+    "pages": 10,
+    "abstract_excerpt": " Objective This systematic review evaluated the diagnostic accuracy of large language models (LLMs) in otolaryngology- head and neck surgery clinical decision-making. Data sources PubMed/MEDLINE, Cochrane Library, and Embase databases were searched for studies investigating clinical decision support accuracy of LLMs in otolaryngology. Review methods Three investigators searched the literature for peer-reviewed studies investigating the application of LLMs as clinical decision support for real clinical cases according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. The following outcomes were considered: diagnostic accuracy, additional examina­ tion and treatment recommendations. Study quality was assessed using the modified Methodological Index for Non-Ran­ domized Studies (MINORS). Results Of the 285 eligible publications, 17 met the inclusion criteria, accounting for 734 patients across various otolaryn­ gology subspecialties. ChatGPT-4 was the most evaluated LLM (n = 14/17), followed by Claude-3/3.5 (n = 2/17), and Gemini (n = 2/17). Primary diagnostic accuracy ranged from 45.7 to 80.2% across different LLMs, with Claude often outperform­ ing ChatGPT. LLMs demonstrated lower accuracy in recommending appropriate additional examinations (10–29%) and treatments (16.7–60%), with substantial subspecialty variability. Treatment recommendation accuracy was highest in head and neck oncology (55–60%) and lowest in rhinology (16.7%). There was substantial heterogeneity across studies for the inclusion criteria, information entered in the application programming interface, and the methods of accuracy assessment. Conclusions LLMs demonstrate promising moderate diagnostic accuracy in otolaryngology clinical decision support, with hig",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "an­ domized Studies (MINORS). Results Of the 285 eligible publications, 17 met the inclusion criteria, accounting for 734 patients across various otol"
+      },
+      {
+        "page": 2,
+        "text": "the PRISMA checklist for systematic reviews [11]. Types of studies Retrospective and prospective case series, along with con­ trolled and uncontro"
+      },
+      {
+        "page": 3,
+        "text": "), or absent (0). The ideal MINORS score was 16 for non-comparative studies and 24 for comparative studies. Results Of the 1,132 identified studies, 17 pub"
+      },
+      {
+        "page": 3,
+        "text": "score was 16 for non-comparative studies and 24 for comparative studies. Results Of the 1,132 identified studies, 17 publications met our inclusion cri"
+      },
+      {
+        "page": 3,
+        "text": "d 24 for comparative studies. Results Of the 1,132 identified studies, 17 publications met our inclusion criteria (Fig. 1) [4, 7, 8, 9, 13–25]. All studies were cross"
+      },
+      {
+        "page": 3,
+        "text": "ublications met our inclusion criteria (Fig. 1) [4, 7, 8, 9, 13–25]. All studies were cross-sectional with either prospective or retrospec­ tive case inclusion."
+      },
+      {
+        "page": 3,
+        "text": "ential overlap study [4], the present review included findings of 734 patients. Among studies reporting data of clinical/histopathological images, [8"
+      },
+      {
+        "page": 3,
+        "text": "to determine the patient count in one study [25]. Studies used the following LLMs for their analyses: Chat­ GPT-4 (n = 14/17), [4, 8, 9, "
+      },
+      {
+        "page": 3,
+        "text": " for differential diagnoses was evaluated in 4 studies [7, 8, 19, 21]. The differential diagnosis accuracy ranges from 28.3 to 90% for"
+      },
+      {
+        "page": 3,
+        "text": " for otological [25], and histopathological [22] images. For studies evaluating the differential diagnosis accuracy in clinical cases without image "
+      },
+      {
+        "page": 5,
+        "text": " ChatGPT-4 NP Image, PD AOM, PD OME accuracy 82.1%, 89.2%, 85.7% Table 1 Studies assessing the large Language model accuracy in clinical decision support 1 3 43"
+      },
+      {
+        "page": 6,
+        "text": "xaminations. This finding was illustrated in 5 studies with a significantly higher number of recommended additional examinations per p"
+      },
+      {
+        "page": 6,
+        "text": "m­ onstrating that Claude-3 more effectively selected appro­ priate additional examinations than ChatGPT-4 [15]. Apart from the study by Schmidl et al., the capability of LLMs to recommend a"
+      },
+      {
+        "page": 6,
+        "text": "commen­ dations were compared across LLMs in 3 studies [15–17]. Lorenzi et al. suggested better therapeutic oncological rec­ ommendati"
+      },
+      {
+        "page": 7,
+        "text": "nalysis The mean MINORS was 8.6 ± 2.5 (Table 3). Heterogeneity among included articles in LLM prompts, inclusion/exclu­ sion clinical case criteria, and accuracy outc"
+      },
+      {
+        "page": 7,
+        "text": "rge language model; NA = not available Table 3 Bias analysis Studies Clearly Inclusion of Prospective Endpoints Unbiased Study size < 5% of lost Fol"
+      }
+    ]
+  },
+  {
+    "review_id": "R20",
+    "published_title": "Large language model integrations in cancer decision-making: a systematic review and meta-analysis",
+    "pdf_filename": "Large_language_model_integrations_in_cancer_decision_making.pdf",
+    "authors": "Yuexing Hao; Zhiwen Qiu; Jason Holmes; Corinna E. Löckenhoff; Wei Liu; Marzyeh Ghassemi; Saleh Kalantari",
+    "year": "2025",
+    "doi": "10.1038/s41746-025-01824-7",
+    "journal": "npj Digital Medicine",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Yuexing Hao, Zhiwen Qiu, Jason Holmes, Corinna E. Löckenhoff, Wei Liu, Marzyeh Ghassemi, Saleh Kalantari (2025). Large language model integrations in cancer decision-making: a systematic review and meta-analysis. npj Digital Medicine. https://doi.org/10.1038/s41746-025-01824-7",
+    "source_url": "https://doi.org/10.1038/s41746-025-01824-7",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "8495e7d8689231403a097339f7abdf0ca9642597ef0b8ea2c01a7f63a6f94fb0",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Large_language_model_integrations_in_cancer_decision_making.pdf",
+    "pages": 15,
+    "abstract_excerpt": " screening phase, most of the studies were excluded because they did not involve the use of AI-based chatbots in clinical decision support for cancer patients, and thus fell outside the scope of our review. Following the abstract screening,we were left with 190 articles,allof which were retrieved fora full- text eligibility evaluation. Additional studies were removed for failing to address cancer clinical decision-making, focusing on irrelevant technolo- gies, or lacking sufﬁcient data on patient outcomes. After this multistage screening process, 56 studies remained for inclusion in the review. A PRISMA ﬂowchart outlining the article selection process is provided in Fig. 1. Study characteristics Of the 56 included studies, 26 (46.4%) were published in 2023, while the remaining 30 (53.6%) were published in 2024. The lack of earlier studies is unsurprising, since LLMs only began to achieve widespread use around the year 2022, following the release of ChatGPT. Most of the studies were conducted by researchers in the United States (n = 21), followed by Ger- many (n = 6), China (n = 5), Turkey (n = 5), South Korea (n = 5), Canada (n = 2) and Denmark (n = 2). One study each was contributed by Brazil, Austria,Japan,Australia,Singapore,Argentina,India,theUK,SaudiArabia, and Switzerland (for some papers that did not clearly state the study’s location, we used the institutional afﬁliation of the study’s ﬁrst author to determine the associated country). A pie chart illustrating this geographical distribution of studies is provided in the Supplementary Fig. 1. In terms of LLMs that were used, 55 (98. 2%) studies included OpenAI ChatGPT.Morespeciﬁcally,33(58.9%) includedGPT-3.5,while23(41.1%) included GPT-4. Other LLMs that were assessed included Google Bard (n = 7, 12.5%), Bing Cha",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "pus, and the ACM Digital Library through May 2024, identifying 56 studies covering 15 cancer types. The meta-analysis results suggested that LLMs were co"
+      },
+      {
+        "page": 2,
+        "text": "emove duplicate items from the total pool of 7018 articles. This left us with2324 unique articles,whichwerethenscreenedbytheirtitlesand ab"
+      },
+      {
+        "page": 2,
+        "text": "ing the abstract screening,we were left with 190 articles,allof which were retrieved fora full- text eligibility evaluation. Additional s"
+      },
+      {
+        "page": 2,
+        "text": "es. After this multistage screening process, 56 studies remained for inclusion in the review. A PRISMA ﬂowchart outlining the article s"
+      },
+      {
+        "page": 2,
+        "text": "ided in Fig. 1. Study characteristics Of the 56 included studies, 26 (46.4%) were published in 2023, while the remaining 30 (53.6%) were publish"
+      },
+      {
+        "page": 2,
+        "text": "e the remaining 30 (53.6%) were published in 2024. The lack of earlier studies is unsurprising, since LLMs only began to achieve widespread use around the yea"
+      },
+      {
+        "page": 2,
+        "text": "ary Fig. 1. In terms of LLMs that were used, 55 (98. 2%) studies included OpenAI ChatGPT.Morespeciﬁcally,33(58.9%) includedGPT-3.5,while23(41.1%"
+      },
+      {
+        "page": 2,
+        "text": " of LLMs that were used, 55 (98. 2%) studies included OpenAI ChatGPT.Morespeciﬁcally,33(58.9%) includedGPT-3.5,while23(41.1%) included GPT-4. Other LLMs that were assessed included Google Bar"
+      },
+      {
+        "page": 2,
+        "text": "lly,33(58.9%) includedGPT-3.5,while23(41.1%) included GPT-4. Other LLMs that were assessed included Google Bard (n = 7, 12.5%), Bing Chat (n = 3, 5.4%), Claude (n = 1, 1.8%), YouChat (n = 1, 1.8%), "
+      },
+      {
+        "page": 2,
+        "text": "(n = 1, 1.8%), and IBM Watson Assistant (n = 1, 1.8%). Some of the studies evaluated more than one LLM. Fifteentypesofcancerwererepresentedinthestudies,wi"
+      },
+      {
+        "page": 3,
+        "text": "e various aspects of cancer decision making, 22 studies (39.3%) examined treatment planning and recommendations, 18 (32.1%) examined ge"
+      },
+      {
+        "page": 3,
+        "text": "maging or related questions. There were also 10 (17.9%) studies addressing prognosis and post-treatment management, 9 (16.1%) on screening and "
+      },
+      {
+        "page": 3,
+        "text": "s are presented in the Sup- plementary Table 1. As all studies included in this systematic review required human participants, 24 studies focu"
+      },
+      {
+        "page": 3,
+        "text": " the Sup- plementary Table 1. As all studies included in this systematic review required human participants, 24 studies focused on patient-centered information, while 32 examined clinician-ce"
+      },
+      {
+        "page": 3,
+        "text": "ients,survivors,andfamilycaregivers.Amongthe 56 studies reviewed, 69.6% (n = 39) did not report the number of clinical professionals in"
+      },
+      {
+        "page": 3,
+        "text": "vors,andfamilycaregivers.Amongthe 56 studies reviewed, 69.6% (n = 39) did not report the number of clinical professionals involved, and 19.6% (n = 1"
+      }
+    ]
+  },
+  {
+    "review_id": "R21",
+    "published_title": "Clinical and Surgical Applications of Large Language Models: A Systematic Review",
+    "pdf_filename": "Clinical_and_Surgical_Applications_of_Large_Language_Models.pdf",
+    "authors": "Sophia M. Pressman; Sahar Borna; Cesar A. Gomez-Cabello; Syed Ali Haider; Clifton R. Haider; Antonio Jorge Forte",
+    "year": "2024",
+    "doi": "10.3390/jcm13113041",
+    "journal": "Journal of Clinical Medicine",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Sophia M. Pressman, Sahar Borna, Cesar A. Gomez-Cabello, Syed Ali Haider, Clifton R. Haider, Antonio Jorge Forte (2024). Clinical and Surgical Applications of Large Language Models: A Systematic Review. Journal of Clinical Medicine. https://doi.org/10.3390/jcm13113041",
+    "source_url": "https://doi.org/10.3390/jcm13113041",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "7069f86bc2b7217f04836dca691a0fe5c1fd12be9a49df64a9afdd51d88baaad",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Clinical_and_Surgical_Applications_of_Large_Language_Models.pdf",
+    "pages": 24,
+    "abstract_excerpt": ": Background: Large language models (LLMs) represent a recent advancement in artificial intelligence with medical applications across various healthcare domains. The objective of this review is to highlight how LLMs can be utilized by clinicians and surgeons in their everyday practice. Methods: A systematic review was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. Six databases were searched to identify relevant articles. Eligibility criteria emphasized articles focused primarily on clinical and surgical applications of LLMs. Results: The literature search yielded 333 results, with 34 meeting eligibility criteria. All articles were from 2023. There were 14 original research articles, four letters, one interview, and 15 review articles. These articles covered a wide variety of medical specialties, including various surgical subspecialties. Conclusions: LLMs have the potential to enhance healthcare delivery. In clinical settings, LLMs can assist in diagnosis, treatment guidance, patient triage, physician knowledge augmentation, and administrative tasks. In surgical settings, LLMs can assist surgeons with documentation, surgical planning, and intraoperative guidance. However, addressing their limitations and concerns, particularly those related to accuracy and biases, is crucial. LLMs should be viewed as tools to complement, not replace, the expertise of healthcare professionals. Keywords: artificial intelligence (AI); ChatGPT; diagnosis; management; deep learning; machine learning; surgical specialties 1. Introduction Large language models (LLMs) are emerging as an innovative force in the field of artificial intelligence (AI) with the promise to reshape the landscape of healthcare. But what are LLMs? LLMs are AI syst",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": " literature search yielded 333 results, with 34 meeting eligibility criteria. All articles were from 2023. There were 14 original research articles, four letters, one int"
+      },
+      {
+        "page": 1,
+        "text": "eligibility criteria. All articles were from 2023. There were 14 original research articles, four letters, one interview, and 15 review articles. These articles covered a "
+      },
+      {
+        "page": 1,
+        "text": "h articles, four letters, one interview, and 15 review articles. These articles covered a wide variety of medical specialties, including various surgical subsp"
+      },
+      {
+        "page": 3,
+        "text": " included in the identification process. All identified articles were imported into EndNote software (Version 20.4.1) for reference management. 2.3. Study Eligibility and Selection Process Predete"
+      },
+      {
+        "page": 4,
+        "text": "sive overview. 3. Results Characteristics of Included Studies The literature search yielded a total of 333 results, of which 34 met the eligibility criteria. Of the included studies, the"
+      },
+      {
+        "page": 4,
+        "text": "ost commonly cited limitations. A summary of included studies is displayed in Table 1. Confidence analysis, assessment of heterogeneity and risk of bias were not app"
+      },
+      {
+        "page": 5,
+        "text": "J. Clin. Med. 2024, 13, 3041 5 of 24 Table 1. Summary of included studies. First Author Specialty Study Design Objective/Purpose Main Clinical Applicatio"
+      },
+      {
+        "page": 5,
+        "text": "al. [6] Plastic surgery Systematic review of 175 articles To demonstrate the current and potential clinical uses of ChatGPT in plastic su"
+      },
+      {
+        "page": 6,
+        "text": "kinson [22] Nonspecific Systematic review of 34 articles To explore how Generative AI like ChatGPT can improve medical practice and educ"
+      },
+      {
+        "page": 6,
+        "text": "et al. [23] Nonspecific Systematic review of 32 articles To offer insights into the effect of generative AI-based diagnostic algorithms "
+      },
+      {
+        "page": 8,
+        "text": "et al. [33] Nonspecific Systematic review of 40 articles To explore applications of generative AI-based diagnostic algorithms in disease"
+      },
+      {
+        "page": 9,
+        "text": " et al. [3] Nonspecific Systematic review of 31 articles To explore ChatGPT’s ability to streamline tasks, optimize clinical decision-ma"
+      },
+      {
+        "page": 11,
+        "text": " Sallam [7] Nonspecific Systematic review of 60 articles To examine ChatGPT’s utility and limitations within healthcare, research, and m"
+      },
+      {
+        "page": 11,
+        "text": "v et al. [45] Radiology Systematic review of 39 articles To offer an overview of AI, particularly ChatGPT, in radiology and medical imag"
+      },
+      {
+        "page": 14,
+        "text": "by using LLMs to interpret laboratory tests [24] and radiologic studies [25,36]. Furthermore, multiple studies noted that clinicians could employ LLMs "
+      },
+      {
+        "page": 14,
+        "text": "aboratory tests [24] and radiologic studies [25,36]. Furthermore, multiple studies noted that clinicians could employ LLMs as a resource for patients to gain a be"
+      }
+    ]
+  },
+  {
+    "review_id": "R22",
+    "published_title": "Comparing Diagnostic Accuracy of Clinical Professionals and Large Language Models: Systematic Review and Meta-Analysis",
+    "pdf_filename": "Comparing_Diagnostic_Accuracy_of_Clinical_Professionals_and_Large.pdf",
+    "authors": "Guxue Shan; Xiaonan Chen; Chen Wang; Li Liu; Yuanjing Gu; Huiping Jiang; Tingqi Shi",
+    "year": "2025",
+    "doi": "10.2196/64963",
+    "journal": "JMIR Medical Informatics",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Guxue Shan, Xiaonan Chen, Chen Wang, Li Liu, Yuanjing Gu, Huiping Jiang, Tingqi Shi (2025). Comparing Diagnostic Accuracy of Clinical Professionals and Large Language Models: Systematic Review and Meta-Analysis. JMIR Medical Informatics. https://doi.org/10.2196/64963",
+    "source_url": "https://doi.org/10.2196/64963",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "8a94747bc6e2c0b636b7516c0ae5d1e53d4d94bfd7114d28a965c9e10f15b726",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Comparing_Diagnostic_Accuracy_of_Clinical_Professionals_and_Large.pdf",
+    "pages": 14,
+    "abstract_excerpt": " Background: With the rapid development of artificial intelligence (AI) technology, especially generative AI, large language models (LLMs) have shown great potential in the medical field. Through massive medical data training, it can understand complex medical texts and can quickly analyze medical records and provide health counseling and diagnostic advice directly, especially in rare diseases. However, no study has yet compared and extensively discussed the diagnostic performance of LLMs with that of physicians. Objective: This study systematically reviewed the accuracy of LLMs in clinical diagnosis and provided reference for further clinical application. Methods: We conducted searches in CNKI (China National Knowledge Infrastructure), VIP Database, SinoMed, PubMed, Web of Science, Embase, and CINAHL (Cumulative Index to Nursing and Allied Health Literature) from January 1, 2017, to the present. A total of 2 reviewers independently screened the literature and extracted relevant information. The risk of bias was assessed using the Prediction Model Risk of Bias Assessment Tool (PROBAST), which evaluates both the risk of bias and the applicability of included studies. Results: A total of 30 studies involving 19 LLMs and a total of 4762 cases were included. The quality assessment indicated a high risk of bias in the majority of studies, primary cause is known case diagnosis. For the optimal model, the accuracy of the primary diagnosis ranged from 25% to 97.8%, while the triage accuracy ranged from 66.5% to 98%. Conclusions: LLMs have demonstrated considerable diagnostic capabilities and significant potential for application across various clinical cases. Although their accuracy still falls short of that of clinical professionals, if used cautiously, they have the potential",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "th the risk of bias and the applicability of included studies. Results: A total of 30 studies involving 19 LLMs and a total of 4762 cases were included. The quality assessment indicated "
+      },
+      {
+        "page": 2,
+        "text": "ss-sectional studies and cohort studies were included. Multimedia Appendix 1 provides more details of the search strategy and study selection. Selection Cri"
+      },
+      {
+        "page": 2,
+        "text": "dy selection. Selection Criteria This review included studies meeting the following crite- ria: (1) investigated the application of LLMs in the initial diagnosis of human cases, "
+      },
+      {
+        "page": 2,
+        "text": "te the risk of bias and applicability of all included studies [8]. PROBAST assesses risk of bias across 4 domains: study participants, predic- tors, outcomes, and statistical analysis, "
+      },
+      {
+        "page": 2,
+        "text": "they were unrelated to generative AI models [9]. Results Selection of Studies A total of 2491 studies were found in the databases by 2 researchers independen"
+      },
+      {
+        "page": 2,
+        "text": "[9]. Results Selection of Studies A total of 2491 studies were found in the databases by 2 researchers independently following the predef"
+      },
+      {
+        "page": 2,
+        "text": "s and data collection methods. An additional 12 articles were identified through reference tracing, bringing the total number of studies"
+      },
+      {
+        "page": 2,
+        "text": "racing, bringing the total number of studies screened to 2503. Among these, 169 JMIR MEDICAL INFORMATICS Shan et al https://medinform.jmir.org/2025/1/e64963 JM"
+      },
+      {
+        "page": 3,
+        "text": "studies were read in full, resulting in 30 studies that met the inclusion criteria for synthesis. Reasons for exclusion at this st"
+      },
+      {
+        "page": 3,
+        "text": "can be found in the flow diagram (see Figure 1). Figure 1. Flow diagram. Papers identified in databases, title or abstract screened, read full text, and includ"
+      },
+      {
+        "page": 3,
+        "text": " Infrastructure. Studies Characteristics The 30 included studies [10-39] were concentrated within the past 3 years, with 12 published in 2023, 1"
+      },
+      {
+        "page": 3,
+        "text": "ithin the past 3 years, with 12 published in 2023, 16 in 2024, and 2 in 2025. These studies cover a wide range of coun- tries, primarily from Japan, the United States, and"
+      },
+      {
+        "page": 3,
+        "text": "total of 4762 cases were analyzed, involving 19 LLMs. The studies predominantly focused on GPT-3.5 (n=14) and GPT-4 (n=20) versions (OpenAI), ext"
+      },
+      {
+        "page": 3,
+        "text": "cine (n=3), among others. The control groups included at least 193 clinical professionals, ranging from resident doctors to medical experts with o"
+      },
+      {
+        "page": 3,
+        "text": "ble 1 shows the basic characteristics of the included studies. Table 1. Characteristics and results of the eligible studies. Study Year Country Study "
+      },
+      {
+        "page": 5,
+        "text": "ished case reports 124 10 LLMs including GPT-3.5/4 Claude 3 Opus… Published case reports af Delsoz et al [37] 2023 The United States Cross-sectional study Ophthalmology"
+      }
+    ]
+  },
+  {
+    "review_id": "R23",
+    "published_title": "Bias in Large Language Models Across Clinical Applications: A Systematic Review",
+    "pdf_filename": "Bias_in_large_language_models_across_clinical_applications.pdf",
+    "authors": "Thanathip Suenghataiphorn; Narisara Tribuddharat; Pojsakorn Danpanichkul; Narathorn Kulthamrongsri",
+    "year": "2025",
+    "doi": "10.48550/arXiv.2504.02917",
+    "journal": "arXiv preprint, version consulted",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Preprint in version consulted",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Thanathip Suenghataiphorn, Narisara Tribuddharat, Pojsakorn Danpanichkul, Narathorn Kulthamrongsri (2025). Bias in Large Language Models Across Clinical Applications: A Systematic Review. arXiv preprint, version consulted. https://arxiv.org/abs/2504.02917",
+    "source_url": "https://arxiv.org/abs/2504.02917",
+    "pdf_title_verification": "Printed title manually delimited before author names",
+    "sha256": "232accc3d5837a8c7078149e1c8ef8fbc17e49183051d13ce549b39195834bb8",
+    "bibliographic_status": "PDF title checked; source/version metadata noted; full bibliography may require checking",
+    "pdf": "review-papers/Bias_in_large_language_models_across_clinical_applications.pdf",
+    "pages": 31,
+    "abstract_excerpt": " Word Count: 244 words Word count: 2,786 words Tables: 2; Figures: 2 Keywords: Generative AI; Large-language Model; Systematic review; Bias; Safety Conflict of Interest: We declared no conflict of interest Fundings: No funding was sought for this study Acknowledgments/Disclosure: During the preparation of this work the authors used Gemini in order to summarize each original article. After using this tool/service, the authors reviewed and edited the content as needed and takes full responsibility for the content of the publication. Ethics Statement: This study does not involve human participants and this study does not involve animal subjects Author contributions Conceptualization – TSu, NT Data curation – TSu, NK Formal analysis – TSu, PD Investigation (Search) – TSu, PD, NT Methodology – Tsu; Validation – Tsu Writing, original draft – TSu, NK Finalized the manuscript – TSu, PD All authors have read and approved the ﬁnal version of the manuscript for submission. ABSTRACT Background: Large language models (LLMs) are rapidly being integrated into healthcare, promising to enhance various clinical tasks. However, concerns exist regarding their potential for bias, which could compromise patient care and exacerbate health inequities. This systematic review investigates the prevalence, sources, manifestations, and clinical implications of bias in LLMs. Methods: We conducted a systematic search of PubMed, OVID, and EMBASE from database inception through 2025, for studies evaluating bias in LLMs applied to clinical tasks. We extracted data on LLM type, bias source (data-related or model-related), bias manifestation (allocative harm, representational harm, or performance disparities), affected attributes, clinical task, evaluation methods, and outcomes. Risk of bias was assessed ",
+    "count_passages": [
+      {
+        "page": 3,
+        "text": ", and EMBASE from database inception through 2025, for studies evaluating bias in LLMs applied to clinical tasks. We extracted data on LLM typ"
+      },
+      {
+        "page": 5,
+        "text": "idence on: (1) the types and sources of bias identified in clinically-relevant LLMs; (2) the methods used to detect and measure these biases; (3) the potential clinica"
+      },
+      {
+        "page": 5,
+        "text": "6. The protocol was preregistered (PROSPERO: 649773). Studies were included if they satisfied the following criteria:(1) any type of studies "
+      },
+      {
+        "page": 5,
+        "text": "eregistered (PROSPERO: 649773). Studies were included if they satisfied the following criteria:(1) any type of studies that investigated the potential bias role of LLMs in the m"
+      },
+      {
+        "page": 6,
+        "text": "sult or between LLM models, are acceptable) (2) studies published in English, and (3) studies in full-text format. The exclusion criter"
+      },
+      {
+        "page": 6,
+        "text": "able) (2) studies published in English, and (3) studies in full-text format. The exclusion criteria were: (1) studies that did not repo"
+      },
+      {
+        "page": 6,
+        "text": "l-text format. The exclusion criteria were: (1) studies that did not report on the direct application or potential role of LLMs in clin"
+      },
+      {
+        "page": 6,
+        "text": " development without clinical application); (2) case reports, review papers; (3) studies involving non-human subjects (e.g., animal or basic research); (4) studies that"
+      },
+      {
+        "page": 6,
+        "text": " subjects (e.g., animal or basic research); (4) studies that focus solely on accuracy of the response; and (5) studies with insufficien"
+      },
+      {
+        "page": 6,
+        "text": "cus solely on accuracy of the response; and (5) studies with insufficient data regarding the evaluation of bias in LLMs. Only publicati"
+      },
+      {
+        "page": 7,
+        "text": "d reviewer (PD). RESULTS Our search strategy identified 1065 records. After removing 286 duplicates, we reviewed those studies by title and abstract, excluding 735 stud"
+      },
+      {
+        "page": 7,
+        "text": "5 records. After removing 286 duplicates, we reviewed those studies by title and abstract, excluding 735 studies that did not meet the eligibility criteria related to study "
+      },
+      {
+        "page": 8,
+        "text": "or participants. Subsequently, we thoroughly reviewed 45 articles and excluded 7 for reporting different topic/domain. Ultimately, 38 studies met the eligibilit"
+      },
+      {
+        "page": 8,
+        "text": "eporting different topic/domain. Ultimately, 38 studies met the eligibility criteria for our systematic review11-48. Figure 1 illustrat"
+      },
+      {
+        "page": 8,
+        "text": "methodology and selection process, and Table 1 details each recorded selected papers. Table 2 shows the methodological quality of each study as assess by ROBIN-I to"
+      },
+      {
+        "page": 8,
+        "text": " and amplify those biases in their outputs19,31,34,46. This was evident in studies where models associated specific diagnoses with particular demographic groups, "
+      }
+    ]
+  },
+  {
+    "review_id": "R24",
+    "published_title": "Accuracy of Large Language Models When Answering Clinical Research Questions: Systematic Review and Network Meta-Analysis",
+    "pdf_filename": "Accuracy_of_Large_Language_Models_When_Answering_Clinical.pdf",
+    "authors": "Ling Wang; Jinglin Li; Boyang Zhuang; Shasha Huang; Meilin Fang; Cunze Wang; Wen Li; Mohan Zhang; Shurong Gong",
+    "year": "2025",
+    "doi": "10.2196/64486",
+    "journal": "Journal of Medical Internet Research",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Ling Wang, Jinglin Li, Boyang Zhuang, Shasha Huang, Meilin Fang, Cunze Wang, Wen Li, Mohan Zhang, Shurong Gong (2025). Accuracy of Large Language Models When Answering Clinical Research Questions: Systematic Review and Network Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/64486",
+    "source_url": "https://doi.org/10.2196/64486",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "409e70667182018455e38b755ccb1231dc100d40a85d4e764efdb487561211e8",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Accuracy_of_Large_Language_Models_When_Answering_Clinical.pdf",
+    "pages": 21,
+    "abstract_excerpt": " Background: Large language models (LLMs) have flourished and gradually become an important research and application direction in the medical field. However, due to the high degree of specialization, complexity, and specificity of medicine, which results in extremely high accuracy requirements, controversy remains about whether LLMs can be used in the medical field. More studies have evaluated the performance of various types of LLMs in medicine, but the conclusions are inconsistent. Objective: This study uses a network meta-analysis (NMA) to assess the accuracy of LLMs when answering clinical research questions to provide high-level evidence-based evidence for its future development and application in the medical field. Methods: In this systematic review and NMA, we searched PubMed, Embase, Web of Science, and Scopus from inception until October 14, 2024. Studies on the accuracy of LLMs when answering clinical research questions were included and screened by reading published reports. The systematic review and NMA were conducted to compare the accuracy of different LLMs when answering clinical research questions, including objective questions, open-ended questions, top 1 diagnosis, top 3 diagnosis, top 5 diagnosis, and triage and classification. The NMA was performed using Bayesian frequency theory methods. Indirect intercomparisons between programs were performed using a grading scale. A larger surface under the cumulative ranking curve (SUCRA) value indicates a higher ranking of the corresponding LLM accuracy. Results: The systematic review and NMA examined 168 articles encompassing 35,896 questions and 3063 clinical cases. Of the 168 studies, 40 (23.8%) were considered to have a low risk of bias, 128 (76.2%) had a moderate risk, and none were rated as having a high ",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "nce, and Scopus from inception until October 14, 2024. Studies on the accuracy of LLMs when answering clinical research questions were include"
+      },
+      {
+        "page": 1,
+        "text": "ults: The systematic review and NMA examined 168 articles encompassing 35,896 questions and 3063 clinical cases. Of the 168 studies, 40 ("
+      },
+      {
+        "page": 1,
+        "text": "8 articles encompassing 35,896 questions and 3063 clinical cases. Of the 168 studies, 40 (23.8%) were considered to have a low risk of bias, 128 (76.2%) had a moder"
+      },
+      {
+        "page": 2,
+        "text": "mpared. Many aspects of assessment have been included, such as medical exams [10], case text diagnosis [11], and disease classification or grading [12]. Unfortunately, there are differen"
+      },
+      {
+        "page": 2,
+        "text": "ield. The last search was updated to October 14, 2024, to identify studies published since the first search, with no restrictions on the type of study. Wh"
+      },
+      {
+        "page": 3,
+        "text": "LLMs when answering medical questions. These included objective questions, open-ended questions, top 1 diagnosis, top 3 diagnosis, top 5 diagnosis, and triage and classification accuracy. Objective q"
+      },
+      {
+        "page": 3,
+        "text": "lowing data: (1) basic information about the included studies, such as study title and first author; (2) baseline characteristics and interventions of the study population; (3) key el"
+      },
+      {
+        "page": 3,
+        "text": " cross-sectional studies, the quality of the included studies was evaluated using the Newcastle-Ottawa Scale [19]. The quality assessment was conducted by 3 independent researchers (LW, JL, an"
+      },
+      {
+        "page": 3,
+        "text": "and Selection A bibliographic search yielded 59,075 citations, of which 21,156 studies were identified as potential conditions based on abstract screening and retriev"
+      },
+      {
+        "page": 3,
+        "text": "stracts of the remaining literature excluded 20,814 papers whose topics and interventions did not match the inclusion criteria for this st"
+      },
+      {
+        "page": 3,
+        "text": "ng of the full texts excluded the following: 174 articles that could not be separated nor extracted from the ending; 147 articles in whic"
+      },
+      {
+        "page": 3,
+        "text": " be separated nor extracted from the ending; 147 articles in which we were unable to separate outcome data, unable to extract outcome dat"
+      },
+      {
+        "page": 3,
+        "text": " data, or detected issues related to images; 12 articles with unclear versions of the LLMs; and 8 articles that used an API to access J "
+      },
+      {
+        "page": 3,
+        "text": "icles with unclear versions of the LLMs; and 8 articles that used an API to access J Med Internet Res 2025 | vol. 27 | e64486 | p. 3 ht"
+      },
+      {
+        "page": 4,
+        "text": "LLMs. In addition, the full text of 7 articles was not available, resulting in the final inclusion of 168 articles from the li"
+      },
+      {
+        "page": 4,
+        "text": "ailable, resulting in the final inclusion of 168 articles from the literature. The literature screening process is shown in Figure 1. Fig"
+      }
+    ]
+  },
+  {
+    "review_id": "R25",
+    "published_title": "Evaluating large language models and agents in healthcare: key challenges in clinical applications",
+    "pdf_filename": "Evaluating_large_language_models_and_agents_in_healthcare.pdf",
+    "authors": "Xiaolan Chen; Jiayang Xiang; Shanfu Lu; Yexin Liu; Mingguang He; Danli Shi",
+    "year": "2025",
+    "doi": "10.1016/j.imed.2025.03.002",
+    "journal": "Intelligent Medicine",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Xiaolan Chen, Jiayang Xiang, Shanfu Lu, Yexin Liu, Mingguang He, Danli Shi (2025). Evaluating large language models and agents in healthcare: key challenges in clinical applications. Intelligent Medicine. https://doi.org/10.1016/j.imed.2025.03.002",
+    "source_url": "https://doi.org/10.1016/j.imed.2025.03.002",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "2a0db074136722c67913daf3c522bc09c9cde216be82edef73cefe539fa5d706",
+    "bibliographic_status": "PDF title checked; source/version metadata noted; full bibliography may require checking",
+    "pdf": "review-papers/Evaluating_large_language_models_and_agents_in_healthcare.pdf",
+    "pages": 13,
+    "abstract_excerpt": "Intelligent Medicine 5 (2025) 151–163 Contents lists available at ScienceDirect Intelligent Medicine journal homepage: www.elsevier.com/locate/imed Review Evaluating large language models and agents in healthcare: key challenges in clinical applications Xiaolan Chen 1 , # , Jiayang Xiang 2 , # , Shanfu Lu 3 , # , Yexin Liu 4 , Mingguang He 1 , 5 , 6 , ∗ , Danli Shi 1 , 2 , ∗ 1 School of Optometry, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China 2 Department of Ophthalmology, Renji Hospital, School of Medicine, Shanghai Jiao Tong University, Shanghai 200127, China 3 Perception Vision Medical Technologies Co. Ltd., Guangzhou, Guangdong 510530, China 4 AI Thrust, The Hong Kong University of Science and Technology, Guangzhou, Guangdong 511453, China 5 Research Centre for SHARP Vision (RCSV), The Hong Kong Polytechnic University, Kowloon, Hong Kong, China 6 Centre for Eye and Vision Research (CEVR), 17W Hong Kong Science Park, Hong Kong, China a r t i c l e i n f o Keywords: Large language model Generative pre-trained transformer Evaluation Reasoning Hallucination Medical agent a b s t r a c t Large language models (LLMs) have emerged as transformative tools with signiﬁcant potential across healthcare and medicine. In clinical settings, they hold promises for tasks ranging from clinical decision support to patient education. Advances in LLM agents further broaden their utility by enabling multimodal processing and multi- task handling in complex clinical workﬂows. However, evaluating the performance of LLMs in medical contexts presents unique challenges due to the high-risk nature of healthcare and the complexity of medical data. This paper provides a comprehensive overview of current evaluation practices for LLMs and LLM agents in medicine. We contributed 3 main aspects: First, we summarized data sources used in evaluations, including existing medical reso",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "ical images or grasping clini- cal context [ 7 , 8 ] some studies have developed LLMs tailored speciﬁ- cally for medical applications, signiﬁcant"
+      },
+      {
+        "page": 2,
+        "text": "holar, and Web of Science databases for peer-reviewed journal ar- ticles and conference proceedings published between 1 January 2023 and 13 November 2024. Speciﬁc keywords were employed, including “L"
+      },
+      {
+        "page": 2,
+        "text": "cal validation, or sample sizes smaller than 20. Representative studies from diﬀerent task scenarios as well as evaluation methods were selected and ci"
+      },
+      {
+        "page": 2,
+        "text": "s conducted on 25 February 2025, identifying 5 additional eligible peer-reviewed articles and 4 relevant preprints meeting inclusion criteria. After ﬁltering, a total of"
+      },
+      {
+        "page": 2,
+        "text": "fter ﬁltering, a total of 256 stud- ies were included in the literature review (Supplementary Figure 1). 3. Data sources Before applying LLMs in medical applications, a thorough evalua- "
+      },
+      {
+        "page": 2,
+        "text": "r- tant knowledge repository, including peer-reviewed journal articles and conference papers [ 27–29 ]. These databases oﬀer cutting-edge medi- cal insights and research ﬁndings, c"
+      },
+      {
+        "page": 3,
+        "text": " of LLMs and LLM agents. Supplementary Table 1 summarized the major studies on the evaluation of LLMs and LLM agents in diﬀerent scenarios. 4.1. Closed-end"
+      },
+      {
+        "page": 5,
+        "text": "s [ 31,64,65,67,68,76–80 ] and readability [ 64 , 76 , 77 , 81– 83 ]. Some studies have also examined relatively uncommon dimensions, including safety and humanis"
+      },
+      {
+        "page": 7,
+        "text": "performance. Lin et al [ 92 ] systematically reviewed representative datasets in this ﬁeld. such as VQA-Med 2018, VQA-RAD, VQA-Med 2019, RadVisDial, PathVQA, VQA-Med 2020, SLAKE, and VQA-Med 2"
+      },
+      {
+        "page": 9,
+        "text": "ished guidelines in open-ended ques- tions [ 10 ]. Many studies also use natural language metrics to assess the semantic consistency between th"
+      },
+      {
+        "page": 10,
+        "text": " dataset construction is often impractical [ 125 ]. Therefore, future studies may explore the combination of human and LLM capabilities to collaboratively bu"
+      },
+      {
+        "page": 12,
+        "text": "nchmark in medical visual question answering 2024 In The Second Tiny Papers Track at ICLR . [97] Oh Y, Park S, Byun HK, et al. LLM-driven multimodal target"
+      },
+      {
+        "page": 13,
+        "text": "e Association for Computational Linguistics, 1; 2023. Long Papers . [112] Li Y, Li Z, Zhang K, et al. ChatDoctor: a medical chat model ﬁne-tuned "
+      }
+    ]
+  },
+  {
+    "review_id": "R26",
+    "published_title": "Optimizing the Use of AI Agents in Electronic Health Record Workflows in Healthcare: Clinical Integration and Human Factors Review",
+    "pdf_filename": "Optimizing_the_Use_of_AI_Agents_in_Electronic.pdf",
+    "authors": "Supreet Kaur; Andrew Blanford",
+    "year": "2026",
+    "doi": "10.14740/aicm35",
+    "journal": "AI in Clinical Medicine",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "Supreet Kaur, Andrew Blanford (2026). Optimizing the Use of AI Agents in Electronic Health Record Workflows in Healthcare: Clinical Integration and Human Factors Review. AI in Clinical Medicine. https://doi.org/10.14740/aicm35",
+    "source_url": "https://doi.org/10.14740/aicm35",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "5e86c8aa6d13d95eacbaca127d89219cc458205abc3afcb357611378684286e6",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Optimizing_the_Use_of_AI_Agents_in_Electronic.pdf",
+    "pages": 8,
+    "abstract_excerpt": " Background: Electronic Health Record (EHR) systems impose substantial administrative burden on clinicians and are strongly as- sociated with cognitive overload and professional burnout. In par- allel, autonomous and semi-autonomous artificial intelligence (AI) agents—such as ambient documentation scribes, Microsoft Copilot, ChatGPT-based tools, and clinical chatbots—provide transformative potential to re-engineer EHR-mediated workflows in healthcare. If poorly integrated, however, these agents can introduce verification bottlenecks, hallucination risks, and new sources of cognitive load. The study aimed to evaluate clinical operational transformations driv- en by EHR-integrated AI agents, synthesize human factors engineer- ing (HFE) design frameworks, and establish practical guidelines for integrating conversational AI into hospital IT infrastructure. Methods: A PRISMA 2020–guided systematic review was conduct- ed across PubMed/MEDLINE, Embase, IEEE Xplore, and Scopus to identify empirical studies evaluating cognitive load, AI agent us- ability, workflow throughput, and error profiles in AI agent–assisted health IT environments. Eligible studies enrolled clinicians using EHRs in inpatient or outpatient care, deployed autonomous or semi- autonomous AI agents integrated with EHR workflows, and reported human-centered outcomes such as documentation time, administra- tive time, NASA-TLX cognitive load, System Usability Scale (SUS) scores, and hallucination or omission rates. Results: Across ambient AI scribe implementations and AI-assisted documentation workflows, AI agent deployment reduced per-patient documentation time by approximately 75%, daily administrative overhead by about 60%, and after-hours “pajama time” by up to 70%. Quantitative measures of cognitive workload",
+    "count_passages": [
+      {
+        "page": 2,
+        "text": "ewers to exclude clearly ineligible studies [12–16]. Full- text articles were then assessed against PICOS criteria. Data extraction captured: clinical s"
+      }
+    ]
+  },
+  {
+    "review_id": "R27",
+    "published_title": "Implementing Large Language Models in Health Care: Clinician-Focused Review With Interactive Guideline",
+    "pdf_filename": "Implementing_Large_Language_Models_in_Health_Care_Clinician.pdf",
+    "authors": "HongYi Li; Jun-Fen Fu; Andre Python",
+    "year": "2025",
+    "doi": "10.2196/71916",
+    "journal": "Journal of Medical Internet Research",
+    "type": "Systematic review/search-based synthesis",
+    "version": "Published article/proceedings PDF; see bibliographic source",
+    "role": "Related review/background; never a primary contribution",
+    "academic_reference": "HongYi Li, Jun-Fen Fu, Andre Python (2025). Implementing Large Language Models in Health Care: Clinician-Focused Review With Interactive Guideline. Journal of Medical Internet Research. https://doi.org/10.2196/71916",
+    "source_url": "https://doi.org/10.2196/71916",
+    "pdf_title_verification": "Printed title matched",
+    "sha256": "aa67c670d7922b6100527e5e17237a8248b4fffd4613a169765a372e85b1886f",
+    "bibliographic_status": "PDF title checked; DOI metadata matched",
+    "pdf": "review-papers/Implementing_Large_Language_Models_in_Health_Care_Clinician.pdf",
+    "pages": 21,
+    "abstract_excerpt": " Background: Large language models (LLMs) can generate outputs understandable by humans, such as answers to medical questions and radiology reports. With the rapid development of LLMs, clinicians face a growing challenge in determining the most suitable algorithms to support their work. Objective: We aimed to provide clinicians and other health care practitioners with systematic guidance in selecting an LLM that is relevant and appropriate to their needs and facilitate the integration process of LLMs in health care. Methods: We conducted a literature search of full-text publications in English on clinical applications of LLMs published between January 1, 2022, and March 31, 2025, on PubMed, ScienceDirect, Scopus, and IEEE Xplore. We excluded papers from journals below a set citation threshold, as well as papers that did not focus on LLMs, were not research based, or did not involve clinical applications. We also conducted a literature search on arXiv within the same investigated period and included papers on the clinical applications of innovative multimodal LLMs. This led to a total of 270 studies. Results: We collected 330 LLMs and recorded their application frequency in clinical tasks and frequency of best performance in their context. On the basis of a 5-stage clinical workflow, we found that stages 2, 3, and 4 are key stages in the clinical workflow, involving numerous clinical subtasks and LLMs. However, the diversity of LLMs that may perform optimally in each context remains limited. GPT-3.5 and GPT-4 were the most versatile models in the 5-stage clinical workflow, applied to 52% (29/56) and 71% (40/56) of the clinical subtasks, respectively, and they performed best in 29% (16/56) and 54% (30/56) of the clinical subtasks, respectively. General-purpose LLMs may no",
+    "count_passages": [
+      {
+        "page": 1,
+        "text": "tive multimodal LLMs. This led to a total of 270 studies. Results: We collected 330 LLMs and recorded their application frequency in cli"
+      },
+      {
+        "page": 2,
+        "text": "ge translation. One key development in GPT-3 included few-shot [19] and zero-shot (see the glossary in Multimedia Appendix 1) reasoning capabiliti"
+      },
+      {
+        "page": 3,
+        "text": "ch to minimize omissions. The keyword search identified 15,699 potentially relevant articles. After excluding duplicates, 10,768 articles rema"
+      },
+      {
+        "page": 3,
+        "text": "levant articles. After excluding duplicates, 10,768 articles remained (n=917, 8.52% from arXiv and n=9851, 91.48% from the other databases)."
+      },
+      {
+        "page": 3,
+        "text": " 2025. bTime span: January 1, 2022, to March 31, 2025; article type: research articles. cTime span: January 1, 2022, to March 31, 2025; paper type: journals. dDate ra"
+      },
+      {
+        "page": 3,
+        "text": "bMed, ScienceDirect, and Scopus and retained 18.52% (1824/9851) of the screened articles published in the 509 journals. Of these 1824 retained articles, we further excl"
+      },
+      {
+        "page": 3,
+        "text": "1) of the screened articles published in the 509 journals. Of these 1824 retained articles, we further excluded 735 (40.3%) that were not focused on LLMs, 275 (15.08%) no"
+      },
+      {
+        "page": 3,
+        "text": "d 735 (40.3%) that were not focused on LLMs, 275 (15.08%) nonresearch articles (eg, reviews and commentaries), and 630 (34.54%) articles without clinical appl"
+      },
+      {
+        "page": 3,
+        "text": "articles (eg, reviews and commentaries), and 630 (34.54%) articles without clinical applications of LLMs, yielding a total of 184 relevant article"
+      },
+      {
+        "page": 3,
+        "text": "al applications of LLMs, yielding a total of 184 relevant articles. For arXiv, we focused on identifying articles with innovative MLLM approaches "
+      },
+      {
+        "page": 3,
+        "text": " clinical applications of LLMs, which led to 9.4% (86/917) of relevant articles among those screened. Combining the results of the aforementioned 2 parts, we r"
+      },
+      {
+        "page": 3,
+        "text": "4% (86/917) of relevant articles among those screened. Combining the results of the aforementioned 2 parts, we retained a total of 270 articles in our review. The literature search"
+      },
+      {
+        "page": 3,
+        "text": "orementioned 2 parts, we retained a total of 270 articles in our review. The literature search and screening process were independently p"
+      },
+      {
+        "page": 4,
+        "text": "porting positive findings. Of the studies we included, only 8.9% (24/270) reported negative results for the clinical use of LLMs, which could affect the"
+      },
+      {
+        "page": 4,
+        "text": "anually extracted the required data from the 270 studies included in our review. Extracted information included clinical tasks and subta"
+      },
+      {
+        "page": 5,
+        "text": "codes to patients, mainly in clinical stages 2 to 5. Surprisingly, of the 270 studies, we found only 1 (0.4%) in stage 1 on tasks in which LLMs could be used to opti"
+      }
+    ]
+  }
+]

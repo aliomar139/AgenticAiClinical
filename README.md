@@ -8,13 +8,29 @@ The selected 85 reports comprise 31 retained original reports and 54 additions. 
 
 **Phase 3 deliverables:** [full taxonomy](Agentic_AI_Clinical/Full_taxonomy.xlsx), [taxonomy by category](Agentic_AI_Clinical/Taxonomy_By_Category.xlsx), [taxonomy trees](03_Taxonomy/Phase3_Taxonomy_Trees.pdf) and [within-paper comparison figures](05_Charts/Phase3_85_Reports/Within_Paper_Comparisons.pdf). The 85-report classifications and scientific results are unchanged. Workbook summaries now show zero open candidate decisions. The original Phase 3 analysis and figures describe extraction awaiting independent verification; [the closure report](working/selection_closure_2026-11-27/CLOSURE_REPORT.txt) records the subsequent selection decision.
 
-Older 38-report workbooks, atlas, PRISMA figure, presentation and manuscript remain historical snapshots. Phase 4 has not started, and the final submission folder is not fully assembled. Source PDF names and content remain unchanged.
+Older 38-report workbooks, atlas, PRISMA figure, presentation and manuscript remain historical snapshots. Phase 4 reporting and count reconciliation are complete, with methodological gaps documented. The full manuscript and required submission package are assembled; see the completion report for validation and unresolved scientific limitations. Source PDF names and content remain unchanged.
+
+## Manuscript and submission package
+
+The [full manuscript](Agentic_AI_Clinical/paper/paper.docx) addresses the four existing research questions using the 85-report extraction, 14 taxonomy dimensions and 11 comparison groups. It includes six figures, an 85-report catalog, analysis of all 27 contextual reviews and 114 cited references. The [submission guide](docs/Submission_Guide.md) describes the exact 117-file package; scripts, backups and audit files remain outside it.
+
+Workbook PDF targets now resolve within `Agentic_AI_Clinical/Research_papers/`. Only hyperlink relationship targets changed; scientific workbook content is preserved. The original libraries remain in `research-papers/` and `review-papers/`, including seven excluded original PDFs outside the selected package. Original PDF names and bytes are unchanged.
+
+Run `python working/phase5_6_2026-11-27/validate_submission.py --local` for package validation. [COMPLETION_REPORT.md](COMPLETION_REPORT.md) records performed checks and substantive limits, including independent review, risk-of-bias appraisal and cohort linkage. File completion does not establish clinical validity or independent study counts.
+
+## Phase 4: PRISMA and methodology
+
+[Prisma.pdf](Agentic_AI_Clinical/Prisma.pdf) contains the current diagram and six pages documenting the original search, research questions, eligibility amendments, extraction, taxonomy and comparison methods. The [editable SVG](01_Search_and_PRISMA/PRISMA_Current_85_Reports.svg) is tracked; the PDF stays local and ignored. The [Phase 4 audit](working/phase4_2026-11-27/PHASE4_REVIEW.txt), [record ledger](working/phase4_2026-11-27/PRISMA_Record_Ledger.csv) and [48-report exclusion list](working/phase4_2026-11-27/Full_Text_Exclusions_48.csv) preserve the reconstruction.
+
+The flow is 542 identified, three duplicates, 539 titles screened, 277 title exclusions, 262 abstracts screened, 25 abstract exclusions, 237 reports sought, 104 not retrieved, 133 recorded at assessment, 48 exclusions and 85 selected reports. Those 48 include 20 criterion-coded exclusions and 28 user-directed unresolved-eligibility closures. The record history shows 80 abstract exclusions reopened and one new abstract exclusion, a net reduction of 79.
+
+Some assessment-stage records have only abstract or missing evidence locators. Independent screening/extraction, formal risk-of-bias appraisal and cohort linkage remain incomplete; the report does not claim full PRISMA compliance or 85 independent studies. The current manuscript incorporates these methods; the older standalone abstract/introduction remains a historical source. Run `python working/phase4_2026-11-27/validate_phase4.py --local` for the full local audit, including checkpoint preservation.
 
 ## Start here
 
 | Folder or file | Purpose |
 | --- | --- |
-| [Agentic_AI_Clinical](Agentic_AI_Clinical/README.md) | Current Phase 3 workbooks for the 85 selected reports; independent verification pending. Final paper/PDF packaging remains a later phase. |
+| [Agentic_AI_Clinical](docs/Submission_Guide.md) | Complete submission layout: 85 primary PDFs, 27 review PDFs, exact titles, two workbooks, PRISMA and the editable manuscript; independent scientific review remains pending. |
 | [01_Search_and_PRISMA](01_Search_and_PRISMA/) | Screening of 542 records and the PRISMA flow diagram. |
 | [02_Existing_Reviews](02_Existing_Reviews/) | [Comparison workbook](02_Existing_Reviews/Existing_Review_Comparison.xlsx), [27 review PDFs](review-papers/) and a [review index](review-papers/Review_Index.csv). R28 remains historical context only. |
 | [03_Taxonomy](03_Taxonomy/README.md) | Fourteen-dimension taxonomy and local combined tree PDFs, with current and historical versions identified. |
@@ -25,7 +41,7 @@ Older 38-report workbooks, atlas, PRISMA figure, presentation and manuscript rem
 | [review-papers](review-papers/README.md) | Index of 27 local review PDFs and selection of the 12-review comparison set. |
 | [working](working/README.md) | Dated decision registers, evidence, analysis and reproduction scripts. |
 | [07_Proposals](07_Proposals/README.md) | Separate new-dimensions proposal awaiting a team decision. |
-| [Updated manuscript](Clinical_AI_Abstract_and_Introduction_Updated.docx) | Current abstract and introduction. |
+| [Earlier abstract and introduction](Clinical_AI_Abstract_and_Introduction_Updated.docx) | Preserved historical source; valid material is reused in the full manuscript. |
 
 ## Repository layout and local files
 

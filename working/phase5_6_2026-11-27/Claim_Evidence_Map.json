@@ -1,0 +1,77 @@
+[
+  {
+    "claim": "Recorded categories: Documentation and report quality: 8/85 (9.4%); Treatment recommendation: 12/85 (14.1%); Diagnostic reasoning: 16/85 (18.8%); Risk and clinical prediction: 14/85 (16.5%); Patient education and support: 12/85 (14.1%); Clinical queries and calculations: 7/85 (8.2%); Clinical trial matching: 2/85 (2.4%); Medication safety: 3/85 (3.5%); Radiotherapy planning: 4/85 (4.7%); Workflow and imaging assistance: 5/85 (5.9%); Clinical information extraction: 2/85 (2.4%).",
+    "evidence": "analysis.json counts.D1; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Clinical text and tables: 20/85 (23.5%); Images and structured clinical data: 6/85 (7.1%); Clinical text: 40/85 (47.1%); Structured clinical data: 2/85 (2.4%); Images and clinical text: 11/85 (12.9%); Voice and clinical text: 3/85 (3.5%); Clinical text, phenotypes and genetics: 1/85 (1.2%); Clinical text and microbiome tables: 1/85 (1.2%); Clinical text and numbers: 1/85 (1.2%).",
+    "evidence": "analysis.json counts.D2; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Evidence answer, query or calculation: 7/85 (8.2%); Clinical report or summary: 7/85 (8.2%); Diagnostic or management decision: 31/85 (36.5%); Risk score or classification: 14/85 (16.5%); Clinical dialogue: 11/85 (12.9%); Structured eligibility result: 1/85 (1.2%); Patient education material: 2/85 (2.4%); Executable treatment plan: 4/85 (4.7%); Imaging assessment or QA: 2/85 (2.4%); Structured clinical information: 2/85 (2.4%); Quality rating: 1/85 (1.2%); Workflow assessment or recommendation: 1/85 (1.2%); Executable query or code: 2/85 (2.4%).",
+    "evidence": "analysis.json counts.D3; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: LLM workflow: 54/85 (63.5%); LLM plus specialized models: 25/85 (29.4%); Neuro-symbolic workflow: 6/85 (7.1%).",
+    "evidence": "analysis.json counts.D4; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Single tool-using agent: 22/85 (25.9%); Role-staged team: 36/85 (42.4%); Dynamic team: 16/85 (18.8%); Single conversational agent: 3/85 (3.5%); Hybrid symbolic team: 6/85 (7.1%); Architecture incompletely reported: 2/85 (2.4%).",
+    "evidence": "analysis.json counts.D5; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Retrospective evaluation: 45/85 (52.9%); Clinician case evaluation: 26/85 (30.6%); Prospective silent evaluation: 2/85 (2.4%); Clinical practice: 12/85 (14.1%).",
+    "evidence": "analysis.json counts.D6; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Real clinical sources: 49/85 (57.6%); Clinician-evaluated constructed cases: 12/85 (14.1%); Real and constructed sources: 23/85 (27.1%); Clinical question and knowledge corpora: 1/85 (1.2%).",
+    "evidence": "analysis.json counts.D7; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Mixed technical and clinical-process endpoints: 30/85 (35.3%); Human-rated quality and technical metrics: 15/85 (17.6%); Technical correctness: 35/85 (41.2%); Workflow, usability or engagement: 5/85 (5.9%).",
+    "evidence": "analysis.json counts.D8; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Safety or error outcomes measured: 38/85 (44.7%); Safeguards described: 29/85 (34.1%); Not Reported: 18/85 (21.2%).",
+    "evidence": "analysis.json counts.D9; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Not Reported: 77/85 (90.6%); Quantitative meaning-error analysis: 2/85 (2.4%); Preservation mechanism described: 2/85 (2.4%); Preservation limitation discussed: 2/85 (2.4%); Qualitative preservation examples: 1/85 (1.2%); Qualitative meaning-error analysis: 1/85 (1.2%).",
+    "evidence": "analysis.json counts.D10; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Not Reported: 85/85 (100.0%).",
+    "evidence": "analysis.json counts.D11; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Not Reported: 80/85 (94.1%); Mixed-provider design, effect not isolated: 5/85 (5.9%).",
+    "evidence": "analysis.json counts.D12; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Not Reported: 78/85 (91.8%); Paired scoring comparison: 1/85 (1.2%); Alternative matching rules compared: 1/85 (1.2%); Reference-label re-adjudication: 1/85 (1.2%); Judge methods compared: 3/85 (3.5%); Automated and expert ranking compared: 1/85 (1.2%).",
+    "evidence": "analysis.json counts.D13; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Recorded categories: Not Reported: 85/85 (100.0%).",
+    "evidence": "analysis.json counts.D14; Full_taxonomy.xlsx; Taxonomy_By_Category.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  },
+  {
+    "claim": "Evaluation-data access is distinct from code availability. Restricted institutional data: 36/85 (42.4%); Mixed access: 15/85 (17.6%); Open research data: 15/85 (17.6%); Credentialed clinical data: 9/85 (10.6%); Not Reported: 10/85 (11.8%). Restricted institutional cohorts are the largest group. Credentialed access remains separate from open research data, while mixed access includes combinations of released benchmarks and restricted patient sources. A public repository does not make an institutional cohort publicly reproducible.",
+    "evidence": "analysis.json access_counts; dataset tables in Full_taxonomy.xlsx",
+    "status": "Supported by existing extraction; independent verification pending"
+  }
+]

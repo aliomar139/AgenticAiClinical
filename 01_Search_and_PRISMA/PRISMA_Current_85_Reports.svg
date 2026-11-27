@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="595.2755905511812" height="841.8897637795277" preserveAspectRatio="xMinYMin meet" viewBox="0 0 595 841" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="595.2755905511812" height="841.8897637795277"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-841)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="36" y="803" style="font-family: ReviewBold; font-size: 18px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1606) scale(1,-1)">Selection of clinical LLM-agent reports</text>
+			<text x="36" y="783" style="font-family: Review; font-size: 10px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,1566) scale(1,-1)">PRISMA 2020 structure | selection closed 27 November 2026</text>
+			<text x="46" y="757" style="font-family: ReviewBold; font-size: 8.5px;fill: rgb(19%,35%,47%); stroke:none;" transform="translate(0,1514) scale(1,-1)">IDENTIFICATION</text>
+			<rect x="46" y="669" width="226" height="75" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="57" y="726" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1452) scale(1,-1)">Database records identified (n = 542)</text>
+			<text x="57" y="710" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1420) scale(1,-1)">PubMed: 339</text>
+			<text x="57" y="697" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1394) scale(1,-1)">IEEE Xplore: 203</text>
+			<rect x="324" y="669" width="226" height="75" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="335" y="726" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1452) scale(1,-1)">Records removed before screening</text>
+			<text x="335" y="710" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1420) scale(1,-1)">Duplicates: 3</text>
+			<text x="335" y="697" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1394) scale(1,-1)">No additional pre-screen removals recorded</text>
+			<path d="M 272,706 L 324,706 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="324 706, 318 703, 318 709" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<text x="46" y="651" style="font-family: ReviewBold; font-size: 8.5px;fill: rgb(19%,35%,47%); stroke:none;" transform="translate(0,1302) scale(1,-1)">SCREENING</text>
+			<rect x="46" y="588" width="226" height="51" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="57" y="621" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Records screened by title</text>
+			<text x="57" y="605" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1210) scale(1,-1)">n = 539</text>
+			<rect x="324" y="588" width="226" height="51" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="335" y="621" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Records excluded at title</text>
+			<text x="335" y="605" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1210) scale(1,-1)">n = 277</text>
+			<path d="M 159,669 L 159,639 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="159 639, 156 645, 162 645" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 272,613 L 324,613 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="324 613, 318 610, 318 616" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="46" y="507" width="226" height="51" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="57" y="540" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1080) scale(1,-1)">Abstracts screened</text>
+			<text x="57" y="524" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1048) scale(1,-1)">n = 262</text>
+			<rect x="324" y="507" width="226" height="51" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="335" y="540" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1080) scale(1,-1)">Records excluded at abstract</text>
+			<text x="335" y="524" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,1048) scale(1,-1)">n = 25</text>
+			<path d="M 159,588 L 159,558 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="159 558, 156 564, 162 564" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 272,532 L 324,532 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="324 532, 318 529, 318 535" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<text x="46" y="488" style="font-family: ReviewBold; font-size: 8.5px;fill: rgb(19%,35%,47%); stroke:none;" transform="translate(0,976) scale(1,-1)">RETRIEVAL AND ELIGIBILITY</text>
+			<rect x="46" y="425" width="226" height="51" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="57" y="458" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,916) scale(1,-1)">Reports sought for retrieval</text>
+			<text x="57" y="442" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,884) scale(1,-1)">n = 237</text>
+			<rect x="324" y="425" width="226" height="51" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="335" y="458" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,916) scale(1,-1)">Reports not retrieved</text>
+			<text x="335" y="442" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,884) scale(1,-1)">n = 104; retrieval closed by user</text>
+			<path d="M 159,507 L 159,476 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="159 476, 156 482, 162 482" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 272,450 L 324,450 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="324 450, 318 447, 318 453" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<rect x="46" y="330" width="226" height="65" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="57" y="377" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,754) scale(1,-1)">Full-text assessment recorded</text>
+			<text x="57" y="361" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,722) scale(1,-1)">n = 133</text>
+			<text x="57" y="348" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,696) scale(1,-1)">Source-verification limits apply</text>
+			<rect x="324" y="212" width="226" height="183" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="335" y="377" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,754) scale(1,-1)">Reports excluded (n = 48)</text>
+			<text x="335" y="361" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,722) scale(1,-1)">E1 Outside clinical-care scope: 9</text>
+			<text x="335" y="348.8" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,697) scale(1,-1)">E3 Agent behavior not established: 7</text>
+			<text x="335" y="336.6" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,673) scale(1,-1)">E4 Not primary research: 2</text>
+			<text x="335" y="324.40000000000003" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,648) scale(1,-1)">E5 No evaluation: 1</text>
+			<text x="335" y="312.20000000000005" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,624) scale(1,-1)">E7 Real-data/clinician rule: 1</text>
+			<text x="335" y="300.00000000000006" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,600) scale(1,-1)">C2 Unresolved eligibility: 28</text>
+			<text x="335" y="287.80000000000007" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,575) scale(1,-1)">(user-directed closure)</text>
+			<text x="335" y="275.6000000000001" style="font-family: Review; font-size: 9.2px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,551) scale(1,-1)">20 criterion-based + 28 closure decisions</text>
+			<path d="M 159,425 L 159,395 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="159 395, 156 401, 162 401" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<path d="M 272,362 L 324,362 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="324 362, 318 359, 318 365" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<text x="46" y="310" style="font-family: ReviewBold; font-size: 8.5px;fill: rgb(19%,35%,47%); stroke:none;" transform="translate(0,620) scale(1,-1)">INCLUDED</text>
+			<rect x="46" y="212" width="226" height="86" rx="4" ry="4" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="57" y="280" style="font-family: ReviewBold; font-size: 10.5px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,560) scale(1,-1)">Reports included (n = 85)</text>
+			<text x="57" y="264" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,528) scale(1,-1)">Open candidate decisions: 0</text>
+			<text x="57" y="251" style="font-family: Review; font-size: 10px;fill: rgb(12%,21%,29%); stroke:none;" transform="translate(0,502) scale(1,-1)">Unique studies/cohorts: not yet established</text>
+			<path d="M 159,330 L 159,298 Z" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<polygon points="159 298, 156 304, 162 304" style="stroke: rgb(19%,35%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,47%); fill-rule: evenodd;"/>
+			<text x="38" y="188" style="font-family: Review; font-size: 8.5px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,376) scale(1,-1)">Recorded eligibility flow: 237 = 104 + 133; 133 = 48 + 85. This reconstructs the amended existing collection, not a new search.</text>
+			<text x="38" y="172.5" style="font-family: Review; font-size: 8.5px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,345) scale(1,-1)">The 28 C2 exclusions reflect unresolved eligibility at user-directed closure. They are not additional findings of failure of E1-E7.</text>
+			<text x="38" y="157.0" style="font-family: Review; font-size: 8.5px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,314) scale(1,-1)">The 133 assessment-stage records do not establish a complete independent full-text review: 6 criterion exclusions cite abstracts only, 3</text>
+			<text x="38" y="146.5" style="font-family: Review; font-size: 8.5px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,293) scale(1,-1)">lack a locator, and 12 C2 records cite abstracts only. See pages 4 and 6.</text>
+			<text x="38" y="131.0" style="font-family: Review; font-size: 8.5px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,262) scale(1,-1)">85 is a report count. Independent screening/extraction, formal risk-of-bias appraisal and cohort linkage remain unresolved.</text>
+			<text x="38" y="34" style="font-family: Review; font-size: 7.8px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,68) scale(1,-1)">Adapted structure: Page et al., BMJ 2021;372:n71. PRISMA templates: CC BY 4.0.</text>
+			<text x="38" y="22" style="font-family: Review; font-size: 7.5px;fill: rgb(32%,40%,45%); stroke:none;" transform="translate(0,44) scale(1,-1)">www.prisma-statement.org/prisma-2020-flow-diagram | Reconciled from the local screening and closure registers.</text>
+		</g>
+	</g>
+</svg>

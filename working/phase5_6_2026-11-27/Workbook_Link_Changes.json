@@ -1,0 +1,38 @@
+[
+  {
+    "workbook": "Agentic_AI_Clinical/Full_taxonomy.xlsx",
+    "backup": "working/phase5_6_2026-11-27/backup/Agentic_AI_Clinical/Full_taxonomy.xlsx",
+    "original_sha256": "cc645a2848b161c3a73039e21995cd470c5ffba2ed4c8238916bbd3f7a6ebe1d",
+    "packaged_sha256": "851d15c09074d00c2c8922d982d30ce8dccffbe8783138a168dcdb1944fb707b",
+    "hyperlinks": 170,
+    "modified_parts": [
+      "xl/worksheets/_rels/sheet3.xml.rels",
+      "xl/worksheets/_rels/sheet2.xml.rels"
+    ],
+    "all_other_ooxml_parts_byte_identical": true
+  },
+  {
+    "workbook": "Agentic_AI_Clinical/Taxonomy_By_Category.xlsx",
+    "backup": "working/phase5_6_2026-11-27/backup/Agentic_AI_Clinical/Taxonomy_By_Category.xlsx",
+    "original_sha256": "3a1b8738ad7a5513e107364be4fd9e1d6bbb44564388f3fd0ab1868dd2300576",
+    "packaged_sha256": "3ca98396b344282f4d97732dc4b57a7ed67f16b1d459369e5391dbaa51e493d7",
+    "hyperlinks": 1190,
+    "modified_parts": [
+      "xl/worksheets/_rels/sheet10.xml.rels",
+      "xl/worksheets/_rels/sheet11.xml.rels",
+      "xl/worksheets/_rels/sheet12.xml.rels",
+      "xl/worksheets/_rels/sheet13.xml.rels",
+      "xl/worksheets/_rels/sheet14.xml.rels",
+      "xl/worksheets/_rels/sheet15.xml.rels",
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet3.xml.rels",
+      "xl/worksheets/_rels/sheet4.xml.rels",
+      "xl/worksheets/_rels/sheet5.xml.rels",
+      "xl/worksheets/_rels/sheet6.xml.rels",
+      "xl/worksheets/_rels/sheet7.xml.rels",
+      "xl/worksheets/_rels/sheet8.xml.rels",
+      "xl/worksheets/_rels/sheet9.xml.rels"
+    ],
+    "all_other_ooxml_parts_byte_identical": true
+  }
+]

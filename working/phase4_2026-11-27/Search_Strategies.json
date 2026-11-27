@@ -1,0 +1,22 @@
+{
+  "documented_search_date": "2026-11-13",
+  "publication_window": "2023-2026",
+  "execution_in_phase4": "Not performed; recorded strategies transcribed without modification",
+  "pubmed": {
+    "records": 339,
+    "query": "(\"AI agent*\"[tiab] OR agentic[tiab] OR \"multi-agent\"[tiab] OR multiagent[tiab] OR \"autonomous agent*\"[tiab] OR \"LLM agent*\"[tiab] OR \"LLM-based agent*\"[tiab]) AND (\"large language model*\"[tiab] OR LLM[tiab] OR LLMs[tiab] OR \"GPT-4\"[tiab] OR ChatGPT[tiab] OR \"generative AI\"[tiab]) AND (clinical[tiab] OR clinician*[tiab] OR physician*[tiab] OR patient*[tiab] OR hospital*[tiab] OR diagnos*[tiab] OR triage[tiab] OR \"decision support\"[tiab]) AND 2023:2026[dp] AND english[la] NOT (review[pt] OR \"systematic review\"[pt] OR \"meta-analysis\"[pt] OR editorial[pt] OR letter[pt] OR comment[pt] OR preprint[pt] OR review[ti] OR survey[ti] OR scoping[ti])",
+    "fields": "Title/abstract [tiab]",
+    "limits": "2023:2026[dp]; English; publication-type and title exclusions in the query"
+  },
+  "ieee": {
+    "records": 203,
+    "query": "((\"Abstract\":agentic OR \"Abstract\":\"multi-agent\" OR \"Abstract\":\"AI agent\" OR \"Abstract\":\"autonomous agent\" OR \"Abstract\":\"LLM agent\") AND (\"Abstract\":\"large language model\" OR \"Abstract\":LLM OR \"Abstract\":\"GPT-4\" OR \"Abstract\":ChatGPT) AND (\"Abstract\":clinical OR \"Abstract\":patient OR \"Abstract\":hospital OR \"Abstract\":diagnosis OR \"Abstract\":triage OR \"Abstract\":\"decision support\"))",
+    "fields": "Abstract (Command Search)",
+    "limits": "Recorded UI limits: 2023-2026; Journals + Conferences; independent run receipt unavailable"
+  },
+  "sources": [
+    "06_For_the_Doctor/Explanation_for_Dr_Hazimi.docx",
+    "AgenticAiClinical_Archive/2026-11-14_before_local_links/01_Search_and_PRISMA/Screening_Records_542.xlsx"
+  ],
+  "notes": "IEEE uses Abstract fields in the saved query; a general title/abstract description is not its literal syntax. English and peer-review are eligibility rules; the saved IEEE string alone does not demonstrate those filters."
+}

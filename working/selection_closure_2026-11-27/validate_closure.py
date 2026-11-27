@@ -21,6 +21,13 @@ assert current==set(original)
 for rel,digest in original.items():assert hashlib.sha256((ROOT/rel).read_bytes()).hexdigest()==digest,rel
 patches=json.loads((WORK/'workbook_patches.json').read_text(encoding='utf-8'))
 spec=importlib.util.spec_from_file_location('old_patch',ROOT/'working/phase2_2026-11-26/apply_workbook_patches.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+packaging={}
+packaging_manifest=ROOT/'working/phase5_6_2026-11-27/Workbook_Link_Changes.json'
+if packaging_manifest.exists():
+    spec=importlib.util.spec_from_file_location('submission_check',packaging_manifest.parent/'validate_submission.py')
+    package_check=importlib.util.module_from_spec(spec);spec.loader.exec_module(package_check)
+    assert package_check.workbook_preservation()==1360
+    packaging={r['workbook']:r for r in json.loads(packaging_manifest.read_text(encoding='utf-8'))}
 for rel,change in patches.items():
     f=ROOT/rel;before=WORK/'backup'/rel
     old=openpyxl.load_workbook(before,data_only=False);new=openpyxl.load_workbook(f,data_only=False);cache=openpyxl.load_workbook(f,data_only=True)
@@ -28,7 +35,12 @@ for rel,change in patches.items():
     with ZipFile(before) as z1,ZipFile(f) as z2:
         assert set(z1.namelist())==set(z2.namelist());paths=m.sheet_paths(z1);allowed={paths[n] for n in change}
         for name in z1.namelist():
-            if name not in allowed:assert z1.read(name)==z2.read(name),(rel,name)
+            if name in allowed:continue
+            if rel in packaging and name in packaging[rel]['modified_parts']:
+                # The later standalone package changes only proven PDF targets.
+                with ZipFile(ROOT/packaging[rel]['backup']) as packaged_before:
+                    assert z1.read(name)==packaged_before.read(name),(rel,name)
+            else:assert z1.read(name)==z2.read(name),(rel,name)
     for s in new:
         prev=old[s.title];assert s.freeze_panes==prev.freeze_panes and str(s.merged_cells)==str(prev.merged_cells)
         assert str(s.data_validations)==str(prev.data_validations) and list(s.tables)==list(prev.tables)

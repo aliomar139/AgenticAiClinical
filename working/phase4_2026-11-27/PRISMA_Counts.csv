@@ -1,0 +1,15 @@
+stage,count
+identified_pubmed,339
+identified_ieee,203
+identified,542
+duplicates_removed,3
+titles_screened,539
+title_excluded,277
+abstracts_screened,262
+abstract_excluded,25
+reports_sought,237
+not_retrieved,104
+full_text_assessed_recorded,133
+full_text_excluded,48
+included_reports,85
+pending,0

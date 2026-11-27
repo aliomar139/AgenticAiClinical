@@ -1,5 +1,16 @@
 # Change log
 
+## 2026-11-27: manuscript and final package
+
+Added the full editable manuscript, six current figures, an 85-report catalog, a 27-review comparison and 114 cited references. Assembled the exact 117-file submission layout without renaming or altering published PDFs. Repaired 1,360 workbook PDF targets for standalone package use while preserving every non-hyperlink OOXML part. Moved the public package guide outside the submission folder. Added a package hash manifest, bibliography/consistency checks and native Office validation records. Independent scientific review, formal appraisal and cohort linkage remain disclosed limitations.
+
+## 2026-11-27: Phase 4 PRISMA and review-method reporting
+
+Added the seven-page local PRISMA/methodology PDF and a tracked editable SVG for the 85-report selection. Reconciled all 542 records, 48 full-text-stage exclusions (20 criterion-coded and 28 user-directed closures), 104 not-retrieved reports and zero open candidates against the source registers and unchanged workbook counts. Preserved exact queries, dated history, duplicate evidence and the 80 reopened/one newly excluded abstract transitions.
+
+Documented source-locator gaps, missing independent review, incomplete formal appraisal and unresolved study/cohort independence. Published PDFs, existing workbooks and extraction remain unchanged. Updated guides and asset inventories; Phase 5 and Phase 6 have not started. The protected checkpoint remains untouched.
+
+
 ## 2026-11-27: prepare the 85-report workspace for Git
 
 Preserved `version_pre_edit/` unchanged. Kept the numbered project and dated research paths stable so workbook links and scripts continue to resolve. Added folder guides for the current workbooks, taxonomy, charts, review library and research records.
