@@ -1,6 +1,6 @@
 # Agentic AI in clinical care: a taxonomy-based comparison of forty selected reports
 
-Working draft updated 27 November 2026. The introduction and methods are mirrored in the [Word manuscript](../../Agentic_AI_Clinical/paper/paper.docx). Editorial notes at the end are outside the manuscript text.
+Working draft updated 28 November 2026. The introduction and methods are mirrored in the [Word manuscript](../../Agentic_AI_Clinical/paper/paper.docx). Editorial notes at the end are outside the manuscript text.
 
 ## 1. Introduction
 
@@ -36,6 +36,8 @@ The screening ledger records the assessment stage and the reasons entered at clo
 ### 2.3. Taxonomy and extraction
 
 The extraction uses thirteen dimensions. D1–D3 describe clinical purpose and information inputs and outputs; D4–D5 describe model and agent design. D6 records observed clinical integration, D7 evaluation design and data origin, D8 outcome families, and D9 safety and oversight. D10 records baseline or ablation design with respect to the underlying model. D11 distinguishes running the same workflow with several backbones from using several models in separate roles or as comparators. D12 records hosting, and D13 records whether authors state their model-choice rationale or configuration.
+
+D1–D9 were derived from the dimensions used in the background reviews and adapted to agent-based systems. D10–D13 were added after the initial extraction. An aspect became a dimension when it was not coded per study in the 27 background reviews and was reported in at least 20 of the 40 reports. Review coverage was screened by keyword search of the review texts, followed by reading of the matched passages. Five earlier candidate dimensions, each applying to between zero and four of the forty reports, were retired.
 
 Supporting fields retain dataset characteristics, model mechanisms, human control, validation details, reported findings, limitations and source-page references. The published PDFs take precedence over historical extraction text. At this draft stage, the dataset reflects a single-coder extraction; independent coding and source verification remain pending. D3 also requires the documented distinction between output artifact and interaction mode. The paper will report the final codebook and any revisions to the current coding.
 
@@ -79,6 +81,7 @@ For RQ3, the presence of a same-model comparison or ablation will identify a pot
 | P24 cannot separate its model and architecture contributions using the reported comparator set. | P24 discussion and future-work passages, PDF pp. 8 and 10. | Supported author-stated limitation. |
 | The analysis contains forty selected reports from an eighty-five-report extraction. | [Selection notes](../research/Selection_40.md); Full_taxonomy.xlsx, Extraction method B6 and Registry. | Supported report-level scope; independent-study linkage pending. |
 | The current taxonomy has thirteen dimensions. | Full_taxonomy.xlsx, Definitions; [new-dimension record](../research/New_Dimensions.md). | Supported current codebook; source and second-coder checks pending. |
+| D1–D9 come from the background reviews; D10–D13 meet the stated addition rule. | [New_Dimensions.md](../research/New_Dimensions.md); [Review_Coverage_Scan.csv](../research/Review_Coverage_Scan.csv); [Candidate_Dimensions.csv](../research/Candidate_Dimensions.csv). | Supported as a screening result; page-level framework mapping pending. |
 | These dimensions are novel relative to prior reviews. | Existing review coverage is a keyword and passage screen; framework mapping remains incomplete. | Not claimed in this draft. |
 | Same-model baselines prove agent superiority or isolate every agent component. | D10 records design categories, not a universal causal conclusion. | Not claimed; evaluate each reported contrast. |
 

@@ -1,6 +1,6 @@
 # What the forty reports represent
 
-The submitted corpus is the accepted 40-report selection. It differs from the earlier assistant-generated forty-report reduction, which is now archived.
+The submitted corpus is the accepted 40-report selection. It differs from an earlier forty-report reduction, which is now archived.
 
 The workbook's Extraction method sheet, B6, describes **31 retained reports from the earlier 38-report set plus nine additions** ranked using six reported core fields and twelve detail fields. All 40 report IDs match the retained group in the 85-report ledger. The current 40-report extraction uses the revised 13-dimension codebook.
 

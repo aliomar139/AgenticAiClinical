@@ -140,7 +140,7 @@ def build_word(output, figure):
     manuscript = draft.split('\n---\n', 1)[0]
     doc = Document()
     doc.core_properties.title = 'Agentic AI in clinical care'
-    doc.core_properties.subject = 'Taxonomy based analysis of 40 selected reports'
+    doc.core_properties.subject = 'Taxonomy-based analysis of 40 selected reports'
     section = doc.sections[0]
     section.top_margin = section.bottom_margin = Inches(0.78)
     styles = doc.styles
@@ -158,8 +158,8 @@ def build_word(output, figure):
             border.getparent().remove(border)
     title = doc.add_paragraph('Agentic AI in clinical care', style='Title')
     title.paragraph_format.keep_with_next = True
-    doc.add_paragraph('A taxonomy based comparison of 40 selected reports', style='Subtitle')
-    doc.add_paragraph('Working manuscript • 27 November 2026')
+    doc.add_paragraph('A taxonomy-based comparison of 40 selected reports', style='Subtitle')
+    doc.add_paragraph('Working manuscript • 28 November 2026')
     for block in manuscript.split('\n\n')[2:]:
         block = block.strip()
         if block.startswith('### '):
