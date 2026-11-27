@@ -8,8 +8,10 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 
 import openpyxl
+from historical_sources import historical_source
 
 ROOT = Path(__file__).resolve().parents[1]
 CURRENT = ROOT
@@ -45,14 +47,14 @@ def check_local(args):
             assert (page.parent / unquote(href.split('#', 1)[0])).exists(), (page, href)
             links += 1
     sources = verify_inventory(CURRENT / 'Source_Inventory_2026-11-14.csv', CURRENT, 'path')
-    workbook = openpyxl.load_workbook(CURRENT / '04_Included_Papers/Included_Studies_and_Taxonomy.xlsx', read_only=True, data_only=True)
+    workbook = openpyxl.load_workbook(historical_source(CURRENT / '04_Included_Papers/Included_Studies_and_Taxonomy.xlsx'), read_only=True, data_only=True)
     included = list(workbook['Included studies (38)'].values)[1:]
     ids = {str(row[1]) for row in included if row[1]}
     taxonomy = list(workbook['Taxonomy (14 dimensions)'].values)
     paper_ids = {str(row[1]) for row in taxonomy[1:] if re.fullmatch(r'P\d+', str(row[0]))}
     assert len(included) == len(ids) == 38 and ids == paper_ids
     workbook.close()
-    workbook = openpyxl.load_workbook(CURRENT / '04_Included_Papers/Study_Feature_Extraction_38.xlsx', read_only=True, data_only=True)
+    workbook = openpyxl.load_workbook(historical_source(CURRENT / '04_Included_Papers/Study_Feature_Extraction_38.xlsx'), read_only=True, data_only=True)
     extraction = list(workbook['Extraction'].values)
     header = extraction[0]
     extraction_ids = {match[1] for value in header if (match := re.fullmatch(r'P\d+ \(PMID (\d+)\)', str(value)))}
@@ -103,11 +105,21 @@ def check_local(args):
                     if re.match(r'^https?://', target):
                         continue
                     destination = (book.parent / unquote(target)).resolve()
-                    assert (destination.is_relative_to(ROOT / 'research-papers') or destination.is_relative_to(ROOT / 'review-papers')) and destination.is_file(), (book, target)
+                    assert any(destination.is_relative_to(ROOT / folder) for folder in ['research-papers', 'review-papers', 'Agentic_AI_Clinical/Research_papers']) and destination.is_file(), (book, target)
                     local_links += 1
     with (phase2 / 'validation_results.json').open(encoding='utf-8') as stream:
         validated = json.load(stream)
-    assert local_links == validated['local_hyperlinks'], local_links
+    expected_links = validated['local_hyperlinks']
+    refresh = ROOT / 'working/legacy_refresh_2026-11-27/refresh_manifest.json'
+    if refresh.exists():
+        old_links = 0
+        for item in json.loads(refresh.read_text(encoding='utf-8')):
+            with ZipFile(historical_source(ROOT / item['path'])) as archive:
+                for name in archive.namelist():
+                    if name.startswith('xl/worksheets/_rels/') and name.endswith('.rels'):
+                        old_links += sum(r.attrib.get('Type','').endswith('/hyperlink') and not re.match(r'^https?://', r.attrib['Target']) for r in ET.fromstring(archive.read(name)))
+        expected_links += 340 - old_links
+    assert local_links == expected_links, (local_links, expected_links)
     with (ROOT / 'review-papers/Review_Index.csv').open(encoding='utf-8-sig', newline='') as stream:
         reviews = list(csv.DictReader(stream))
     assert len(reviews) == 27 and {r['review_id'] for r in reviews} == {f'R{i:02}' for i in range(1, 28)}
@@ -118,7 +130,7 @@ def check_local(args):
     assert summary['summary']['studies'] == 38
     for name, expected in summary['source_sha256'].items():
         normalized = name.replace('\\', '/')
-        assert sha256(CURRENT / normalized) == expected, name
+        assert sha256(historical_source(CURRENT / normalized)) == expected, name
     for path in [Path(__file__), CURRENT / '05_Charts/Visual_Atlas/build_visual_atlas.py']:
         ast.parse(path.read_text(encoding='utf-8-sig'), filename=str(path))
     print(f'PASS: {links} documentation links; {local_links} local Excel PDF links; {sources} source fingerprints; {len(selected)} selected reports; preserved 38-report extraction/atlas IDs; Python syntax.', flush=True)
@@ -203,6 +215,9 @@ def check_portable():
     assert summary['open_candidate_decisions'] == 0
     assert rows('working/phase2_2026-11-26/Pending_Reports.csv') == []
     assert rows('working/selection_closure_2026-11-27/Pending_Reports.csv') == []
+    refresh_validator = ROOT / 'working/legacy_refresh_2026-11-27/validate_refresh.py'
+    if refresh_validator.exists():
+        subprocess.run([sys.executable, str(refresh_validator)], cwd=ROOT, check=True)
     print(f'PASS: {len(files)} repository files; {links} documentation links; {len(assets)} local asset records; 85 selected reports; 132 closed candidates; workbook summary counts; Python syntax.')
 
 

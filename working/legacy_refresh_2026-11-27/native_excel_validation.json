@@ -1,0 +1,45 @@
+﻿{
+    "recalculation_tests":  [
+                                {
+                                    "output":  "F2",
+                                    "restored":  8,
+                                    "changed":  9,
+                                    "workbook":  "Included_Studies_and_Taxonomy.xlsx",
+                                    "input":  "M2",
+                                    "before":  8,
+                                    "scope":  "Disposable copy only"
+                                },
+                                {
+                                    "output":  "CK2",
+                                    "restored":  8,
+                                    "changed":  7,
+                                    "workbook":  "Study_Taxonomy_Matrix_38.xlsx",
+                                    "input":  "D2",
+                                    "before":  8,
+                                    "scope":  "Disposable copy only"
+                                }
+                            ],
+    "native_excel_version":  "16.0",
+    "workbooks":  [
+                      {
+                          "workbook":  "Included_Studies_and_Taxonomy.xlsx",
+                          "opened_read_only":  true,
+                          "sheets":  3
+                      },
+                      {
+                          "workbook":  "Study_Feature_Extraction_38.xlsx",
+                          "opened_read_only":  true,
+                          "sheets":  2
+                      },
+                      {
+                          "workbook":  "Study_Taxonomy_Matrix_38.xlsx",
+                          "opened_read_only":  true,
+                          "sheets":  2
+                      },
+                      {
+                          "workbook":  "Included_Paper_PDF_Links_38.xlsx",
+                          "opened_read_only":  true,
+                          "sheets":  1
+                      }
+                  ]
+}
