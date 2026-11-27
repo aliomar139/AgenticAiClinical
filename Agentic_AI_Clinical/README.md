@@ -2,14 +2,14 @@
 
 | Location | Contents |
 | --- | --- |
-| [Research_papers](Research_papers/README.md) | All 85 original research PDFs and the original Paper_Titles.txt |
+| [Research_papers](Research_papers/README.md) | The 40 selected report PDFs and their title list |
 | [Full_taxonomy.xlsx](Full_taxonomy.xlsx) | The accepted submitted 40-report extraction |
 | [Full_taxonomy_Form.xlsx](Full_taxonomy_Form.xlsx) | The corresponding 40-report Yes/No form |
 | [Taxonomy_By_Category.xlsx](Taxonomy_By_Category.xlsx) | Existing category workbook, with sheets by dimension; earlier 85-report corpus |
-| [Prisma.pdf](Prisma.pdf) | Existing earlier-corpus flow diagram |
-| [paper](paper/README.md) | Existing paper.docx and collected reviews in SLRs |
+| [Prisma.pdf](Prisma.pdf) | Recorded screening flow and selection of 40 reports from the 85-report pool |
+| [paper](paper/README.md) | Current Word manuscript draft and collected reviews in SLRs |
 
-This layout follows the supplied SLR example. Existing scientific content has been preserved. The full taxonomy and form are the selected forty-report baseline; the category workbook, PRISMA, and manuscript still describe the earlier larger corpus and will need reconciliation in the next phase.
+The taxonomy, form and manuscript use the selected 40 reports. The category workbook covers all 85 retained reports and links to the 45 PDFs outside the comparison in the [archive](../archive/unselected_reports/README.md). The PRISMA figure records this selection.
 
 The taxonomy has thirteen dimensions: D1–D9 core and D10–D13 added on 27 November 2026 ([definitions and counts](../docs/research/New_Dimensions.md)). In the full taxonomy and the form, D10–D13 replace the rows of the earlier candidates D10–D14. The selected forty are listed in [the registry](../docs/research/Selected_Reports_40.csv).
 

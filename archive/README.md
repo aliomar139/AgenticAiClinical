@@ -1,5 +1,7 @@
 # Preserved project history
 
+The 45 retained reports outside the current comparative analysis are grouped under [unselected_reports](unselected_reports/README.md). The 85-report category workbook links directly to those PDFs.
+
 The active work is in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). This archive preserves the project before reorientation on 27 November 2026.
 
 - [2026-11-27_before_next_phase](2026-11-27_before_next_phase): prior numbered folders, scripts, research records, earlier workbooks, original larger PDF libraries, and the old manuscript. Paths below this folder mirror their former repository paths.

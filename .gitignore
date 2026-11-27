@@ -14,6 +14,8 @@
 !/Agentic_AI_Clinical/Research_papers/*.pdf
 !/Agentic_AI_Clinical/paper/SLRs/*.pdf
 !/Agentic_AI_Clinical/Prisma.pdf
+!/archive/unselected_reports/*.pdf
+!/archive/2026-11-27_before_manuscript_update/Prisma.pdf
 
 # Frozen local checkpoints and historical scratch material.
 /archive/local_snapshots/

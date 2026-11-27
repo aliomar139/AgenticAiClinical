@@ -1,8 +1,8 @@
 # Paper and review sources
 
-- [paper.docx](paper.docx): the existing manuscript, restored without changing its contents.
+- [paper.docx](paper.docx): the current 40-report manuscript draft, with introduction, methods and selection figure.
 - [SLRs](SLRs/README.md): all 27 collected background review PDFs.
 
-The manuscript still describes the earlier 85-report work. It has not been rewritten as a forty-report paper. The working plan and [new paper outline](../../docs/manuscript/Outline.md) are kept outside this folder, under root-level docs.
+The Word draft follows the four review-based research questions and the 13-dimension taxonomy. The earlier 85-report manuscript is in the archive. [Current questions](../../docs/manuscript/Research_Questions.md) · [Markdown draft](../../docs/manuscript/Paper_Draft.md) · [Earlier manuscript](../../archive/2026-11-27_before_manuscript_update/paper.docx).
 
-The forty-report baseline, nine core dimensions, D3 revision, and candidate-dimension decisions must be reconciled before revising the manuscript. See [Next_Phase.md](../../docs/research/Next_Phase.md).
+The results and discussion remain to be drafted. [Paper outline](../../docs/manuscript/Outline.md).

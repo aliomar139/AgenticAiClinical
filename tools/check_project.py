@@ -47,19 +47,26 @@ assert [form.cell(1, c).value for c in range(6, 46)] == ids
 registry = rows(research / 'Selected_Reports_40.csv')
 assert len(registry) == 40 and [row['Paper ID'] for row in registry] == ids
 pdfs = {p.name for p in (active / 'Research_papers').glob('*.pdf')}
-assert len(pdfs) == 85 and {row['PDF filename'] for row in registry}.issubset(pdfs)
+assert len(pdfs) == 40 and {row['PDF filename'] for row in registry} == pdfs
+unselected_dir = root / 'archive/unselected_reports'
+unselected = {p.name for p in unselected_dir.glob('*.pdf')}
+historical_dir = root / 'archive/2026-11-27_before_next_phase/Agentic_AI_Clinical'
+assert len(unselected) == 45 and not pdfs & unselected
+assert pdfs | unselected == {p.name for p in (historical_dir / 'Research_papers').glob('*.pdf')}
 reviews = {p.name for p in (active / 'paper/SLRs').glob('*.pdf')}
 assert len(reviews) == 27
 assert {row['PDF filename'] for row in rows(research / 'Review_Comparison_Worklist.csv')} == reviews
 
 sources = rows(research / 'Source_Files.csv')
 assert len(sources) == 112
-assert {str((root / r['file']).resolve()) for r in sources} == {
-    str(p.resolve()) for folder in ['Research_papers', 'paper/SLRs'] for p in (active / folder).glob('*.pdf')}
+assert {(root / r['file']).resolve() for r in sources} == {
+    p.resolve() for folder in [active / 'Research_papers', active / 'paper/SLRs', unselected_dir]
+    for p in folder.glob('*.pdf')}
 for record in sources:
     assert sha(root / record['file']) == record['sha256'], record['file']
 
 links = 0
+archive_links = 0
 for path in [full_path, form_path, active / 'Taxonomy_By_Category.xlsx']:
     with ZipFile(path) as package:
         assert package.testzip() is None
@@ -69,10 +76,14 @@ for path in [full_path, form_path, active / 'Taxonomy_By_Category.xlsx']:
             for rel in ET.fromstring(package.read(name)):
                 if rel.attrib.get('Type', '').endswith('/hyperlink'):
                     target = unquote(rel.attrib['Target'])
-                    assert target.startswith('Research_papers/'), (path.name, target)
+                    if target.startswith('../archive/unselected_reports/'):
+                        assert path.name == 'Taxonomy_By_Category.xlsx' and Path(target).name in unselected
+                        archive_links += 1
+                    else:
+                        assert target.startswith('Research_papers/') and Path(target).name in pdfs, (path.name, target)
                     assert (path.parent / target).is_file(), target
                     links += 1
-assert links == 1310, links
+assert links == 1310 and archive_links == 630, (links, archive_links)
 
 old = b'Target="../Agentic_AI_Clinical/Research_papers/'
 new = b'Target="Research_papers/'
@@ -130,11 +141,28 @@ assert len(rows(research / 'Review_Coverage_Scan.csv')) == 15
 rows(root / 'docs/manuscript/Claim_Evidence.csv')
 
 for record in json.loads((root / 'archive/2026-11-27_requested_layout/Restored_Files.json').read_text(encoding='utf-8'))['restored_existing_artifacts']:
-    assert sha(root / record['file']) == record['sha256'] == sha(root / record['source'])
-assert sha(active / 'Research_papers/Paper_Titles.txt') == sha(root / 'archive/2026-11-27_before_next_phase/Agentic_AI_Clinical/Research_papers/Paper_Titles.txt')
+    path = root / record['file']
+    assert record['sha256'] == sha(root / record['source'])
+    if path.name in {'Prisma.pdf', 'paper.docx'}:
+        path = root / 'archive/2026-11-27_before_manuscript_update' / path.name
+    if path.name == 'Taxonomy_By_Category.xlsx':
+        with ZipFile(root / record['source']) as before, ZipFile(path) as after:
+            assert before.namelist() == after.namelist()
+            for name in before.namelist():
+                data = after.read(name)
+                if name.endswith('.rels'):
+                    data = data.replace(b'Target="../archive/unselected_reports/', b'Target="Research_papers/')
+                assert before.read(name) == data, name
+    else:
+        assert sha(path) == record['sha256']
+title_file = active / 'Research_papers/paper_title.txt'
+titles = [line.strip().removeprefix('•').strip()
+          for line in title_file.read_text(encoding='utf-8-sig').splitlines() if line.strip()]
+assert titles == [row['Published title'] for row in registry]
 assert {p.name for p in active.iterdir() if p.is_dir()} == {'Research_papers', 'paper'}
 
-docs = [root / 'README.md', root / 'archive/README.md', *root.glob('docs/**/*.md'), *active.rglob('*.md')]
+docs = [root / 'README.md', root / 'archive/README.md', unselected_dir / 'README.md',
+        *root.glob('docs/**/*.md'), *active.rglob('*.md')]
 markdown_links = 0
 for path in docs:
     for target in re.findall(r'\]\(([^)]+)\)', path.read_text(encoding='utf-8-sig')):
@@ -145,6 +173,7 @@ for path in docs:
         markdown_links += 1
 
 print(json.dumps({'result': 'PASS', 'selected_reports': 40, 'source_library_reports': 85, 'background_reviews': 27,
+                  'archived_unselected_reports': len(unselected), 'archive_pdf_hyperlinks': archive_links,
                   'source_pdf_hashes_checked': len(sources), 'resolved_pdf_hyperlinks': links,
                   'taxonomy_binary_cells_checked': category_checks,
                   'binary_questions_per_report': len(binary_rows),

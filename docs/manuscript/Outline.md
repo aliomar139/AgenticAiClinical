@@ -1,6 +1,6 @@
 # Paper outline: forty-report taxonomy analysis
 
-Status: preparation outline, not a completed manuscript. The taxonomy has thirteen dimensions: D1–D9 and the added D10–D13 ([New_Dimensions.md](../research/New_Dimensions.md)). The D3 revision is pending. Draft research questions are in [Research_Questions.md](Research_Questions.md). A working title is **Agentic AI in clinical care: a taxonomy-based comparison of forty selected reports**. Revisit the title when the review design and final contribution are fixed.
+Status: drafting started on 27 November 2026. The taxonomy has thirteen dimensions: D1–D9 and the added D10–D13 ([New_Dimensions.md](../research/New_Dimensions.md)). The D3 revision is pending. The agreed questions are in [Research_Questions.md](Research_Questions.md); [Paper_Draft.md](Paper_Draft.md) contains the introduction and initial methods. A working title is **Agentic AI in clinical care: a taxonomy-based comparison of forty selected reports**. Revisit the title when the review design and final contribution are fixed.
 
 ## Abstract
 
@@ -8,7 +8,7 @@ State the clinical comparison problem, evidence-selection method, finalized taxo
 
 ## Introduction
 
-Explain the difficulty of comparing systems that differ in clinical purpose, agency, integration, and evaluation. Establish the problem with sources. State the four research questions ([Research_Questions.md](Research_Questions.md)) and what the taxonomy enables the reader to compare. The review-coverage screen supports saying that D10–D13 are not coded per study in the 27 reviews; qualify this until the page-level mapping is complete.
+Explain the difficulty of comparing systems that differ in clinical purpose, agency, integration, and evaluation. Establish the problem with sources. State the four agreed questions ([Research_Questions.md](Research_Questions.md)) and what the taxonomy enables the reader to compare. Treat the review-coverage scan as preliminary; complete framework-level reading before claiming that prior reviews omit these constructs.
 
 ## Related work
 
@@ -16,11 +16,11 @@ Compare frameworks from the 27 background reviews using definitions, units of an
 
 ## Methods
 
-Describe search dates and sources, eligibility, screening, report/cohort linkage, and the relationship between the larger eligible pool and forty selected reports. Explain the selection criteria and resulting bias. Report extraction, missing-data rules, definition of agency, taxonomy development, coding reviewers, disagreement resolution, and design-appropriate appraisal. Define the unit and denominator for each synthesis.
+The current draft describes the recorded search, eligibility and separate 40-report selection from the 85-report pool. The methods and PRISMA figure use the same screening counts. Complete report/cohort linkage, independent coding, and design-appropriate appraisal before finalising the methods. [Current draft](Paper_Draft.md) · [PRISMA](../../Agentic_AI_Clinical/Prisma.pdf).
 
 ## Results
 
-Present the reconciled evidence flow and report characteristics. Explain each finalized dimension with definitions and examples. Compare system profiles across clinical topics, separating purpose, output, architecture, integration, and evidence maturity. Report missing evidence explicitly. Organise results by RQ1–RQ4. Report D10–D13 with their category counts and source evidence, and give within-report contrasts for the attribution question (RQ3c, RQ3d). Performance tables should preserve task, comparator, units, and uncertainty.
+Present the reconciled evidence flow and report characteristics. Explain each finalized dimension with definitions and examples. Compare system profiles across clinical topics, separating purpose, output, architecture, integration, and evidence maturity. Report missing evidence explicitly. Organise results by the agreed RQ1–RQ4. Report D10–D13 with category counts and source evidence; interpret baseline and backbone comparisons under RQ3 without treating design labels as demonstrated gains. Performance tables should preserve task, comparator, units, and uncertainty.
 
 ## Discussion
 

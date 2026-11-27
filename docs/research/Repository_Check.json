@@ -3,11 +3,13 @@
   "result": "PASS",
   "selected_reports": 40,
   "source_library_reports": 85,
+  "archived_unselected_reports": 45,
   "background_reviews": 27,
   "source_pdf_checksums_verified": 112,
   "pdf_hyperlinks_resolved": 1310,
+  "pdf_hyperlinks_redirected_to_archive": 630,
   "taxonomy_binary_cells_consistent": 2760,
-  "local_document_links_resolved": 107,
+  "local_document_links_resolved": 139,
   "relocated_tracked_files_found_in_manifest": 256,
   "original_workbook_non_relationship_entries_unchanged": true,
   "pending": [
@@ -16,8 +18,17 @@
     "Native Excel recalculation",
     "D3 codebook revision",
     "Page-level review framework mapping",
-    "Manuscript drafting"
+    "Results, discussion, full related work and abstract",
+    "Report-to-study linkage and formal risk-of-bias appraisal"
   ],
   "binary_questions_per_report": 91,
-  "current_workbooks_match_dimension_update_record": true
+  "current_workbooks_match_dimension_update_record": true,
+  "review_based_questions_match_word_and_markdown": true,
+  "selection_flow_verified_against_ledger": {
+    "identified_records": 542,
+    "retained_reports": 85,
+    "analysed_reports": 40,
+    "retained_outside_comparison": 45
+  },
+  "word_pages_rendered_and_checked": 5
 }

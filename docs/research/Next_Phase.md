@@ -20,11 +20,11 @@ Remaining work: a second reader codes D10–D13 for a sample of reports and disa
 
 **Exit condition:** second-reader agreement on D10–D13 is recorded and the codebook version used by the paper is fixed.
 
-## 3. Reconcile review methods and denominators
+## 3. Review the documented selection and appraisal
 
-Document how the 85-report eligible pool led to the forty-report comparative selection; see [Selection_40.md](Selection_40.md). Recover search dates, sources, eligibility decisions, and report/cohort linkage from the archive. Decide whether the paper reports the full eligible review with a selected taxonomy analysis, or a clearly bounded purposive comparative study. This is a reporting-method decision, not a reason to invent exclusion decisions.
+The current PRISMA figure and methods use the recorded screening ledger and show the separate 40-report comparative selection from the 85 retained reports. [Selection notes](Selection_40.md) · [Flow figure](../../Agentic_AI_Clinical/Prisma.pdf).
 
-Update the flow figure only after reconciling those counts. [PRISMA 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/) calls for explicit selection and synthesis methods; selecting a well-reported subset should be disclosed. Record design-appropriate appraisal and avoid treating extraction completeness as risk of bias.
+Independent checks of screening decisions, report-to-study and cohort linkage, and design-appropriate appraisal remain pending. Record them in the methods when complete.
 
 **Exit condition:** the methods, registry, flow diagram, analysis denominator, and limitations describe the same evidence set and selection process.
 
