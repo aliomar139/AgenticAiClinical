@@ -157,7 +157,7 @@ for row in REG:
     rationale=old(pid,'Reason for model choice')
     if pid in RATIONALE:
         rationale=RATIONALE[pid][0]+f' [PDF pp. {RATIONALE[pid][1]}]'
-    elif rationale.startswith('Not found') or pid not in OLD: rationale=NR+'; no explicit selection rationale established in the supplied PDF.'
+    elif rationale.startswith('Not found') or pid not in OLD: rationale=NR+'; no explicit selection rationale established in the published PDF.'
     origin='Real clinical sources'
     if pid in DATA_MIX: origin='Real and constructed sources'
     if pid in CONSTRUCTED: origin='Clinician-evaluated constructed cases'
@@ -170,7 +170,7 @@ for row in REG:
     elif pid in set('P8 P18 P22 P24 P30 P49 P65 P70 P72 P83 P85 P87 P89 P97 P104'.split()): d8='Human-rated quality and technical metrics'
     elif pid in SAFETY_MEASURED or a['clinical_use']=='Clinical practice': d8='Mixed technical and clinical-process endpoints'
     d9='Safety or error outcomes measured' if pid in SAFETY_MEASURED else ('Safeguards described' if pid in SAFETY_DESCRIBED else NR)
-    d10,d10e=SPECIAL.get(pid,(NR,'No separate meaning-preservation evaluation established in the supplied PDF. This is an extraction status, not proof of absence.'))
+    d10,d10e=SPECIAL.get(pid,(NR,'No separate meaning-preservation evaluation established in the published PDF. This is an extraction status, not proof of absence.'))
     d12='Mixed-provider design, effect not isolated' if pid in ['P24','P45','P64','P72','P87'] else NR
     d12e={
       'P24':'GPT-5.0 plus Gemini compared with GPT-4o/Gemini standalone; capacity and architecture change together. PDF pp. 1,8-9.',
@@ -198,7 +198,7 @@ for row in REG:
       access_evidence=old(pid,'Data access') if pid in OLD else passage(pid,'data_access'),
       adaptation=passage(pid,'adaptation'),planning=passage(pid,'planning'),memory=passage(pid,'memory'),tools=passage(pid,'tools'),collaboration=passage(pid,'collaboration'),
       human_oversight=passage(pid,'human_oversight'),safety_privacy=passage(pid,'safety_privacy'),efficiency=passage(pid,'efficiency'),
-      author_limitations=passage(pid,'limitations'),review_limitations=row['limitations_and_comparability'],reporting_issue=CONFLICTS.get(pid,'No additional discrepancy flagged in this pass.'),
+      author_limitations=passage(pid,'limitations'),review_limitations=row['limitations_and_comparability'],reporting_issue=CONFLICTS.get(pid,'No additional discrepancy flagged during extraction.'),
       study_design=old(pid,'Study design') if pid in OLD else a['clinical_use']+'. '+a['cohort_summary'],
       comparator=old(pid,'Comparison condition') if pid in OLD else REV[pid].get('comparison_condition',NR),
       reviewer_inference='SLR interpretation: '+({'Dynamic team':'Adaptive coordination can target changing task demands, with extra verification and resource costs.',

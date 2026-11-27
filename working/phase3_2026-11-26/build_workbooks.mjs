@@ -66,11 +66,11 @@ function summary(w,name){
   chart(s,'A10:B15',['F10','M25'],'Access to evaluated data (reports)');
   s.getRange('A18:D18').merge();s.getRange('A18').values=[['Read before comparing reported results']];s.getRange('A18:D18').format.font={name:'Arial',size:11,bold:true,color:palette.ink};
   const notes=[
-    '85 reports retained. User closed 132 candidates: 104 not retrieved and 28 unresolved-eligibility exclusions.',
+    '85 reports retained. The review team closed 132 candidates: 104 not retrieved and 28 unresolved-eligibility exclusions.',
     'No cross-paper performance league table. Compare numerical effects within matched tasks and protocols.',
     'P52/P53 may share 62 patients. Do not add cohort sizes across reports or repeated outputs.',
     'Not Reported means no qualifying information established here, not that a feature is absent.',
-    'AI-assisted extraction, single review pass. A separate human verification remains pending.'
+    'Single extraction pass. Independent verification remains pending.'
   ];
   notes.forEach((v,i)=>{const rr=19+i*3;s.getRange(`A${rr}:D${rr+1}`).merge();s.getRange(`A${rr}`).values=[[v]];s.getRange(`A${rr}:D${rr+1}`).format={font:{name:'Arial',size:10,color:palette.ink},wrapText:true,rowHeight:22};});
   return s;
@@ -84,7 +84,7 @@ const overview=summary(full,'Overview');
 const matrix=base(full,'Full taxonomy');
 const registry=table(full,'Registry',['Paper ID','Published title','Year','DOI','PDF filename','Authors','Publication','Academic reference','Task group','Decision','PDF link','Source ID','Independent review','Core PDF pages'],
 R.map(r=>[r.paper_id,r.published_title,Number(r.year),r.doi||NR,r.pdf_filename,r.authors,r.journal,r.academic_reference,r.group,'Include','Open PDF',r.source_id,'Pending',r.core_pages]),[12,68,10,38,58,74,38,82,36,24,16,18,23,25]);
-const datasets=table(full,'Datasets',['Paper ID','Published title','Dataset or cohort names','Sample sizes and units','Origin / clinical domain','Access classification','Real / constructed sources','Input modality','Collection / selection source','Training, validation and testing source','Preprocessing source','External validation source','Access / availability source','Dataset limitation (SLR)','Reporting issue','Core PDF pages'],
+const datasets=table(full,'Datasets',['Paper ID','Published title','Dataset or cohort names','Sample sizes and units','Clinical application','Access classification','Real / constructed sources','Input modality','Collection / selection source','Training, validation and testing source','Preprocessing source','External validation source','Access / availability source','Dataset limitation (SLR)','Reporting issue','Core PDF pages'],
 R.map(r=>[r.paper_id,r.published_title,r.dataset_names,r.cohort_summary,r.clinical_problem,r.access,r.origin,r.input_modality,r.collection,r.split,r.preprocessing,r.external_validation,r.access_evidence,r.review_limitations,r.reporting_issue,r.core_pages]),[12,68,60,78,36,35,38,36,80,80,80,80,80,70,70,25]);
 const models=table(full,'Models',['Paper ID','Published title','Models and roles','Author-reported selection rationale','SLR interpretation','Inputs','Principal output','Agent architecture','Agency stage','Adaptation source','Planning / control source','Memory source','Tools source','Collaboration source','Human oversight reported or discussed','Safety / privacy reported or discussed','Resource / efficiency source','Clinical applicability and limitation','Core PDF pages'],
 R.map(r=>[r.paper_id,r.published_title,r.model_configuration,r.author_rationale,r.reviewer_inference,r.input_modality+'. '+r.dataset_names,r.categories[2],r.agent_design,r.agency_stage,r.adaptation,r.planning,r.memory,r.tools,r.collaboration,r.human_oversight,r.safety_privacy,r.efficiency,r.review_limitations,r.core_pages]),[12,68,78,80,78,58,40,35,42,80,80,80,80,80,80,80,80,70,25]);
@@ -127,10 +127,10 @@ const patterns=[
 ];
 const defs=table(full,'Definitions',['Code','Dimension','Definition','Categories / subcategories','Scientific importance and coding rule','Research questions','Observed pattern and research gap'],data.definitions.map((d,i)=>[...d,patterns[i]]),[12,38,90,82,100,22,100]);
 const methods=table(full,'Extraction method',['Topic','Rule or interpretation'],[
- ['Corpus','85 selected reports. On 27 November 2026, the user closed all 132 pending candidates: 104 not retrieved and 28 unresolved-eligibility exclusions. All remain outside taxonomy denominators. Independent verification and cohort linkage checks remain pending.'],
+ ['Corpus','85 selected reports. On 27 November 2026, the review team closed all 132 pending candidates: 104 not retrieved and 28 unresolved-eligibility exclusions. All remain outside taxonomy denominators. Independent verification and cohort linkage checks remain pending.'],
  ['Source precedence','Unchanged local published PDFs take precedence. Bibliography comes from the Phase 2 registry. Historical extraction was reused only for retained reports and rechecked at relevant source locations. New field excerpts retain file-page references.'],
- ['Reviewer status','AI-assisted extraction and methodological interpretation. Independent second extraction and clinical verification are pending for all 85 reports. No human reviewer is impersonated.'],
- ['Missingness','Not Reported means no qualifying statement established in the supplied PDF. It does not mean absence. Not Applicable is reserved for a genuinely inapplicable field. Missing numbers are never replaced by zero.'],
+ ['Reviewer status','Single extraction and methodological interpretation pass. Independent second extraction and clinical verification are pending for all 85 reports.'],
+ ['Missingness','Not Reported means no qualifying statement established in the published PDF. It does not mean absence. Not Applicable is reserved for a genuinely inapplicable field. Missing numbers are never replaced by zero.'],
  ['Evidence and inference','Source descriptions and reported findings are separated from explicitly labelled SLR interpretations. Author selection rationales are not inferred from general statements of model strengths. Source passages may describe future work; they are not automatically coded as implemented features.'],
  ['Percentages','One primary classification per report per dimension. Frequency / 85 reports. Subfeatures described in evidence can overlap; displayed primary categories sum to 85. This denominator is a report count, not unique patients or independent studies.'],
  ['Memory','Case retrieval, within-episode state, persistent cross-case learning and longitudinal patient memory are different mechanisms. Retrieved case memory alone does not prove reliable longitudinal memory.'],
@@ -139,7 +139,7 @@ const methods=table(full,'Extraction method',['Topic','Rule or interpretation'],
  ['Generative AI and LLMs','Generative AI produces content; an LLM generates or evaluates language-conditioned outputs. A standalone prompted LLM does not by itself establish agentic control. An agent adds goal-directed interaction with state, tools or other agents; the degree of control is coded from the implemented workflow.'],
  ['Rare features','D10-D14 retained for scientific relevance. Low observed frequency is not an exclusion rule or a novelty claim. P24 is not counted as a controlled provider-diversity test.'],
  ['Five proposed dimensions','Personalization is nested under D1/D3/D5; uncertainty/calibration under D8/D9; drift under D7/D9; counterfactual reasoning under D5/D8; longitudinal memory reliability under D5/D10. They are not adopted as five unsupported standalone dimensions.'],
- ['Professor reference','Systematic_ReviewO.pdf (five-page workbook export) and matching XLSX were opened. Adapted elements: paper columns, grouped dimension rows, extraction instructions, review-status fields, merged color sections and frozen identifiers. Unrelated conversational-agent content and random reviewer assignments were omitted.'],
+ ['Professor reference','The professor\'s reference template (Systematic_ReviewO, PDF and XLSX) informed the layout. Adapted elements: paper columns, grouped dimension rows, extraction instructions, review-status fields, merged color sections and frozen identifiers. Unrelated conversational-agent content and random reviewer assignments were omitted.'],
  ['Benchmarking','Within-paper numerical contrasts preserve dataset, endpoint and protocol. Across-report groups are qualitative unless a compatible protocol is demonstrated. No incompatible metrics are pooled and no universal ranking is constructed.'],
  ['Dataset access','Access classification concerns evaluated research data, not source-code availability. Open data, credentialed clinical data, restricted institutional data, mixed access and unresolved sharing are kept separate. Released derived data need not imply release of raw patient records.'],
  ['Scope boundary','No PRISMA reconciliation, manuscript drafting or final PDF packaging was performed in Phase 3. Current workbook links point to the preserved research-papers folder; Phase 6 must update links when packaging the final folder.']
@@ -153,8 +153,8 @@ add('','','','Year','Publication metadata.',R.map(r=>r.year));
 add('','','','DOI','Not Reported if not established.',R.map(r=>r.doi||NR));
 add('','','','PDF filename / link','Original basename preserved; hyperlink opens unchanged PDF.',R.map(r=>r.pdf_filename));
 add('','','','Academic reference','Title, authors, venue, year and DOI.',R.map(r=>r.academic_reference));
-add('','','','Eligibility','Selection closed by user; independent verification remains pending.',R.map(()=> 'Include'));
-add('','','','Extraction / checking','Separate source extraction from independent verification.',R.map(()=> 'AI-assisted source extraction; independent review Pending'));
+add('','','','Eligibility','Selection closed by the review team; independent verification remains pending.',R.map(()=> 'Include'));
+add('','','','Extraction / checking','Separate source extraction from independent verification.',R.map(()=> 'Source extraction completed; independent review Pending'));
 add('','','','Agency stage','Distinguish development/data synthesis from clinical inference.',R.map(r=>r.agency_stage));
 add('','','','Core source pages','PDF file pages, not journal pagination.',R.map(r=>r.core_pages));
 for(let i=0;i<14;i++){

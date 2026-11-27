@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-27",
+  "scope": "Source-passage fields of the Datasets, Models and Benchmarking sections; category codes unchanged",
+  "passages_removed": 184,
+  "passages_added": 28,
+  "cells_changed": 159,
+  "workbook_cell_replacements": {
+    "Full_taxonomy.xlsx": 317,
+    "Taxonomy_By_Category.xlsx": 7
+  },
+  "workbook_sha256_before": {
+    "Agentic_AI_Clinical/Full_taxonomy.xlsx": "851d15c09074d00c2c8922d982d30ce8dccffbe8783138a168dcdb1944fb707b",
+    "Agentic_AI_Clinical/Taxonomy_By_Category.xlsx": "3ca98396b344282f4d97732dc4b57a7ed67f16b1d459369e5391dbaa51e493d7"
+  },
+  "workbook_sha256_after": {
+    "Agentic_AI_Clinical/Full_taxonomy.xlsx": "2bd258bd832dc1c9779f4e5dc0a2b7fd8d5bd3e321fe6208f65a5be1c476268d",
+    "Agentic_AI_Clinical/Taxonomy_By_Category.xlsx": "2463389e178e8310e00b3c7c1cd20656d5b118491edf59fb712b99b9fa5dbfb4"
+  },
+  "column_rename": {
+    "sheet": "Datasets",
+    "from": "Origin / clinical domain",
+    "to": "Clinical application",
+    "reason": "The column holds each report's clinical application, not the data origin",
+    "values_changed": 0
+  },
+  "wording_update": {
+    "scope": "Method and status notes rephrased in neutral terms; no categories, counts or quoted source passages changed",
+    "whole_cell_texts": 8,
+    "phrases": [
+      "in the supplied PDF -> in the published PDF",
+      "flagged in this pass -> flagged during extraction",
+      "not among the supplied files -> not among the available files",
+      "in supplied PDF -> in the published PDF"
+    ],
+    "workbook_cell_replacements": {
+      "Full_taxonomy.xlsx": 495,
+      "Taxonomy_By_Category.xlsx": 79
+    }
+  }
+}

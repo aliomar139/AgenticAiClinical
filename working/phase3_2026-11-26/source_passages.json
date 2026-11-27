@@ -69,18 +69,10 @@
     "adaptation": [
       {
         "page": 2,
-        "text": "In a hypothesisdriven exploratory analysis, patients were stratiﬁed by total clinical record length into three bins spanning the lower 90th percentile and a top decile above541kcharacters(n=10patients;SupplementaryTable9).Inthelower three bins, the skill-guided agent did not differ statistically from Iterative RAG."
-      },
-      {
-        "page": 2,
         "text": "In an exploratory cross-dataset evaluation, the systems were applied without adaptation to 89 patient-question pairs across 20 patients from MIMIC-IV (Fig."
       }
     ],
     "planning": [
-      {
-        "page": 2,
-        "text": "In a hypothesisdriven exploratory analysis, patients were stratiﬁed by total clinical record length into three bins spanning the lower 90th percentile and a top decile above541kcharacters(n=10patients;SupplementaryTable9).Inthelower three bins, the skill-guided agent did not differ statistically from Iterative RAG. In the top decile, it achieved 76.9% concordance, compared with 65.1% for Iterative RAG (+11.8 percentage points, [5.1–18.7]) and 61.8% for Full Context (+15.1 percentage points, [9.4–21.7]) (Fig."
-      },
       {
         "page": 2,
         "text": "This advantage could reﬂect the agent’s clinical skill library, a set of question-type-speciﬁc reasoning protocols selected at runtime, rather than agentic execution itself. Iterative RAG was therefore augmented with the same runtime-selected skill modules, without tool-use planning, iterative tool execution, structured memory state, or deterministic scoring tools."
@@ -400,10 +392,6 @@
       {
         "page": 11,
         "text": "Prospective studies with standardized data collection are needed. Second, all external validation datasets were collected exclusively from central China, limiting generalizability to other regions, ethnic populations, and healthcare systems."
-      },
-      {
-        "page": 16,
-        "text": "Role of funding source The funders had no role in study design, data collection, data analysis, data interpretation, writing of the report, or deciding to submit the paper for publication. The corresponding authors Li Yan and Yutao Ma, had full access to all the data in the study and had final responsibility for the decision to submit for publication."
       }
     ],
     "data_access": [
@@ -466,10 +454,6 @@
       {
         "page": 15,
         "text": "By progressively incorporating data, the agent can dynamically recalibrate risk. The operational transparency of its framework can be ensured through explainable clinical outputs. The detailed prompt engineering is presented in Methods S1."
-      },
-      {
-        "page": 16,
-        "text": "mparison analysis was conducted between 18 primary care physicians and five LLM-based AAD-Agents on a randomly selected subset of 50 real-world clinical cases from the internal validation set. These 18 physicians were undergoing standardized training at community hospitals."
       }
     ],
     "memory": [],
@@ -549,10 +533,6 @@
         "text": "For each of the 41 datasets, we partitioned patients into training (95%), validation (5%) on 72,000 patient train set, and 3000 patients were excluded separately for the test set. The full training setup is provided in Supplementary Table 8 (Online Resource 1). Multi-Agent Clinical Framework Agent Roles and Hierarchical Structure To simulate the current diagnostic framework in clinical settings, we designed CPS-Net so that each agent in the framework can function as a simulated physician, with its reasoning powered by a single, deterministic large language model (DeepSeek-flash)."
       },
       {
-        "page": 6,
-        "text": "The agents are not fine-tuned and receive no specialty-specific training data. All agents share the same base model and rely on the medical knowledge contained in the standard DeepSeek pretraining corpus, with their behavior differentiated only by assigned role, system prompt, and the transformer each may query."
-      },
-      {
         "page": 7,
         "text": "Evaluation Protocol For evaluation, we constructed a test set by randomly sampling 100 different patients from each of the 30 subspecialties, yielding 3,000 cases. For each case, we truncated the patient’s longitudinal history just before the latest occurrence of their assigned subspecialty’s key disease codes, designating that code as the prediction target."
       }
@@ -597,10 +577,6 @@
       {
         "page": 6,
         "text": "The agents are not fine-tuned and receive no specialty-specific training data. All agents share the same base model and rely on the medical knowledge contained in the standard DeepSeek pretraining corpus, with their behavior differentiated only by assigned role, system prompt, and the transformer each may query."
-      },
-      {
-        "page": 13,
-        "text": "Redekop et al., “Zero-shot medical event prediction using a generative pretrained transformer on electronic health records,” J. Am. Med. Inform. Assoc., vol."
       }
     ],
     "planning": [
@@ -640,10 +616,6 @@
       }
     ],
     "human_oversight": [
-      {
-        "page": 6,
-        "text": "Based on this analysis, the specialty agent either escalates the case to one of its corresponding subspecialist agents or, if the evidence suggests a different underlying condition, redirects the referral to another specialty."
-      },
       {
         "page": 10,
         "text": "ation but appear in specialized domains, these signals could trigger automated alerts for clinician review. The hierarchical consultation process may enhance diagnostic accuracy by simulating the collaborative deliberation that occurs in multidisciplinary case conferences."
@@ -735,10 +707,6 @@
       {
         "page": 12,
         "text": "External validation across different regions, patient populations, and health care systems is therefore needed to further establish its broader applicability."
-      },
-      {
-        "page": 13,
-        "text": "Larger multicenter external validation studies are required before routine clinical implementation. Acknowledgments During the preparation of this manuscript, the authors used ChatGPT (OpenAI) for language polishing to enhance clarity and readability."
       }
     ],
     "model_details": [
@@ -795,10 +763,6 @@
       {
         "page": 13,
         "text": "The LLM-MDT (multidisciplinary team–based large language model framework) workflow was implemented using custom Python scripts based on standard application programming interface (API) calls and the AutoGen framework, and the machine learning and statistical analyses were performed using standard Python and R packages."
-      },
-      {
-        "page": 13,
-        "text": "The tool was used solely to aid in word choice and expression. All suggestions generated by AI were carefully reviewed and revised by the authors, who take full responsibility for the accuracy, integrity, and originality of the final work."
       }
     ],
     "collaboration": [
@@ -882,10 +846,6 @@
       {
         "page": 3,
         "text": "The eICU external validation cohort contained 5,151 eligible patients, including 646 delirium-positive and 4,505 delirium-negative cases. The incidence of delirium was 13.6% (422/3,100) in the model derivation cohort, 13.6% (181/1,329) in the internal validation cohort, 17.6% (185/1,054) in the external PKU cohort, and 12.5% (646/ 5,151) in the external eICU cohort."
-      },
-      {
-        "page": 10,
-        "text": "ap < 0.05 for the comparison between delirium and non-delirium patients within each respective cohort (i.e., the model derivation cohort, internal validation cohort, or external validation cohort) in each column. Cell Reports Medicine 7, 102986, September 15, 2026 9 Article ll OPEN ACCESS"
       }
     ],
     "preprocessing": [
@@ -902,10 +862,6 @@
       {
         "page": 3,
         "text": "The eICU external validation cohort contained 5,151 eligible patients, including 646 delirium-positive and 4,505 delirium-negative cases. The incidence of delirium was 13.6% (422/3,100) in the model derivation cohort, 13.6% (181/1,329) in the internal validation cohort, 17.6% (185/1,054) in the external PKU cohort, and 12.5% (646/ 5,151) in the external eICU cohort."
-      },
-      {
-        "page": 10,
-        "text": "ap < 0.05 for the comparison between delirium and non-delirium patients within each respective cohort (i.e., the model derivation cohort, internal validation cohort, or external validation cohort) in each column. Cell Reports Medicine 7, 102986, September 15, 2026 9 Article ll OPEN ACCESS"
       }
     ],
     "model_details": [
@@ -934,22 +890,14 @@
     ],
     "adaptation": [
       {
-        "page": 17,
-        "text": "In contrast, DeepSeek-R1 can be locally deployed and fine-tuned on institutional infrastructure, preserving data privacy and local customization. Recent studies have also highlighted that open-source models like DeepSeek can achieve performance comparable to, or even exceeding, that of commercial LLMs in different clinical reasoning tasks.41,42 Furthermore, in certain regions, access to certain closed-source LLMs may be limited by infrastructure, policy, or cost considerations, which hinder their widespread clinical adoption."
-      },
-      {
         "page": 18,
         "text": "More stringent controls and fine-tuning of LLMs with domain-specific medical knowledge can help maintain the reliability of predictions and ensure clinical safety. Third, the employed EHR data may affect model performance because they are not collected primarily for research purposes and are, therefore, subject to incompleteness and institutional heterogeneity."
       }
     ],
     "planning": [
       {
-        "page": 17,
-        "text": "DeLiriuMAgents facilitates smooth and natural languagebased interaction between users and the system. It supports intuitive clinician-AI interaction by translating complex-structured EHR data into more understandable natural-language narratives."
-      },
-      {
-        "page": 24,
-        "text": "MedEvidenceAgent MedEvidenceAgent (MEA) serves as a RAG module that dynamically queries a curated domain-specific knowledge base for authoritative medical evidence. This process enables the system to provide more objective medical evidence for reference in making final prediction decisions."
+        "page": 10,
+        "text": "Because the specialist agents and MedEvidenceAgent evidence-query responses can be executed in parallel, the workflow can run asynchronously in the back ground while clinicians continue routine assessment or docu mentation."
       }
     ],
     "memory": [],
@@ -1101,16 +1049,12 @@
       {
         "page": 3,
         "text": "1.1.5 Structured and agent-inspired generation strategies Recent research has explored structured generation and selfrefinement strategies to improve the reliability of generated text (32). Critique-based and multi-stage generation approaches enable models to evaluate and revise their own outputs, enhancing factual consistency in general language tasks (33, 34)."
-      },
-      {
-        "page": 10,
-        "text": "(49) showed that multi-agent collaboration, incorporating retrieval and refinement, produces more clinically grounded reports. ReXrank (46) demonstrated that even top-performing models struggle with abnormal cases, with no significant error rates below 45% for abnormal studies."
       }
     ],
     "collaboration": [
       {
-        "page": 10,
-        "text": "(49) showed that multi-agent collaboration, incorporating retrieval and refinement, produces more clinically grounded reports. ReXrank (46) demonstrated that even top-performing models struggle with abnormal cases, with no significant error rates below 45% for abnormal studies."
+        "page": 5,
+        "text": "This multi-agent prompting strategy improves report quality without introducing additional models or supervision and creates a natural audit trail that supports research reproducibility and transparency."
       }
     ],
     "human_oversight": [],
@@ -1195,10 +1139,6 @@
       }
     ],
     "preprocessing": [
-      {
-        "page": 2,
-        "text": "They often fail to reflect the integrative reasoning of ophthalmologists, who routinely synthesize multimodal imaging (fundus photography, B-scan ultrasonography, and OCT), clinical history, and guideline-driven differentials to manage diagnostic uncertainty and formulate evidence-based management plans.7,8 The emergence of large language models (LLMs) has catalyzed a paradigm shift toward generalist AI capable of multimodal reasoning and medical knowledge synthesis.9–12 Models such as GPT-413 have demonstrated near-human proficiency in interpreting complex clinical vignettes14 and achieving passing scores on standardized examinations such as the United States Medical Licensing Examination.15 LLMs augmented with visionlanguage capabilities have begun to bridge text and imaging, enabling preliminary report generation from fundus images or preliminary triaging of urgent referrals based on textual histories.16,17 Despite these strides, general-purpose multimodal LLMs remain limited in clinical ophthalmology,18,19 where subtle Cell Reports Medicine 7, 102969, August 18, 2026 © 2026 The Author(s)."
-      },
       {
         "page": 12,
         "text": "De-identified data used in this study are available from the lead contact upon reasonable request, subject to institutional approvals, data-use agreements, and applicable privacy regulations."
@@ -1362,29 +1302,12 @@
       {
         "page": 4,
         "text": "F1 included the Short-CoT agent and the multiple-choice constraint agent but omitted the summary agent; F2 included the guideline-derived long CoT (Long-CoT) agent and the multiple-choice constraint agent but omitted the summary agent; F3 included the summary agent and the Long-CoT agent combined with the multiple-choice constraint agent. This part used a Long-CoT agent to augment the selected LLM decision-making. The Long-CoT involved filtering and restructuring clinical guidelines into a structured decisionmaking pathway for AIS (refer to the prompt provided in Supplementary Material Methods in Multimedia Appendix 1) [23]."
-      },
-      {
-        "page": 12,
-        "text": "First, the structured multiagent framework improved guideline-concordant therapy selection while producing more reliable and clinically accountable outputs, with lower hallucination and omission rates. Second, in a human-AI interaction experiment involving physicians of varying seniority and specialty backgrounds, the framework improved physician decision accuracy, with the largest gains observed among junior and nonspecialist physicians."
       }
     ],
     "memory": [],
-    "tools": [
-      {
-        "page": 14,
-        "text": "During the preparation of this manuscript, generative AI tools, including ChatGPT (OpenAI), were used solely for language editing and linguistic polishing to improve clarity and readability. No generative AI tools were used for study design, data collection, data analysis, interpretation of results, or generation of scientific content."
-      },
-      {
-        "page": 17,
-        "text": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work, first published in the Journal of Medical Internet Research (ISSN 1438-8871), is properly cited."
-      }
-    ],
+    "tools": [],
     "collaboration": [],
     "human_oversight": [
-      {
-        "page": 13,
-        "text": "First, the framework was evaluated in case-based rather than real-time emergency room settings, precluding assessment of usability, clinician trust, latency, time to decision, bedside integration, patient outcomes, and uncertainty escalation. Second, the exclusion criteria may have produced a more standardized dataset than real-world emergency stroke care. By excluding cases with incomplete information, chronic-phase presentations, competing urgent conditions, or treatment refusal or discontinuation, the study may underrepresent information-limited and operationally constrained scenarios."
-      },
       {
         "page": 13,
         "text": "Such systems should be used only as human-in-the-loop decision-support tools, with final treatment decisions remaining under physician responsibility. Future workflow-based studies should prospectively test safeguards, including uncertainty signaling, guideline and local-protocol alignment, contraindication review, deferral under missing or ambiguous information, high-risk warnings, and complete logging of model inputs, outputs, and reasoning traces."
@@ -1404,10 +1327,6 @@
       {
         "page": 4,
         "text": "Summarization Agent To mitigate performance degradation caused by lengthy case tokens and to ensure the extraction of salient details, a workflow-oriented summary agent was implemented. Using DeepSeek-R1 with few-shot prompting, this agent generated structured case summaries for downstream reasoning."
-      },
-      {
-        "page": 13,
-        "text": "First, the framework was evaluated in case-based rather than real-time emergency room settings, precluding assessment of usability, clinician trust, latency, time to decision, bedside integration, patient outcomes, and uncertainty escalation. Second, the exclusion criteria may have produced a more standardized dataset than real-world emergency stroke care."
       }
     ],
     "limitations": [
@@ -1459,8 +1378,8 @@
     "model_rationale": [],
     "adaptation": [
       {
-        "page": 9,
-        "text": "exploratory quantitative and qualitative study. J. Med. Internet Res. 22, e16896 (2020). 26. Wang, S. et al. Telephone follow-up based on artiﬁcial intelligence technology among hypertension patients: reliability study."
+        "page": 1,
+        "text": "A customized Large Language Model was trained on medical knowledge and deployed on an agentic AI framework with conversational AI."
       }
     ],
     "planning": [],
@@ -1544,10 +1463,6 @@
       {
         "page": 8,
         "text": "Hallucinations—fabricated drugs, clinical facts or treatment histories with no basis in the input data—were observed in 2 of 664 evaluated cases (0.3%), both in the external validation dataset; none occurred in the benchmark or silent trial cohorts. Together with the ablation data showing 0% concordance for ungrounded plain LLMs, these findings suggest that the retrieval-first, tool-constrained architecture substantially mitigates but does not eliminate confabulation risk."
-      },
-      {
-        "page": 10,
-        "text": "Hallucinations were rare (2/664 cases, 0.3%) and confined to the external validation cohort, with none observed in the benchmark or prospective evaluations. Together with the ablation data showing 0% concordance for ungrounded plain LLMs, these findings suggest that the retrieval-first architecture substantially mitigates but does not eliminate confabulation risk."
       },
       {
         "page": 16,
@@ -1694,11 +1609,7 @@
     "collection": [
       {
         "page": 3,
-        "text": "These clinically derived red-flag domains subsequently served as the foundation for designing the orchestrator–specialist multi-agent architecture.12 Data collection Our test cases come from 2 sources: (1) manually collected case reports on secondary headache from publicly available online articles reporting secondary headache cases13,14 and peerreviewed publications reporting secondary headache cases from PubMed, BMJ, AJNR and Elsevier,15–25 and (2) cases relevant to secondary headache retrieved from PMC-Patients.26 PMCPatients is a dataset built from PubMed Central case reports with 167,000 patient summaries which provides abundant test cases for developing and testing clinical reasoning systems."
-      },
-      {
-        "page": 10,
-        "text": "The sponsors had no role in study design, data collection, analysis, interpretation, report writing, or decision to submit the paper for publication. Conflicts of interest None declared. Data availability All test cases used in this study and gold-standard red flag annotations are publicly released through our project GitHub repository at: https://github.com/PittNAIL/Jamia-Headache-PaperGold-Standard-Data-and-Result."
+        "text": "We searched for secondary headache red flag terms in the title section of PMC-Patients and retrieved 97 candidate cases. Two headache specialists reviewed cases from both sources and selected 70 adult secondary headache cases from PMC-Patients and 20 cases from news and peer-reviewed publications."
       }
     ],
     "data_access": [
@@ -1830,12 +1741,8 @@
     ],
     "preprocessing": [
       {
-        "page": 1,
-        "text": "Most research on management reasoning has focused on medical education; the current gold standard in assessment is the Objective Structured Clinical Evaluation (OSCE), in which a student interviews a patient actor and makes management decisions and is evaluated by means of a standardized rubric. There have been few rigorous investigations of the abilities of LLMs to perform https://doi.org/10.1038/s41586-026-10764-5 Received: 17 March 2025 Accepted: 4 June 2026 Published online: 17 June 2026 Open access Check for updates 1Google DeepMind, Mountain View, CA, USA."
-      },
-      {
         "page": 10,
-        "text": "We designed the Mx agent to tap into Gemini’s long-context reasoning capabilities4,23,24 rather than investing in engineering complex retrieval pipelines47, which come with inherent performance limitations24,48 (for example, compounding errors), technical dilemmas (for example, choice of chunking algorithm) and often higher latency (that is, extra communication costs). In addition to the shared agent state (which holds patient-specific information), we provide various clinical guideline documents as input to the model; these are minimally converted from their original source format to Markdown while retaining key elements of the document structure such as section headings, lists and tables, to allows preservation of global semantic coherence within a single document."
+        "text": "In addition to the shared agent state (which holds patient-specific information), we provide various clinical guideline documents as input to the model; these are minimally converted from their original source format to Markdown while retaining key elements of the document structure such as section headings, lists and tables, to allows preservation of global semantic coherence within a single document."
       }
     ],
     "external_validation": [],
@@ -1865,10 +1772,6 @@
     ],
     "adaptation": [
       {
-        "page": 2,
-        "text": "chain of reasoning Reinforcement learning from human/AI feedback Medical reasoning and question answering Real-world dialogue Medical summarization Case management recommendations Simulated dialogue Plan response Generate response Reﬁne response AMIE dialogue agent Supervised ﬁne-tuning AI Patient actor Scenario pack Simulated patient PCP AMIE Randomized AMIE system design for disease management Randomized study design for multivisit remote OSCE AMIE outperforms PCPs on multiple evaluation axes for disease management Text conversation Visit 1 Visit 2 Visit 3 2 days 2 days AMIE Mx agent Dialogue state Management plan Appropriateness of management plan Treatment preciseness Clinical guideline selection Monitoring and adjusting plan Medication reasoning AI PCP AMIE Sequential visit outlines Simulated dialogues Critique and revision Vignette generator Autoevaluation AMIE reward model Human preferences LLM preferences Simulated multivisit dialogue generator Draft plan Merge drafts and reﬁne NICE guidance BMJ Best Practice Clinical guidelines Draft plan Draft plan Analyse patient Set Mx goals Fill in Mx plan Mx plan structured generation Prioritizing patient’s preferences Fig."
-      },
-      {
         "page": 9,
         "text": "(3) Reinforcement learning with human/AI feedback: following supervised fine-tuning (Supplementary Information section 6.1), we performed reinforcement learning with human/AI feedback38, curating medically relevant tasks to further enhance the conversational and disease-management capabilities of the model (details are provided in Supplementary Information section 6.1)."
       }
@@ -1877,10 +1780,6 @@
       {
         "page": 2,
         "text": "AMIE leverages an agentic system incorporating a dialogue agent for conversational interaction and a management reasoning (Mx) agent for evidence-based reasoning and generation of management plans. A simulated dialogue environment enabled refinement of the capabilities of AMIE across diverse medical contexts."
-      },
-      {
-        "page": 15,
-        "text": "2 | Mx agent auto-evaluation. For the selection of methods, we report validation performances aggregated over 20 evaluation scenarios and three random seeds (n = 60) and report bootstrapped 95% CI in shaded area centered around the mean."
       }
     ],
     "memory": [],
@@ -1895,10 +1794,6 @@
       }
     ],
     "collaboration": [
-      {
-        "page": 2,
-        "text": "chain of reasoning Reinforcement learning from human/AI feedback Medical reasoning and question answering Real-world dialogue Medical summarization Case management recommendations Simulated dialogue Plan response Generate response Reﬁne response AMIE dialogue agent Supervised ﬁne-tuning AI Patient actor Scenario pack Simulated patient PCP AMIE Randomized AMIE system design for disease management Randomized study design for multivisit remote OSCE AMIE outperforms PCPs on multiple evaluation axes for disease management Text conversation Visit 1 Visit 2 Visit 3 2 days 2 days AMIE Mx agent Dialogue state Management plan Appropriateness of management plan Treatment preciseness Clinical guideline selection Monitoring and adjusting plan Medication reasoning AI PCP AMIE Sequential visit outlines Simulated dialogues Critique and revision Vignette generator Autoevaluation AMIE reward model Human preferences LLM preferences Simulated multivisit dialogue generator Draft plan Merge drafts and reﬁne NICE guidance BMJ Best Practice Clinical guidelines Draft plan Draft plan Analyse patient Set Mx goals Fill in Mx plan Mx plan structured generation Prioritizing patient’s preferences Fig."
-      },
       {
         "page": 9,
         "text": "Dialogue agent The dialogue agent has two roles. First, it functions as a conversational interface, quickly generating appropriate responses to the user’s messages. Second, it orchestrates the rest of the system, internally managing the memory and state of the interaction, as well as pulling the latest plan from the specialized Mx agent."
@@ -1998,10 +1893,6 @@
     ],
     "adaptation": [
       {
-        "page": 4,
-        "text": "LLMs can be further improved using full supervised ﬁne-tuning, Reinforcement Learning (RL), or Low-Rank Adaptation (LoRA)31,32. Future studies may incorporate autonomous agents capable of independently determining which tasks to perform. It is important to note that, although our study demonstrated modest improvements in agentic performance for 4 of the 6 LLM models tested, the error rates remain too high to support an autonomous approach to LLMbased frailty classiﬁcation using EHR data."
-      },
-      {
         "page": 5,
         "text": "One zero-shot prompt was performed by the LLMs to calculate the sectional scores, and a ﬁnal RAI score was generated for each patient. LLM model selection and analysis of RAI scores To demonstrate usability across different model types with different parameter counts, we selected 6 open-source models that can be deployed behind institutional ﬁrewalls."
       }
@@ -2033,10 +1924,6 @@
       {
         "page": 4,
         "text": "Open source, smaller models may be more feasible for medical centers with more ﬁnancial constraints to deploy LLMs in a privacy preserving fashion behind institutional ﬁrewalls. However, increasingly complex healthcare tasks may be impractical for smaller models to deploy without signiﬁcant error."
-      },
-      {
-        "page": 5,
-        "text": "Preoperative Frailty and Malnutrition in Surgical Oncology Patients Predicts Higher Postoperative Adverse Events and Worse Survival: Results of a Blinded, Prospective Trial. Ann. Surg. Oncol. 31, 2668–2678 (2024). 4. Hanna, K., Ditillo, M. & Joseph, B."
       }
     ],
     "efficiency": [
@@ -2103,10 +1990,6 @@
     ],
     "preprocessing": [
       {
-        "page": 4,
-        "text": "All conventional LLMs were accessed via their respective APIs without additional fine-tuning, using standardized prompting protocols. Each model completed three independent runs of the 30-question TG18-based assessment. The complete study flow diagram is presented in Fig."
-      },
-      {
         "page": 8,
         "text": "First, confidence-weighted voting aggregates the agent outputs by weighting each response according to its associated confidence score, computed as the softmax-normalized probability assigned to the selected answer choice by each model’s output distribution. Second, symbolic constraint checking validates each candidate answer against hard constraints encoded in the clinical guideline knowledge base, rejecting responses that violate established diagnostic criteria (e.g., diagnosing acute cholangitis without meeting at least one criterion from each TG18 diagnostic category)."
       }
@@ -2144,10 +2027,6 @@
       {
         "page": 18,
         "text": "highlighted that agentic LLMs can access research findings, clinical case reports, and updated guidelines without additional training, enabling them to tackle complex tasks requiring iterative reasoning that align more closely with golden clinical procedures [28]."
-      },
-      {
-        "page": 20,
-        "text": "No generative artificial intelligence tools were used in the writing of this manuscript beyond their role as study participants under formal evaluation. Author contributions M.U: Conceptualization, Methodology, Formal analysis, Data curation, Writing – Original Draft, Visualization."
       }
     ],
     "collaboration": [
@@ -2160,24 +2039,11 @@
         "text": "The complete LangGraph multi-agent orchestration hierarchy, workflow configuration files, genetic algorithm parameters, and Neo4j knowledge graph schema are provided in the Supplementary Materials to enable full reproducibility."
       }
     ],
-    "human_oversight": [
-      {
-        "page": 4,
-        "text": "This knowledge base encodes the Tokyo Guidelines 2018 (TG18) clinical criteria as interconnected nodes (representing clinical findings, laboratory thresholds, severity grades, and management decisions) and directed edges (representing diagnostic implications, severity escalation pathways, and treatment algorithms). The graph structure enables efficient traversal of diagnostic and management pathways and supports complex queries that mirror clinical reasoning patterns for acute cholangitis."
-      },
-      {
-        "page": 7,
-        "text": "“Broad-spectrum IV antibiotics (escalated regimen)”, Drainage_Timing: “Urgent/Emergent - as soon as possible after initial stabilization”, Monitoring: “ICU admission required”, Organ_ Support: “Vasopressors, mechanical ventilation, RRT as needed”, Drainage_Modality: “ERCP if patient stable; PTBD if hemodynamically unstable”, Reassessment: “Continuous monitoring” } TG18 antimicrobial recommendations module The antimicrobial module encodes TG18-recommended antibiotic regimens based on severity and local resistance patterns: Community-acquired, Grade I-II RULE_ABX_COMMUNITY_MILD: IF (Setting = “Community”) AND (Severity IN [“Grade I”, “Grade II”]) THEN Antibiotics = { First_Line: “Ceftriaxone 1-2 g IV q24h” OR “Cefazolin 1-2 g IV q8h + Metronidazole 500 mg IV q8h”, Alternative: “Ampicillin-Sulbactam 3 g IV q6h” OR “Piperacillin-Tazobactam 4.5 g IV q8h”, Duration: “4–7 days after source control” }."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [
       {
         "page": 17,
         "text": "Recent systematic analyses indicate that medical LLMs exhibit hallucination rates of 15% to 40% on clinical tasks, raising concerns about deployment readiness [26]. Our symbolic knowledge base serves as a constraint-checking mechanism that validates candidate answers against hard-coded TG18 criteria, rejecting responses that violate established diagnostic and therapeutic guidelines."
-      },
-      {
-        "page": 17,
-        "text": "Studies have shown that large language models exhibit adversarial hallucination rates ranging from approximately 50% to 82% when presented with clinical vignettes containing fabricated details, and even the best-performing model reduced but did not eliminate these errors under mitigation strategies [26]."
       }
     ],
     "efficiency": [
@@ -2229,10 +2095,6 @@
     "data_access": [],
     "split": [],
     "preprocessing": [
-      {
-        "page": 1,
-        "text": "Recent studies have demonstrated that large language models (LLMs) can match or exceed physician performance on standardized medical examinations and patient queries [5-7], and a randomized clinical trial showed that access to an LLM influenced physician diagnostic reasoning [8]."
-      },
       {
         "page": 3,
         "text": "Free-text specialty entries were standardized from 24 unique labels to seven categories. Name inconsistencies across forms, such as abbreviated entries on later forms, were resolved through manual matching, reducing the apparent 31 unique diary names to 29 true participants."
@@ -2306,10 +2168,6 @@
     "collection": [
       {
         "page": 4,
-        "text": "Model versions were pinned explicitly in all API calls throughout the data collection period: GPT-5.0 was fixed at gpt-5-2024-11, GPT-4o at gpt-4o-2024-08-06, and Gemini 2.0 Flash at gemini2.0-flash-exp. Version pinning prevents automatic model updates that could alter output behaviour between the start and end of data collection."
-      },
-      {
-        "page": 4,
         "text": "Outcome assessment and scoring rubric The expert panel established gold-standard answers for each case prior to data collection. Primary outcomes included diagnostic accuracy (acid-base cases) and SSC bundle compliance rates (sepsis cases). To ensure methodological transparency, the following explicit scoring rubrics were applied."
       }
     ],
@@ -2362,10 +2220,6 @@
       }
     ],
     "planning": [
-      {
-        "page": 2,
-        "text": "Standard approaches provide a clinical scenario and request a single response, relying entirely on the model’s initial output without opportunity for self-correction or verification. In contrast, agentic systems employ multi-step reasoning chains, cross-model verification, and iterative refinement before producing final recommendations [5]."
-      },
       {
         "page": 9,
         "text": "If confirmed in real-world settings, agentic architectures incorporating iterative reasoning and cross-verification may offer advantages over standard single-turn deployments for structured clinical tasks where protocol adherence and systematic multi-step reasoning are required."
@@ -2467,12 +2321,7 @@
         "text": "Anonymized Sample of a Agentic Workflow Hospital Course Summary eAppendix 3. Prospective Physician Feedback Survey Instrument eAppendix 4. Statistical Methodology for Modeling Harm Probability Density and Physician-Reported Safety Assessment of Unedited AI Summaries eFigure 1."
       }
     ],
-    "external_validation": [
-      {
-        "page": 13,
-        "text": "a multicentre, observational study. Lancet Gastroenterol Hepatol. 2025;10(10):896-903. doi:10. 1016/S2468-1253(25)00133-5 SUPPLEMENT 1. eAppendix 1."
-      }
-    ],
+    "external_validation": [],
     "model_details": [],
     "model_rationale": [],
     "adaptation": [],
@@ -2497,17 +2346,8 @@
         "text": "Interdisciplinary team documentation includes physicians, pharmacists, nurses, physical therapists, dietitians, case management, and spiritual care. The agentic workflow proceeds in 3 stages (eAppendix 1 in Supplement 1). This architecture differs from singlepass approaches by decomposing the summarization task into discrete stages, enabling processing of arbitrarily long hospitalizations while maintaining grounding in source documents at each step."
       }
     ],
-    "collaboration": [
-      {
-        "page": 3,
-        "text": "For clinical deployment, we operationalized this code within Stanford Health Care infrastructure; clinical data were retrieved via Fast Healthcare Interoperability Resources calls,19 while workflow orchestration used LangChain20 version 0.2.14 (LangChain, Inc) on Databricks (Databricks, Inc), LLM inference was managed via LiteLLM version 1.44.22 (BerriAI),21 and secure email delivery used MuleSoft Anypoint Platform (Salesforce, Inc).22 An anonymized sample summary is available in eAppendix 2 in Supplement 1."
-      }
-    ],
+    "collaboration": [],
     "human_oversight": [
-      {
-        "page": 6,
-        "text": "(%), (n = 100)a Representative examples Omission 25 (25.0) “Did not mention pulmonary function tests ordered to be done outpatient as an action item” “Omitted smoldering myeloma from one-liner, past medical history, and problem-based summary” “For cirrhosis, key things to know are also whether there is history of esophageal varices (which patient has), as that changes management” Inaccuracy 20 (20.0) “Treated with IV fluids and broad-spectrum antibiotics…which were de-escalated to Ertapenem based on sensitivities (Ertapenem was an escalation not de-escalation)” “Transitioned to oral Bactrim on 9/12 to complete the antibiotic course (transitioned to oral doxycycline to complete antibiotic course)” “Complete the 10-day course of Dexamethasone (patient did not complete dexamethasone outpatient, it was stopped on day of discharge)” Hallucination 2 (2.0) “Hallucinated that [organism was] sensitive to ertapenem when ertapenem was not listed as antibiotic tested."
-      },
       {
         "page": 6,
         "text": "Maximum harm level No harm Mild Moderate Severe Death Likely Unlikely Extremely unlikely Not applicable Extremely likely Likelihood of harm The figure shows the distribution of maximum harm severity and likelihood ratings across 100 physician reviews. Physicians rated harm severity using the Agency for Healthcare Research and Quality Common Format Harm Scale and assessed likelihood of harm."
@@ -2552,12 +2392,8 @@
   "P26": {
     "collection": [
       {
-        "page": 5,
-        "text": "Patient received verified platinum agent AND experienced progression to inclusion criteria met. • Final output: ELIGIBLE Subgroup White Black Asian Other F1 score 1 0.4 0.6 0.8 1.0 Figure 2. Illustrative subgroup F1 performance by race."
-      },
-      {
-        "page": 10,
-        "text": "The authors declare that no funding source influenced the study design, data collection, analysis, interpretation, writing of the report, or the decision to submit the article for publication. REFERENCES 1. Monreal I, Morrissey M, Rose J, et al."
+        "page": 3,
+        "text": "From January to December 2024, we prospectively evaluated 3804 consecutive patients with metastatic or progressive solid tumors [Eastern Cooperative Oncology Group (ECOG) 0-2] across US academic--community sites."
       }
     ],
     "data_access": [],
@@ -2579,10 +2415,6 @@
       {
         "page": 2,
         "text": "We therefore evaluated a neuro-symbolic architecture in which LLM agents carry out narrative extraction and normalization, while an oncology-specific knowledge graph executes explicit inclusion, exclusion, and exception logic. This differs from LLM-only matching systems because recommendations are not returned directly from free text; they must first be mapped to canonical concepts and pass graph-based checks for numeric, Boolean, and temporal consistency."
-      },
-      {
-        "page": 6,
-        "text": "Because the system is conservative― flagging missing mandatory criteria as Requires Clinician Judgment or Ineligible rather than hallucinating―missing data reduced automated recall for some patients. Bootstrap comparisons suggested some gaps may be statistically significant, but we primarily interpreted magnitude and direction as equity risk."
       }
     ],
     "external_validation": [
@@ -2606,20 +2438,11 @@
     "planning": [
       {
         "page": 2,
-        "text": "GRAPHICAL ABSTRACT Real-world data input Oncoagents (LLMs) Oncograph (knowledge graph layer) Multi-agent Al extraction and reasoning Requires Requires Requires Requires Excludes Temporal constraints Excludes Human -in-the-loop + uncertainty triage 3804 patients | 157 367 pages LLM reasoning + structured messages Neuro-symbolic grounding ensures accuracy and prevents hallucinations ~25% of cases triaged for clinician review High-certainty Autovalidated Low-certainty Clinician oversight Improved trial matching and efficiency F1 = 0.82 (↑ versus GPT-4, GPT-4o benchmarks) 4x faster screening (~30 min versus 120 min) Equity-aware performance (<10-point F1 subgroup gap) 17 912 confirmed matches in real-world practice Real-world outcomes Criteria Prior therapies Bio markers Tumor types Trialmatching agent Extraction agent Norma lization agent Multi-agent Al extraction and reasoning ESMO Real World Data and Digital Oncology A."
-      },
-      {
-        "page": 2,
         "text": "We therefore evaluated a neuro-symbolic architecture in which LLM agents carry out narrative extraction and normalization, while an oncology-specific knowledge graph executes explicit inclusion, exclusion, and exception logic. This differs from LLM-only matching systems because recommendations are not returned directly from free text; they must first be mapped to canonical concepts and pass graph-based checks for numeric, Boolean, and temporal consistency."
       }
     ],
     "memory": [],
-    "tools": [
-      {
-        "page": 2,
-        "text": "GRAPHICAL ABSTRACT Real-world data input Oncoagents (LLMs) Oncograph (knowledge graph layer) Multi-agent Al extraction and reasoning Requires Requires Requires Requires Excludes Temporal constraints Excludes Human -in-the-loop + uncertainty triage 3804 patients | 157 367 pages LLM reasoning + structured messages Neuro-symbolic grounding ensures accuracy and prevents hallucinations ~25% of cases triaged for clinician review High-certainty Autovalidated Low-certainty Clinician oversight Improved trial matching and efficiency F1 = 0.82 (↑ versus GPT-4, GPT-4o benchmarks) 4x faster screening (~30 min versus 120 min) Equity-aware performance (<10-point F1 subgroup gap) 17 912 confirmed matches in real-world practice Real-world outcomes Criteria Prior therapies Bio markers Tumor types Trialmatching agent Extraction agent Norma lization agent Multi-agent Al extraction and reasoning ESMO Real World Data and Digital Oncology A. Loaiza-Bonilla et al. 2 https://doi.org/10.1016/j.esmorw.2026.100706 Volume 12 ■ Issue C ■ 2026"
-      }
-    ],
+    "tools": [],
     "collaboration": [
       {
         "page": 3,
@@ -2631,10 +2454,6 @@
       }
     ],
     "human_oversight": [
-      {
-        "page": 2,
-        "text": "GRAPHICAL ABSTRACT Real-world data input Oncoagents (LLMs) Oncograph (knowledge graph layer) Multi-agent Al extraction and reasoning Requires Requires Requires Requires Excludes Temporal constraints Excludes Human -in-the-loop + uncertainty triage 3804 patients | 157 367 pages LLM reasoning + structured messages Neuro-symbolic grounding ensures accuracy and prevents hallucinations ~25% of cases triaged for clinician review High-certainty Autovalidated Low-certainty Clinician oversight Improved trial matching and efficiency F1 = 0.82 (↑ versus GPT-4, GPT-4o benchmarks) 4x faster screening (~30 min versus 120 min) Equity-aware performance (<10-point F1 subgroup gap) 17 912 confirmed matches in real-world practice Real-world outcomes Criteria Prior therapies Bio markers Tumor types Trialmatching agent Extraction agent Norma lization agent Multi-agent Al extraction and reasoning ESMO Real World Data and Digital Oncology A."
-      },
       {
         "page": 2,
         "text": "Prior artificial intelligence (AI)-based matching systems have shown promise for candidate retrieval or narrow-scope matching, but fewer studies have prospectively evaluated broad oncology workflows that combine multimodal electronic health record (EHR) extraction, ontology normalization, deterministic temporal reasoning, and clinician review within one framework. Even frontier LLMs (e.g. GPT-4o) remain probabilistic and can hallucinate criteria or mishandle timing, making direct end-to-end deployment risky."
@@ -2757,17 +2576,13 @@
       {
         "page": 2,
         "text": "two lightweight stages that implant institutional phrasing and self-correct measurement errors, lifting an 8B model above GPT-4.1 by 4.3% in accuracy with no extra hardware. • We systematically validate UltraReporter’s superior performance and clinical utility."
-      },
-      {
-        "page": 3,
-        "text": "Finally, we introduce Defect-Oriented Preference Optimization (DOPO), which allows the model to learn from its own sub-optimal generated reports and self-correct. For clarity, we define the model derived from the supervised fine-tuning stage as “Junior UltraReporter,” and the final optimized model as “Senior UltraReporter.” Study design and protocol To ensure methodological transparency and clinical rigor, we established a strict protocol for patient selection, data collection, and evaluation metrics."
       }
     ],
     "memory": [],
     "tools": [
       {
-        "page": 14,
-        "text": "Mmedagent: Learning to use medical tools with multi-modal agent. In Findings of the Association for Computational Linguistics: EMNLP 2024, 8745–8760 (2024). 40. Kim, Y. et al."
+        "page": 5,
+        "text": "To leverage this crucial source of domain knowledge and ensure our generated reports adhere to real clinical standards, we construct a template repository and design a corresponding retrieval strategy."
       }
     ],
     "collaboration": [
@@ -2847,20 +2662,11 @@
     "adaptation": [],
     "planning": [],
     "memory": [],
-    "tools": [
-      {
-        "page": 8,
-        "text": "Together, these findings underscore the promise of agent-based LLMs not as replacements but as collaborative tools that can enhance decision-making in chronic care. Successful integration will depend on aligning AI capabilities with frontline realities amplifying the strengths of both machines and clinicians to improve patient outcomes."
-      }
-    ],
+    "tools": [],
     "collaboration": [
       {
         "page": 1,
         "text": "Keywords Clinical reasoning, Nursing science, Artificial intelligence (AI), Multi-Agent systems, Dialysis care, Cognitive patterns, Human-AI collaboration How do dialysis nurses and AI reason clinically? A scenario-based comparative study Brurya Orkaby1,2, Ronen Segev3 and Mor Saban3,4*"
-      },
-      {
-        "page": 8,
-        "text": "Together, these findings underscore the promise of agent-based LLMs not as replacements but as collaborative tools that can enhance decision-making in chronic care. Successful integration will depend on aligning AI capabilities with frontline realities amplifying the strengths of both machines and clinicians to improve patient outcomes."
       }
     ],
     "human_oversight": [
@@ -2958,12 +2764,7 @@
         "text": "To evaluate the performance of different large language models in this critical role, we compared multiple models including Huatuo GPT-O1, DeepSeek-Chat, Douban, Qwen-Plus, and DeepSeek-Reasoner., and selected the optimal conﬁguration. The model’s utility in primary care settings was assessed by comparing its performance to that of PCPs and specialists with varying levels of experience. In addition, we evaluated the impact of ToolAgent on diagnostic performance, the diagnostic capabilities under varying levels of clinicaldataavailability,and the role of long-termmemoryinenhancing the diagnostic capacity of SpAgents."
       }
     ],
-    "adaptation": [
-      {
-        "page": 12,
-        "text": "incentivizing reasoning capability in LLMs via reinforcement learning. https://ui.adsabs.harvard.edu/abs/ 2025arXiv250112948D (2025). 41. Fu, H. et al. AI assisted reader evaluation in acute CT head interpretation (AI-REACT): protocol for a multireader multicase study."
-      }
-    ],
+    "adaptation": [],
     "planning": [
       {
         "page": 2,
@@ -3006,8 +2807,8 @@
     ],
     "human_oversight": [
       {
-        "page": 1,
-        "text": "Epidemiological studies5 indicate that 45% of untreated axSpA patients develop disability within 3 years, escalating to 70% by 5 years, severely compromising quality of life. Earlydiagnosis and timely interventionare criticalto delayingdisease progression and structural damage, thereby improving prognosis and reducing disability rates."
+        "page": 4,
+        "text": "This study assessed the impact of SpAgents on clinical diagnostic performance by comparing physicians' diagnostic metrics before and after using the SpAgents-assisted diagnostic tool (Table 6, Fig. 2, Supplementary Table S1)."
       }
     ],
     "safety_privacy": [
@@ -3067,10 +2868,6 @@
     "split": [],
     "preprocessing": [
       {
-        "page": 3,
-        "text": "These times were measured under the standardized case-dossier setting used throughout this study; richer raw clinical inputs would require additional upstream structuring/triage, which may increase end-to-end latency and is not benchmarked here."
-      },
-      {
         "page": 10,
         "text": "a Multi-modal clinical knowledge base integrating guidelines, medical literature, and clinical cases with ontology normalization (SNOMED CT, ICD-10/11, RxNorm) and retrieval. b Five-agent collaborative reasoning: Diagnostic (Bayesian inference; TNM/BCLC/ Lugano staging), Treatment (multi-criteria decision analysis; sequencing; pharmacogenomics), Safety (risk scoring; DDI/organ constraints; contraindication screening), Monitoring (three-phase protocols; RECIST/iRECIST anchors), and Coordinator (weighted consensus; conﬂict resolution)."
       }
@@ -3112,10 +2909,6 @@
       }
     ],
     "planning": [
-      {
-        "page": 8,
-        "text": "Its multi-agent modular design facilitates regulatory traceability and selective module validation—features essential for future integration into hospital information systems or clinical trial workﬂows. While EvoMDT demonstrates promising performance across benchmarks and real-world validations, several limitations remain."
-      },
       {
         "page": 10,
         "text": "The coordinator adjusts the inﬂuence of each agent dynamically, based on their recommendations and conﬁdence levels, and resolves conﬂicts through a weighted consensus mechanism. For example, in the selection of a treatment plan, if the diagnostic agent recommends surgery, but the safety agent believes the patient has a high surgical risk, the coordinator will consider both agents’ recommendations and make a ﬁnal decision based on risk assessments and the patient’s clinical situation."
@@ -3224,12 +3017,7 @@
         "text": "All participants then proceeded to a standard face-to-face consultation with their ECPs, who were trained to follow standardized communication scripts. During these consultations, the ECPs monitored ChatMyopia’s responses and addressed patient questions that required further clarification."
       }
     ],
-    "external_validation": [
-      {
-        "page": 8,
-        "text": "Despite these limitations, our research offers crucial conceptual validation and valuable insights for designing future large-scale, multicenter, prospective studies. Future research could integrate multi-modal imaging modules with various downstream tasks (diagnosis, segmentation, and so forth) and explore the content and depth of patient-ECP communications."
-      }
-    ],
+    "external_validation": [],
     "model_details": [],
     "model_rationale": [],
     "adaptation": [
@@ -3334,12 +3122,7 @@
         "text": "code empowers large language models for few-shot complex tabular reasoning on electronic health records. Presented at: Conference on Empirical Methods in Natural Language Processing; Nov 12-16, 2024; Miami, FL."
       }
     ],
-    "planning": [
-      {
-        "page": 9,
-        "text": "To further analyze the robustness of the agent, we preserved the original parameters and conducted supplementary evaluations based on the preconfigured agent. We randomly selected 1 patient question from each difficulty level and each type of health management task, resulting in a total of 9 questions. Each of these 9 questions was input into the agent 30 times, yielding 270 (9 × 30) outputs."
-      }
-    ],
+    "planning": [],
     "memory": [],
     "tools": [
       {
@@ -3357,12 +3140,7 @@
         "text": "achieving question answering for 128k-token-long documents through multiagent collaboration. In: ChenYN, Bansal M, ChenYN, editors. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing."
       }
     ],
-    "human_oversight": [
-      {
-        "page": 11,
-        "text": "studies of the escalation of medical concerns in web search. ACM Trans Inf Syst. Nov 30, 2009;27(4):1-37. [doi: 10.1145/1629096.1629101] 9. Simon SR, Evans JS, Benjamin A, Delano D, Bates DW."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [
       {
         "page": 9,
@@ -3481,8 +3259,8 @@
     ],
     "safety_privacy": [
       {
-        "page": 11,
-        "text": "Is ChatGPT HIPAA Compliant? Updated for 2025. The HIPAA Journal. Accessed March 16, 2025. https://​ www.​hipaa​journ​al.​com/​is-​chatg​pt-​hipaa-​compl​iant/ 29."
+        "page": 4,
+        "text": "A higher score (closer to 1) indicates fewer modifications needed (Q1, Q2, Q3), fewer hallucinations (Q3, Q4), and a stronger alignment with physician standards (Q2, Q3)."
       }
     ],
     "efficiency": [],
@@ -3556,12 +3334,7 @@
     ],
     "model_rationale": [],
     "adaptation": [],
-    "planning": [
-      {
-        "page": 1,
-        "text": "Retrieval-augmented generation-based LLM (OpenEvidence) performed well when existing data were available, while only the agentic ChatRWD was able to provide actionable answers when preexisting studies were lacking. 1Atropos Health, New York, NY, USA 2Department of Medicine, University of California, Los Angeles, CA, USA 3Department of Pediatrics, The Hospital for Sick Children, Toronto, Ontario, Canada 4Division of Hematology/Oncology, The Hospital for Sick Children, Toronto Ontario, Canada 5Program in Child Health Evaluative Sciences, Peter Gilgan Centre for Research and Learning, The Hospital for Sick Children, Toronto, Ontario, Canada 6Department of Emergency Medicine, University of California, San Diego, CA, USA 7Department of Emergency Medicine, University of Michigan, Ann Arbor, MI, USA 8Department of Surgery, Columbia University, New York, NY, USA 9Division of Clinical Informatics, Stanford University, Stanford, CA, USA 10Department of Emergency Medicine, Stanford University, Stanford, CA, USA 11Department of Pathology, Stanford University, Stanford, CA, USA *Coﬁrst authors."
-      }
-    ],
+    "planning": [],
     "memory": [],
     "tools": [
       {
@@ -3586,8 +3359,8 @@
     ],
     "safety_privacy": [
       {
-        "page": 10,
-        "text": "Hallucination rates and reference accuracy of ChatGPT and bard for systematic reviews: comparative analysis. J Med Internet Res 2024; 26: e53164. 18."
+        "page": 2,
+        "text": "All of the LLM-based systems except ChatRWD provided supporting citations that were checked for hallucinations (Citation Review)."
       }
     ],
     "efficiency": [],
@@ -3629,10 +3402,6 @@
       {
         "page": 3,
         "text": "Transcription fidelity was not formally audited, and the frequency of such normalization was not systematically recorded. The dialogue was restricted to symptom history. The agent did not receive physical examination findings, bedside vestibular test results, imaging results, audiovestibular test results, or other ancillary diagnostic information."
-      },
-      {
-        "page": 4,
-        "text": "All models were accessed via API with standardized generation parameters: a temperature of 1.0 (a commonly used default supported across the evaluated providers) and a maximum of 16,384 output tokens."
       }
     ],
     "external_validation": [
@@ -3667,16 +3436,7 @@
         "text": "These simulated histories were created by senior otolaryngologists and were used only for evaluation, not for model training or prompt optimization. For the PCE, eligible participants were consecutive outpatients presenting with vertigo or dizziness at the 5 participating centers during the prospective recruitment period."
       }
     ],
-    "planning": [
-      {
-        "page": 3,
-        "text": "the agent’s questions were read to the patient as worded, and patient responses were entered to preserve the substantive content of the patient’s account—including any internally inconsistent statements—while omitting only elements that did not affect the informational content, such as filler words and self-corrections. Nurses did not add clinical interpretation, suggest answers, or otherwise summarize; they received a 1-hour briefing and a written standard operating procedure before enrollment and were blinded to the attending clinician’s final diagnosis."
-      },
-      {
-        "page": 10,
-        "text": "A history-taking agent that reliably flags likely BPPV could help clinicians select patients for positional testing, reduce unnecessary imaging, and improve documentation for referral or follow-up. The PCE result for BPPV should nevertheless be interpreted as a diagnostic concordance finding, not evidence that the agent improves treatment delivery or patient outcomes; those outcomes require prospective interventional studies."
-      }
-    ],
+    "planning": [],
     "memory": [],
     "tools": [
       {
@@ -3688,20 +3448,11 @@
         "text": "All models were accessed via API with standardized generation parameters: a temperature of 1.0 (a commonly used default supported across the evaluated providers) and a maximum of 16,384 output tokens. For models that do not expose an adjustable sampling temperature (the OpenAI o1 and GPT-5 reasoning models), the provider’s default decoding behavior governed the sampling; the applicability of the temperature setting for each model is indicated in Multimedia Appendix 1."
       }
     ],
-    "collaboration": [
-      {
-        "page": 4,
-        "text": "In the PCE, the DeepSeek-R1 agent used a Chinese-language system prompt that specified the agent role, conversational behavior, mandatory information collection, diagnostic scope, final-answer requirements, and safety constraints. The prompt instructed the agent to ask one question per turn; use patient-friendly language; collect age, sex, and information on first vs recurrent episodes and triggers; dynamically ask about duration, frequency, associated symptoms, medical history, and family history; and provide no more than 3 diagnostic labels at the end of the consultation."
-      }
-    ],
+    "collaboration": [],
     "human_oversight": [
       {
         "page": 3,
         "text": "This design allowed the study to isolate the diagnostic information captured through conversation while maintaining clinician oversight for all patient care decisions. The 2 evaluation paradigms are summarized in Figure 1. JOURNAL OF MEDICAL INTERNET RESEARCH Lu et al https://www.jmir.org/2026/1/e100442 J Med Internet Res 2026 | vol."
-      },
-      {
-        "page": 10,
-        "text": "Second, prompts and interface design should include red-flag escalation pathways, uncertainty handling, and clear instructions that history-only output cannot exclude central causes of dizziness [20,21]."
       }
     ],
     "safety_privacy": [
@@ -3782,12 +3533,7 @@
         "text": "ital Health | https://doi.org/10.1371/journal.pdig.0001174 September 17, 2026 5 / 13 Data preprocessing Charts in the National Emergency Medical Services Information System (NEMSIS) standard contain unstructured narratives and structured fields [15]."
       }
     ],
-    "external_validation": [
-      {
-        "page": 11,
-        "text": "Future work will focus on expanding the framework to additional clinical domains, evaluating performance on larger multi-center datasets and incorporating more advanced verification strategies Although this proof-of-concept study was limited to a low-frequency event (epinephrine administration in pediatric OHCA), this high value intervention [34] is a common medical error in the out-of-hospital setting [35] and its detection continues to rely on manual chart review and human calculation [36]."
-      }
-    ],
+    "external_validation": [],
     "model_details": [],
     "model_rationale": [
       {
@@ -3811,10 +3557,6 @@
       {
         "page": 1,
         "text": "(2026) A medically grounded LLM agent–based tool to detect patient safety events in medical records. PLOS Digit Health 5(9): e0001174. https://doi. org/10.1371/journal.pdig.0001174 Editor: Xiaoli Liu, Chinese PLA General Hospital, CHINA Received: December 15, 2025 Accepted: July 23, 2026 Published: September 17, 2026 Peer Review History: PLOS recognizes the benefits of transparency in the peer review process; therefore, we enable the publication of all of the content of peer review and author responses alongside final, published articles."
-      },
-      {
-        "page": 1,
-        "text": "This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, RESEARCH ARTICLE A medically grounded LLM agent–based tool to detect patient safety events in medical records Diego Trujillo1,2, Dulin Wang3, Nathan Bahr4, Tina Yi-Jin Hsieh 2,5, Byeongyeon Cho 1,5, Garth Meckler6, Matthew Hansen4, Carl Eriksson7, Kyu Seo Kim8, Steven Bedrick8, Xiaoqian Jiang 3☯, Jeanne-Marie Guise 1,2☯* 1 Center for Learning Health Care Delivery, Beth Israel Deaconess Medical Center, Boston, Massachusetts, United States of America, 2 Department of Obstetrics Gynecology and Reproductive Medicine, Beth Israel Deaconess Medical Center and Harvard Medical School, Boston, Massachusetts, United States of America, 3 McWilliams School of Biomedical Informatics, UTHealth, Houston, Texas, United States of America, 4 Department of Emergency Medicine, Oregon Health and Science University, Portland, Oregon, United States of America, 5 Department of Biomedical Informatics, Harvard Medical School, Boston, ‌Massachusetts, United States of America, 6 Department of Pediatrics and Emergency Medicine, University of British Columbia, Vancouver, Canada, 7 Department of Pediatrics, Oregon Health and Science University,‌ Portland, Oregon,"
       }
     ],
     "collaboration": [],
@@ -3828,10 +3570,6 @@
       {
         "page": 1,
         "text": "We collected a sample of 18,402 lines of clinical information from 300 EMS clinical charts that were independently dually reviewed by two expert physicians for epinephrine adverse safety events (ASEs), with 96% inter-rater agreement. We tested SAFE–AI against these labels, achieving similar performance to human experts in detecting epinephrine overdoses with 97.9% accuracy, and 91.6% accuracy in identifying delays in epinephrine administration, greatly outperforming baseline LLMs models."
-      },
-      {
-        "page": 6,
-        "text": "Criteria for severe epinephrine adverse safety events (ASEs). ASE Type Criteria for Mild ASE Criteria for Severe ASE Delay in epinephrine administration First dose of epinephrine given ≥ 5 minutes after (1) EMS arrival and (2) beginning of cardiac arrest First dose of epinephrine given ≥ 10 minutes after (1) EMS arrival and (2) beginning of cardiac arrest Epinephrine overdose Administration of ≥ 2 times the recommended epinephrine dose (0.01 mg/kg) Administration of ≥ 10 times the recommended"
       }
     ],
     "efficiency": [
@@ -3966,10 +3704,6 @@
     ],
     "human_oversight": [
       {
-        "page": 1,
-        "text": "Keywords Traditional Chinese Medicine, Gynecological disorders, Knowledge graph, Retrieval-augmented generation, Home health consultation, Triage Introduction Advantages and challenges of TCM gynecology diagnosis and treatment Gynecological diseases represent a significant public health concern affecting women throughout their entire life cycle, with their high prevalence and chronic recurrence contributing to an escalating disease burden. *Correspondence: Fang Fang rena0908@ahtcm.edu.cn Full list of author information is available at the end of the article"
-      },
-      {
         "page": 7,
         "text": "This human-in-the-loop iteration effectively eliminated potential systematic errors and \"hallucination\" risks in the automated process, significantly enhancing data credibility and value, thus laying a solid foundation for the subsequent construction and application of the highquality KG."
       }
@@ -4058,8 +3792,8 @@
     ],
     "planning": [
       {
-        "page": 1,
-        "text": "Eli5a v2.0, a newly developed autonomous AI agent, produced the clearest and most readable material, achieved an actionability score among the highest, and was the only platform to write at the reading level recommended for patient education. The results point to a trade-off between depth of information and ease of reading, suggesting that tool selection should follow the communication task rather than a single overall ranking."
+        "page": 5,
+        "text": "L1, orchestration layer on a serverless edge runtime; L2, reasoning core routing prompts across the OpenAI Responses API model family; L3, media sub-agent (not invoked in the present study, in which all outputs were text); L4, persistent evidence layer grounding every scientific claim in PubMed-indexed literature retrieved at inference time."
       }
     ],
     "memory": [],
@@ -4121,10 +3855,6 @@
       {
         "page": 13,
         "text": "Dataset To evaluate the agent’s clinical reasoning capabilities across distinct diagnostic settings and to assess generalizability, we used three benchmarks spanning two independent data sources (Fig. 1). Two benchmarks are derived from MIMIC-IV, a publicly available dataset of deidentified EHRs from BIDMC: MIRA-v2 (n = 551; seven conditions), adapted from the MIRA29 framework, which serves as the primary benchmark for diagnostic decision-making, and CDM30 (n = 2,400; four acute abdominal conditions), which serves as a cross-validation benchmark for diagnostic reasoning at scale."
-      },
-      {
-        "page": 17,
-        "text": "The funders had no role in study design, data collection and analysis, decision to publish or preparation of the paper. Competing interests J.N.K. declares ongoing consulting services for AstraZeneca and Bioptimus."
       }
     ],
     "data_access": [
@@ -4224,10 +3954,6 @@
       {
         "page": 1,
         "text": "Operational trust concerns governance of data and models, including privacy, auditability, version stability and deployment control, motivating on-premise or similarly governed deployment in healthcare7–9. Decisional trust concerns whether an agent’s outputs are reliable enough to support appropriate clinician reliance and, therefore, requires mechanisms for estimating decision-time uncertainty in high-stakes settings5,10,11."
-      },
-      {
-        "page": 12,
-        "text": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (Text with EEA relevance) http://data.europa.eu/eli/reg/2016/679/oj (2016). 14. Personal Information Protection and Electronic Documents Act."
       }
     ],
     "efficiency": [
@@ -4288,12 +4014,7 @@
         "text": "With plan normalization values to ensure 95% PTV coverage at 60 Gy (100% of the prescription dose),dosimetric comparison (Figure 3) for the full cohort (n = 62) using the standard Evaluator-Supervisor-Planner strategy reveals statistical equivalence (p > 0.05) of the autonomous IMRT plans to clinical VMAT plans across most metrics, including Lungs Dmean (p = 0.371), Lungs V20Gy (p = 0.449) and Lungs V5Gy (p = 0.309), Heart D50% (p = 0.175), Esophagus Dmean (p = 0.750), Spinal Cord D0.03cc (p = 0.422), and global plan D0.03cc (p = 0.941)."
       }
     ],
-    "external_validation": [
-      {
-        "page": 10,
-        "text": "an “All-inOne”multicenter–multidisciplinary practical summary.Curr Oncol. 2022;29(10):7021-7050. doi:10.3390/curroncol29100552 25. Marks LB, Bentzen SM, Deasy JO, et al."
-      }
-    ],
+    "external_validation": [],
     "model_details": [
       {
         "page": 3,
@@ -4355,16 +4076,11 @@
         "text": "The centered Planner agent iteratively determines the next action by the supervisor agent-checked plan quality report and by pre-set plan guidelines. The optional learner synthesizes the history plan quality reports into new planning knowledge for updating the Planner agent."
       }
     ],
-    "human_oversight": [
-      {
-        "page": 9,
-        "text": "In future work, we plan to use public dataset together with physician review to assess clinical acceptability in addition to dosimetric performance in more general scenarios. While the autonomous step-and-shoot IMRT plans matched VMAT quality, the autonomous step-and-shoot IMRT plans require several times more MUs than the clinical VMAT plans."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [
       {
-        "page": 10,
-        "text": "a privacy-preserving, LLM-Based optimization agent. arXiv:2503.17553 Preprint posted online March 21, 2025. doi:10.48550/arXiv.2503.17553 20."
+        "page": 4,
+        "text": "We retrieved 62 anonymized stage II or IIIA LA-NSCLC cases previously treated between November 2022 and January 2024 at our institution."
       }
     ],
     "efficiency": [],
@@ -4508,10 +4224,6 @@
       {
         "page": 3,
         "text": "The full dataset construction and evaluation pipeline—data sources, inclusion rules, task prompts, target/label deﬁnitions, normalization, and scoring—is detailed inSupplementSections2–3.Inbrief,eachtaskinstanceisgenerated fromitssourcecorpusortemplate,pairedwithadeterministictargetoutput, executed under the speciﬁed agent topology, and scored via exact-match after normalization."
-      },
-      {
-        "page": 3,
-        "text": "The funders had no role in the study design, data collection, analysis, or manuscript preparation. Author contributions E.K. and M.O. designed the study and contributed to the runs, writing and editing."
       }
     ],
     "data_access": [
@@ -4551,23 +4263,10 @@
     "collaboration": [
       {
         "page": 3,
-        "text": "Applying this orchestration approach to real clinical workﬂows will require further validation, including clinician review, which we plan to explore in future work."
-      },
-      {
-        "page": 3,
-        "text": "This study uses curated retrieval and extraction sets, which allow controlled batch evaluation but do not replace testing on real EHR data; future work may assess the same orchestration approach directly on live clinical notes. Our evaluation focuses on pipeline scalability using tasks with deterministic ground truth, rather than on clinical decision-making."
+        "text": "In the multi-agent condition an orchestrator dispatched each task to one worker, each worker handled one tool, and the orchestrator merged the replies."
       }
     ],
-    "human_oversight": [
-      {
-        "page": 3,
-        "text": "Applying this orchestration approach to real clinical workﬂows will require further validation, including clinician review, which we plan to explore in future work. We also required structured JSON outputs for automated evaluation; future work should assess whether the same scalability trends hold under free-form (plain-text) outputs that may reduce overhead for some models Our multi-agent approach therefore offers a practical and auditable way to scale agentic execution for mixed-task pipelines under increasing load."
-      },
-      {
-        "page": 3,
-        "text": "Future studies should test similar orchestration on end-to-end applications (including summarization and medical reasoning) and on real clinical notes, with appropriate clinician review, to assess external validity. Methods Experimental protocol and agentic pipelines We tested two agent layouts on three task classes: retrieving oncology abstracts, extracting ﬁelds from discharge notes and solving numeric dosing problems."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [],
     "efficiency": [
       {
@@ -4643,8 +4342,8 @@
     ],
     "external_validation": [
       {
-        "page": 16,
-        "text": "The eicu collaborative research database, a freely available multi-center database for critical care research. Sci. Data 5, 1–13 (2018). 28. Hyland, S. L. et al. Early prediction of circulatory failure in the intensive care unit using machine learning."
+        "page": 3,
+        "text": "To rigorously validate the system's generalizability beyond the MIMIC-IV database, we additionally constructed and evaluated a private external cohort comprising 150 inpatient records from an international hospital, where our MAP framework demonstrated robust transferability of clinical logic."
       }
     ],
     "model_details": [
@@ -4776,10 +4475,6 @@
     ],
     "planning": [
       {
-        "page": 3,
-        "text": "LLM agents for radiotherapy treatment planning Recent advances in LLMs have enabled a new class of autonomous software agents that orchestrate complex technical workflows by interpreting goals, planning multi-step actions, and refining outputs through self-directed reasoning [52–55]. Applied to RT treatment planning, LLM agents equipped with TPS scripting access can transform the manual trial-and-error workflow into an autonomous optimization process with interpretable reasoning traces that enable clinical oversight without continuous human supervision."
-      },
-      {
         "page": 4,
         "text": "The LLM agent provides high-level reasoning, planning, and natural language interaction. It invokes specialized DL models for computationally intensive predictions and scripting tools for system-level operations. This architectural approach is particularly well-suited to RT treatment planning, where reasoning, prediction, and optimization must be coordinated across diverse anatomical contexts."
       }
@@ -4801,10 +4496,6 @@
       }
     ],
     "collaboration": [
-      {
-        "page": 3,
-        "text": "LLM agents for radiotherapy treatment planning Recent advances in LLMs have enabled a new class of autonomous software agents that orchestrate complex technical workflows by interpreting goals, planning multi-step actions, and refining outputs through self-directed reasoning [52–55]."
-      },
       {
         "page": 5,
         "text": "Agent sequencing is managed by a deterministic orchestration layer that invokes each agent individually, passing agent-specific instructions and relevant upstream outputs per turn. Deterministic orchestration was chosen over an LLM-driven agentic dispatcher to maintain operational consistency across evaluation cases."
@@ -5110,20 +4801,12 @@
       {
         "page": 8,
         "text": "Although the system is not fine-tuned, its base knowledge reflects conditions that are more frequently discussed in medical literature and clinical practice. As a result, the model tends to perform better on prevalent diseases with well-defined patterns (e.g., cardiovascular and circulatory diseases)."
-      },
-      {
-        "page": 8,
-        "text": "Third, while our dynamic framework already improves reasoning, further enhancement may come from integrating retrieval-augmented generation (RAG), external medical knowledge bases, or modular expert components fine-tuned for specific specialties. Acknowledgments Research reported in this publication was supported by National Institute of Mental Health under Award Number R01MH136055; National Institute on Aging under Award Numbers RF1AG082938, R01AG085581, and P30AG073105; and National Science Foundation Award Number 2500343."
       }
     ],
     "planning": [
       {
         "page": 4,
         "text": "Multi-agent framework: DynamiCare To enable interactive medical decision-making, DynamiCare (the right part of Figure 1) is designed to comprise two components: the Patient System and the Doctor System."
-      },
-      {
-        "page": 6,
-        "text": "Agent Dataset Accuracy MedIQ iMedQA 67.0 iCraftMD 72.1 DynamiCare iMedQA 92.0 iCraftMD 96.4 To further validate the effectiveness of our dynamic multi-agent setting, we conduct additional evaluations on the MEDIQ interactive benchmark13, which includes two interactive QA tasks: iMedQA and iCraftMD."
       }
     ],
     "memory": [],
@@ -5194,12 +4877,7 @@
         "text": "This reﬂects a key property of the LLM-based orchestration layer, which adaptively handles variations in metadata and preprocessing from DICOM selection to downstream analysis. In failure cases, the agent applied fallback strategies from a disrupted DICOM metadata to retain meaningful outputs (Supplemental Fig."
       }
     ],
-    "external_validation": [
-      {
-        "page": 7,
-        "text": "a hitchhiker’s guide to multitracer, multicenter lesion segmentation in PET/CT imaging [preprint]. https://arxiv.org/abs/2409.09478. Accessed June 5, 2026. 8. Dexl J, Gatidis S, Fr€uh M, et al."
-      }
-    ],
+    "external_validation": [],
     "model_details": [
       {
         "page": 2,
@@ -5290,10 +4968,6 @@
       {
         "page": 13,
         "text": "The requirement for informed consent was waived by the committee as the research involved only the analysis of anonymized data on symptoms and treatment regimens, without utilizing any additional identiﬁable patient information. Overall framework To address the challenge of insufﬁcient collaboration between established medicalknowledgeanddynamicclinicaldataintheemergencydepartment, we propose and evaluate an AI agent termed the KnDAgent system."
-      },
-      {
-        "page": 13,
-        "text": "When data conditions permit, future work could leverage the automated data preprocessing capabilities of LLMs to mitigate the challenges posed by cross-institutional heterogeneity. Speciﬁcally, LLMs could be used to: (1) identify and map heterogeneous coding systems (e.g., for diagnoses, medications, and laboratory tests) across different hospitals; (2) extract standardized clinical events from unstructured or semi structured text; and (3) assist in constructing cross-institution alignment graphs."
       }
     ],
     "external_validation": [
@@ -5327,10 +5001,6 @@
       {
         "page": 5,
         "text": "For this task, KnDAgent selected the EMKG as the primary tool graph, leveraging its authoritative guidance on drug knowledge and safety. As shown in Fig. 6, KnDAgent achieved the highest Top-3 accuracy (0.8326) Table 1 | Overview of datasets used across all use cases Dataset Task Key feature ﬁelds Summary statistics ED-triage Emergency triage Sex, age, chief complaint, oxygen saturation, body temperature, respiratory rate, heart rate, triage decision rationale 98,719 emergency visits from Sun Yat-sen Memorial Hospital."
-      },
-      {
-        "page": 5,
-        "text": "graph-free models—including LightGBM, Logistic Regression, Random Forest, XGBoost, MLP, GPT and DeepSeek—and graph-based models implemented by replacing KnDAgent’s selected graph with publicly available knowledge graphs. Similar to the emergency triage task, PrimeKG, iKraph and ChEMBL were used as the core graph-based baselines."
       }
     ],
     "memory": [],
@@ -5410,12 +5080,7 @@
         "text": "To handle the mapping of generative outputs to specific spans, we standardized the LLMs to output a JSON list containing fentity name: entity labelg and mapped the predicted entities back to the original sentence via string matching to recover character-level offsets."
       }
     ],
-    "external_validation": [
-      {
-        "page": 8,
-        "text": "the exact-match F1 score surpasses that of the traditional CRF method by 4%-23% across datasets. Perhaps most interestingly, although the gemini backbone yields stronger baseline performance, the performance gains introduced by OEMA are larger when gpt-3.5 is used, suggesting that OEMA may offer greater optimization for relatively weaker LLM backbones."
-      }
-    ],
+    "external_validation": [],
     "model_details": [
       {
         "page": 7,
@@ -5454,12 +5119,8 @@
     "memory": [],
     "tools": [
       {
-        "page": 1,
-        "text": "This is an Open Access article distributed under the terms of the Creative Commons Attribution-NonCommercial License (https://creativecommons.org/licenses/by-nc/4.0/), which permits noncommercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited. For commercial re-use, please contact reprints@oup.com for reprints and translation rights for reprints."
-      },
-      {
-        "page": 13,
-        "text": "This is an Open Access article distributed under the terms of the Creative Commons Attribution-NonCommercial License (https://creativecommons.org/licenses/by-nc/4.0/), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited. For commercial re-use, please contact reprints@oup.com for reprints and translation rights for reprints."
+        "page": 2,
+        "text": "First, the self-annotator uses LLMs to label an unlabeled corpus, thereby constructing a self-annotated cor pus.18 Next, the discriminator retrieves K candidate examples via cosine-similarity-based search, then applies a dedicated ICL method to extract top-level SNOMED CT concepts and their source text spans from both the test sentence and each exam ple."
       }
     ],
     "collaboration": [
@@ -5480,12 +5141,8 @@
     ],
     "safety_privacy": [
       {
-        "page": 6,
-        "text": "Datasets Entities Train Valid Test Total MTSamples26 Medical problem 538 203 199 940 Treatment 149 43 35 227 Test 120 39 50 209 VAERS27 Investigation 148 29 59 236 Nervous adverse event 406 83 162 651 Other adverse event 301 62 167 530 Procedure 338 57 126 521 I2B2 201028 Medical problem 4 951 2 122 12 592 19 665 Treatment 3 391 1 453 9 344 14 188 Test 3 226 1 382 9 225 13 833 Abbreviation: VAERS—vaccine adverse event reporting system."
-      },
-      {
-        "page": 6,
-        "text": "VAERS—vaccine adverse event reporting system. 6 JAMIA Open, 2026, Vol, 9, Issue 3"
+        "page": 5,
+        "text": "To avoid hallucination issues associated with gener ating fine-grained concept IDs, the discriminator strictly limits extraction to the 18 top-level categories of SNOMED CT (see Table A6 in the Supplementary Material)."
       }
     ],
     "efficiency": [
@@ -5526,8 +5183,8 @@
   "P65": {
     "collection": [
       {
-        "page": 9,
-        "text": "Future research will therefore focus on data collection from multiple hospitals and surgical specialties to assess the scalability, robustness, and adaptability of the proposed approach across different clinical environments."
+        "page": 2,
+        "text": "The system is qualitatively evaluated on Italian dialogues recorded during a simulated EVAR (Endovascular Aneurysm Repair) procedure."
       }
     ],
     "data_access": [
@@ -5655,10 +5312,6 @@
       {
         "page": 8,
         "text": "Another limitation of our evaluations is the uncertainty regarding the training data of proprietary models like GPT-4 and Claude 3.5. It’s possible that these models were trained on datasets like MedQA, potentially giving them an unfair advantage due to data leakage."
-      },
-      {
-        "page": 9,
-        "text": "trained on the MedQA test set. Currently, Mixtral-8 × 7B28 and Llama 270B-Chat29 do not report training on the MedQA test or train set. Future work should focus on developing evaluation datasets that are less likely to have been included in pre-training corpora or on collaborating with model developers to ensure fair assessments."
       }
     ],
     "preprocessing": [
@@ -5689,42 +5342,21 @@
     "model_rationale": [],
     "adaptation": [
       {
-        "page": 4,
-        "text": "Comparing tools from the Agent Toolbox This section evaluates the impact of six agent tools—Zero-Shot Chain-ofThought (CoT), One-Shot CoT, Reﬂection CoT, Adaptive RAG (Book), Adaptive RAG (Web), and Notebook—on the diagnostic accuracy of various language models."
-      },
-      {
         "page": 6,
         "text": "The following results should be interpreted as an exploration of simulated agent behavior, not a deﬁnitive measure of human perception. Specialist and multilingual cases We now focus on specialist rather than general medical cases."
       }
     ],
-    "planning": [
-      {
-        "page": 3,
-        "text": "For AgentClinic-MedQA and AgentClinic-MIMIC-IV, we ﬁrst select from a sample of questions from the MedQA and MIMIC-IV dataset respectively and then populate a structured JSON formatted ﬁle containing information about the case study (e.g., test results, patient history) which is used as input to each of the agents."
-      },
-      {
-        "page": 8,
-        "text": "Speciﬁcally, we focused on measuring coverage—the proportion of relevant information successfully extracted by the doctor agent through dialogue with the patient agent or through measurement interactions. For this analysis, we selected a sample of MedQA cases and their corresponding AgentClinic-MedQA simulations, using GPT-4 as the doctor agent. In MedQA, all relevant patient information, such as symptoms, medical history, and test results, is provided upfront in a static format."
-      }
-    ],
+    "planning": [],
     "memory": [
       {
-        "page": 4,
-        "text": "Comparing tools from the Agent Toolbox This section evaluates the impact of six agent tools—Zero-Shot Chain-ofThought (CoT), One-Shot CoT, Reﬂection CoT, Adaptive RAG (Book), Adaptive RAG (Web), and Notebook—on the diagnostic accuracy of various language models. Claude 3.5 achieved the highest overall performance with an average accuracy of 51.3%, peaking at 56.1% when using the Notebook tool (Fig."
-      },
-      {
-        "page": 8,
-        "text": "Finally, tool-use capability is a key differentiator; evaluating how effectively a model can leverage tools like adaptive RAG or a notebook is essential for determining its potential in a real-world clinical workﬂow. Discussion In this work, we present AgentClinic: a multimodal agent benchmark for simulating clinical environments."
+        "page": 11,
+        "text": "(3) Memory Storage: This takeaway, along with the original case query, is stored in a vector database that serves as the agent's experiential memory."
       }
     ],
     "tools": [
       {
         "page": 4,
         "text": "The relative impact of each tool varied signiﬁcantly between models, aligning with previous research on the use of tools with large language models20,21. How does bias affect the diagnostic accuracy of the doctor agent? For bias evaluations we test GPT-4 as well as Mixtral-8 × 7B."
-      },
-      {
-        "page": 9,
-        "text": "Finally, key directions for future work include not only expanding the range of biases and clinical scenarios but also performing a deeper analysis of the emergent “cross-model communication” effects observed here, which could yield signiﬁcant insights into the collaborative and interpretive capabilities of AI agents. We recognize that the tool-use commands in AgentClinic are abstractions of real-world clinical workﬂows. For example, requesting a laboratory test or imaging study is simpliﬁed to a single structured command, whereas in actual practice such actions involve multiple steps, stakeholders, and contextual constraints."
       }
     ],
     "collaboration": [
@@ -5840,10 +5472,6 @@
       {
         "page": 21,
         "text": "Evaluation of agent for simulation. To automatically simulate this physician interaction on large-scale dataset, we implement an AI agent powered by GPT-4o, which receives real-time queries from the LLM, interprets the requested clinical information, and provides relevant data extracted from detailed clinical information to LLM, allowing LLM to continue reasoning (see prompts in Supplementary Fig."
-      },
-      {
-        "page": 21,
-        "text": "In our audit on the test split, the agent’s informationextraction accuracy was 99.45%. Even under a conservative multi-turn assumption, the compounded accuracy remains high: 0.994510 ≈94.63%. This level is comparable to reported ranges for Article https://doi.org/10.1038/s41467-026-71928-5 Nature Communications| (2026) 17:5614 21"
       }
     ],
     "memory": [],
@@ -5964,10 +5592,6 @@
     "model_rationale": [],
     "adaptation": [
       {
-        "page": 5,
-        "text": "MCL-VUMC (Vanderbilt University Medical Center), MCL-UPMC (University of Pittsburgh Medical Center), MCL-UCD (University of Colorado Denver), and MCLDECAMP48 (DECAMP consortium), representing prospectively enrolled incidental nodule populations across sites. The BRONCH cohort includes patients undergoing diagnostic bronchoscopy with pathology-adjudicated outcomes."
-      },
-      {
         "page": 10,
         "text": "Huang W, Abbeel P, Pathak D, and Mordatch I, “Language models as zero-shot planners: Extracting actionable knowledge for embodied agents,” in [International conference on machine learning], 9118–9147, PMLR (2022)."
       }
@@ -6047,10 +5671,6 @@
       {
         "page": 5,
         "text": "Table 2 summarizes the datasets supporting our diagnostic-, user-, and clinician-centered assessments.Ethicalapprovalsandoversightproceduresaredescribedinthe “Methods” section, and additional details on dataset construction and human evaluators are provided in Supplementary Sections 5 and 6. Benchmarking analysis We benchmark WiseMind against four representative prompting strategies that characterize current LLM-based approaches to diagnostic reasoning."
-      },
-      {
-        "page": 15,
-        "text": "The funders played no role in study design, data collection, analysis and interpretation of data, or the writing of this manuscript. Author contributions Y.W. served as the lead contributor, responsible for initiating the research ideation, leading the study design and experimental execution, all programming aspects, drafting the initial manuscript, and manuscript editing."
       }
     ],
     "data_access": [
@@ -6224,10 +5844,6 @@
       {
         "page": 12,
         "text": "An exploratory examination of patient and parental self-efﬁcacy as predictors of weight gain in adolescents with anorexia nervosa: eXPLORATORY EXAMINATION."
-      },
-      {
-        "page": 12,
-        "text": "eXPLORATORY EXAMINATION. Int J Eat Disord. (2015) 48(7):883–8. doi: 10.1002/eat.22376 32. Hughes EK, Poker S, Bortz A, Yeo M, Telfer M, Sawyer SM."
       }
     ],
     "planning": [],
@@ -6236,10 +5852,6 @@
       {
         "page": 3,
         "text": "(2) Multistage processing pipeline We implemented a response-generation pipeline using multiple LLMs (including GPT-5, GPT-4.1, GPT-4.1 mini)) via an API to process free-text user inputs. The input analysis stage includes (i) an emotion-recognition module that quantitatively estimates multiple emotional states (i.e., anxiety, sadness, frustration, guilt, and hopelessness) with probability scores and (ii) a FIGURE 1 This ﬁgure shows conceptual model of the challenges families face when implementing family-based treatment (FBT) at home and the potential supportive role of an FBT-agent."
-      },
-      {
-        "page": 3,
-        "text": "Recent advances in generative AI, particularly in large language models (LLMs), have drawn increasing attention for their potential use in health information delivery and selfmanagement support through conversational agents (19). Furthermore, the use of tools, such as ChatGPT, by the general public to seek health information is increasing (20). However, LLMs with relatively limited domain-speciﬁc knowledge may produce outputs that include unsupported content (hallucinations) or advice that conﬂates multiple therapeutic frameworks."
       }
     ],
     "collaboration": [],
@@ -6247,10 +5859,6 @@
       {
         "page": 4,
         "text": "An escalation mechanism is triggered if a hospitalization inquiry is detected or if urgency is suggested, and then the system promptly instructs users to contact their physicians."
-      },
-      {
-        "page": 5,
-        "text": "Responses judged clinically inappropriate were further categorized by issue type (knowledge deﬁcit, deviation from FBT principles, or insufﬁcient escalation). Findings from both appropriate and inappropriate responses were used to reﬁne the system through knowledge base updates and prompt adjustments."
       }
     ],
     "safety_privacy": [
@@ -6344,21 +5952,13 @@
       {
         "page": 1,
         "text": "The system, built on the AutoGen multi-agent framework for large language models (AutoGen), grounds agent interactions in the fact commons to ensure clinical plausibility and mitigate misinformation. We designed a hybrid evaluation combining expert clinical assessment, automated linguistic analysis, and operational performance dynamics auditing."
-      },
-      {
-        "page": 7,
-        "text": "All agents were instantiated using the GPT-4o model accessed via API. We selected GPT-4o as a representative frontier LLM based on three practical criteria: strong published performance on complex language tasks, native support for tool/function calling required by our multi-agent design, and a cost profile compatible with running 100+ end-to-end simulations."
       }
     ],
     "memory": [],
     "tools": [
       {
-        "page": 3,
-        "text": "Sim911 is closer in spirit, using an LLM caller to train human dispatchers through RAG-supported, context-controlled simulations with validation loops; however, it remains a human-in-the-loop training tool [25]. By contrast, our core novelty is a fully autonomous, multi-agent framework in which both caller and dispatcher roles are instantiated as LLM-based agents and constrained at every turn by the dispatch taxonomy and fact commons."
-      },
-      {
         "page": 7,
-        "text": "All agents were instantiated using the GPT-4o model accessed via API. We selected GPT-4o as a representative frontier LLM based on three practical criteria: strong published performance on complex language tasks, native support for tool/function calling required by our multi-agent design, and a cost profile compatible with running 100+ end-to-end simulations."
+        "text": "We selected GPT-4o as a representative frontier LLM based on three practical criteria: strong published performance on complex language tasks, native support for tool/function calling required by our multi-agent design, and a cost profile compatible with running 100+ end-to-end simulations."
       }
     ],
     "collaboration": [
@@ -6371,24 +5971,11 @@
         "text": "Similarly, agent-based LLM systems have been proposed to support emergency department workflows through role-specific reasoning agents, such as triage nurses, physicians, and documentation assistants, collaboratively processing patient data in real time [27]. These architectures exemplify the potential for multi-agent LLM systems to augment human operators without replacing clinical judgment, particularly when embedded within humanin-the-loop frameworks."
       }
     ],
-    "human_oversight": [
-      {
-        "page": 3,
-        "text": "Sim911 is closer in spirit, using an LLM caller to train human dispatchers through RAG-supported, context-controlled simulations with validation loops; however, it remains a human-in-the-loop training tool [25]. By contrast, our core novelty is a fully autonomous, multi-agent framework in which both caller and dispatcher roles are instantiated as LLM-based agents and constrained at every turn by the dispatch taxonomy and fact commons."
-      },
-      {
-        "page": 7,
-        "text": "In addition, the system supports multi-agent escalation and external tool integration. Each CC protocol is annotated with potential auxiliary resources, such as the EMDPRS or external agencies (e.g., police, fire services)."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [
       {
         "page": 17,
         "text": "Fifth, although we implemented several hallucination mitigation strategies—including grounding in a shared clinical knowledge base, strict prompting constraints, and scenario exclusion rules—we did not quantitatively measure hallucination rates or compare the constrained system against unconstrained LLM baselines. As a result, our claims about reduced hallucination risk are based on qualitative review and expert judgment in a sandboxed setting, and future work should include formal, quantitative evaluation of hallucination frequency and impact in both simulated and real-world data."
-      },
-      {
-        "page": 17,
-        "text": "Finally, we will expand the “Lack of Information” fallback from a safety constraint into an explicit object of study. In real calls, incomplete or unclear information is often resolved through conversational repair and incremental meaning-making (e.g., targeted clarification, rephrasing, confirmation checks, and landmark-based grounding)."
       }
     ],
     "efficiency": [
@@ -6487,23 +6074,15 @@
     "adaptation": [],
     "planning": [
       {
-        "page": 21,
-        "text": "Inter-agent agreement was high, with full concordance (identical selected answers from both agents) observed in 27 of 30 questions (90.0%). Among the 29 correctly answered questions, full inter-agent agreement was achieved in 27 cases (93.1%), indicating that consensus between architecturally distinct models was strongly predictive of correct responses."
-      },
-      {
-        "page": 21,
-        "text": "Partial agreement (agents selected different answers) was observed in 3 questions (10.0%), including the single incorrectly answered question where the consensus arbitration module selected the incorrect option despite conflicting agent recommendations."
+        "page": 3,
+        "text": "The neuro-symbolic system employs a multi-agent framework orchestrated via LangGraph to coordinate multiple base LLMs and incorporates a structured symbolic knowledge base that encodes the complete TG18 diagnostic criteria, severity grading system, and management algorithms."
       }
     ],
     "memory": [],
     "tools": [
       {
-        "page": 25,
-        "text": "The multi-agent architecture of our system aligns with the emerging trend of agentic AI in healthcare. Recent research has highlighted that agentic artificial intelligence systems characterized by autonomy, adaptability, and scalability are transforming healthcare applications by enhancing diagnostics, clinical decision support, and treatment planning."
-      },
-      {
-        "page": 30,
-        "text": "In accordance with journal guidelines and principles of transparency, we disclose that artificial intelligence tools (Claude, Anthropic) were used to assist with language editing and manuscript preparation. All AI-generated content was critically reviewed, verified, and revised by the authors, who take full responsibility for the accuracy and integrity of the final manuscript."
+        "page": 28,
+        "text": "The current prototype operates through cloud-based API endpoints (Google Cloud and OpenAI API), which introduces additional data sovereignty and third-party processing considerations that must be addressed through Business Associate Agreements (BAAs) and Data Processing Agreements (DPAs) in compliance with applicable regulations."
       }
     ],
     "collaboration": [
@@ -6518,19 +6097,11 @@
     ],
     "human_oversight": [
       {
-        "page": 6,
-        "text": "Clinical findings, laboratory thresholds, severity grades, and management decisions are represented as interconnected nodes, while directed edges represent diagnostic implications, severity escalation pathways, and treatment algorithms. This graph structure enables efficient traversal of clinical decision pathways and supports rule-based inference that mirrors established diagnostic reasoning patterns."
-      },
-      {
         "page": 23,
         "text": "This distinction suggests that neurosymbolic systems may be particularly valuable for ensuring complete guideline application and reducing errors of omission, while human oversight remains important for clinical scenarios involving nuanced risk-benefit assessments that fall outside explicitly encoded algorithmic pathways."
       }
     ],
     "safety_privacy": [
-      {
-        "page": 25,
-        "text": "Recent research has shown that leading medical LLMs demonstrate hallucination rates between 15% and 40% when performing clinical tasks [16]. Omar et al. reported that LLMs can elaborate on fabricated clinical details in 50–82% of cases when exposed to adversarial prompts, highlighting their vulnerability to generating misleading medical content [8]."
-      },
       {
         "page": 28,
         "text": "While the present study utilized hypothetical clinical vignettes without real patient data, future clinical deployment of the NS-LLM system would necessitate comprehensive data protection measures. These should include end-to-end data encryption (e.g., AES-256) for data in transit and at rest, compliance with international privacy regulations including the Health Insurance Portability and Accountability Act (HIPAA) and the General Data Protection Regulation (GDPR), implementation of de-identification and pseudonymization protocols for clinical data processing, role-based access control mechanisms, comprehensive audit logging of all system interactions with patient data, and institutional data governance frameworks with regular security assessments."
@@ -6625,10 +6196,6 @@
       {
         "page": 2,
         "text": "Inspired by the ReAct framework (Reason and Act) [20] and advances in multi-­agent systems (Table 1) [21], we propose a LLM workflow that decomposes DILI evaluation into a set of simpler subtasks. This method limits the breadth of external knowledge to reduce the cognitive load on the LLMs."
-      },
-      {
-        "page": 10,
-        "text": "This underlines the importance of striking an optimal balance in the number of agents and careful design to ensure coherent communication. In future iterations of the multi-­agent system, more safeguards should be implemented to ensure consistency and alignment across agents. A key limitation of our study was the small sample size of only 22 cases of suspected DILI included in our final evaluation of DILIConsult."
       }
     ],
     "memory": [],
@@ -6636,10 +6203,6 @@
       {
         "page": 5,
         "text": "To enhance the utility of DILIConsult outputs for clinical practice, LLM responses were formatted according to the SBAR (Situation, Background, Assessment, Recommendation) framework, a widely recognized tool that promotes clear and consistent communication [25, 26]. The Drug Analysis Agent was developed through stepwise evaluations of GPT-­4's ability to perform three core tasks: (i) identify DILI characteristics from a patient's raw data, (ii) identify DILI characteristics from LiverTox descriptions, and (iii) FIGURE 3 | Potential DILIConsult Architecture."
-      },
-      {
-        "page": 10,
-        "text": "5 | Conclusion We introduced DILIConsult, a novel LLM-­based tool for DILI evaluation which demonstrated some promise in knowledge recall and generating interpretable outputs. Previous works have explored the use of conventional natural language processing (e.g., Word2Vec, BERT) or machine learning methods (e.g., random forest) to summarize literature and classify potential DILI [40–42]."
       }
     ],
     "collaboration": [
@@ -6992,10 +6555,6 @@
     ],
     "planning": [
       {
-        "page": 4,
-        "text": "ML Result Explainer Agents Each ModelDoctorAgent represents a selected machine learning model 𝑀& (e.g., ML models selected in this study were CatBoost and GRU, j = 1 or 2). It generates AKI risk scores, identifies top predictive features, and uses LLMs to explain the prediction results in a clinical context."
-      },
-      {
         "page": 9,
         "text": "The ModelDoctorAgents provide structured explanations with confidence scores and key features; MedReviewAgent mimics physician-style reasoning based on EHR narratives; MedRAGAgent verifies explanations against clinical guidelines and literature; and MedExpertAgent synthesizes all outputs into a coherent, traceable decision report. This mirrors the procedure of multidisciplinary discussions in clinical practice, helping clinicians better understand and trust the model’s recommendations."
       }
@@ -7059,10 +6618,6 @@
       {
         "page": 2,
         "text": "It first orchestrates the agent servers to retrieve relevant evidence and references from external data sources, tailored to the patient’s information. The host then synthesizes this evidence to generate preliminary diagnostic hypotheses, followed by a self-reflection phase in which it conducts additional searches to rigorously validate or refute these hypotheses."
-      },
-      {
-        "page": 3,
-        "text": "Central host Decision-making Memory bank Agent orchestration LLM-powered Websites External data source Case bank Literatures Guidelines Knowledge base Genetic resources Phenotype analyser Genotype analyser Agent servers Phenotype extractor Disease normalizer Case searcher Knowledge searcher DeepRare Agentic system Central host Memory bank Process output Temporal knowledge base Small size model parameters LLMs Clinical reasoning engine Communication assistant Decision maker Agent servers Phenotype extractor Phenotype analyser Disease normalizer Genotype analyser Genetic variant analysing tools LLM reasoning Case searcher Similar cases Rare disease knowledge Knowledge searcher Literature Clinical guidelines External data sources Rare disease case collections Public case data In-house case data Genetic and genomic resources Gene variant databases Analysis tools Medical knowledge documents Medical literature Rare disease knowledge sources General knowledge sources Web data Search enginees b Fig."
       }
     ],
     "data_access": [
@@ -7101,12 +6656,8 @@
     ],
     "external_validation": [
       {
-        "page": 4,
-        "text": "HPO-wise analysis across dataset Figure 1c presents a comparison of HPO-wise diagnosis of average Recall@1 across all benchmarks (except for Xinhua Hospital due to privacy issues)."
-      },
-      {
-        "page": 4,
-        "text": "HPO-wise analysis across specialties In addition to analysing HPO-wise diagnostic performance across datasets, we also present results across different medical specialties, highlighting the system’s broad understanding of diverse medical knowledge."
+        "page": 23,
+        "text": "The Hunan dataset (n=162) serves as an independent external validation cohort to assess model generalizability across different clinical settings and patient populations."
       }
     ],
     "model_details": [],
@@ -7117,10 +6668,6 @@
       }
     ],
     "adaptation": [
-      {
-        "page": 10,
-        "text": "Few-shot learning for phenotype-driven diagnosis of patients with rare genetic diseases. NPJ Digit. Med. 8, 380 (2025). 43. Ronicke, S. et al."
-      },
       {
         "page": 13,
         "text": "• Zero-shot LLM inference: we also use LLMs to perform zero-shot preliminary reasoning. Given the extensive knowledge base acquired during LLM training, these models can often suggest candidate diagnoses that conventional diagnostic tools might overlook."
@@ -7159,10 +6706,6 @@
     ],
     "human_oversight": [],
     "safety_privacy": [
-      {
-        "page": 4,
-        "text": "HPO-wise analysis across dataset Figure 1c presents a comparison of HPO-wise diagnosis of average Recall@1 across all benchmarks (except for Xinhua Hospital due to privacy issues). Our proposed DeepRare clearly demonstrates superior performance across all method categories, achieving 57.18% top-1 diagnosis recall, and significantly outperforming the second-best method, Claude-3.7-Sonnet-thinking (33.39%)."
-      },
       {
         "page": 4,
         "text": "Similarly, because of privacy concerns regarding the in-house cases, we evaluate only those methods that do not require uploading cases through online LLM APIs."
@@ -7244,22 +6787,8 @@
         "text": "Speciﬁcally, we assess the performance of Manus and OpenManus (both baseline and medically tailored versions) against state-of-the-art zero-shot LLMs, including GPT-4.1, Qwen-3, Gemma-3, MedGemma, and Llama-4. The evaluation spans three distinct healthcarefocused benchmarks: AgentClinic (simulated stepwise doctor-patient dialogs), MedAgentsBench (knowledge-intensive question answering), and Humanity’s Last Exam (HLE) (textual and multimodal medical questions)."
       }
     ],
-    "planning": [
-      {
-        "page": 5,
-        "text": "In summary, initial agent systems exhibited signiﬁcant complexity due to diverse tool and action usage. Task-speciﬁc prompt engineering successfully streamlines workﬂows, reducing complexity by encouraging more targeted and consistent tool utilization."
-      },
-      {
-        "page": 10,
-        "text": "Workﬂow complexity (AgentClinic) was assessed by modeling each tool call or action as a node in a ﬂowchart and computing mean and maximum path length, average node degree, and cyclomatic complexity (E −N + 2P, where E is edges, N is nodes, and P is connected components) to quantify search depth and branching."
-      }
-    ],
-    "memory": [
-      {
-        "page": 2,
-        "text": "In contrast, agentic AI systemsrepresentintelligent architectures where multiple specialized agents collaborate through structured communication, shared memory, and dynamic role assignment to achieve complex, high-level objectives13. In contemporary implementations, LLMs serve as the core reasoning and perception engines, enabling these systems to plan, act, and adapt across tasks13,14."
-      }
-    ],
+    "planning": [],
+    "memory": [],
     "tools": [
       {
         "page": 3,
@@ -7271,10 +6800,6 @@
       }
     ],
     "collaboration": [
-      {
-        "page": 2,
-        "text": "In contrast, agentic AI systemsrepresentintelligent architectures where multiple specialized agents collaborate through structured communication, shared memory, and dynamic role assignment to achieve complex, high-level objectives13. In contemporary implementations, LLMs serve as the core reasoning and perception engines, enabling these systems to plan, act, and adapt across tasks13,14."
-      },
       {
         "page": 9,
         "text": "Similarly, our task-speciﬁc customization signiﬁcantly reduced workﬂow complexity, enhancing clarity and diagnostic performance, demonstratingthe importance of well-deﬁned agentrolesand structured prompting. Nevertheless, the multimodal performance of agent systems did not consistently improve over baseline models."
@@ -7366,10 +6891,6 @@
     ],
     "memory": [
       {
-        "page": 4,
-        "text": "In contrast to classical systems that often require manual updates for any behavior change, MarIA’s capabilities can be adjusted or expanded through prompt modiﬁcations, allowing it to scale to Table 1 Comparison of classical chatbots and LLM-based agents (as exempliﬁed by MarIA) Feature Classical chatbots LLM-based agents (MarIA) Dialogue ﬂexibility Limited to predeﬁned rules and ﬂows; responses follow scripted decision trees Capable of open-ended, dynamic conversations; adapts to user phrasing and dialogue shifts Context awareness Maintains only basic session memory; poor at handling long or complex context Retains multi-turn context and integrates structured patient data for personalized responses Personalization Minimal—often based on manually deﬁned variables or tags High—uses user proﬁle data and conversation history to tailor tone, content, and timing Empathy and tone adaptation Often ﬂat or robotic; lacks nuance in emotional expression Adapts tone empathetically to user emotion or topic, based on engineered prompt instructions Proactivity Reactive only—responds when user initiates Proactive—MarIA can initiate conversations,checkonusers,or follow up Multi-agent coordination Not applicable; single static bot persona MarIA uses a modular, multiagent architectu"
-      },
-      {
         "page": 6,
         "text": "[48] Talk2Care is a voice assistant to collect health information of older patients and a dashboard to show them to providers Uses Alexa skill prompts and conversation history to handle unexpected pauses, so that users could have continuous conversations after pauses Usability evaluation conducted with 10 patients across two predeﬁned, near real-world scenarios."
       }
@@ -7385,10 +6906,6 @@
       }
     ],
     "collaboration": [
-      {
-        "page": 4,
-        "text": "In contrast to classical systems that often require manual updates for any behavior change, MarIA’s capabilities can be adjusted or expanded through prompt modiﬁcations, allowing it to scale to Table 1 Comparison of classical chatbots and LLM-based agents (as exempliﬁed by MarIA) Feature Classical chatbots LLM-based agents (MarIA) Dialogue ﬂexibility Limited to predeﬁned rules and ﬂows; responses follow scripted decision trees Capable of open-ended, dynamic conversations; adapts to user phrasing and dialogue shifts Context awareness Maintains only basic session memory; poor at handling long or complex context Retains multi-turn context and integrates structured patient data for personalized responses Personalization Minimal—often based on manually deﬁned variables or tags High—uses user proﬁle data and conversation history to tailor tone, content, and timing Empathy and tone adaptation Often ﬂat or robotic; lacks nuance in emotional expression Adapts tone empathetically to user emotion or topic, based on engineered prompt instructions Proactivity Reactive only—responds when user initiates Proactive—MarIA can initiate conversations,checkonusers,or follow up Multi-agent coordination Not applicable; single static bot persona MarIA uses a modular, multiagent architecture, allowing di"
-      },
       {
         "page": 4,
         "text": "More importantly, MarIA’s multi-agent architecture allows it to go beyond reactive responses—enabling proactive behaviors such as initiating check-ins, adapting dialogue roles, and offering timely interventions based on user context."
@@ -7530,10 +7047,6 @@
       {
         "page": 2,
         "text": "The system iteratively reﬁnes itself through transparent agent interactions while maintaining auditability and clinical relevance. We compare this fully autonomous workﬂow to expert-guided optimization strategies, demonstrating that agentic AI can match, and in some dimensions exceed, human-crafted prompts."
-      },
-      {
-        "page": 2,
-        "text": "We measured token usage and execution time across all agents and iterations within the agentic workﬂow on the prompt reﬁnement dataset. As shown in Supplementary Table 7, token consumption and runtime varied substantially by agent role and iteration stage."
       }
     ],
     "memory": [],
@@ -7618,10 +7131,6 @@
         "text": "This module employs selfconsistency voting, dual-model cross-validation, and a non-LLM vector similarity failsafe mechanism to rigorously evaluate the suﬃciency of the context (36). If the context is deemed insuﬃcient, the agent activates a deterministic strategy optimizer."
       },
       {
-        "page": 8,
-        "text": "The evaluation employs a dual-model cross-validation mechanism, wherein the primary and secondary models each conduct 3 independent self-consistency votes. Each model forms a preliminary decision (“Suﬃcient” or “Insuﬃcient”) via majority vote and computes an internal consistency score, as shown in Equation 6: Cinternal = max(Nsuﬃcient, Ninsuﬃcient) Ntotal (6) Concurrently, the system calculates a series of external, objective metrics, including coverage, the number of retrieved nodes, information density, the average number of attributes per node, and the critical metric of semantic relevance."
-      },
-      {
         "page": 11,
         "text": "The use of self-consistency voting and dual-model cross-validation provides a highly reliable mechanism for evaluating information suﬃciency. A deterministic strategy optimizer ensures that iterative reﬁnement is stable, fast, and controllable, avoiding the unpredictability of LLM-based query rewriting."
       }
@@ -7655,12 +7164,8 @@
     ],
     "adaptation": [
       {
-        "page": 8,
-        "text": "For causal/multi-hop queries that require deep exploration along speciﬁc relation chains, the system automatically selects Depth-First Search (DFS) and sets a greater depth (e.g., k = 3 or k = 4)."
-      },
-      {
-        "page": 13,
-        "text": "towards agentic graphrag framework via end-to-end reinforcement learning. arXiv Preprint arXiv:250721892. (2025). doi: 10.48550/arXiv.2507.21892 25. Gao Y, Li R, Croxford E, Caskey J, Patterson BW, Churpek M, et al."
+        "page": 9,
+        "text": "Through sophisticated prompt engineering, the model is guided to use inline citations directly, clearly attributing the source of each piece of information."
       }
     ],
     "planning": [
@@ -7685,10 +7190,6 @@
       }
     ],
     "collaboration": [
-      {
-        "page": 11,
-        "text": "Second, to overcome the static nature of the KG, we will evolve the architecture into a multi-agent collaborative system. This will involve introducing specialized agents capable of collaboratively retrieving and integrating information from other external sources, such as the latest medical literature and clinical trial databases, to address the limitations of a single knowledge graph."
-      },
       {
         "page": 12,
         "text": "Advances and challenges in foundation agents: from brain-inspired intelligence to evolutionary, collaborative, and safe systems. arXiv Preprint arXiv:250401990. (2025). doi: 10.48550/arXiv.2504.01990 17. Soman K, Rose PW, Morris JH, Akbas RE, Smith B, Peetoom B, et al."
@@ -7795,12 +7296,7 @@
         "text": "Specifically, we apply BioALBERT fine-tuned on hepatology-specific corpora (∼250 guideline and literature documents) to identify key clinical entities such as diseases, procedures, drugs, imaging findings, biomarkers, and prognostic factors."
       }
     ],
-    "planning": [
-      {
-        "page": 3,
-        "text": "The increasing adoption of combination therapies, such as TACE with immune checkpoint inhibitors or targeted agents, further complicates treatment selection due to the absence of standardized guidelines and consistent clinical evidence. This complexity is exacerbated in resource-limited settings, where access to advanced imaging, molecular profiling, and comprehensive pathology services is limited, and clinical expertise varies widely.9–11 Developing an adaptive decision-making framework that integrates clinical, radiological, and pathological information to generate personalized treatment recommendations remains a critical unmet need in HCC management."
-      }
-    ],
+    "planning": [],
     "memory": [],
     "tools": [
       {
@@ -7814,10 +7310,6 @@
     ],
     "collaboration": [],
     "human_oversight": [
-      {
-        "page": 3,
-        "text": "The incidence of HCC continues to rise worldwide, driven by increasing prevalence of risk factors such as chronic viral hepatitis infection, alcohol consumption, and non-alcoholic fatty liver disease (NAFLD).4 This escalating burden underscores the urgent necessity for more effective, individualized strategies to facilitate early detection, accurate staging, and optimized therapeutic decision-making in clinical practice."
-      },
       {
         "page": 12,
         "text": "This framework enhances transparency, reduces hallucination risk, and supports clinician review by directly linking model outputs to verifiable, source-based reasoning. Prompt robustness and ablation analysis We conducted a controlled prompt robustness experiment to evaluate the stability of the LLM-Agent under prompt variation."
@@ -7901,34 +7393,16 @@
         "text": "These values were selected to balance stability (comparability across systems) and output diversity. The same settings were applied to general-purpose LLMs, the RAG system (Myelo), and the agentic workflow (HopeAI) at the response-generation step."
       }
     ],
-    "adaptation": [
-      {
-        "page": 2,
-        "text": "However, these guidelines may still lag behind the most current evidence due to the rapid emergence of new therapies in oncology (Flora et al., 2023; Kraeber-Bodéré et al., 2023). For example, patients with relapsed or refractory multiple myeloma now have access to several approved therapeutic options - such as CAR-T cells, bispecific antibodies, and novel agent combination regimens (Munshi et al., 2021; Parrondo et al., 2024; Sheykhhasan et al., 2024) - which have led to significant improvements in outcomes (Turesson et al., 2010)."
-      },
-      {
-        "page": 12,
-        "text": "10.1016/j.annonc.2020.11.014 Flora, D. R., Byrd, R., Platt, D., Hlavacek, P., Goldman, E. H., Cappelleri, J. C., et al. (2023). Multiple myeloma treatment-related decision-making and preferences of patients and care partners in the United States."
-      }
-    ],
+    "adaptation": [],
     "planning": [],
     "memory": [],
     "tools": [
       {
         "page": 1,
         "text": "The agentic workflow system extended the RAG approach by implementing multi-step reasoning and coordinating with multiple tools and external systems for complex task execution. Three independent hematologist-oncologists evaluated the LLMgenerated responses using standardized scoring criteria developed specifically for this study."
-      },
-      {
-        "page": 3,
-        "text": "Beyond retrieving external data, agents coordinate with multiple tools, APIs, or external systems to complete complex tasks. One Agent was included in this study: HopeAI employs an agentic workflow to extract, curate, and standardize clinical evidence from both primary and secondary clinical trial publications."
       }
     ],
-    "collaboration": [
-      {
-        "page": 3,
-        "text": "Beyond retrieving external data, agents coordinate with multiple tools, APIs, or external systems to complete complex tasks. One Agent was included in this study: HopeAI employs an agentic workflow to extract, curate, and standardize clinical evidence from both primary and secondary clinical trial publications."
-      }
-    ],
+    "collaboration": [],
     "human_oversight": [],
     "safety_privacy": [
       {
@@ -8026,10 +7500,6 @@
       }
     ],
     "memory": [
-      {
-        "page": 3,
-        "text": "In addition, for each note, we also generated a simulated conversation history between an educator agent and a patient agent. We define this conversation dataset as ConvS, We used ConvS to supervise fine-tune NoteAid-Chatbot and then we deployed reinforcement learning based on how well the model achieved the comprehension scores on QS."
-      },
       {
         "page": 7,
         "text": "Based on the conversation history between the patient agent and our chatbot, GPT-4o-mini will evaluate the conversational strategy scores. We found that the model’s response has little discrepancy with expert annotators (Appendix F)."
@@ -8137,16 +7607,7 @@
         "text": "MedDialog-EN is an extensive collection of real-life anonymized medical consultations between patients and physicians. It covers a wide range of medical inquiries and responses, demonstrating a doctor’s approach to various health problems."
       }
     ],
-    "external_validation": [
-      {
-        "page": 7,
-        "text": "LLM-Based Summarization and Evaluation Comparative Performance of Llama-2-70B and Mistral-7B Across Datasets Our first experiment focused on comparing the summarization quality of Llama-2-70B and Mistral-7B across multiple medical summarization datasets."
-      },
-      {
-        "page": 13,
-        "text": "Our findings reveal variable ARs between GPT-4 and medical experts across datasets, reflecting both the inherent subjectivity of summary evaluation and the diversity of expert perspectives. Rather than indicating a failure of the evaluation system, this variation demonstrates that qualitative assessments of summary lack a single “ground truth” even among human experts."
-      }
-    ],
+    "external_validation": [],
     "model_details": [],
     "model_rationale": [
       {
@@ -8160,12 +7621,12 @@
     ],
     "adaptation": [
       {
-        "page": 14,
-        "text": "Enhancing summary quality through domain-specific fine-tuning, retrieval-augmented generation, hybrid human-AI workflows, or leveraging our evaluation system as a reward signal for reinforcement learning approaches to automatically improve the quality of summaries presents important directions for future research."
+        "page": 4,
+        "text": "We do not fine-tune any of the LLMs on the selected datasets."
       },
       {
-        "page": 14,
-        "text": "Enhancing summary quality through domainspecific fine-tuning, retrieval-augmented generation (RAG), hybrid human-AI workflows, or leveraging our evaluation system as a reward signal for reinforcement learning approaches to automatically improve the quality of summaries presents important directions for future research. Second, we evaluated a limited set of LLMs."
+        "page": 1,
+        "text": "The enhanced guidance in prompt design (prompt-enhanced guidance) improved GPT-4's alignment with expert evaluations compared with a baseline prompt, highlighting the importance of effective prompt engineering in auto-evaluation of summarization tasks."
       }
     ],
     "planning": [],
@@ -8174,10 +7635,6 @@
       {
         "page": 14,
         "text": "judgment, making it potentially valuable as a complementary evaluation tool rather than a replacement for human expertise. However, in real-world clinical use, false positives (selecting hallucinated or inaccurate summaries) can mislead decision-making and compromise patient safety. False negatives (failing to identify clinically useful summaries) may result in missed insights or delayed responses."
-      },
-      {
-        "page": 17,
-        "text": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work, first published in JMIR AI, is properly cited. The complete bibliographic information, a link to the original publication on https://www.ai.jmir.org/, as well as this copyright and license information must be included."
       }
     ],
     "collaboration": [],
@@ -8301,19 +7758,11 @@
     "memory": [],
     "tools": [
       {
-        "page": 3,
-        "text": "Recent advances in LLM-based agentic systems, including multi-agent collaboration frameworks and tool-augmented reasoning models, offer a promising approach for decomposing complex tasks into specialized cognitive functions that mimic clinical experts’ structured problem-solving approach [14,15]."
-      },
-      {
-        "page": 3,
-        "text": "[19] showed that equipping LLMs with specialized medical calculation tools (an agentic approach) reduced calculation errors by >10 × compared to un-augmented models. With multi-agent systems like Med-Chain, demonstrating significant improvements over single-agent models [20]."
+        "page": 5,
+        "text": "While the file-based storage preserves all retrieved information, the agent works within model context limitations by accessing stored knowledge incrementally via a ReadFile tool, processing information in manageable chunks while maintaining reasoning coherence."
       }
     ],
     "collaboration": [
-      {
-        "page": 3,
-        "text": "Recent advances in LLM-based agentic systems, including multi-agent collaboration frameworks and tool-augmented reasoning models, offer a promising approach for decomposing complex tasks into specialized cognitive functions that mimic clinical experts’ structured problem-solving approach [14,15]."
-      },
       {
         "page": 10,
         "text": "This consistent cross-specialty performance suggests that the multi-agent architecture effectively overcomes the domain knowledge limitations inherent in the base model (Fig 3c). Box 1. Step-by-step analysis of multi-agent framework performance on a complex clinical question."
@@ -8420,12 +7869,7 @@
         "text": "In both cases, we manually drafted an initial system message for each agent and reﬁned it iteratively based on a beta set of reviews. The ﬁnal descriptions and system messages for each agent are presented in Table 7. All the multi-agent frameworks were built using Microsoft’s AutoGen implementationwiththeMagenticOneGroupChatsetup27.Theparticipants in the group chat were assigned as one of the two groups of agentic personas outlined previously."
       }
     ],
-    "memory": [
-      {
-        "page": 11,
-        "text": "Code availability The repository at https://git.doit.wisc.edu/smph-public/dom/uw-icu-datascience-lab-public/pdsqi-9/ includes notebooks, prompt templates, and scripts for implementing automated evaluations using the PDSQI-9 instrument with an LLM-as-a-Judge. These resources support workﬂows for local and cloud-based models, multi-model evaluations, and training customized judges, following the evaluation methods described in this article."
-      }
-    ],
+    "memory": [],
     "tools": [],
     "collaboration": [
       {
@@ -8664,10 +8108,6 @@
     ],
     "planning": [
       {
-        "page": 4,
-        "text": "This agent encouraged self-reflection and demonstrated high levels of compassion, curiosity, and affirmation. Its tone was plainspoken, easygoing, and patient, kindly taking direction from the user."
-      },
-      {
         "page": 6,
         "text": "For the optional tactics, the agent dynamically adapted its offerings based on user responses and perceived acceptability and effectiveness of the previously deployed tactics."
       }
@@ -8770,10 +8210,6 @@
     ],
     "planning": [
       {
-        "page": 2,
-        "text": "Large language models (LLMs) trained on large amounts of text have shown strong textprocessing capabilities.18 In CDS, LLMs have been successfully used to critique alert criteria and summarize user comments on alerts.19,20 Multiagent systems consist of intelligent agents that collaborate to solve complex problems, and the capabilities of LLM agents are enhanced through iterative feedback and teamwork.21,22 They have demonstrated good performance in health monitoring and privacy-preserving clinical data sharing.21,23,24 This study aimed to develop and evaluate an LLM-powered multiagent system aligned with expert preferences to improve the accuracy, relevance, and efficiency of order set optimization in CDS."
-      },
-      {
         "page": 3,
         "text": "We implemented the multiagent conversation framework using an open-source tool (AutoGen; Microsoft).27 To optimize both the prompts and the agent interactions, we developed a refinement process using 45 VUMC order sets that were manually altered. For each set, we made controlled modifications—removing 1 correct medication and adding 1 unrelated medication—to create a reference standard with 2 expected suggestions."
       }
@@ -8793,10 +8229,6 @@
       {
         "page": 2,
         "text": "Instead, we used prompt engineering, where each agent was given a specific role and a detailed set of instructions. The agent interactions were designed as a structured sequential conversation facilitated by a manager agent."
-      },
-      {
-        "page": 2,
-        "text": "Large language models (LLMs) trained on large amounts of text have shown strong textprocessing capabilities.18 In CDS, LLMs have been successfully used to critique alert criteria and summarize user comments on alerts.19,20 Multiagent systems consist of intelligent agents that collaborate to solve complex problems, and the capabilities of LLM agents are enhanced through iterative feedback and teamwork.21,22 They have demonstrated good performance in health monitoring and privacy-preserving clinical data sharing.21,23,24 This study aimed to develop and evaluate an LLM-powered multiagent system aligned with expert preferences to improve the accuracy, relevance, and efficiency of order set optimization in CDS."
       }
     ],
     "human_oversight": [
@@ -8806,10 +8238,6 @@
       }
     ],
     "safety_privacy": [
-      {
-        "page": 2,
-        "text": "Large language models (LLMs) trained on large amounts of text have shown strong textprocessing capabilities.18 In CDS, LLMs have been successfully used to critique alert criteria and summarize user comments on alerts.19,20 Multiagent systems consist of intelligent agents that collaborate to solve complex problems, and the capabilities of LLM agents are enhanced through iterative feedback and teamwork.21,22 They have demonstrated good performance in health monitoring and privacy-preserving clinical data sharing.21,23,24 This study aimed to develop and evaluate an LLM-powered multiagent system aligned with expert preferences to improve the accuracy, relevance, and efficiency of order set optimization in CDS."
-      },
       {
         "page": 10,
         "text": "A multi-agent system to support evidence based medicine and clinical decision making via data sharing and data privacy. Decis Support Syst. 2016;88:51-66. doi:10.1016/j.dss. 2016.05.008 24. Wang Z, Mao S, Wu W, Ge T, Wei F, Ji H. Unleashing the emergent cognitive synergy in large language models: a task-solving agent through multi-persona self-collaboration."
@@ -8901,10 +8329,6 @@
     ],
     "collaboration": [
       {
-        "page": 5,
-        "text": "Augmented Training Data To demonstrate the generalizability of our proposed framework, we further incorporate our generated conversation between the learner agent and the specialists as part of the training data for the supervised model EKAID. Speciﬁcally, instead of only considering the difference question as the text input, we also input the conversation chatlog for the training and test samples."
-      },
-      {
         "page": 6,
         "text": "In these scenarios, the zero-shot answer from the learner agent is often more relevant, since the supervised few-shot answer may default to more general response patterns due to limited exposure to such uncommon cases. Given this analysis, the LLM learner agent is undoubtedly an integral component of our proposed framework."
       }
@@ -8947,10 +8371,6 @@
       {
         "page": 6,
         "text": "Cohort design To construct the study cohort, we adopted a case-control design prioritizing diagnosticspeciﬁcitytocapturebiologicallyhomogeneousADcasessuitable for identifying early predictive markers."
-      },
-      {
-        "page": 6,
-        "text": "In future work, we plan to include additional data sources to capture this group and improve our predictive models. Third, we deﬁned the diagnosis date using the ﬁrst recorded ADrelated ICDcode and included a −1 daypredictionwindow, consistent with prior studies12."
       }
     ],
     "data_access": [
@@ -9037,12 +8457,7 @@
         "text": "As shown in Table 6, the zero-shot baseline (no agent roles) performed poorly, particularly in identifying AD cases (Fscore of 0.13), resulting in the lowest accuracy (0.26). When each specialty doctor agent was individually excluded, performance dropped below that of the full CARE-AD model, indicating that all agent roles contributed positively to classiﬁcation."
       }
     ],
-    "human_oversight": [
-      {
-        "page": 8,
-        "text": "All other responses, including expressions of uncertainty or deferrals for further testing, were classiﬁed as ADpositive, aligning with the study’s goal of identifying early, pre-diagnostic risk indicators."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [
       {
         "page": 1,
@@ -9127,8 +8542,8 @@
     ],
     "adaptation": [
       {
-        "page": 9,
-        "text": "Multilingual Embeddings With Task LoRA. arXiv 2024. 23 Wang X, Wang Z, Gao X, et al. Searching for Best Practices in Retrieval-­Augmented Generation. arXiv 2024. 24 Abbas U, Ahmad MS, Alam F, et al."
+        "page": 3,
+        "text": "To evaluate the selected LLMs for Arabic PEM generation and assess our ARAG's contribution, we designed four experimental setups: (1) base LLM performance; (2) base LLM with prompt engineering; (3) ARAG without prompt engineering and (4) ARAG with prompt engineering."
       }
     ],
     "planning": [
@@ -9367,10 +8782,6 @@
       {
         "page": 2,
         "text": "In part one, we describe an exploratory analysis where evaluate the standard, consumer version of ChatGPT on 48 common clinical calculation tasks with 212 vignettes, simulating how a clinician may prompt a language model."
-      },
-      {
-        "page": 6,
-        "text": "To evaluate possible solutions, we developed a set of tools to assist in calculation and tested them with a dataset focused on the most challenging tasks from the exploratory phase. The ten calculators with the lowest accuracy were selected (Table 1), and a templated vignette generator was used to create 100 unique patient vignettes and corresponding ground truth answers for each."
       }
     ],
     "planning": [
@@ -9394,12 +8805,7 @@
         "text": "To evaluate possible solutions, we developed a set of tools to assist in calculation and tested them with a dataset focused on the most challenging tasks from the exploratory phase. The ten calculators with the lowest accuracy were selected (Table 1), and a templated vignette generator was used to create 100 unique patient vignettes and corresponding ground truth answers for each."
       }
     ],
-    "collaboration": [
-      {
-        "page": 12,
-        "text": "MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning. https://doi.org/10.48550/arXiv. 2311.10537 (2024). 36. Liao, Y., Meng, Y., Liu, H., Wang, Y. & Wang, Y."
-      }
-    ],
+    "collaboration": [],
     "human_oversight": [],
     "safety_privacy": [
       {
@@ -9449,10 +8855,6 @@
       {
         "page": 10,
         "text": "This study utilized published literature to curate the test dataset, and no actual human participants were involved. Therefore, the need for institutional approval was waived. To evaluate the clinical effectiveness of these models, two scenarios were designed for each case."
-      },
-      {
-        "page": 14,
-        "text": "evaluated the models’ responses and prepared the test dataset. X.Z. and X.C. participated in drafting the manuscript. All authors have read and approved the ﬁnal version of the manuscript. Competing interests The authors declare no competing interests."
       }
     ],
     "preprocessing": [
@@ -9493,10 +8895,6 @@
       }
     ],
     "planning": [
-      {
-        "page": 2,
-        "text": "The adoption of multi-agent framework may facilitate dynamic and interactive diagnostic processes through multi-agent conversation (MAC), where agents would discuss the same question and ﬁnally reach consensus on the output."
-      },
       {
         "page": 6,
         "text": "In MedAgents’ iterative revision process, the answer is reﬁned until all experts approve. In contrast, our framework employs a supervisor agent who determines when doctor agents have reached a sufﬁcient level of agreement."
@@ -9618,10 +9016,6 @@
       {
         "page": 3,
         "text": "• We propose EHRAgent, an LLM agent augmented with external tools and domain knowledge, to solve few-shot multi-tabular reasoning derived from EHRs with only four demonstrations; • Planning with a code interface, EHRAgent formulates a complex clinical problem-solving process as an executable code plan of action sequences, along with a code executor; • We introduce interactive coding between the LLM agent and code executor, iteratively refining plan generation and optimizing code execution by examining environmental feedback in depth; • Experiments on three EHR datasets show that EHRAgent improves the strongest baseline on multi-hop reasoning by up to 29.6% in success rate."
-      },
-      {
-        "page": 7,
-        "text": "Tool Sets.—To enable LLMs in complex operations such as calculations and information retrieval, we integrate external tools in EHRAgent during the interaction with EHRs. Our toolkit can be easily expanded with natural language tool function definitions in a plug-andplay manner. Toolset details are available in Appendix B."
       }
     ],
     "memory": [
@@ -9707,10 +9101,6 @@
       {
         "page": 3,
         "text": "As GPT-4 Turbo has a knowledge base trained up to April 2023 [29], there is potential bias stemming from the inclusion of case reports that might have been part of the LLM’s pre-training data. Hence a personal clinical scenario that was not published on the internet was included. This complex case was derived from the critical care attending’s personal experience where cognitive biases had resulted in wrong and delayed diagnosis."
-      },
-      {
-        "page": 7,
-        "text": "In addition, the inherent biases present in the LLMs, based on their pre-training data, could have influenced the diagnostic J Med Internet Res 2024 | vol. 26 | e59439 | p. 7 https://www.jmir.org/2024/1/e59439 (page number not for citation purposes) Ke et al JOURNAL OF MEDICAL INTERNET RESEARCH XSL•FO RenderX"
       }
     ],
     "preprocessing": [],
@@ -9724,8 +9114,8 @@
     ],
     "adaptation": [
       {
-        "page": 8,
-        "text": "Moreover, ethical and legal considerations regarding the use of AI in health care need continued exploration to ensure patient safety and professional accountability. Acknowledgments This study was supported by the Duke-NUS Signature Research Program funded by the Ministry of Health, Singapore."
+        "page": 3,
+        "text": "Within the system, each agent interacts based on their predefined role prompts, thereby simulating the collaborative decision-making process typically observed among health care professionals."
       }
     ],
     "planning": [
@@ -9743,10 +9133,6 @@
       {
         "page": 7,
         "text": "The increase in diagnostic accuracy demonstrates the value of multi-perspective analysis in medical diagnosis, a core feature of the multi-agent conversation environment. This is in line with previous research emphasizing the importance of collaborative decision-making in health care to mitigate individual cognitive biases [47]. The consistency of responses in the repeated scenarios further validates its reliability and potential applicability in real-world clinical settings."
-      },
-      {
-        "page": 11,
-        "text": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work, first published in the Journal of Medical Internet Research (ISSN 1438-8871), is properly cited."
       }
     ],
     "collaboration": [
@@ -9832,10 +9218,6 @@
     ],
     "model_rationale": [],
     "adaptation": [
-      {
-        "page": 4,
-        "text": "Several studies have previously attempted to improve the accuracy and completeness of LLM by including prompt engineering, fine-tuning, and ­retraining29,32. Considering the high cost of fine-tuning and retraining, this study focused instead on prompt engineering techniques."
-      },
       {
         "page": 6,
         "text": "Further research should explore whether combining fine-tuned teleology can improve completeness. Explainability is an important criterion when evaluating the current use of AI in ­medicine14,33."
@@ -9952,12 +9334,7 @@
       }
     ],
     "memory": [],
-    "tools": [
-      {
-        "page": 7,
-        "text": "Attention-based neural networks for clinical prediction modelling on 2https://physionet.org/about/licenses/physionet-credentialed-health-data-license-150 3https://physionet.org/news/post/gpt-responsible-use 4https://aka.ms/oai/additionalusecase 325"
-      }
-    ],
+    "tools": [],
     "collaboration": [
       {
         "page": 3,
@@ -10022,10 +9399,6 @@
       {
         "page": 10,
         "text": "A ¼ softmax QK> ﬃﬃﬃ d p \u0005 \u0006 ; where A is the attention weight matrix, normalized row-wise to ensure rowwise weights sum to 1. The values V are aggregated based on the attention weights to produce the fused representation Fa: Fa ¼ AV; where Fa is the updated representation of Ua, enriched with relevant information from Ub."
-      },
-      {
-        "page": 11,
-        "text": "Joint variational autoencoders for multimodal imputation and embedding. Nat. Mach. Intell. 5, 631–642 (2023). 14. Guarrasi, V. et al. A systematic review of intermediate fusion in multimodal deep learning for biomedical applications."
       }
     ],
     "external_validation": [],
@@ -10150,20 +9523,12 @@
       {
         "page": 3,
         "text": "It maps free-text eligibility criteria to a standardized semantic model and generates SQL queries compatible with clinical databases such as the OMOP Common Data Model (CDM) [19]. Subsequent versions, including Criteria2Query 2.0 [20], incorporated statistical learning and human–machine collaboration, allowing users to refine generated SQL queries."
-      },
-      {
-        "page": 4,
-        "text": "Study Approach Type Core Functionality Automation Level Limitations EliXR/EliXR-TIME [13,14] Rule-based semantic parsing Template-based EC interpretation Low Limited generalization; struggles with complex or variable expressions i2b2 [15] Graphical interface + rule logic User-driven construction of logical patient cohort queries Medium Requires clinical reasoning by user; weak temporal logic support Leaf [17] Interactive query interface Dynamic parameter-driven EHR search through UI actions Medium Lacks automated semantic parsing; insufficient for complex eligibility constraints Criteria2Query [18,20,21] Hybrid IE + GPT-4 assisted reasoning EC normalization and OMOP-compatible SQL generation Medium Manual refinement often required; execution correctness not guaranteed Text-to-SQL [25,28] Encoder–decoder neural architectures Direct natural language to SQL generation Medium Schema-sensitive; logical consistency and SQL correctness remain challenging TrialGPT [30] End-to-end LLM semantic matching Zero-shot patient–trial retrieval and ranking High No SQL grounding; results cannot be verified directly against EHR databases CriteriaMapper [31] Rule + embedding-based concept normalization EC–patient semantic alignment for cohort identification Medium No compositional reasoning or SQL sy"
       }
     ],
     "external_validation": [
       {
         "page": 1,
         "text": "These results suggest that EC2Seq2Sql can substantially reduce manual screening effort and provide a reproducible path from narrative criteria to database-level cohort identification, although broader multi-center validation and ontology-based normalization will be needed for large-scale deployment. PLOS One https://doi.org/10.1371/journal.pone.0341827 February 12, 2026 1/ 22"
-      },
-      {
-        "page": 20,
-        "text": "Future work will focus on extending to multi-center and multidisease settings, strengthening terminology normalization with SNOMED-CT/UMLS, and improving the robustness of prompt-based SQL generation so that the system can be deployed in heterogeneous clinical environments."
       }
     ],
     "model_details": [
@@ -10178,10 +9543,6 @@
     ],
     "model_rationale": [],
     "adaptation": [
-      {
-        "page": 4,
-        "text": "Study Approach Type Core Functionality Automation Level Limitations EliXR/EliXR-TIME [13,14] Rule-based semantic parsing Template-based EC interpretation Low Limited generalization; struggles with complex or variable expressions i2b2 [15] Graphical interface + rule logic User-driven construction of logical patient cohort queries Medium Requires clinical reasoning by user; weak temporal logic support Leaf [17] Interactive query interface Dynamic parameter-driven EHR search through UI actions Medium Lacks automated semantic parsing; insufficient for complex eligibility constraints Criteria2Query [18,20,21] Hybrid IE + GPT-4 assisted reasoning EC normalization and OMOP-compatible SQL generation Medium Manual refinement often required; execution correctness not guaranteed Text-to-SQL [25,28] Encoder–decoder neural architectures Direct natural language to SQL generation Medium Schema-sensitive; logical consistency and SQL correctness remain challenging TrialGPT [30] End-to-end LLM semantic matching Zero-shot patient–trial retrieval and ranking High No SQL grounding; results cannot be verified directly against EHR databases CriteriaMapper [31] Rule + embedding-based concept normalization EC–patient semantic alignment for cohort identification Medium No compositional reasoning or SQL sy"
-      },
       {
         "page": 4,
         "text": "[30] introduced an LLM-driven framework in which patient profiles and trial eligibility texts are jointly represented and ranked to retrieve candidate trials and perform (near) zero-shot patient– trial matching. While effective in semantic retrieval, it lacks structured query generation and explicit linkage to database schemas, limiting interpretability and reproducibility on real EHRs."
@@ -10203,10 +9564,6 @@
       {
         "page": 8,
         "text": "• Agents: Serving as a coordinator, it allows the language model to interact with external Application Programming Interfaces (APIs) and services, adapt to environmental changes, and facilitate more intelligent task automation."
-      },
-      {
-        "page": 21,
-        "text": "Enhancing text-to-SQL with question classification and multi-agent collaboration. In: Findings of the Association for Computational Linguistics: NAACL 2025. 2025. p. 4340–9. https://doi.org/10.18653/v1/2025.findings-naacl.245 29."
       }
     ],
     "human_oversight": [],
@@ -10283,10 +9640,6 @@
     ],
     "preprocessing": [
       {
-        "page": 2,
-        "text": "knowledge-based planning (KBP), which leverages historical plan libraries to predict achievable dose–volume histograms (DVHs) to guide optimization;9–14 protocolbased planning, which applies standardized objective sets and optimization priorities to generate consistent plans;15–18 multi-criteria optimization (MCO), which allows planners to navigate trade-offs between competing objectives;19–22 and reinforcement learning (RL), in which artiﬁcial agents iteratively adjust plan parameters based on dosimetric feedback.23–28 Each approach offers distinct advantages: KBP can embed institutional expertise, protocol-based planning enforces consistency, MCO provides transparent trade-off control, and RL enables adaptive decision-making."
-      },
-      {
         "page": 6,
         "text": "3.1 Plan evaluation Plan quality was quantitatively assessed by comparing the LLM-generated plans with their corresponding manually generated and clinically approved plans.To ensure comparability, the generated plans were ﬁrst normalized such that at least 95% of the volumes of both the primary and boost PTVs received their respective prescription doses.Following normalization,a set of clinically relevant dosimetric metrics was extracted from each plan for statistical analysis."
       }
@@ -10305,10 +9658,6 @@
       }
     ],
     "adaptation": [
-      {
-        "page": 2,
-        "text": "Large language models (LLMs) have progressed rapidly in recent years, with successive generations achieving remarkable improvements in reasoning and generalization through increased scale and training data diversity.29,30 While early LLMs struggled with tasks outside their training distribution, scaling studies have shown that beyond certain thresholds, these models exhibit abrupt gains in capability, including zero-shot and few-shot learning.31–33 Such capabilities are particularly relevant to radiation therapy treatment planning, a highly specialized domain with complex decision-making requirements and scarce publicly available training data."
-      },
       {
         "page": 2,
         "text": "knowledge-based planning (KBP), which leverages historical plan libraries to predict achievable dose–volume histograms (DVHs) to guide optimization;9–14 protocolbased planning, which applies standardized objective sets and optimization priorities to generate consistent plans;15–18 multi-criteria optimization (MCO), which allows planners to navigate trade-offs between competing objectives;19–22 and reinforcement learning (RL), in which artiﬁcial agents iteratively adjust plan parameters based on dosimetric feedback.23–28 Each approach offers distinct advantages: KBP can embed institutional expertise, protocol-based planning enforces consistency, MCO provides transparent trade-off control, and RL enables adaptive decision-making."
@@ -10345,12 +9694,7 @@
       }
     ],
     "collaboration": [],
-    "human_oversight": [
-      {
-        "page": 2,
-        "text": "KEYWORDS agents, large language model, radiation therapy treatment planning 1 INTRODUCTION Radiotherapy remains an essential component of modern cancer management, with evidence-based models indicating that approximately 50%–70% of patients should receive at least one course during their disease trajectory, representing millions of new cases globally each year.1,2 Global projections forecast a substantial escalation in demand through 2050, further intensifying pressure on already constrained planning resources.3 In parallel, workforce analyses highlight that this strain extends directly to treatment planning personnel: a national survey of the UK dosimetrist workforce reported planning as the predominant professional responsibility, coupled with recruitment challenges and training bottlenecks that threaten service capacity.4 Complementary U.S."
-      }
-    ],
+    "human_oversight": [],
     "safety_privacy": [],
     "efficiency": [
       {
