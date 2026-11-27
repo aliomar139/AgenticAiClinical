@@ -4,7 +4,7 @@ The current review selects 85 reports, with selection closed on 27 November 2026
 
 ## What belongs in the commit
 
-Track the numbered project folders' editable documents and data, `Agentic_AI_Clinical/` workbooks, source indexes, `working/` records and scripts, public documentation, asset inventories and validators. Ignore PDFs, PNGs, ZIPs, checkpoints, archives, backups, full-text caches, previews, scratch exports and dependencies. `.gitignore` documents the exact rules. Use `git add -A` without forcing ignored files.
+Track the complete `Agentic_AI_Clinical/` submission folder, including all PDFs and other binary files. Also track the numbered project folders' editable documents and data, source indexes, `working/` records and scripts, public documentation, asset inventories and validators. Outside the submission folder, ignore PDFs, PNGs, compressed archives, checkpoints, backups, full-text caches, previews, scratch exports and dependencies. `.gitignore` documents the exact rules. Use `git add -A` without forcing ignored files.
 
 Previously tracked PDFs and PNGs are removed from the index only; their local copies remain. Git shows those paths as deletions in the cleanup commit. This does not remove them from earlier commits or shrink published history. Do not amend shared commits or force-push for this cleanup.
 
@@ -31,7 +31,7 @@ git status --short
 
 The repository and submission validators' default modes work on a clone without restored local assets. Local checks need the ignored PDFs, backups and render previews; the Phase 3 audit additionally needs its PDF text caches. Install Python dependencies with `python -m pip install -r requirements.txt`. The historical Phase 2 validator predates closure and is not the final-count check.
 
-Inspect the staged summary: expect the binary removals described above and additions of current research records, workbooks, SVGs and guides. Confirm no archive, checkpoint, source PDF, PNG, preview, dependency folder or credential file is staged. When ready, commit and push on the existing `main` branch:
+Inspect the staged summary: expect the complete submission package and additions of current research records, workbooks, SVGs and guides. Outside `Agentic_AI_Clinical/`, confirm no archive, checkpoint, source PDF, PNG, preview, dependency folder or credential file is staged. When ready, commit and push on the existing `main` branch:
 
 ```powershell
 git commit -m "Prepare 85-report review and keep large assets local"

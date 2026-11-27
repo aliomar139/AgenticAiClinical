@@ -7,10 +7,10 @@
 *_[Aa]rchive/
 *_[Aa]rchives/
 
-# Large source documents and rendered figures stay on disk, outside Git.
+# PDFs outside Agentic_AI_Clinical stay local; the exception is at the end.
+# Other large source documents and rendered figures stay outside Git.
 # Keep indexes, checksums, editable SVGs, workbooks and generators in Git.
-*.pdf
-*.PDF
+*.[pP][dD][fF]
 *.png
 *.PNG
 *.zip
@@ -74,3 +74,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 [Dd]esktop.ini
+
+# Track the complete submission package, including PDFs and other binary files.
+# Re-include directories too so broader rules cannot hide their contents.
+!/Agentic_AI_Clinical/
+!/Agentic_AI_Clinical/**/
+!/Agentic_AI_Clinical/**

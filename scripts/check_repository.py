@@ -155,10 +155,11 @@ def check_portable():
     links = 0
     for name in files:
         path = ROOT / name
-        assert path.suffix.lower() not in {'.pdf', '.png', '.zip'}, f'Local artifact still tracked: {name}'
-        assert not any(part in {'version_pre_edit', 'backup', 'node_modules', 'previews', 'artifact_edits'}
-                       for part in Path(name).parts), name
-        assert path.stat().st_size < 10 * 1024 * 1024, f'Unexpected large file: {name}'
+        if Path(name).parts[0] != 'Agentic_AI_Clinical':
+            assert path.suffix.lower() not in {'.pdf', '.png', '.zip'}, f'Local artifact still tracked: {name}'
+            assert not any(part in {'version_pre_edit', 'backup', 'node_modules', 'previews', 'artifact_edits'}
+                           for part in Path(name).parts), name
+            assert path.stat().st_size < 10 * 1024 * 1024, f'Unexpected large file: {name}'
         if path.suffix == '.py':
             ast.parse(path.read_text(encoding='utf-8-sig'), filename=name)
         if path.suffix != '.md':
