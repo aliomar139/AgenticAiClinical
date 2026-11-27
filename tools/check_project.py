@@ -65,9 +65,11 @@ assert {(root / r['file']).resolve() for r in sources} == {
 for record in sources:
     assert sha(root / record['file']) == record['sha256'], record['file']
 
-links = 0
-archive_links = 0
-for path in [full_path, form_path, active / 'Taxonomy_By_Category.xlsx']:
+category_path = active / 'Taxonomy_By_Category.xlsx'
+archived_category_path = root / 'archive/Taxonomy_By_Category_85.xlsx'
+link_counts = {}
+for path in [full_path, form_path, category_path, archived_category_path]:
+    count = 0
     with ZipFile(path) as package:
         assert package.testzip() is None
         for name in package.namelist():
@@ -76,14 +78,17 @@ for path in [full_path, form_path, active / 'Taxonomy_By_Category.xlsx']:
             for rel in ET.fromstring(package.read(name)):
                 if rel.attrib.get('Type', '').endswith('/hyperlink'):
                     target = unquote(rel.attrib['Target'])
-                    if target.startswith('../archive/unselected_reports/'):
-                        assert path.name == 'Taxonomy_By_Category.xlsx' and Path(target).name in unselected
-                        archive_links += 1
+                    if path == archived_category_path:
+                        assert target in {f'unselected_reports/{Path(target).name}',
+                                          f'../Agentic_AI_Clinical/Research_papers/{Path(target).name}'}
+                        assert Path(target).name in pdfs | unselected
                     else:
-                        assert target.startswith('Research_papers/') and Path(target).name in pdfs, (path.name, target)
+                        assert target == f'Research_papers/{Path(target).name}' and Path(target).name in pdfs, (path.name, target)
                     assert (path.parent / target).is_file(), target
-                    links += 1
-assert links == 1310 and archive_links == 630, (links, archive_links)
+                    count += 1
+    link_counts[path.name] = count
+assert list(link_counts.values()) == [80, 40, 520, 1190], link_counts
+links = sum(link_counts.values())
 
 old = b'Target="../Agentic_AI_Clinical/Research_papers/'
 new = b'Target="Research_papers/'
@@ -130,10 +135,34 @@ for c in range(6, 46):
 assert sum(max(counts.values()) for counts in cross.values()) == report['D3']['D1_to_D3_dominant_mapping_correct'] == 39
 coverage = rows(research / 'Dimension_Coverage.csv')
 assert len(coverage) == 13
+category_book = openpyxl.load_workbook(category_path, data_only=True)
+assert category_book.sheetnames[0] == 'Summary' and len(category_book.sheetnames) == 14
 for number, entry in enumerate(coverage, 1):
-    values = [text.cell(9 + 2 * number, c).value for c in range(6, 46)]
+    category_row = 9 + 2 * number
+    values = [text.cell(category_row, c).value for c in range(6, 46)]
     present = sum(bool(v) and not str(v).lower().startswith('not reported') for v in values)
     assert present == int(entry['classified_reports']), entry
+    code = f'D{number}'
+    sheet = category_book.worksheets[number]
+    assert sheet.title.startswith(code + ' ')
+    assert [category_book['Summary'].cell(number+5, c).value for c in [1, 2, 4, 5, 6]] == [
+        code, entry['name'], present, 40-present, 40]
+    counts = collections.Counter(values)
+    for row in range(6, 6 + len(counts)):
+        label, count, share = (sheet.cell(row, c).value for c in [2, 3, 4])
+        assert counts[label] == count and abs(share-count/40) < 1e-10, (code, label)
+    source_columns = dict(zip(ids, range(6, 46)))
+    category_ids = []
+    for row in range(8 + len(counts), sheet.max_row + 1):
+        paper = sheet.cell(row, 1).value
+        if paper is None:
+            continue
+        category_ids.append(paper)
+        c = source_columns[paper]
+        assert [sheet.cell(row, k).value for k in [2, 3, 4]] == [
+            text.cell(2, c).value, text.cell(category_row, c).value, text.cell(category_row+1, c).value], (code, paper)
+        assert sheet.cell(row, 5).hyperlink.target == 'Research_papers/' + text.cell(5, c).value, (code, paper)
+    assert sorted(category_ids) == sorted(ids), code
 assert len(rows(research / 'D3_Evidence_Check.csv')) == 40
 assert len(rows(research / 'D3_Source_Pilot.csv')) == 6
 assert len(rows(research / 'Candidate_Dimensions.csv')) == 25
@@ -146,12 +175,13 @@ for record in json.loads((root / 'archive/2026-11-27_requested_layout/Restored_F
     if path.name in {'Prisma.pdf', 'paper.docx'}:
         path = root / 'archive/2026-11-27_before_manuscript_update' / path.name
     if path.name == 'Taxonomy_By_Category.xlsx':
-        with ZipFile(root / record['source']) as before, ZipFile(path) as after:
+        with ZipFile(root / record['source']) as before, ZipFile(archived_category_path) as after:
             assert before.namelist() == after.namelist()
             for name in before.namelist():
                 data = after.read(name)
                 if name.endswith('.rels'):
-                    data = data.replace(b'Target="../archive/unselected_reports/', b'Target="Research_papers/')
+                    data = data.replace(b'Target="unselected_reports/', b'Target="Research_papers/')
+                    data = data.replace(b'Target="../Agentic_AI_Clinical/Research_papers/', b'Target="Research_papers/')
                 assert before.read(name) == data, name
     else:
         assert sha(path) == record['sha256']
@@ -173,7 +203,9 @@ for path in docs:
         markdown_links += 1
 
 print(json.dumps({'result': 'PASS', 'selected_reports': 40, 'source_library_reports': 85, 'background_reviews': 27,
-                  'archived_unselected_reports': len(unselected), 'archive_pdf_hyperlinks': archive_links,
+                  'archived_unselected_reports': len(unselected),
+                  'active_workbook_pdf_hyperlinks': links - link_counts[archived_category_path.name],
+                  'historical_workbook_pdf_hyperlinks': link_counts[archived_category_path.name],
                   'source_pdf_hashes_checked': len(sources), 'resolved_pdf_hyperlinks': links,
                   'taxonomy_binary_cells_checked': category_checks,
                   'binary_questions_per_report': len(binary_rows),

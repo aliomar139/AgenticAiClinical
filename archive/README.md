@@ -1,6 +1,6 @@
 # Preserved project history
 
-The 45 retained reports outside the current comparative analysis are grouped under [unselected_reports](unselected_reports/README.md). The 85-report category workbook links directly to those PDFs.
+The archived 85-report category workbook links to the 40 selected PDFs in the active project and the 45 retained PDFs in the archive. It preserves the earlier taxonomy and counts. [85-report category workbook](Taxonomy_By_Category_85.xlsx) · [Unselected reports](unselected_reports/README.md).
 
 The active work is in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). This archive preserves the project before reorientation on 27 November 2026.
 

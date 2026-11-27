@@ -12,4 +12,4 @@ The working PDFs, workbooks, PRISMA, and manuscript are in [Agentic_AI_Clinical]
 - [Next-phase plan](research/Next_Phase.md), [paper outline](manuscript/Outline.md), and [claim checks](manuscript/Claim_Evidence.csv).
 - [Source-file manifest](research/Source_Files.csv) and [latest repository check](research/Repository_Check.json).
 
-The current manuscript and PRISMA describe the selection of 40 reports from the 85-report pool. The category workbook retains the full pool and links to both the active and archived PDFs. [PRISMA](../Agentic_AI_Clinical/Prisma.pdf) · [Selection methods](research/Selection_40.md) · [Archived unselected reports](../archive/unselected_reports/README.md).
+The current manuscript and PRISMA describe the selection of 40 reports from the 85-report pool. The active category workbook uses those 40 reports across all 13 dimensions. [Category workbook](../Agentic_AI_Clinical/Taxonomy_By_Category.xlsx) · [Historical 85-report workbook](../archive/Taxonomy_By_Category_85.xlsx) · [Selection methods](research/Selection_40.md).
