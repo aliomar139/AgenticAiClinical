@@ -1,0 +1,27 @@
+[
+  {
+    "file": "Taxonomy_By_Category.xlsx",
+    "sheets": [
+      "Summary",
+      "D1 Clinical purpose",
+      "D2 Inputs",
+      "D3 Outputs",
+      "D4 Model and knowledge",
+      "D5 Agent design",
+      "D6 Clinical use",
+      "D7 Evaluation design",
+      "D8 Outcomes",
+      "D9 Safety",
+      "D10 Meaning preservation",
+      "D11 Error complementarity",
+      "D12 Provider diversity",
+      "D13 Scoring dependence",
+      "D14 Evaluator context"
+    ],
+    "recalculationTest": {
+      "before": 36,
+      "changed": 37,
+      "restored": 36
+    }
+  }
+]

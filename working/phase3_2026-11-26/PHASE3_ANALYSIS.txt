@@ -1,0 +1,187 @@
+CURRENT SELECTION UPDATE 27 NOVEMBER 2026
+The user closed all 132 prior pending candidates: 104 not retrieved and 28 unresolved-eligibility exclusions. The active candidate queue is empty and 85 reports remain selected. Independent verification and cohort linkage remain pending. The report below records the original Phase 3 snapshot dated 26 November.
+
+PHASE 3 — EXTRACTION, TAXONOMY AND COMPARATIVE ANALYSIS
+26 November 2026
+
+Scope and status
+85 provisionally included reports, all mapped to their unchanged local PDFs and exact
+published titles. The 132 unresolved records are outside all denominators. Membership
+has not been finalized. All independent second-review fields remain Pending. Counts
+refer to reports, not independent studies, patients, episodes or outputs.
+
+Delivered
+Agentic_AI_Clinical/Full_taxonomy.xlsx: professor-style paper-column extraction matrix,
+registry, detailed dataset/model tables, report-level benchmarks, eleven task-group
+comparisons, four within-paper charts, definitions and extraction rules.
+Agentic_AI_Clinical/Taxonomy_By_Category.xlsx: fourteen dimension sheets, source details,
+formula frequencies and percentages, access summary, filters, frozen identifiers and
+native editable charts. Both workbooks are generated from the same extraction.
+03_Taxonomy/Phase3_Taxonomy_Trees.pdf: one general and fourteen individual dimension trees.
+05_Charts/Phase3_85_Reports/Within_Paper_Comparisons.pdf: four standalone figures, with
+editable SVG and PNG exports. Scripts, evidence ledger and backups remain in working/.
+
+Reference and reuse
+The professor's original XLSX and five-page PDF export were opened. The adapted full
+matrix preserves paper columns, grouped dimension rows, extraction instructions,
+review status, color sections and frozen identifiers. Unrelated content and arbitrary
+reviewer assignments were not copied. Historical extraction for the 31 retained original
+reports was reused and checked against relevant source pages. Fifty-four added reports
+have new source-linked extraction. An evidence ledger contains 1,991 page-addressed
+passages to aid verification; these are source passages, not 1,991 independent findings.
+
+Taxonomy decisions
+The fourteen existing dimensions are retained. D5 now explicitly distinguishes fixed
+role sequences, dynamic coordination, single agents, hybrid symbolic control and
+incompletely reported architecture. Agency stage is recorded separately:
+  Clinical inference: 78/85 (91.8%)
+  Development and data synthesis: 1/85 (1.2%)
+  Clinical inference and adaptation: 2/85 (2.4%)
+  Development and clinical inference: 3/85 (3.5%)
+  Development and prompt optimization: 1/85 (1.2%)
+
+Architecture primary categories:
+  Single tool-using agent: 22/85 (25.9%)
+  Role-staged team: 36/85 (42.4%)
+  Dynamic team: 16/85 (18.8%)
+  Single conversational agent: 3/85 (3.5%)
+  Hybrid symbolic team: 6/85 (7.1%)
+  Architecture incompletely reported: 2/85 (2.4%)
+
+The five separate proposals were incorporated as subfeatures where relevant:
+personalization (D1/D3/D5), calibration (D8/D9), drift (D7/D9), counterfactual reasoning
+(D5/D8), and longitudinal-memory reliability (D5/D10). Their existence was not assumed
+from an agent label, and no unsupported five-dimension replacement was adopted.
+
+The original D10 zero count is not carried forward. P13 quantifies negation and temporal
+errors; P43 quantifies temporal-anchor/timestamp errors. P107 supplies qualitative
+negation/temporal error examples and P106 illustrative assertion-preservation examples.
+P26/P45 describe mechanisms and P64/P74 discuss limitations; these are separate evidence
+levels. D10 therefore has two quantitative analyses, two qualitative/example reports,
+two mechanism descriptions and two limitation discussions. Seventy-seven reports have
+no qualifying separate D10 information established in this extraction.
+
+D11 and D14 have no qualifying paired error partition or evaluator-context explanation
+established here. This is a reporting/extraction finding, not proof that no such work
+exists. D12 records mixed-provider designs but does not identify a controlled diversity-only
+effect: P24 changes capability and architecture together. Seven reports have D13 grading,
+matching, judge or reference-adjudication comparisons. No novelty claim follows from these
+provisional counts; comparison with related reviews and independent checking remain needed.
+
+Dataset access (evaluation-data access, not code access)
+  Restricted institutional data: 36/85 (42.4%)
+  Mixed access: 15/85 (17.6%)
+  Open research data: 15/85 (17.6%)
+  Credentialed clinical data: 9/85 (10.6%)
+  Not Reported: 10/85 (11.8%)
+
+Open data and credentialed data are not merged. Mixed access includes studies combining
+released benchmarks with restricted patient data. Sharing terms not established in the
+supplied paper remain Not Reported. A public code repository does not make an institutional
+cohort public. Source populations, test subsets, patient-trial pairs, cases, notes, questions,
+fields, repeated runs and expert ratings remain separate units; there is no pooled patient N.
+
+Repeated named resources in the recorded dataset field:
+  MIMIC-IV: 10 reports — P6, P12, P50, P55, P66, P73, P77, P79, P86, P109
+  MIMIC-III: 6 reports — P58, P59, P71, P76, P101, P105
+  eICU: 2 reports — P12, P101
+  MIMIC-CXR / Diff-VQA: 1 reports — P93
+  MedQA: 3 reports — P66, P79, P88
+  ClinicalTrials.gov: 2 reports — P26, P107
+These are explicit-name counts in the structured extraction, not a claim that other
+papers never used those resources. Benchmark derivatives, versions, cohort definitions,
+sample splits and labels differ. Sharing MIMIC does not establish a compatible benchmark
+or a duplicate publication. PlanningCopilot P52/P53 likely shares the 62-patient cohort
+and date window; differing volume summaries and report aims prevent assuming complete
+identity. Do not treat these reports as independent patient replications.
+
+Dataset size, diversity and evaluation setting
+P8's one-case evaluation has thirty raters, not thirty patients. P6 has 469 retained
+question pairs in 100 patients, not 469 independent patients. P74 shows why controlled
+synthetic validation can overstate readiness: synthetic accuracy and real-report recall
+are both reported, but they are different metrics and their difference is not a pure
+estimate of distribution shift. P82's balanced refinement and natural-prevalence validation
+sets differ in sampling and case mix; the sensitivity change cannot be attributed solely
+to prevalence. External cohorts in P12/P17/P31 and independent benchmarks in P50 broaden
+testing but do not establish prospective benefit. Credentialing, private access and
+incomplete split reporting constrain replication. Small, curated and case-enriched
+benchmarks can obscure failures in uncommon presentations or ordinary clinical prevalence.
+
+Model and architecture analysis
+Each report has a named configuration, input/output description, adaptation and source
+passages for control, memory, tools, collaboration, oversight, privacy and compute where
+reported. Explicit author selection reasons are separate from SLR interpretation. Examples:
+P6/P17/P95 prioritize local governance; P20 selects long-context reasoning; P31 separates
+fast control models from a reasoning model; P64 balances discriminator cost; P72 seeks
+cross-provider diversity but does not isolate its effect; P110 chooses a model for the
+specific Change Talk subtask rather than for every psychotherapy endpoint.
+
+AI is the broad task-performing category; ML learns from data; deep learning uses
+multilayer representations. Generative AI produces content, and LLMs generate/evaluate
+language-conditioned outputs. A prompted standalone LLM does not itself establish agent
+control. In this corpus, agent workflows add tool invocation, task/role interaction,
+state or adaptive control. Conventional predictors can be tools within an agentic system.
+Fixed role decomposition is retained under the approved scope while coded separately from
+dynamic control. Development agents in P29/P82 do not make the deployed predictor an
+autonomous clinical team. Retrieval of past cases is not proof of dependable longitudinal
+memory, and deployment behind a firewall is not proof of complete privacy/security.
+
+Comparative conclusions and research questions
+RQ1: The corpus spans eleven primary task groups. Clinical text predominates, with
+imaging, structured data, voice, phenotypes/genetics and biological tables in specific
+systems. Patient-facing dialogue, executable plans, risk predictions and draft reports
+have different users and failure consequences. Multiple tasks can exist within a report;
+the primary-category count is a readable summary, not an exhaustive list of its uses.
+
+RQ2: Fixed role-staged teams are common, alongside dynamic orchestration, single
+tool-using agents and explicit symbolic constraints. Tool-based arithmetic, executable
+queries and TPS optimization are appropriate mechanisms for tasks with deterministic
+operations. Clinical interpretation still depends on context and tool correctness.
+Human review is evaluated or discussed in many systems but is not automatically a tested
+safety intervention. Selective autonomy in P50 exposes an accuracy-coverage trade-off;
+it does not establish safe autonomous clinical deployment.
+
+RQ3: Architecture benefit is conditional. P6's primary agent improves expert concordance
+over full context, but not significantly over skill-RAG overall. P11 finds no significant
+MDT-only gain under matched configurations. P13's three-stage clinical F1 decreases;
+P37's real-patient randomized integrated reporting does not significantly outperform
+physician-only reporting. P89 favors a standalone reasoning judge over tested agent teams.
+P99's task-specific calculation tools substantially reduce errors. P56's planning gains
+are concentrated in IMRT, with no significant VMAT difference. These findings support
+task-specific designs and matched ablations, not a universal multi-agent advantage.
+
+RQ4: Main gaps concern independent verification, source and split transparency,
+compatible benchmarks, clinical assertion preservation, paired human-AI error analysis,
+isolated provider-diversity effects, evaluator-context effects, prospective safety,
+coverage/deferral calibration and replicable resource reporting. No incompatible metrics
+are combined into a score. Across-report comparisons remain qualitative. No new model
+experiments were performed within this project.
+
+Reporting issues retained
+P43: 409 charts screened and 300 retained resolves the original sample query; p. 8 still
+mentions reviewed 144 charts without clear reconciliation. Actual tested model: GPT-5.4-mini.
+P13: lower Table 2 CheXpert-F1 conflicts with adjacent McNemar superiority prose.
+P60: 170/170 draft completion includes fallback; it is not 170 flawless quantitative workflows.
+P72: one incorrect answer is inadequate to establish meaningful confidence calibration.
+P93: split described as 8/2/2 is preserved rather than silently rewritten.
+P98: expected-statement completeness differs from clinical-conclusion accuracy.
+P99: named dataset suffixes and stated total annotated responses do not reconcile by simple addition.
+P110: abstract 89%/85% versus conclusion 88%/86% retained with source locations.
+
+Verification and limits
+Formula caches and synchronized categories are checked independently against the source
+extraction; the category workbook also undergoes an input-change/recalculation/restore
+test. PDFs and workbook views are rendered for visual review. Original PDF names and
+SHA-256 hashes are checked. Native source hyperlinks and zero-baseline chart axes are
+attached through targeted OOXML metadata because the authoring API did not expose these
+operations in the supplied documentation. Native Microsoft Excel execution is not claimed.
+The current output is a provisional, AI-assisted extraction. Source excerpts are not a
+substitute for independent clinical appraisal; details absent from supplied PDFs are not
+invented. Selection or extraction corrections must propagate through both workbooks.
+
+Boundary and next phase
+Phase 4 (PRISMA/methodology) has not started. Old 38-report workbooks, atlas, PRISMA figure,
+presentation and manuscript remain historical. Only the new Phase 3 outputs use 85.
+The final root currently contains the two requested workbooks; final paper/PDF packaging
+belongs to the later organization phase. Local links currently target ../research-papers/
+and must be updated when the final Research_papers folder is assembled.

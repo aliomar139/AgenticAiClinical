@@ -1,0 +1,38 @@
+{
+  "cutoff": "at least 5 of the 9 existing dimensions",
+  "total_clinical_slrs": 27,
+  "included": 12,
+  "excluded": 15,
+  "included_ids": [
+    "R06",
+    "R07",
+    "R09",
+    "R11",
+    "R14",
+    "R15",
+    "R17",
+    "R18",
+    "R19",
+    "R25",
+    "R26",
+    "R27"
+  ],
+  "excluded_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R08",
+    "R10",
+    "R12",
+    "R13",
+    "R16",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24"
+  ],
+  "context_only_R28": "not counted among the 27 clinical SLRs"
+}

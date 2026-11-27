@@ -1,0 +1,42 @@
+{
+  "selected_reports": 85,
+  "reviewed_pdf_reports": 103,
+  "comparison_reviews": 27,
+  "reassessed_records": 245,
+  "status_counts": {
+    "Pending": 132,
+    "Not reassessed; prior screening retained": 297,
+    "Exclude": 28,
+    "Include": 85
+  },
+  "E8_reassessment": {
+    "Exclude": 6,
+    "Pending": 7,
+    "Include": 20
+  },
+  "flow": {
+    "identified": 542,
+    "duplicates": 3,
+    "title_excluded": 277,
+    "abstract_screened": 262,
+    "abstract_excluded": 25,
+    "reports_sought": 237,
+    "not_retrieved": 104,
+    "full_text_excluded": 20,
+    "included": 85,
+    "pending_full_text_decisions": 28,
+    "full_text_assessed": 133
+  },
+  "new_selected_pdfs": 54,
+  "original_38_decisions": {
+    "Include": 31,
+    "Exclude": 5,
+    "Pending": 2
+  },
+  "linked_report_warning": [
+    "PlanningCopilot 42682183 and portability report 42682172: likely shared 62-patient cohort; independent-study count unresolved",
+    "INSPIRE development report and RCT are related; do not deduplicate by system name alone"
+  ],
+  "snapshot_as_of": "2026-11-26",
+  "superseded_by": "working/selection_closure_2026-11-27/selection_summary.json"
+}

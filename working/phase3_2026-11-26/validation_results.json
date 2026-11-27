@@ -1,0 +1,19 @@
+{
+  "reports": 85,
+  "dimensions": 14,
+  "task_groups": 11,
+  "synchronized_categories": 1190,
+  "native_pdf_links": 1360,
+  "native_charts": 11,
+  "zero_baseline_axes": 11,
+  "source_passages": 1991,
+  "original_selected_pdf_hashes_unchanged": 85,
+  "formula_recalculation": {
+    "before": 36,
+    "changed": 37,
+    "restored": 36
+  },
+  "pdf_pages": 19,
+  "native_excel_execution": "Not performed",
+  "independent_clinical_verification": "Pending"
+}

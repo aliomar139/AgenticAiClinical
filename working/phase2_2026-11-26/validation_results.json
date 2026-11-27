@@ -1,0 +1,92 @@
+{
+  "original_pdf_names_and_hashes_unchanged": 65,
+  "backup_files_verified": 23,
+  "included_reports": 85,
+  "source_pdf_files_in_research_papers": 92,
+  "reviewed_primary_pdfs": 103,
+  "comparison_review_pdfs": 27,
+  "local_hyperlinks": 385,
+  "nontext_pages_opened_and_rendered": [
+    [
+      "P17",
+      31
+    ],
+    [
+      "P17",
+      32
+    ],
+    [
+      "P20",
+      26
+    ],
+    [
+      "P20",
+      27
+    ],
+    [
+      "P20",
+      28
+    ],
+    [
+      "P50",
+      28
+    ],
+    [
+      "P50",
+      29
+    ],
+    [
+      "P50",
+      30
+    ],
+    [
+      "P98",
+      16
+    ],
+    [
+      "P98",
+      17
+    ],
+    [
+      "P98",
+      18
+    ]
+  ],
+  "workbooks": [
+    {
+      "file": "01_Search_and_PRISMA/Screening_Records_542.xlsx",
+      "local_links": 130,
+      "unrelated_zip_parts_and_cells_preserved": true
+    },
+    {
+      "file": "02_Existing_Reviews/Existing_Review_Comparison.xlsx",
+      "local_links": 27,
+      "unrelated_zip_parts_and_cells_preserved": true
+    },
+    {
+      "file": "04_Included_Papers/Included_Paper_PDF_Links_38.xlsx",
+      "local_links": 38,
+      "unrelated_zip_parts_and_cells_preserved": true
+    },
+    {
+      "file": "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx",
+      "local_links": 76,
+      "unrelated_zip_parts_and_cells_preserved": true
+    },
+    {
+      "file": "04_Included_Papers/Study_Feature_Extraction_38.xlsx",
+      "local_links": 76,
+      "unrelated_zip_parts_and_cells_preserved": true
+    },
+    {
+      "file": "04_Included_Papers/Study_Taxonomy_Matrix_38.xlsx",
+      "local_links": 38,
+      "unrelated_zip_parts_and_cells_preserved": true
+    }
+  ],
+  "screening_formula_caches_match_independent_counts": true,
+  "native_excel_execution": "Not performed; artifact-tool recalculation and OOXML checks used",
+  "visual_check": "PRISMA count summary PNG rendered and inspected; no redesign of unrelated sheets",
+  "independent_reviewer": "Outstanding; no second-reviewer fields completed",
+  "phase3_started": false
+}

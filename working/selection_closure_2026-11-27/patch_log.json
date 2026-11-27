@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01_Search_and_PRISMA/Screening_Records_542.xlsx",
+    "changed_parts": [
+      "xl/worksheets/sheet5.xml",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet3.xml"
+    ]
+  },
+  {
+    "file": "Agentic_AI_Clinical/Full_taxonomy.xlsx",
+    "changed_parts": [
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet3.xml",
+      "xl/worksheets/sheet4.xml",
+      "xl/worksheets/sheet5.xml",
+      "xl/worksheets/sheet6.xml",
+      "xl/worksheets/sheet7.xml",
+      "xl/worksheets/sheet9.xml",
+      "xl/worksheets/sheet10.xml"
+    ]
+  },
+  {
+    "file": "Agentic_AI_Clinical/Taxonomy_By_Category.xlsx",
+    "changed_parts": [
+      "xl/worksheets/sheet1.xml"
+    ]
+  },
+  {
+    "file": "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx",
+    "changed_parts": [
+      "xl/worksheets/sheet2.xml"
+    ]
+  },
+  {
+    "file": "04_Included_Papers/Study_Taxonomy_Matrix_38.xlsx",
+    "changed_parts": [
+      "xl/worksheets/sheet2.xml"
+    ]
+  }
+]

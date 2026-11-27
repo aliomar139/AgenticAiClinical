@@ -1,0 +1,13 @@
+{
+  "included_reports": 85,
+  "closed_candidates": 132,
+  "not_retrieved": 104,
+  "full_text_excluded_total": 48,
+  "new_user_directed_full_text_exclusions": 28,
+  "open_candidate_decisions": 0,
+  "source_pdf_names_and_hashes_unchanged": 119,
+  "modified_workbooks": 5,
+  "unrelated_workbook_parts_cells_and_styles": "Preserved",
+  "independent_verification": "Pending",
+  "native_excel_execution": "Not performed"
+}

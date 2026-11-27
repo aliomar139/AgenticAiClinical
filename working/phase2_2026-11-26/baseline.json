@@ -1,0 +1,360 @@
+{
+  "files": [
+    {
+      "path": "ARCHIVE.md",
+      "sha256": "66a359891ae59ad3d1652f141b81632f6eb657eef247d7a8412791cb7a5fe091"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "66f644d0006004e5923a1dd099c3ee73a25bd4381f796a05c904e79482a91ef2"
+    },
+    {
+      "path": "COMMITTING.md",
+      "sha256": "ba6c762b150a37c0d5bee763cb70362e3431addd06fb611bfc2d63e0bc0ff65b"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "ffd64907527fa345d78b9915a93fcbce76ba538bec557b2597d043e5b75d25e2"
+    },
+    {
+      "path": "Prompt.md",
+      "sha256": "7a0a4f6e74adf134d5d924d43f02c8db105be7f520029608064632c2d4a3ddc2"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ef295ba2ad9bd711d8628775d52056d8161c727c66e142c6b802acfa11fcf8e7"
+    },
+    {
+      "path": "Source_Inventory_2026-11-14.csv",
+      "sha256": "2d157e4beb05e7a928061d843ad2bcbd279b87f0f800bc5dc724215914d979cc"
+    },
+    {
+      "path": "01_Search_and_PRISMA/Screening_Records_542.xlsx",
+      "sha256": "f42f437378a7d6065c3396598a6c294742121bbbd8fb759502ae9fe7dcb2abb6"
+    },
+    {
+      "path": "02_Existing_Reviews/Existing_Review_Comparison.xlsx",
+      "sha256": "0e6dee1c9f1c2cbf0d95186266f03af78f8bb98151075acee59757c13919cf05"
+    },
+    {
+      "path": "04_Included_Papers/Included_Paper_PDF_Links_38.xlsx",
+      "sha256": "c79deef8d0ab665cb3321447a26fa599de9feef669428550b4de792a21c7bf28"
+    },
+    {
+      "path": "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx",
+      "sha256": "dad14aefde4f721d5af1d9065c28e70357eabf7b5f14225f48f55d33f583d0fc"
+    },
+    {
+      "path": "04_Included_Papers/Study_Feature_Extraction_38.xlsx",
+      "sha256": "e861bae023412e153f417d3252c74debf574bc263f0f1f184b42c76e7a9f7995"
+    },
+    {
+      "path": "04_Included_Papers/Study_Taxonomy_Matrix_38.xlsx",
+      "sha256": "f4d11dcd2c05f860aea0c941c74ea4d17c0a239d470aa195f9e00f61e4a9f82c"
+    },
+    {
+      "path": "03_Taxonomy/Taxonomy_14_Dimensions.docx",
+      "sha256": "63db9019d5a4b03e46b02dc4d5410e803cea7335d4b4da5ff8cf6c0a4a6acc2f"
+    },
+    {
+      "path": "06_For_the_Doctor/Explanation_for_Dr_Hazimi.docx",
+      "sha256": "f91571c4410d5fa050b60217257d4ab30af006bb38474291ad8563ff7de6b935"
+    },
+    {
+      "path": "07_Proposals/New_Dimensions.docx",
+      "sha256": "8e73807cabe1c62bcd05b191a2f21956c06f64715268b11f762d07b0ff81a572"
+    },
+    {
+      "path": "Clinical_AI_Abstract_and_Introduction_Updated.docx",
+      "sha256": "d7a726b9e37e263b3fa5fd85dd6179ba358ba4e629cbc9e875e816c2126c69bc"
+    },
+    {
+      "path": "scripts/check_repository.py",
+      "sha256": "92e3b74e2f2474004f46353c42f4f5040a8a23119d2168f694b183f29b15a6f1"
+    },
+    {
+      "path": "05_Charts/Visual_Atlas/chart_summary_and_checks.json",
+      "sha256": "48e0b5a1768203ce1f398639f5ada605a0e90ffd2d1970dbfcd8f7a7d30638be"
+    },
+    {
+      "path": "research-papers/Paper_Index.csv",
+      "sha256": "112c3a3b4336bf14287621e7f2f8aeb1162dfe13db10074a8ae80fa0e28a0666"
+    },
+    {
+      "path": "review-papers/Review_Index.csv",
+      "sha256": "3351cef8ff693256c06bbdb283775c63c623d5d0670a211e6f687b54d97c63d9"
+    },
+    {
+      "path": "research-papers/README.md",
+      "sha256": "1a00eae95948deac2798dfbc206d4f7bbdd79da84665b8cd7ffcf9c1260db251",
+      "backup_provenance": "Original tracked content recovered from HEAD; initial working tree was clean"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "1484b88c0c735d226ef8a4a0f7f54af4105aca1a270d43abcc62bebd6204cc23",
+      "backup_provenance": "Copied before edit"
+    }
+  ],
+  "pdfs": [
+    {
+      "path": "research-papers/A_Bilingual_On_Premises_AI_Agent_for_Clinical.pdf",
+      "sha256": "b53e8b9500762a4b98375fb876ea7aa255a7f717273250e5765d737497d13014"
+    },
+    {
+      "path": "research-papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+      "sha256": "42aa328847bba54d297e2db9cbcaccda53a7e595e1264cd4ebeeb1c78d295f5e"
+    },
+    {
+      "path": "research-papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+      "sha256": "c02ecb1bfae8e473a2000bc08f9972c8c8382cf573fd7b64ef85e58a353fd71f"
+    },
+    {
+      "path": "research-papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+      "sha256": "646bd0dbb44b8c239087d97128984d3347b2703d3b1b0dab3b60ee1c6efe4fce"
+    },
+    {
+      "path": "research-papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+      "sha256": "d0505662d195261b785840b0277559b3fd211f831d685d1f7fffb94943fba249"
+    },
+    {
+      "path": "research-papers/A_randomized_controlled_trial_of_a_WeChat_based.pdf",
+      "sha256": "91ab40e635c86d7feca672f4622e76dee11c7ed310a01e88e1398269296289ec"
+    },
+    {
+      "path": "research-papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+      "sha256": "34c6a8c7fa8adc5aba9de198be6490660ed30cd863b3a1f94b671e90faec62ed"
+    },
+    {
+      "path": "research-papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+      "sha256": "941a425ff468a9f4b727d620e84002366600923ec24e8ee9a13527a0bb406b7f"
+    },
+    {
+      "path": "research-papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+      "sha256": "92bc15a8734cffc113d0d50cf2fe95a4d73001d6039220a0d1dadd7f55b54ffc"
+    },
+    {
+      "path": "research-papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+      "sha256": "eae22401aead95e81cc83ca44e87b7e9ece19389c662f3597ccc73e40100b034"
+    },
+    {
+      "path": "research-papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+      "sha256": "9eb310c2a204454e4da3591f9a85b5dbf56eb59a1cfee8db7d1ef61224b77379"
+    },
+    {
+      "path": "research-papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+      "sha256": "16ab739eb41f880f02c1801d0eefc25f3e8eeaa281ed854a9648d6ed3b0ce837"
+    },
+    {
+      "path": "research-papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+      "sha256": "675d7e670a5031940490f28ce8e49bb3ea57d27a5a41c270361eaf21d4939356"
+    },
+    {
+      "path": "research-papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+      "sha256": "d73f292a615c8f44c6f65996a602a556ee507d0855a26b02de8dcd222ad6e082"
+    },
+    {
+      "path": "research-papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+      "sha256": "90f20c76de1de1865e29e47e4bcacf24f5a0ec7fef0670f25f4230f8ab2013cf"
+    },
+    {
+      "path": "research-papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+      "sha256": "e8ab31e5f5d235409b5c0ab385d239d2eb920474cd9ee5b6d4efb887ac661af5"
+    },
+    {
+      "path": "research-papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+      "sha256": "9dfa3d3b7f3016c9270f47925f66c4bcb71829a15651f23725668a29d5d0a644"
+    },
+    {
+      "path": "research-papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+      "sha256": "6973bed365e94dea45eebc4e42cd8e39bb7c80e8bd3b5da0e5cad307e985e725"
+    },
+    {
+      "path": "research-papers/Decoding_high_order_clinical_correlations_a_knowledge_driven.pdf",
+      "sha256": "8f40185b8ecc6d797d812a6daac56b5bd891fac38bb9ec9d5cfc7bcac4ea7747"
+    },
+    {
+      "path": "research-papers/Development_and_validation_of_a_multimodal_AI_agent.pdf",
+      "sha256": "000e7207f9b827f23d95bc5bbd3598118ad28d95a0fe5bc489b4195c9c85a3f7"
+    },
+    {
+      "path": "research-papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+      "sha256": "03af93680398134014ad95b1c02ca8f87bb19be588b2350a92f485d86e132ff3"
+    },
+    {
+      "path": "research-papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+      "sha256": "7528909e6d5012784ce7b04d78f1355c6d38a7a2ac186a206c247561e7a2da3a"
+    },
+    {
+      "path": "research-papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+      "sha256": "28c93576be8639bfea683b18cdeab850ab544f5230c3dd6aeef92f46c9156f7e"
+    },
+    {
+      "path": "research-papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+      "sha256": "6c9e1499bab4ea8e8113384067dea966ad87ea2b71d4db4d35deb065a8a23327"
+    },
+    {
+      "path": "research-papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+      "sha256": "9849675a16865df86bef1dbd289c8600bb32afb64c95e65e2b2f206957bab6df"
+    },
+    {
+      "path": "research-papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+      "sha256": "273aa2837d84a8cae97b9b9e03642cb90b046b0547bb41750d8a9ebc551d71d9"
+    },
+    {
+      "path": "research-papers/Med_Diet_evaluation_of_an_LLM_based_system.pdf",
+      "sha256": "8475929a243f4bdcbc6ad116220496f0d630a72aa962e95ba18e82d16faad4b3"
+    },
+    {
+      "path": "research-papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+      "sha256": "c73ba3bdcc170be7eda33fd2cb9ea018a84f2ff1b7edc9ea27334d07dcf20ff1"
+    },
+    {
+      "path": "research-papers/PancreaGuide_for_Computed_Tomography_Report_Interpretation_and_Perioperative.pdf",
+      "sha256": "d680e65358f8f864eb974f89719cbc92b300d36d4dc82b0ecfadca4435709586"
+    },
+    {
+      "path": "research-papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+      "sha256": "c8146936f6f766443ea45cc9bf7bfc847e114a6c8df17e035a5994df9c458622"
+    },
+    {
+      "path": "research-papers/Personalizing_prostate_cancer_education_for_patients_using_an.pdf",
+      "sha256": "f5b1eb45cb7a3583dd35d17595cb93fb3a3b98ce9cf57367b318d0e8dda62b73"
+    },
+    {
+      "path": "research-papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+      "sha256": "b3775f39f2fa4b540408d5306cfd8a485be14afa615b18d290c1e34b22311e66"
+    },
+    {
+      "path": "research-papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+      "sha256": "0133d0c0bdc5696cbe122134c31a4e6165bb18229a40160cc01b538bd693487b"
+    },
+    {
+      "path": "research-papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+      "sha256": "96900f583f6f481a97623f3d58df9d06e1a4f2b3a76c5f3714e7bd99920d7c4f"
+    },
+    {
+      "path": "research-papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+      "sha256": "fb96e88edf731901908f2c31291b8c382421696f6d459e9b8fafe05307b4a186"
+    },
+    {
+      "path": "research-papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+      "sha256": "273294c2ffa5e84b0ef7fb811d38402c7d23b1a09c887ceadf7c20c2db09eb1c"
+    },
+    {
+      "path": "research-papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+      "sha256": "18d496e44ab4f89bf90d236f0e9305c48cbfc0c092d9f4fa0e2e480effbb149e"
+    },
+    {
+      "path": "research-papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+      "sha256": "2e811cc0dd0cd9029709d76670a3bd0ee1d617dc171947cc8101daa438b4ec03"
+    },
+    {
+      "path": "review-papers/A_Comprehensive_Survey_of_AI_Agents_in_Healthcare.pdf",
+      "sha256": "0e32b5596df789a25d44ebe74aa81f59811225a9db17661006afdecf00243948"
+    },
+    {
+      "path": "review-papers/A_Systematic_Review_of_Agentic_AI_in_Healthcare.pdf",
+      "sha256": "a010a4775fc6aa6bbe5f6c816465db1e0b5c3c910c4cc50d6c5ed968411bee86"
+    },
+    {
+      "path": "review-papers/A_systematic_review_of_large_language_model_LLM.pdf",
+      "sha256": "035d91124fda070e92971f08d213ddbfa350724a7597779120e71700e12825be"
+    },
+    {
+      "path": "review-papers/Accuracy_of_Large_Language_Models_When_Answering_Clinical.pdf",
+      "sha256": "409e70667182018455e38b755ccb1231dc100d40a85d4e764efdb487561211e8"
+    },
+    {
+      "path": "review-papers/Agentic_AI_and_Multi_Agent_Collaboration_in_Healthcare.pdf",
+      "sha256": "e2c65c98e4c64d2b86757ebffec1887584aa0cd483d83f086dac590a07472474"
+    },
+    {
+      "path": "review-papers/Agentic_AI_in_Healthcare_Opportunities_Challenges_and_Future.pdf",
+      "sha256": "8432e5614c904bdfbfae84a95a0174448c0d4e9bb9f3490954442d8477f82a48"
+    },
+    {
+      "path": "review-papers/AI_Agents_in_Clinical_Medicine_A_Systematic_Review.pdf",
+      "sha256": "3cc9b9e62f772618facdb3a3331417676d1ffeaece6e8833fc70cb9fa13b3e1a"
+    },
+    {
+      "path": "review-papers/Artificial_Intelligence_AI_Powered_Documentation_Systems_in_Healthcare.pdf",
+      "sha256": "4c7e23f89ac6d981a2640c277a6db448d488bd61ed303f423177d30b9359be81"
+    },
+    {
+      "path": "review-papers/Bias_in_large_language_models_across_clinical_applications.pdf",
+      "sha256": "232accc3d5837a8c7078149e1c8ef8fbc17e49183051d13ce549b39195834bb8"
+    },
+    {
+      "path": "review-papers/Clinical_and_Surgical_Applications_of_Large_Language_Models.pdf",
+      "sha256": "7069f86bc2b7217f04836dca691a0fe5c1fd12be9a49df64a9afdd51d88baaad"
+    },
+    {
+      "path": "review-papers/Clinical_decision_support_using_large_language_models_in.pdf",
+      "sha256": "063ad6831c646484836862f99e51b92f34a3034bff78cdf8446b7c88a9fcbf52"
+    },
+    {
+      "path": "review-papers/Clinical_Implementation_of_Artificial_Intelligence_Scribes_in_Health.pdf",
+      "sha256": "fa1d58b18188ea0107079b5bba59b68c2dc427882b0714789b1f1df886b7477e"
+    },
+    {
+      "path": "review-papers/Comparing_Diagnostic_Accuracy_of_Clinical_Professionals_and_Large.pdf",
+      "sha256": "8a94747bc6e2c0b636b7516c0ae5d1e53d4d94bfd7114d28a965c9e10f15b726"
+    },
+    {
+      "path": "review-papers/Evaluating_large_language_models_and_agents_in_healthcare.pdf",
+      "sha256": "2a0db074136722c67913daf3c522bc09c9cde216be82edef73cefe539fa5d706"
+    },
+    {
+      "path": "review-papers/Fine_Tuning_Retrieval_Augmented_Generation_and_Hybrid_Adaptation.pdf",
+      "sha256": "7f13316c67e0bd8535d68e17f795a77b58e44585edc11913a25ec56e8291e946"
+    },
+    {
+      "path": "review-papers/Governing_Agentic_AI_in_Healthcare_A_Systematic_Review.pdf",
+      "sha256": "dd7e1086a6b6a0da5ad41ce7e76b0fe5f5928fe100721c606545e8eddc5aa767"
+    },
+    {
+      "path": "review-papers/Implementing_Large_Language_Models_in_Health_Care_Clinician.pdf",
+      "sha256": "aa67c670d7922b6100527e5e17237a8248b4fffd4613a169765a372e85b1886f"
+    },
+    {
+      "path": "review-papers/Large_language_model_integrations_in_cancer_decision_making.pdf",
+      "sha256": "8495e7d8689231403a097339f7abdf0ca9642597ef0b8ea2c01a7f63a6f94fb0"
+    },
+    {
+      "path": "review-papers/Large_Language_Models_and_Responsible_AI_in_Clinical.pdf",
+      "sha256": "78a5666d8b93f345db8cf85ab5203310296e4a99e7cfd3a426fad262eb48193b"
+    },
+    {
+      "path": "review-papers/Large_language_models_for_clinical_artificial_intelligence_in.pdf",
+      "sha256": "2ae228ce7fffd26442b81dcfc212ecd479943b03b84f18a820ffa6b7b5594d17"
+    },
+    {
+      "path": "review-papers/Large_Language_Models_in_Colorectal_Cancer_Care_and.pdf",
+      "sha256": "96f87995c9baf829001248b98e34998937fb5de6fe4e5e4b824a8fc547f1fef9"
+    },
+    {
+      "path": "review-papers/Large_language_models_in_real_world_clinical_workflows.pdf",
+      "sha256": "8d2eb511312672658e19bbfb9453be09de6e10c0db90572e603433dae1913b7f"
+    },
+    {
+      "path": "review-papers/LLM_assisted_systematic_review_of_large_language_models.pdf",
+      "sha256": "78277a65c4937b0c92bd47e3a57b94c340d24324bff4e2aba5a30d21b9aaa682"
+    },
+    {
+      "path": "review-papers/LLM_Based_Multi_Agent_Systems_for_Clinical_Workflows.pdf",
+      "sha256": "7bc0d0c8f25d054487c6f31afb197a96c9963f13167e0548d05cedc414af6920"
+    },
+    {
+      "path": "review-papers/LLMs_RAG_and_agentic_workflow_in_clinical_decision.pdf",
+      "sha256": "c5e495cdd18cbc7e0e3221033fb1b812fd4a2f79eec322644bcfd9b1d96193cb"
+    },
+    {
+      "path": "review-papers/Multi_Agent_Retrieval_Augmented_Generation_for_Clinical_Decision.pdf",
+      "sha256": "c6c1947a879495ed0c03fa8fd1dd694829d58d9cb6817e9b5cc339ba87da2881"
+    },
+    {
+      "path": "review-papers/Optimizing_the_Use_of_AI_Agents_in_Electronic.pdf",
+      "sha256": "5e86c8aa6d13d95eacbaca127d89219cc458205abc3afcb357611378684286e6"
+    }
+  ]
+}

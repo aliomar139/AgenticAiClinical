@@ -1,0 +1,43 @@
+ELIGIBILITY AMENDMENT 26 NOVEMBER 2026
+
+The user approved withdrawing E8 after Phase 1 identified inconsistent application.
+This is a post hoc amendment, not a prospectively registered rule.
+
+E8, "not evaluated prospectively or in a randomized trial," is withdrawn. Retrospective,
+prospective, randomized, implementation and benchmark evaluations may be eligible.
+Study design remains an extraction and evidence-strength characteristic. Removing E8
+does not imply that every previously excluded report is eligible or that designs are equivalent.
+
+Remaining rules: English, peer-reviewed primary research within 2023-2026; a clinical-care
+or care-facing documentation/decision-support task; an LLM-based agent contribution;
+and evaluation. E1 excludes unrelated, administrative-only, research-tool-only and
+medical-education tasks. E2 requires an LLM-based proposed system, not just an LLM
+comparator. E3 excludes standalone prompting/RAG-only or independent fixed ensembles
+without evaluated agent behavior. E4 excludes non-primary reports. E5 excludes a system
+without evaluation. Retrieval failure is tracked separately, not as a scientific exclusion.
+
+E7 remains: real clinical data OR participating real doctors/nurses. A simulated setting
+may qualify through real source clinical data or actual clinician evaluation. A statement
+that clinicians could supervise a future product is not participation. Real hardware alone
+does not meet E7. When credentials, data origin or implementation are unclear, keep Pending.
+
+Role-staged, tool-using, planning and agent-collaboration approaches are recorded separately.
+Fixed orchestration is not called autonomous planning. Development-stage agency (e.g.
+multiagent clinical data synthesis/prompt optimization) is explicitly distinguished from
+agency during clinical inference. No new runtime-only eligibility restriction was introduced.
+
+Keep patient education distinct from medical-professional training. Keep care-facing
+information retrieval distinct from population research/hypothesis-generation software.
+Do not exclude a study merely because a feature or clinical application is rare.
+
+All decisions in this phase are AI-assisted and require an independent reviewer. Report
+counts are not independent-study counts until linked publications/cohorts are resolved.
+
+
+USER-DIRECTED REVIEW CLOSURE 27 NOVEMBER 2026
+The user directed removal of all 132 pending candidates. Retrieval is closed for 104
+not-retrieved reports; these remain not retrieved, not scientific full-text exclusions.
+The 28 assessed but unresolved candidates are excluded at review closure under C2.
+This is a post hoc user selection decision, not new evidence of failure of E1-E7.
+The retained set is 85 reports; independent verification and cohort linkage remain open.
+Current decisions: working/selection_closure_2026-11-27/Closed_Reports.csv.

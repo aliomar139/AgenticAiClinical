@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "P6",
+    "source_id": "42875467",
+    "pdf": "research-papers/Skill_guided_agentic_reasoning_enables_longitudinal_synthesis_of.pdf",
+    "previous_title": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance.",
+    "published_title": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P7",
+    "source_id": "42821199",
+    "pdf": "research-papers/Audiologist_Guided_Multimodal_AI_for_Pure_Tone_Audiometry.pdf",
+    "previous_title": "Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting.",
+    "published_title": "Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P8",
+    "source_id": "42819271",
+    "pdf": "research-papers/CDTD_Agent_a_retrieval_augmented_multi_agent_digital.pdf",
+    "previous_title": "CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study.",
+    "published_title": "CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P9",
+    "source_id": "42757002",
+    "pdf": "research-papers/An_LLM_enhanced_AI_agent_for_rapid_diagnosis.pdf",
+    "previous_title": "An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings.",
+    "published_title": "An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P10",
+    "source_id": "42742847",
+    "pdf": "research-papers/CPS_Net_Collaborating_Physicians_in_Silico_Network_A.pdf",
+    "previous_title": "CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction.",
+    "published_title": "CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P11",
+    "source_id": "42611794",
+    "pdf": "research-papers/A_Multidisciplinary_Team_Based_Large_Language_Model_Framework.pdf",
+    "previous_title": "A Multidisciplinary Team-Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study.",
+    "published_title": "A Multidisciplinary Team–Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P12",
+    "source_id": "42594876",
+    "pdf": "research-papers/A_large_language_model_driven_multidisciplinary_AI_agent.pdf",
+    "previous_title": "A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients.",
+    "published_title": "A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P13",
+    "source_id": "42582763",
+    "pdf": "research-papers/Swin_Qwen3_a_three_stage_vision_language_framework.pdf",
+    "previous_title": "Swin-Qwen3: a three-stage vision-language framework for automated radiology report generation with multi-agent verification.",
+    "published_title": "Swin-Qwen3: a three-stage vision–language framework for automated radiology report generation with multi-agent verification",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P14",
+    "source_id": "42556343",
+    "pdf": "research-papers/An_autonomous_multimodal_AI_agent_for_evidence_grounded.pdf",
+    "previous_title": "An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis.",
+    "published_title": "An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P15",
+    "source_id": "42531250",
+    "pdf": "research-papers/A_Multiagent_Large_Language_Model_Framework_for_Emergency.pdf",
+    "previous_title": "A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study.",
+    "published_title": "A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P16",
+    "source_id": "42401677",
+    "pdf": "research-papers/Conversational_artificial_intelligence_for_pre_procedural_patient_preparation.pdf",
+    "previous_title": "Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction.",
+    "published_title": "Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P17",
+    "source_id": "42380678",
+    "pdf": "research-papers/Clinical_decision_support_in_hematological_malignancies_using_a.pdf",
+    "previous_title": "Clinical decision support in hematological malignancies using a case-grounded AI agent.",
+    "published_title": "Clinical decision support in hematological malignancies using a case-grounded AI agent",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P18",
+    "source_id": "42364078",
+    "pdf": "research-papers/Orchestrator_multi_agent_clinical_decision_support_system_for.pdf",
+    "previous_title": "Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care.",
+    "published_title": "Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P20",
+    "source_id": "42310463",
+    "pdf": "research-papers/Towards_conversational_artificial_intelligence_for_disease_management.pdf",
+    "previous_title": "Towards conversational artificial intelligence for disease management.",
+    "published_title": "Towards conversational artificial intelligence for disease management",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P21",
+    "source_id": "42254078",
+    "pdf": "research-papers/Use_of_AI_agents_to_assess_preoperative_frailty.pdf",
+    "previous_title": "Use of AI agents to assess preoperative frailty in cancer patients.",
+    "published_title": "Use of AI agents to assess preoperative frailty in cancer patients",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P22",
+    "source_id": "42226236",
+    "pdf": "research-papers/Performance_comparison_of_a_neuro_symbolic_large_language.pdf",
+    "previous_title": "Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management.",
+    "published_title": "Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P23",
+    "source_id": "42181426",
+    "pdf": "research-papers/DR_INFO_at_the_Point_of_Care_A.pdf",
+    "previous_title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant.",
+    "published_title": "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P24",
+    "source_id": "42104391",
+    "pdf": "research-papers/Agentic_GPT_5_0_system_outperforms_standard_large.pdf",
+    "previous_title": "Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study.",
+    "published_title": "Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P25",
+    "source_id": "42101844",
+    "pdf": "research-papers/Physician_Reported_Safety_Outcomes_of_AI_Generated_Hospital.pdf",
+    "previous_title": "Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries.",
+    "published_title": "Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P26",
+    "source_id": "42004487",
+    "pdf": "research-papers/Transforming_oncology_clinical_trial_matching_through_neuro_symbolic.pdf",
+    "previous_title": "Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients.",
+    "published_title": "Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P27",
+    "source_id": "41981218",
+    "pdf": "research-papers/Development_and_validation_of_a_multimodal_AI_agent.pdf",
+    "previous_title": "Development and validation of a multimodal AI-agent system for prognosis analysis of bladder urothelial carcinoma.",
+    "published_title": "Development and validation of a multimodal AI-agent system for prognosis analysis of bladder urothelial carcinoma",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P29",
+    "source_id": "41839979",
+    "pdf": "research-papers/UltraReporter_for_transforming_spoken_diagnostic_cues_into_structured.pdf",
+    "previous_title": "UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models.",
+    "published_title": "UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P30",
+    "source_id": "41620749",
+    "pdf": "research-papers/How_do_dialysis_nurses_and_AI_reason_clinically.pdf",
+    "previous_title": "How do dialysis nurses and AI reason clinically? A scenario-based comparative study.",
+    "published_title": "How do dialysis nurses and AI reason clinically? A scenario-based comparative study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P31",
+    "source_id": "41571772",
+    "pdf": "research-papers/Early_diagnosis_of_axial_spondyloarthritis_in_primary_care.pdf",
+    "previous_title": "Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems.",
+    "published_title": "Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P32",
+    "source_id": "41548028",
+    "pdf": "research-papers/A_randomized_controlled_trial_of_a_WeChat_based.pdf",
+    "previous_title": "A randomized controlled trial of a WeChat-based artificial intelligence agent for postoperative care in orthopedic patients.",
+    "published_title": "A randomized controlled trial of a WeChat-based artificial intelligence agent for postoperative care in orthopedic patients",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P33",
+    "source_id": "41501128",
+    "pdf": "research-papers/EvoMDT_a_self_evolving_multi_agent_system_for.pdf",
+    "previous_title": "EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer.",
+    "published_title": "EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P34",
+    "source_id": "41284981",
+    "pdf": "research-papers/A_Bilingual_On_Premises_AI_Agent_for_Clinical.pdf",
+    "previous_title": "A Bilingual On-Premises AI Agent for Clinical Drafting: Implementation Report of Seamless Electronic Health Records Integration in the Y-KNOT Project.",
+    "published_title": "A Bilingual On-Premises AI Agent for Clinical Drafting: Implementation Report of Seamless Electronic Health Records Integration in the Y-KNOT Project",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P35",
+    "source_id": "41244561",
+    "pdf": "research-papers/ChatMyopia_An_AI_agent_for_myopia_related_consultation.pdf",
+    "previous_title": "ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings.",
+    "published_title": "ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P36",
+    "source_id": "41236204",
+    "pdf": "research-papers/Enhancing_Large_Language_Models_With_AI_Agents_for.pdf",
+    "previous_title": "Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study.",
+    "published_title": "Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P37",
+    "source_id": "40844612",
+    "pdf": "research-papers/AI_Based_EMG_Reporting_A_Randomized_Controlled_Trial.pdf",
+    "previous_title": "AI-Based EMG Reporting: A Randomized Controlled Trial.",
+    "published_title": "AI‐Based EMG Reporting: A Randomized Controlled Trial",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P38",
+    "source_id": "40510193",
+    "pdf": "research-papers/Answering_real_world_clinical_questions_using_large_language.pdf",
+    "previous_title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems.",
+    "published_title": "Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P39",
+    "source_id": "41413170",
+    "pdf": "research-papers/Personalizing_prostate_cancer_education_for_patients_using_an.pdf",
+    "previous_title": "Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent.",
+    "published_title": "Personalizing prostate cancer education for patients using an EHR-Integrated LLM agent",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P40",
+    "source_id": "42370370",
+    "pdf": "research-papers/Med_Diet_evaluation_of_an_LLM_based_system.pdf",
+    "previous_title": "Med-Diet: evaluation of an LLM-based system for clinically guided nutrition care in chronic diseases.",
+    "published_title": "Med-Diet: evaluation of an LLM-based system for clinically guided nutrition care in chronic diseases",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P41",
+    "source_id": "42572244",
+    "pdf": "research-papers/Conversational_Large_Language_Models_for_Vestibular_Diagnosis_in.pdf",
+    "previous_title": "Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study.",
+    "published_title": "Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P42",
+    "source_id": "42698580",
+    "pdf": "research-papers/Decoding_high_order_clinical_correlations_a_knowledge_driven.pdf",
+    "previous_title": "Decoding high-order clinical correlations: a knowledge-driven large language model framework for specialized medical decision-making.",
+    "published_title": "Decoding high-order clinical correlations: a knowledge-driven large language model framework for specialized medical decision-making",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P43",
+    "source_id": "42752617",
+    "pdf": "research-papers/A_medically_grounded_LLM_agent_based_tool_to.pdf",
+    "previous_title": "A medically grounded LLM agent-based tool to detect patient safety events in medical records.",
+    "published_title": "A medically grounded LLM agent–based tool to detect patient safety events in medical records",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P44",
+    "source_id": "43002664",
+    "pdf": "research-papers/PancreaGuide_for_Computed_Tomography_Report_Interpretation_and_Perioperative.pdf",
+    "previous_title": "PancreaGuide for Computed Tomography Report Interpretation and Perioperative Consultation in Pancreatic Cancer: Development and Retrospective Evaluation of a Knowledge-Augmented Large Language Model Agent.",
+    "published_title": "PancreaGuide for Computed Tomography Report Interpretation and Perioperative Consultation in Pancreatic Cancer: Development and Retrospective Evaluation of a Knowledge-Augmented Large Language Model Agent",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "P45",
+    "source_id": "43015875",
+    "pdf": "research-papers/MAGR_TCM_a_knowledge_graph_powered_multi_agent.pdf",
+    "previous_title": "MAGR-TCM: a knowledge graph-powered multi-agent model for intelligent home health consultation and triage in TCM gynecology.",
+    "published_title": "MAGR‐TCM: a knowledge graph‐powered multi‐agent model for intelligent home health consultation and triage in TCM gynecology",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R01",
+    "source_id": "",
+    "pdf": "review-papers/Large_language_models_in_real_world_clinical_workflows.pdf",
+    "previous_title": "Large language models in real-world clinical workflows: a systematic review of applications and implementation",
+    "published_title": "Large language models in real-world clinical workflows: a systematic review of applications and implementation",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R02",
+    "source_id": "",
+    "pdf": "review-papers/Agentic_AI_and_Multi_Agent_Collaboration_in_Healthcare.pdf",
+    "previous_title": "Agentic AI and Multi-Agent Collaboration in Healthcare: A Comprehensive Survey of Architectures, Clinical Safety, and Future Directions",
+    "published_title": "Agentic AI and Multi-Agent Collaboration in Healthcare: A Comprehensive Survey of Architectures, Clinical Safety, and Future Directions",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R03",
+    "source_id": "",
+    "pdf": "review-papers/Artificial_Intelligence_AI_Powered_Documentation_Systems_in_Healthcare.pdf",
+    "previous_title": "Artificial Intelligence (AI) – Powered Documentation Systems in Healthcare: A Systematic Review",
+    "published_title": "Artificial Intelligence (AI) – Powered Documentation Systems in Healthcare: A Systematic Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R04",
+    "source_id": "",
+    "pdf": "review-papers/LLM_assisted_systematic_review_of_large_language_models.pdf",
+    "previous_title": "LLM-assisted systematic review of large language models in clinical medicine",
+    "published_title": "LLM-assisted systematic review of large language models in clinical medicine",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R05",
+    "source_id": "",
+    "pdf": "review-papers/Large_language_models_for_clinical_artificial_intelligence_in.pdf",
+    "previous_title": "Large language models for clinical artificial intelligence in healthcare a systematic review",
+    "published_title": "Large language models for clinical artificial intelligence in healthcare a systematic review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R06",
+    "source_id": "",
+    "pdf": "review-papers/AI_Agents_in_Clinical_Medicine_A_Systematic_Review.pdf",
+    "previous_title": "AI Agents in Clinical Medicine: A Systematic Review",
+    "published_title": "AI Agents in Clinical Medicine: A Systematic Review",
+    "title_status": "Printed title manually delimited before Short Title and Author Block"
+  },
+  {
+    "id": "R07",
+    "source_id": "",
+    "pdf": "review-papers/Clinical_Implementation_of_Artificial_Intelligence_Scribes_in_Health.pdf",
+    "previous_title": "Clinical Implementation of Artificial Intelligence Scribes in Health Care: A Systematic Review",
+    "published_title": "Clinical Implementation of Artificial Intelligence Scribes in Health Care: A Systematic Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R08",
+    "source_id": "",
+    "pdf": "review-papers/LLMs_RAG_and_agentic_workflow_in_clinical_decision.pdf",
+    "previous_title": "LLMs, RAG, and agentic workflow in clinical decision support systems: bibliometric and systematic analysis",
+    "published_title": "LLMs, RAG, and agentic workflow in clinical decision support systems: bibliometric and systematic analysis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R09",
+    "source_id": "",
+    "pdf": "review-papers/Multi_Agent_Retrieval_Augmented_Generation_for_Clinical_Decision.pdf",
+    "previous_title": "Multi-Agent Retrieval Augmented Generation for Clinical Decision Support: A Systematic Review",
+    "published_title": "Multi-Agent Retrieval Augmented Generation for Clinical Decision Support: A Systematic Review and Integrative Conceptual Framework",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R10",
+    "source_id": "",
+    "pdf": "review-papers/Governing_Agentic_AI_in_Healthcare_A_Systematic_Review.pdf",
+    "previous_title": "Governing Agentic AI in Healthcare: A Systematic Review of Autonomous Decision-Making, Clinical Safety, and Public Accountability",
+    "published_title": "Governing Agentic AI in Healthcare: A Systematic Review of Autonomous Decision-Making, Clinical Safety, and Public Accountability",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R11",
+    "source_id": "",
+    "pdf": "review-papers/Fine_Tuning_Retrieval_Augmented_Generation_and_Hybrid_Adaptation.pdf",
+    "previous_title": "Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Adaptation of Language Models for Clinical Decision-Making in Health Care: Systematic Review",
+    "published_title": "Fine-Tuning, Retrieval-Augmented Generation, and Hybrid Adaptation of Language Models for Clinical Decision-Making in Health Care: Systematic Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R12",
+    "source_id": "",
+    "pdf": "review-papers/Large_Language_Models_and_Responsible_AI_in_Clinical.pdf",
+    "previous_title": "Large Language Models and Responsible AI in Clinical Decision Support Systems: A Systematic Literature Review",
+    "published_title": "Large Language Models and Responsible AI in Clinical Decision Support Systems: A Systematic Literature Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R13",
+    "source_id": "",
+    "pdf": "review-papers/A_Systematic_Review_of_Agentic_AI_in_Healthcare.pdf",
+    "previous_title": "A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework",
+    "published_title": "A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R14",
+    "source_id": "",
+    "pdf": "review-papers/A_systematic_review_of_large_language_model_LLM.pdf",
+    "previous_title": "A systematic review of large language model (LLM) evaluations in clinical medicine",
+    "published_title": "A systematic review of large language model (LLM) evaluations in clinical medicine",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R15",
+    "source_id": "",
+    "pdf": "review-papers/Large_Language_Models_in_Colorectal_Cancer_Care_and.pdf",
+    "previous_title": "Large Language Models in Colorectal Cancer Care and Clinical Decision Support: Systematic Review",
+    "published_title": "Large Language Models in Colorectal Cancer Care and Clinical Decision Support: Systematic Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R16",
+    "source_id": "",
+    "pdf": "review-papers/Agentic_AI_in_Healthcare_Opportunities_Challenges_and_Future.pdf",
+    "previous_title": "Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions",
+    "published_title": "Agentic AI in Healthcare: Opportunities, Challenges, and Future Directions",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R17",
+    "source_id": "",
+    "pdf": "review-papers/A_Comprehensive_Survey_of_AI_Agents_in_Healthcare.pdf",
+    "previous_title": "A Comprehensive Survey of AI Agents in Healthcare",
+    "published_title": "A comprehensive survey of AI agents in healthcare",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R18",
+    "source_id": "",
+    "pdf": "review-papers/LLM_Based_Multi_Agent_Systems_for_Clinical_Workflows.pdf",
+    "previous_title": "LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals",
+    "published_title": "LLM-Based Multi-Agent Systems for Clinical Workflows: A Survey of AI Hospitals",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R19",
+    "source_id": "",
+    "pdf": "review-papers/Clinical_decision_support_using_large_language_models_in.pdf",
+    "previous_title": "Clinical decision support using large language models in otolaryngology: a systematic review",
+    "published_title": "Clinical decision support using large language models in otolaryngology: a systematic review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R20",
+    "source_id": "",
+    "pdf": "review-papers/Large_language_model_integrations_in_cancer_decision_making.pdf",
+    "previous_title": "Large language model integrations in cancer decision-making: a systematic review and meta-analysis",
+    "published_title": "Large language model integrations in cancer decision-making: a systematic review and meta-analysis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R21",
+    "source_id": "",
+    "pdf": "review-papers/Clinical_and_Surgical_Applications_of_Large_Language_Models.pdf",
+    "previous_title": "Clinical and Surgical Applications of Large Language Models: A Systematic Review",
+    "published_title": "Clinical and Surgical Applications of Large Language Models: A Systematic Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R22",
+    "source_id": "",
+    "pdf": "review-papers/Comparing_Diagnostic_Accuracy_of_Clinical_Professionals_and_Large.pdf",
+    "previous_title": "Comparing Diagnostic Accuracy of Clinical Professionals and Large Language Models: Systematic Review and Meta-Analysis",
+    "published_title": "Comparing Diagnostic Accuracy of Clinical Professionals and Large Language Models: Systematic Review and Meta-Analysis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R23",
+    "source_id": "",
+    "pdf": "review-papers/Bias_in_large_language_models_across_clinical_applications.pdf",
+    "previous_title": "Bias in large language models across clinical applications: a systematic review",
+    "published_title": "Bias in Large Language Models Across Clinical Applications: A Systematic Review",
+    "title_status": "Printed title manually delimited before author names"
+  },
+  {
+    "id": "R24",
+    "source_id": "",
+    "pdf": "review-papers/Accuracy_of_Large_Language_Models_When_Answering_Clinical.pdf",
+    "previous_title": "Accuracy of Large Language Models When Answering Clinical Research Questions: Systematic Review and Network Meta-Analysis",
+    "published_title": "Accuracy of Large Language Models When Answering Clinical Research Questions: Systematic Review and Network Meta-Analysis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R25",
+    "source_id": "",
+    "pdf": "review-papers/Evaluating_large_language_models_and_agents_in_healthcare.pdf",
+    "previous_title": "Evaluating large language models and agents in healthcare: key challenges in clinical applications",
+    "published_title": "Evaluating large language models and agents in healthcare: key challenges in clinical applications",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R26",
+    "source_id": "",
+    "pdf": "review-papers/Optimizing_the_Use_of_AI_Agents_in_Electronic.pdf",
+    "previous_title": "Optimizing the Use of AI Agents in Electronic Health Record Workflows in Healthcare: Clinical Integration and Human Factors Review",
+    "published_title": "Optimizing the Use of AI Agents in Electronic Health Record Workflows in Healthcare: Clinical Integration and Human Factors Review",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "R27",
+    "source_id": "",
+    "pdf": "review-papers/Implementing_Large_Language_Models_in_Health_Care_Clinician.pdf",
+    "previous_title": "Implementing Large Language Models in Health Care: Clinician-Focused Review With Interactive Guideline",
+    "published_title": "Implementing Large Language Models in Health Care: Clinician-Focused Review With Interactive Guideline",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42927148",
+    "source_id": "42927148",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0023_Solages_2026_gllaucomed_a_secure_large_language_model_powered_agentic_workflow_for_automated_medication_extraction_from_free_text_glau.pdf",
+    "previous_title": "GLLaucoMed: A Secure Large Language Model-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes.",
+    "published_title": "GLLaucoMed: A Secure Large Language Model—Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42898328",
+    "source_id": "42898328",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0025_Thippa_2026_an_agentic_ai_and_n8n_automation_powered_maternal_care_framework_with_predictive_pregnancy_monitoring_and_continuous_learn.pdf",
+    "previous_title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning.",
+    "published_title": "An agentic AI- and n8n automation-powered maternal care framework with predictive pregnancy monitoring and continuous learning",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42877149",
+    "source_id": "42877149",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0026_Zaitseva_2026_a_multi_agent_large_language_model_llm_platform_for_structured_medical_anamnesis_in_outpatient_care.pdf",
+    "previous_title": "A multi-agent large language model (LLM) platform for structured medical anamnesis in outpatient care.",
+    "published_title": "A multi-agent large language model (LLM) platform for structured medical anamnesis in outpatient care",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42795013",
+    "source_id": "42795013",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0059_Khoury_2026_comparative_evaluation_of_a_new_autonomous_ai_agent_versus_frontier_llms_for_ai_generated_patient_information_sheets_on_pe.pdf",
+    "previous_title": "Comparative Evaluation of a New Autonomous AI Agent Versus Frontier LLMs for AI-Generated Patient Information Sheets on Pediatric Pathologies.",
+    "published_title": "Comparative Evaluation of a New Autonomous AI Agent Versus Frontier LLMs for AI-Generated Patient Information Sheets on Pediatric Pathologies",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42744896",
+    "source_id": "42744896",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0031_Zhang_2026_on_premise_medical_ai_agents_for_reliable_clinical_decision_making.pdf",
+    "previous_title": "On-premise medical AI agents for reliable clinical decision-making.",
+    "published_title": "On-premise medical AI agents for reliable clinical decision-making",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42718584",
+    "source_id": "42718584",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0092_Ryzhenko_2026_a_multi_agent_graphrag_framework_for_pharmacotherapy_safety_verification_in_clinical_decision_support_systems.pdf",
+    "previous_title": "A multi-agent GraphRAG framework for pharmacotherapy safety verification in clinical decision support systems.",
+    "published_title": "A multi-agent GraphRAG framework for pharmacotherapy safety verification in clinical decision support systems",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42682183",
+    "source_id": "42682183",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0032_Guo_2026_planningcopilot_an_agentic_framework_integrating_esapi_modules_for_autonomous_treatment_planning_in_lung_radiotherapy.pdf",
+    "previous_title": "PlanningCopilot: An agentic framework integrating ESAPI modules for autonomous treatment planning in lung radiotherapy.",
+    "published_title": "PlanningCopilot: An agentic framework integrating ESAPI modules for autonomous treatment planning in lung radiotherapy",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42682172",
+    "source_id": "42682172",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0033_Wang_2026_improving_portability_of_knowledge_based_planning_using_an_llm_driven_plan_refinement_framework_in_lung_radiotherapy.pdf",
+    "previous_title": "Improving portability of knowledge-based planning using an LLM-driven plan refinement framework in lung radiotherapy.",
+    "published_title": "Improving portability of knowledge-based planning using an LLM-driven plan refinement framework in lung radiotherapy",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42527531",
+    "source_id": "42527531",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0039_Klang_2026_orchestrated_multi_agents_sustain_accuracy_under_clinical_scale_workloads_compared_to_a_single_agent.pdf",
+    "previous_title": "Orchestrated multi agents sustain accuracy under clinical-scale workloads compared to a single agent.",
+    "published_title": "Orchestrated multi agents sustain accuracy under clinical-scale workloads compared to a single agent",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42527484",
+    "source_id": "42527484",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0040_Chen_2026_map_evaluation_and_multi_agent_enhancement_of_large_language_models_for_inpatient_pathways.pdf",
+    "previous_title": "MAP: evaluation and multi-agent enhancement of large language models for inpatient pathways.",
+    "published_title": "MAP: evaluation and multi-agent enhancement of large language models for inpatient pathways",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42466075",
+    "source_id": "42466075",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0041_Matthew_2026_autonomous_radiotherapy_planning_via_agentic_orchestration_using_a_multimodal_tps_integrated_compound_ai_platform.pdf",
+    "previous_title": "Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform.",
+    "published_title": "Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42384291",
+    "source_id": "42384291",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0045_Zeng_2026_real_world_analysis_of_organ_transplantation_specific_agent_based_on_large_language_model_in_post_transplant_self_management.pdf",
+    "previous_title": "Real-World Analysis of Organ Transplantation-Specific Agent Based on Large Language Model in Post-Transplant Self-Management During Off-Hours: A Mixed-Methods Study.",
+    "published_title": "Real‐World Analysis of Organ Transplantation‐Specific Agent Based on Large Language Model in Post‐Transplant Self‐Management During Off‐Hours: A Mixed‐Methods Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42317861",
+    "source_id": "42317861",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0048_Zhou_2026_clinnoteagents_an_llm_multi_agent_system_for_predicting_and_interpreting_heart_failure_30_day_readmission_from_clinical_note.pdf",
+    "previous_title": "ClinNoteAgents: An LLM Multi-Agent System for Predicting and Interpreting Heart Failure 30-Day Readmission from Clinical Notes.",
+    "published_title": "ClinNoteAgents: An LLM Multi-Agent System for Predicting and Interpreting Heart Failure 30-Day Readmission from Clinical Notes",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42317840",
+    "source_id": "42317840",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0049_Shang_2026_dynamicare_a_dynamic_multi_agent_framework_for_interactive_and_open_ended_medical_decision_making.pdf",
+    "previous_title": "DynamiCare: A Dynamic Multi-Agent Framework for Interactive and Open-Ended Medical Decision-Making.",
+    "published_title": "DynamiCare: A Dynamic Multi-Agent Framework for Interactive and Open-Ended Medical Decision-Making",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42315314",
+    "source_id": "42315314",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0050_Choi_2026_end_to_end_pet_ct_interpretation_and_quantification_with_an_llm_orchestrated_ai_agent_a_real_world_pilot_study.pdf",
+    "previous_title": "End-to-End PET/CT Interpretation and Quantification with an LLM-Orchestrated AI Agent: A Real-World Pilot Study.",
+    "published_title": "End-to-End PET/CT Interpretation and Quantification with an LLM-Orchestrated AI Agent: A Real-World Pilot Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42286154",
+    "source_id": "42286154",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0052_Lai_2026_an_autonomous_ai_agent_for_knowledge_and_data_cooperation_in_ed_clinical_decision_support.pdf",
+    "previous_title": "An autonomous AI agent for knowledge and data cooperation in ED clinical decision support.",
+    "published_title": "An autonomous AI agent for knowledge and data cooperation in ED clinical decision support",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42245913",
+    "source_id": "42245913",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0275_Triage_Team_2026_a_multi_agent_large_language_model_framework_to_automatically_assess_performance_of_a_clinical_ai_triage_tool.pdf",
+    "previous_title": "A multi-agent large language model framework to automatically assess performance of a clinical AI Triage tool.",
+    "published_title": "A multi-agent large language model framework to automatically assess performance of a clinical AI Triage tool",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42192358",
+    "source_id": "42192358",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0296_Liu_2026_an_intention_oriented_multi_agent_dialogue_system_for_patient_centered_decision_making.pdf",
+    "previous_title": "An intention-oriented multi-agent dialogue system for patient-centered decision-making.",
+    "published_title": "An intention-oriented multi-agent dialogue system for patient-centered decision-making",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42146755",
+    "source_id": "42146755",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0324_Tao_2026_oema_ontology_enhanced_multi_agent_collaboration_framework_for_zero_shot_clinical_named_entity_recognition.pdf",
+    "previous_title": "OEMA: ontology-enhanced multi-agent collaboration framework for zero-shot clinical named entity recognition.",
+    "published_title": "OEMA: ontology-enhanced multi-agent collaboration framework for zero-shot clinical named entity recognition",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42125632",
+    "source_id": "42125632",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0055_Fumi_2026_reflector_an_llm_based_agent_for_post_operative_surgical_debriefing.pdf",
+    "previous_title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing.",
+    "published_title": "ReflectOR: an LLM-based Agent for Post-Operative Surgical Debriefing",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42045532",
+    "source_id": "42045532",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0057_Schmidgall_2026_agentclinic_a_multimodal_benchmark_for_tool_using_clinical_ai_agents.pdf",
+    "previous_title": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents.",
+    "published_title": "AgentClinic: a multimodal benchmark for tool-using clinical AI agents",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42026083",
+    "source_id": "42026083",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0058_Xu_2026_dxdirector_an_agentic_large_language_model_driving_the_full_process_clinical_diagnosis.pdf",
+    "previous_title": "DxDirector: an agentic large language model driving the full-process clinical diagnosis.",
+    "published_title": "DxDirector: an agentic large language model driving the full-process clinical diagnosis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41987941",
+    "source_id": "41987941",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0059_Qu_2026_cohort_aware_agents_for_individualized_lung_cancer_risk_prediction_using_a_retrieval_augmented_model_selection_framework.pdf",
+    "previous_title": "Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework.",
+    "published_title": "Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41882314",
+    "source_id": "41882314",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0060_Wu_2026_wisemind_a_knowledge_guided_multi_agent_framework_for_accurate_and_empathetic_psychiatric_diagnosis.pdf",
+    "previous_title": "WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis.",
+    "published_title": "WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41878376",
+    "source_id": "41878376",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0061_Hanzawa_2026_development_of_a_generative_ai_agent_for_family_support_in_implementing_family_based_treatment_for_children_and_adolescen.pdf",
+    "previous_title": "Development of a generative AI agent for family support in implementing family-based treatment for children and adolescents with anorexia nervosa.",
+    "published_title": "Development of a generative AI agent for family support in implementing family-based treatment for children and adolescents with anorexia nervosa",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41851670",
+    "source_id": "41851670",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0063_Li_2026_dispatchmas_fusing_taxonomy_and_artificial_intelligence_agents_for_emergency_medical_services.pdf",
+    "previous_title": "DispatchMAS: fusing taxonomy and artificial intelligence agents for emergency medical services.",
+    "published_title": "DispatchMAS: fusing taxonomy and artificial intelligence agents for emergency medical services",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41827149",
+    "source_id": "41827149",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0064_Ekingen_2026_performance_comparison_of_a_neuro_symbolic_large_language_model_system_versus_human_experts_in_acute_cholecystitis_manage.pdf",
+    "previous_title": "Performance Comparison of a Neuro-Symbolic Large Language Model System Versus Human Experts in Acute Cholecystitis Management.",
+    "published_title": "Performance Comparison of a Neuro-Symbolic Large Language Model System Versus Human Experts in Acute Cholecystitis Management",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41826786",
+    "source_id": "41826786",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0065_Ho_2026_diliconsult_a_multi_agent_large_language_model_framework_for_evaluating_drug_induced_liver_injury_in_icu_settings.pdf",
+    "previous_title": "DILIConsult: A Multi-Agent Large Language Model Framework for Evaluating Drug-Induced Liver Injury in ICU Settings.",
+    "published_title": "DILIConsult: A Multi-Agent Large Language Model Framework for Evaluating Drug-Induced Liver Injury in ICU Settings",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41756715",
+    "source_id": "41756715",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0431_Hart_2026_agent_based_large_language_model_system_for_extracting_structured_data_from_breast_cancer_synoptic_reports_a_dual_validation.pdf",
+    "previous_title": "Agent-based large language model system for extracting structured data from breast cancer synoptic reports: a dual-validation study.",
+    "published_title": "Agent-based large language model system for extracting structured data from breast cancer synoptic reports: a dual-validation study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41750769",
+    "source_id": "41750769",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0433_Zhang_2026_bridging_perception_and_reasoning_an_evidence_based_agentic_system_for_diagnosis_and_treatment_recommendations_of_vascular.pdf",
+    "previous_title": "Bridging Perception and Reasoning: An Evidence-Based Agentic System for Diagnosis and Treatment Recommendations of Vascular Anomalies.",
+    "published_title": "Bridging Perception and Reasoning: An Evidence-Based Agentic System for Diagnosis and Treatment Recommendations of Vascular Anomalies",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41726540",
+    "source_id": "41726540",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0066_Xie_2024_kerap_a_knowledge_enhanced_reasoning_approach_for_accurate_zero_shot_diagnosis_prediction_using_multi_agent_llms.pdf",
+    "previous_title": "KERAP: A Knowledge-Enhanced Reasoning Approach for Accurate Zero-shot Diagnosis Prediction Using Multi-agent LLMs.",
+    "published_title": "KERAP: A Knowledge-Enhanced Reasoning Approach for Accurate Zero-shot Diagnosis Prediction Using Multi-agent LLMs",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41726403",
+    "source_id": "41726403",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0068_Shi_2024_aki_detector_a_multi_agent_framework_by_integrating_machine_learning_and_large_language_models_for_early_prediction_of_acute.pdf",
+    "previous_title": "AKI-Detector: A Multi-Agent Framework by Integrating Machine Learning and Large Language Models for Early Prediction of Acute Kidney Injury in ICU.",
+    "published_title": "AKI-Detector: A Multi-Agent Framework by Integrating Machine Learning and Large Language Models for Early Prediction of Acute Kidney Injury in ICU",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41708847",
+    "source_id": "41708847",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0070_Zhao_2026_an_agentic_system_for_rare_disease_diagnosis_with_traceable_reasoning.pdf",
+    "previous_title": "An agentic system for rare disease diagnosis with traceable reasoning.",
+    "published_title": "An agentic system for rare disease diagnosis with traceable reasoning",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41708802",
+    "source_id": "41708802",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0071_Liu_2026_benchmarking_large_language_model_based_agent_systems_for_clinical_decision_tasks.pdf",
+    "previous_title": "Benchmarking large language model-based agent systems for clinical decision tasks.",
+    "published_title": "Benchmarking large language model-based agent systems for clinical decision tasks",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41658406",
+    "source_id": "41658406",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0073_Furtado_2026_assessing_the_user_experience_of_an_llm_based_conversational_assistant_in_diabetes_mellitus_care.pdf",
+    "previous_title": "Assessing the User Experience of an LLM-Based Conversational Assistant in Diabetes Mellitus Care.",
+    "published_title": "Assessing the User Experience of an LLM-Based Conversational Assistant in Diabetes Mellitus Care",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41571141",
+    "source_id": "41571141",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0076_Omar_2025_impact_of_patient_communication_style_on_agentic_ai_generated_clinical_advice_in_e_medicine.pdf",
+    "previous_title": "Impact of patient communication style on agentic AI-generated clinical advice in E-medicine.",
+    "published_title": "Impact of Patient Communication Style on Agentic AI-Generated Clinical Advice in E-Medicine Mahmud Omar",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41501421",
+    "source_id": "41501421",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0079_Tian_2026_an_autonomous_agentic_workflow_for_clinical_detection_of_cognitive_concerns_using_large_language_models.pdf",
+    "previous_title": "An autonomous agentic workflow for clinical detection of cognitive concerns using large language models.",
+    "published_title": "An autonomous agentic workflow for clinical detection of cognitive concerns using large language models",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41476879",
+    "source_id": "41476879",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0081_Hu_2025_a_self_correcting_agentic_graph_rag_for_clinical_decision_support_in_hepatology.pdf",
+    "previous_title": "A self-correcting Agentic Graph RAG for clinical decision support in hepatology.",
+    "published_title": "A self-correcting Agentic Graph RAG for clinical decision support in hepatology",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41472823",
+    "source_id": "41472823",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0082_Wang_2025_a_multimodal_llm_agent_framework_for_personalized_clinical_decision_making_in_hepatocellular_carcinoma.pdf",
+    "previous_title": "A multimodal LLM-agent framework for personalized clinical decision-making in hepatocellular carcinoma.",
+    "published_title": "A multimodal LLM-agent framework for personalized clinical decision-making in hepatocellular carcinoma",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41446897",
+    "source_id": "41446897",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0083_Zhai_2025_ai_for_evidence_based_treatment_recommendation_in_oncology_a_blinded_evaluation_of_large_language_models_and_agentic_workflo.pdf",
+    "previous_title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows.",
+    "published_title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41424866",
+    "source_id": "41424866",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0523_Jang_2025_chatbot_to_help_patients_understand_their_health.pdf",
+    "previous_title": "Chatbot To Help Patients Understand Their Health.",
+    "published_title": "Chatbot To Help Patients Understand Their Health",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41401442",
+    "source_id": "41401442",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0534_Chen_2025_a_multiagent_summarization_and_auto_evaluation_framework_for_medical_text_development_and_evaluation_study.pdf",
+    "previous_title": "A Multiagent Summarization and Auto-Evaluation Framework for Medical Text: Development and Evaluation Study.",
+    "published_title": "A Multiagent Summarization and Auto-Evaluation Framework for Medical Text: Development and Evaluation Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41343478",
+    "source_id": "41343478",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0545_Sorka_2025_a_multi_agent_approach_to_neurological_clinical_reasoning.pdf",
+    "previous_title": "A multi-agent approach to neurological clinical reasoning.",
+    "published_title": "A multi-agent approach to neurological clinical reasoning",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41193667",
+    "source_id": "41193667",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/LIB0240_Croxford_2025_evaluating_clinical_ai_summaries_with_large_language_models_as_judges.pdf",
+    "previous_title": "Evaluating clinical AI summaries with large language models as judges.",
+    "published_title": "Evaluating clinical AI summaries with large language models as judges",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41036149",
+    "source_id": "41036149",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0087_Huang_2025_adam_1_an_ai_reasoning_and_bioinformatics_model_for_alzheimer_s_disease_detection_and_microbiome_clinical_data_integration.pdf",
+    "previous_title": "ADAM-1: An AI Reasoning and Bioinformatics Model for Alzheimer's Disease Detection and Microbiome-Clinical Data Integration.",
+    "published_title": "ADAM-1: An AI Reasoning and Bioinformatics Model for Alzheimer’s Disease Detection and Microbiome-Clinical Data Integration",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40994075",
+    "source_id": "40994075",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0088_Yang_2025_a_behavioral_science_informed_agentic_workflow_for_personalized_nutrition_coaching_development_and_validation_study.pdf",
+    "previous_title": "A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study.",
+    "published_title": "A Behavioral Science-Informed Agentic Workflow for Personalized Nutrition Coaching: Development and Validation Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40986301",
+    "source_id": "40986301",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0619_Liu_2025_optimizing_order_sets_with_a_large_language_model_powered_multiagent_system.pdf",
+    "previous_title": "Optimizing Order Sets With a Large Language Model-Powered Multiagent System.",
+    "published_title": "Optimizing Order Sets With a Large Language Model–Powered Multiagent System",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40852092",
+    "source_id": "40852092",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0089_Gu_2025_a_proactive_agent_collaborative_framework_for_zero_shot_multimodal_medical_reasoning.pdf",
+    "previous_title": "A Proactive Agent Collaborative Framework for Zero-Shot Multimodal Medical Reasoning.",
+    "published_title": "A Proactive Agent Collaborative Framework for Zero-Shot Multimodal Medical Reasoning",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40855151",
+    "source_id": "40855151",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0090_Chen_2025_proof_of_concept_for_voice_based_mri_scanner_control_using_large_language_models_in_real_time_guided_interventions.pdf",
+    "previous_title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions.",
+    "published_title": "Proof of concept for voice based MRI scanner control using large language models in real time guided interventions",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40849361",
+    "source_id": "40849361",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0091_Li_2025_care_ad_a_multi_agent_large_language_model_framework_for_alzheimer_s_disease_prediction_using_longitudinal_clinical_notes.pdf",
+    "previous_title": "CARE-AD: a multi-agent large language model framework for Alzheimer's disease prediction using longitudinal clinical notes.",
+    "published_title": "CARE-AD: a multi-agent large language model framework for Alzheimer’s disease prediction using longitudinal clinical notes",
+    "title_status": "Printed title checked; extraction omitted spaces between adjacent headline spans"
+  },
+  {
+    "id": "screening:40730812",
+    "source_id": "40730812",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0676_Lee_2025_democratizing_cost_effective_agentic_artificial_intelligence_to_multilingual_medical_summarization_through_knowledge_distilla.pdf",
+    "previous_title": "Democratizing cost-effective, agentic artificial intelligence to multilingual medical summarization through knowledge distillation.",
+    "published_title": "Democratizing cost-effective, agentic artificial intelligence to multilingual medical summarization through knowledge distillation",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40713064",
+    "source_id": "40713064",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0683_AlSammarraie_2025_development_and_evaluation_of_an_agentic_llm_based_rag_framework_for_evidence_based_patient_education.pdf",
+    "previous_title": "Development and evaluation of an agentic LLM based RAG framework for evidence-based patient education.",
+    "published_title": "Development and evaluation of an agentic LLM based RAG framework for evidence-based patient education",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40481323",
+    "source_id": "40481323",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0094_Ferber_2025_development_and_validation_of_an_autonomous_artificial_intelligence_agent_for_clinical_decision_making_in_oncology.pdf",
+    "previous_title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology.",
+    "published_title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40097720",
+    "source_id": "40097720",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0095_Goodell_2025_large_language_model_agents_can_use_tools_to_perform_clinical_calculations.pdf",
+    "previous_title": "Large language model agents can use tools to perform clinical calculations.",
+    "published_title": "Large language model agents can use tools to perform clinical calculations",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40082662",
+    "source_id": "40082662",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0096_Chen_2025_enhancing_diagnostic_capability_with_multi_agents_conversational_large_language_models.pdf",
+    "previous_title": "Enhancing diagnostic capability with multi-agents conversational large language models.",
+    "published_title": "Enhancing diagnostic capability with multi-agents conversational large language models",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40018366",
+    "source_id": "40018366",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0097_Shi_2024_ehragent_code_empowers_large_language_models_for_few_shot_complex_tabular_reasoning_on_electronic_health_records.pdf",
+    "previous_title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records.",
+    "published_title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:39561363",
+    "source_id": "39561363",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0098_Ke_2024_mitigating_cognitive_biases_in_clinical_decision_making_through_multi_agent_conversations_using_large_language_models_simulati.pdf",
+    "previous_title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study.",
+    "published_title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:39417635",
+    "source_id": "39417635",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/R0819_Giske_2024_gpt_4_based_ai_agents_the_new_expert_system_for_detection_of_antimicrobial_resistance_mechanisms.pdf",
+    "previous_title": "GPT-4-based AI agents-the new expert system for detection of antimicrobial resistance mechanisms?",
+    "published_title": "GPT-4-based AI agents—the new expert system for detection of antimicrobial resistance mechanisms?",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:38561445",
+    "source_id": "38561445",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0015_Zhenzhu_L_2024_gpt_agents_based_on_medical_guidelines_can_improve_the_responsiveness_and_explainability_of_outcomes_for_traumatic_brain.pdf",
+    "previous_title": "GPT-agents based on medical guidelines can improve the responsiveness and explainability of outcomes for traumatic brain injury rehabilitation.",
+    "published_title": "GPT‐agents based on medical guidelines can improve the responsiveness and explainability of outcomes for traumatic brain injury rehabilitation",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:40417470",
+    "source_id": "40417470",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0016_Cui_H_2024_llms_based_few_shot_disease_predictions_using_ehr_a_novel_approach_combining_predictive_agent_reasoning_and_critical_agent_i.pdf",
+    "previous_title": "LLMs-based Few-Shot Disease Predictions using EHR: A Novel Approach Combining Predictive Agent Reasoning and Critical Agent Instruction.",
+    "published_title": "LLMs-based Few-Shot Disease Predictions using EHR: A Novel Approach Combining Predictive Agent Reasoning and Critical Agent Instruction",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41366502",
+    "source_id": "41366502",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0018_Gao_J_2025_moma_a_mixture_of_multimodal_agents_architecture_for_enhancing_clinical_prediction_modelling.pdf",
+    "previous_title": "MoMA: a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling.",
+    "published_title": "MoMA: a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:41678526",
+    "source_id": "41678526",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/other/pdf/B028_Yang_L_2026_ec2seq2sql_patient_trial_matching_with_llm_agents.pdf",
+    "previous_title": "EC2Seq2Sql: Patient-trial matching with LLM agents.",
+    "published_title": "EC2Seq2Sql: Patient-trial matching with LLM agents",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:42535478",
+    "source_id": "42535478",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0022_Yang_D_2026_reference_free_large_language_model_agents_for_physician_guided_radiotherapy_treatment_planning.pdf",
+    "previous_title": "Reference-Free large language model agents for physician-guided radiotherapy treatment planning.",
+    "published_title": "Reference-Free large language model agents for physician-guided radiotherapy treatment planning",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:11569475",
+    "source_id": "11569475",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0100_Yang_Yen_2026_medfusion_agent_a_multi_agent_framework_for_conflict_aware_clinical_pharmacotherapy_planning_in_multimorbidity.pdf",
+    "previous_title": "MedFusion-Agent: A Multi-Agent Framework for Conflict-Aware Clinical Pharmacotherapy Planning in Multimorbidity",
+    "published_title": "MedFusion-Agent: A Multi-Agent Framework for Conflict-Aware Clinical Pharmacotherapy Planning in Multimorbidity",
+    "title_status": "Printed title matched"
+  },
+  {
+    "id": "screening:11666478",
+    "source_id": "11666478",
+    "pdf": "AgenticAiClinical_Archive/2026-11-14_pre_38/papers/non_reviews/primary_agentic/pdf/R0101_Dinesh_2026_building_psychotherapy_awareness_in_llm_a_novel_genai_multi_agent_framework_for_predicting_clients_remission.pdf",
+    "previous_title": "Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission",
+    "published_title": "Building Psychotherapy Awareness in LLM: A Novel GenAI Multi-Agent Framework for Predicting Client’s Remission",
+    "title_status": "Printed title matched"
+  }
+]

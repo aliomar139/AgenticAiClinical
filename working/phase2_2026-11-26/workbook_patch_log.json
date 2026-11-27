@@ -1,0 +1,57 @@
+[
+  {
+    "file": "01_Search_and_PRISMA/Screening_Records_542.xlsx",
+    "changed_zip_parts": [
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet5.xml.rels",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet3.xml",
+      "xl/worksheets/sheet5.xml"
+    ],
+    "unchanged_zip_parts": 10
+  },
+  {
+    "file": "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx",
+    "changed_zip_parts": [
+      "xl/worksheets/_rels/sheet1.xml.rels",
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml"
+    ],
+    "unchanged_zip_parts": 9
+  },
+  {
+    "file": "04_Included_Papers/Study_Taxonomy_Matrix_38.xlsx",
+    "changed_zip_parts": [
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/sheet2.xml"
+    ],
+    "unchanged_zip_parts": 9
+  },
+  {
+    "file": "04_Included_Papers/Study_Feature_Extraction_38.xlsx",
+    "changed_zip_parts": [
+      "xl/worksheets/_rels/sheet1.xml.rels",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml"
+    ],
+    "unchanged_zip_parts": 8
+  },
+  {
+    "file": "04_Included_Papers/Included_Paper_PDF_Links_38.xlsx",
+    "changed_zip_parts": [
+      "xl/worksheets/_rels/sheet1.xml.rels",
+      "xl/worksheets/sheet1.xml"
+    ],
+    "unchanged_zip_parts": 8
+  },
+  {
+    "file": "02_Existing_Reviews/Existing_Review_Comparison.xlsx",
+    "changed_zip_parts": [
+      "xl/worksheets/_rels/sheet1.xml.rels",
+      "xl/worksheets/sheet1.xml"
+    ],
+    "unchanged_zip_parts": 9
+  }
+]

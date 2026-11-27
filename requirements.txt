@@ -1,0 +1,7 @@
+# Validation and local figure generation (Python 3.11+).
+openpyxl
+PyMuPDF
+matplotlib
+numpy
+reportlab
+Pillow

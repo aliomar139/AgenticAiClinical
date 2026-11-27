@@ -118,9 +118,9 @@
     }
   ],
   "source_sha256": {
-    "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx": "dad14aefde4f721d5af1d9065c28e70357eabf7b5f14225f48f55d33f583d0fc",
-    "04_Included_Papers/Study_Feature_Extraction_38.xlsx": "ada08d1bc41d55fca1aaad006fa163717f4a806f75a35731e9de4250deea92ed",
-    "02_Existing_Reviews/Existing_Review_Comparison.xlsx": "0e6dee1c9f1c2cbf0d95186266f03af78f8bb98151075acee59757c13919cf05",
+    "04_Included_Papers/Included_Studies_and_Taxonomy.xlsx": "04ade368b47552acd0516ac79657191578738d79e69b0005a51b51ca39fa6c4d",
+    "04_Included_Papers/Study_Feature_Extraction_38.xlsx": "248518c60baea75c20e171bf9314300615ea2a47c934c35d53e8c980bf84747b",
+    "02_Existing_Reviews/Existing_Review_Comparison.xlsx": "c6f446a00e1950d6d65949a76eead7e2a7c72315ceac9941b68b704879e9caa7",
     "05_Charts/Visual_Atlas/Corresponding_Author_Countries.csv": "de8414baf6b654bca56e141aed6191ced48431f2f4e707476d0cd847cb678b66"
   },
   "checks": {
@@ -133,5 +133,8 @@
     "alluvial_flows_reconciled": true,
     "text_within_canvas": true,
     "source_files_unchanged": true
-  }
+  },
+  "cohort_status": "Historical 38-report snapshot; not current Phase 2 membership",
+  "phase2_note": "26 Nov 2026: link/title metadata repaired; source hashes refreshed; chart numbers and images not regenerated. Current provisional membership is in working/phase2_2026-11-26/Paper_Registry.csv.",
+  "selection_closure_note": "27 November 2026: current selection is 85 reports, zero open candidates. Historical 38-report atlas data and figures remain unchanged."
 }

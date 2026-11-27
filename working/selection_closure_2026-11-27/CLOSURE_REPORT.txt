@@ -1,0 +1,34 @@
+REVIEW SELECTION CLOSURE — 27 NOVEMBER 2026
+
+User instruction: drop all non text and the 28.
+Interpretation in context: close the 104 records without verified retrieved full text
+and the 28 pending decisions after full-text assessment. This does not mean removing
+multimodal/image studies; the selected 85 reports and their taxonomy are unchanged.
+
+Current selection: 85 reports; zero open candidates.
+104 reports: retrieval closed, retained as Not retrieved in the screening flow.
+28 reports: excluded at closure because eligibility remained unresolved (C2).
+These are user-directed post hoc decisions. No new scientific failure is asserted.
+
+Reconciled counts: 542 identified; 3 duplicates; 539 titles screened; 277 title exclusions;
+262 abstracts screened; 25 abstract exclusions; 237 reports sought; 104 not retrieved;
+133 full texts assessed; 48 full-text exclusions (20 prior + 28 user closure); 85 included;
+zero pending full-text decisions. 237 = 104 + 133; 133 = 48 + 85.
+
+Closed_Reports.csv retains all 132 prior decision records and their original reasons,
+then adds the closure stage, reason, date and user authority. Screening_Register.csv
+contains the full 542-record current snapshot alongside historical Phase 2 fields.
+Both current Pending_Reports.csv files are header-only. The old Phase 2 summary remains
+a dated historical snapshot and points to the current selection summary.
+
+The screening workbook has 28 new full-text exclusion decisions, closure notes for all
+132 and recalculated counts. The two taxonomy workbooks show zero open candidates and
+85 selected reports. Scientific classifications, frequencies and results are unchanged.
+Historical 38-report workbook notes and two retained-source index decisions are updated.
+Original filenames, PDF bytes, native workbook formatting and links are preserved.
+
+Independent extraction/eligibility verification and linked-cohort checks remain pending.
+The user has closed the selection queue, not performed an independent clinical review.
+Phase 4 has not started; the historical PRISMA diagram still needs its Phase 4 update.
+The former Phase 2 validator describes the pre-closure snapshot; use validate_closure.py
+for the current selection and validate_phase3.py for taxonomy consistency.

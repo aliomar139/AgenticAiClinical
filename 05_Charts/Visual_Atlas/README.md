@@ -1,7 +1,9 @@
 # Visual atlas of 38 clinical LLM-agent studies
 
-The PDF is in `06_For_the_Doctor/Clinical_LLM_Agents_Visual_Atlas_38.pdf`.
-Each numbered figure here is available as a 300 dpi PNG and an SVG with editable text.
+This atlas preserves the historical 38-report extraction. Current Phase 3 workbooks cover 85 reports, and their later evidence supersedes the old D10-D14 counts below; P24 does not isolate provider diversity. See [the current workbook guide](../../Agentic_AI_Clinical/README.md).
+
+The local, ignored PDF is in `06_For_the_Doctor/Clinical_LLM_Agents_Visual_Atlas_38.pdf`.
+Each numbered figure has a local, ignored 300 dpi PNG and a tracked SVG with editable text. Restore local exports using [LOCAL_ASSETS.csv](../../LOCAL_ASSETS.csv).
 The eleven figures use ten chart types: map, heatmap, treemap, donut, pie,
 alluvial diagram, waffle, bubble matrix, dot matrix and lollipop. The heatmap
 appears twice to answer two different questions.

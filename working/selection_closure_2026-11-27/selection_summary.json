@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-27",
+  "authority": "User-directed closure of all 132 pending candidates",
+  "included_reports": 85,
+  "closed_candidates": 132,
+  "not_retrieved_closed": 104,
+  "unresolved_eligibility_excluded": 28,
+  "open_candidate_decisions": 0,
+  "flow": {
+    "identified": 542,
+    "duplicates": 3,
+    "title_excluded": 277,
+    "abstract_screened": 262,
+    "abstract_excluded": 25,
+    "reports_sought": 237,
+    "not_retrieved": 104,
+    "full_text_excluded": 48,
+    "included": 85,
+    "pending_full_text_decisions": 0,
+    "full_text_assessed": 133
+  },
+  "independent_review": "Pending",
+  "included_registry": "working/phase2_2026-11-26/Paper_Registry.csv",
+  "closure_log": "working/selection_closure_2026-11-27/Closed_Reports.csv",
+  "pdf_files_deleted": 0
+}

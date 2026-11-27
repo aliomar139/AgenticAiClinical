@@ -1,0 +1,18 @@
+[
+  {
+    "file": "Full_taxonomy.xlsx",
+    "sheets": [
+      "Overview",
+      "Full taxonomy",
+      "Registry",
+      "Datasets",
+      "Models",
+      "Benchmarking",
+      "Group comparisons",
+      "Within-paper charts",
+      "Definitions",
+      "Extraction method"
+    ],
+    "matrixRows": 58
+  }
+]
