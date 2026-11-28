@@ -473,6 +473,61 @@ ul.plain li::before {
 }
 .title-slide .meta { font-size: 14.5px; color: #DCE7F5; line-height: 1.45; }
 
+/* Background reviews ledger (Slide 3) */
+.rev-list { display: grid; gap: 9px; flex: 1; align-content: start; }
+.rev-row {
+  display: grid;
+  grid-template-columns: 318px 1fr;
+  gap: 20px;
+  align-items: start;
+  padding: 11px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: 8px;
+}
+.rev-row.highlight {
+  background: var(--t-amber);
+  border-color: var(--b-amber);
+}
+.rev-grp { display: flex; flex-direction: column; gap: 6px; }
+.rev-name { font-family: var(--display); font-size: 18.5px; font-weight: 700; line-height: 1.18; color: var(--ink); }
+.rev-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.rev-cnt {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--t-navy);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.rev-row.highlight .rev-cnt { color: #78350F; background: rgba(161, 98, 7, 0.16); }
+.rev-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  background: var(--amber);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.rev-desc { font-size: 15.2px; line-height: 1.4; color: var(--ink-soft); }
+.rev-desc strong { color: var(--ink); font-weight: 700; }
+.rev-cite {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--paper);
+  border: 1px solid var(--b-navy);
+  padding: 1px 7px;
+  border-radius: 4px;
+  margin-left: 3px;
+  vertical-align: baseline;
+}
+.rev-row.highlight .rev-cite { color: #78350F; border-color: var(--b-amber); }
+
 /* RQ cards */
 .rq { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; flex: 1; }
 .rq article {
@@ -1099,9 +1154,10 @@ table.bench td.sys small { display: block; font-weight: 400; color: var(--muted)
   .lead { font-size: 16px; }
   .presenters-grid { grid-template-columns: 1fr; gap: 10px; }
   .presenters-grid li { white-space: normal; font-size: 20px; }
-  .cols, .c2, .c-wide, .c-narrow, .rq, .tax, .cards3, .groups, .doclist, .conc-grid, .steps-grid, .closing-grid, .excl {
+  .cols, .c2, .c-wide, .c-narrow, .rq, .tax, .cards3, .groups, .doclist, .conc-grid, .steps-grid, .closing-grid, .excl, .rev-row {
     grid-template-columns: 1fr !important;
   }
+  .rev-row { gap: 8px; padding: 12px 14px; }
   .tax .d-top { grid-template-columns: 32px minmax(0, 1fr) auto; }
   .flow { grid-template-columns: 1fr; gap: 10px; }
   .flow .arrow { transform: rotate(90deg); height: 22px; }
@@ -1210,7 +1266,37 @@ table.bench td.sys small { display: block; font-weight: 400; color: var(--muted)
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><button type="button" class="pg-btn pg num" aria-label="Open slide overview"></button></div>
 </section>
 
-<!-- 3 RQs -->
+<!-- 3 Background reviews -->
+<section class="slide" data-section="Background" data-dims="">
+  <div class="head"><div class="crumb"><span class="sec-badge">Background</span><span class="sec-sub">27 prior reviews</span></div><span class="rail"></span></div>
+  <h2>What the 27 background reviews did</h2>
+  <div class="rev-list">
+    <div class="rev-row">
+      <div class="rev-grp"><span class="rev-name">Clinical LLMs and their performance</span><div class="rev-meta"><span class="rev-cnt">6 reviews</span></div></div>
+      <p class="rev-desc">Mapped clinical and surgical uses, catalogued testing methods, or compared accuracy—either against clinicians or across models on clinical questions. <span class="rev-cite">Shool et al.</span> focused on how clinical LLMs were evaluated.</p>
+    </div>
+    <div class="rev-row">
+      <div class="rev-grp"><span class="rev-name">Specific clinical tasks</span><div class="rev-meta"><span class="rev-cnt">5 reviews</span></div></div>
+      <p class="rev-desc">Went deeper into documentation, AI scribes, cancer decisions, colorectal cancer, or ear, nose and throat diagnosis—such as how much time documentation takes and how clinicians rate the notes. <span class="rev-cite">Oncology &amp; scribe reviews</span></p>
+    </div>
+    <div class="rev-row highlight">
+      <div class="rev-grp"><span class="rev-name">Clinical agents and agent teams</span><div class="rev-meta"><span class="rev-cnt">5 reviews</span><span class="rev-tag">Closest overlap</span></div></div>
+      <p class="rev-desc">Described how agents use tools, divide work, or hand off information. <span class="rev-cite">Gorenshtein et al.</span> also compared agent performance with base LLMs—the <strong>closest overlap</strong> with our work.</p>
+    </div>
+    <div class="rev-row">
+      <div class="rev-grp"><span class="rev-name">Retrieval, adaptation and evaluation</span><div class="rev-meta"><span class="rev-cnt">4 reviews</span></div></div>
+      <p class="rev-desc">Examined how systems retrieve evidence, how fine-tuning and retrieval compare, or how clinical LLMs and agents should be tested. <span class="rev-cite">Mugambiwa and Ndlovu</span> focused on multi-agent retrieval for clinical decision support.</p>
+    </div>
+    <div class="rev-row">
+      <div class="rev-grp"><span class="rev-name">Clinical implementation, safety and governance</span><div class="rev-meta"><span class="rev-cnt">7 reviews</span></div></div>
+      <p class="rev-desc">Looked at use in real clinical workflows, EHR integration, bias, oversight, accountability and deployment readiness. <span class="rev-cite">Artsi et al.</span> focused on actual clinical use; <span class="rev-cite">Prakash et al.</span> organised evidence around deployment principles.</p>
+    </div>
+  </div>
+  <p style="font-size:14px;color:var(--muted)">These are reading groups based on each review's main focus (27 reviews in <span style="font-family:var(--mono);font-size:13px">paper/SLRs/</span>). Several reviews cover more than one group.</p>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><button type="button" class="pg-btn pg num" aria-label="Open slide overview"></button></div>
+</section>
+
+<!-- 4 RQs -->
 <section class="slide" data-section="Research questions" data-dims="D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13">
   <div class="head"><div class="crumb"><span class="sec-badge">Research questions</span><span class="sec-sub">Guiding framework</span></div><span class="rail"></span></div>
   <h2>Four questions guide the analysis</h2>
@@ -1901,7 +1987,7 @@ table.bench td.sys small { display: block; font-weight: 400; color: var(--muted)
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
       <span class="ctrl-label">Back</span>
     </button>
-    <button class="ctrl-btn count-btn" id="count" type="button" aria-label="Open 34-slide overview (G)" title="Open slide overview (G)">1 / 34</button>
+    <button class="ctrl-btn count-btn" id="count" type="button" aria-label="Open slide overview (G)" title="Open slide overview (G)">1 / 35</button>
     <button class="ctrl-btn primary" id="next" type="button" aria-label="Next slide">
       <span class="ctrl-label">Next</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
@@ -1923,7 +2009,7 @@ table.bench td.sys small { display: block; font-weight: 400; color: var(--muted)
   <div class="ov-panel">
     <div class="ov-head">
       <div class="ov-title-wrap">
-        <h2 id="ov-title">Slide overview (34)</h2>
+        <h2 id="ov-title">Slide overview (35)</h2>
         <div class="ov-filters" id="ov-filters"></div>
       </div>
       <button class="ctrl-btn" id="close-ov" type="button" aria-label="Close slide overview (Esc)">
