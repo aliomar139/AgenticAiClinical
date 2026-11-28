@@ -33,4 +33,4 @@ A same-model baseline or ablation is a comparison design, not automatic evidence
 
 Not Reported is a reporting status; it does not establish that a capability or safeguard was absent. Hosting and configuration descriptions do not by themselves demonstrate security or successful reproduction. Counts describe the selected reports, rather than prevalence across the field.
 
-The D3 revision, source checks and independent coding remain documented research tasks. Their status does not change the agreed questions. [Paper_Draft.md](Paper_Draft.md) contains the initial manuscript text.
+The manuscript answers these questions using the current extraction. D3 refinement, source checks and independent coding remain pending. [Manuscript draft](Paper_Draft.md).

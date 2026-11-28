@@ -13,7 +13,7 @@
   "category_workbook_dimensions": 13,
   "category_workbook_report_entries_verified": 520,
   "taxonomy_binary_cells_consistent": 2760,
-  "local_document_links_resolved": 142,
+  "local_document_links_resolved": 150,
   "relocated_tracked_files_found_in_manifest": 256,
   "original_workbook_non_relationship_entries_unchanged": true,
   "pending": [
@@ -22,7 +22,6 @@
     "Native Excel recalculation",
     "D3 codebook revision",
     "Page-level review framework mapping",
-    "Results, discussion, full related work and abstract",
     "Report-to-study linkage and formal risk-of-bias appraisal"
   ],
   "binary_questions_per_report": 91,
@@ -34,5 +33,11 @@
     "analysed_reports": 40,
     "retained_outside_comparison": 45
   },
-  "word_pages_rendered_and_checked": 5
+  "word_pages_rendered_and_checked": 9,
+  "one_column_word_pages_rendered_and_checked": 9,
+  "manuscript_tables": 8,
+  "manuscript_figures": 3,
+  "manuscript_external_reference_links": 16,
+  "manuscript_in_text_citation_links": 40,
+  "manuscript_outcome_table_verified_against_registry": true
 }

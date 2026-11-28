@@ -1,18 +1,18 @@
 # Paper outline: forty-report taxonomy analysis
 
-Status: drafting started on 27 November 2026. The taxonomy has thirteen dimensions: D1–D9 and the added D10–D13 ([New_Dimensions.md](../research/New_Dimensions.md)). The D3 revision is pending. The agreed questions are in [Research_Questions.md](Research_Questions.md); [Paper_Draft.md](Paper_Draft.md) contains the introduction and initial methods. A working title is **Agentic AI in clinical care: a taxonomy-based comparison of forty selected reports**. Revisit the title when the review design and final contribution are fixed.
+The manuscript uses the IEEE article format in the professor's reference: a centered title and author block, abstract and index terms, followed by a two-column, numbered paper. Its sections move from related work and review methodology to clinical tasks and agent design, evaluation and safety, model comparisons, deployment, discussion and conclusion. [Current draft](Paper_Draft.md) · [Research questions](Research_Questions.md) · [Taxonomy additions](../research/New_Dimensions.md).
 
 ## Abstract
 
-State the clinical comparison problem, evidence-selection method, finalized taxonomy, principal descriptive findings, and limits. Supply numerical results only after codebook and source checks. Describe the forty-report selection accurately rather than implying an exhaustive forty-study literature.
+The abstract defines clinical LLM agents, explains the comparison problem, and states the 13-dimension contribution. The myeloma and critic-agent examples anchor the findings. Search details appear in the methodology.
 
 ## Introduction
 
-Explain the difficulty of comparing systems that differ in clinical purpose, agency, integration, and evaluation. Establish the problem with sources. State the four agreed questions ([Research_Questions.md](Research_Questions.md)) and what the taxonomy enables the reader to compare. Treat the review-coverage scan as preliminary; complete framework-level reading before claiming that prior reviews omit these constructs.
+The introduction describes what agents control within clinical workflows, then uses myeloma record synthesis, trial matching and a critical-care simulation to show why the task, output and comparator matter. A separate scope and contribution subsection defines the selected corpus and the four added dimensions.
 
 ## Related work
 
-Compare frameworks from the 27 background reviews using definitions, units of analysis, covered constructs, and supporting pages. Explain any remaining gap at the construct level. Use [Review_Comparison_Worklist.csv](../research/Review_Comparison_Worklist.csv), which still requires source reading.
+Three related-work subsections connect five clinical reviews to the evidence extracted on evaluation, agent design and deployment. The data-to-results sequence draws on Al Katat et al. A wider framework comparison remains in the [review worklist](../research/Review_Comparison_Worklist.csv).
 
 ## Methods
 
@@ -20,15 +20,15 @@ The current draft describes the recorded search, eligibility and separate 40-rep
 
 ## Results
 
-Present the reconciled evidence flow and report characteristics. Explain each finalized dimension with definitions and examples. Compare system profiles across clinical topics, separating purpose, output, architecture, integration, and evidence maturity. Report missing evidence explicitly. Organise results by the agreed RQ1–RQ4. Report D10–D13 with category counts and source evidence; interpret baseline and backbone comparisons under RQ3 without treating design labels as demonstrated gains. Performance tables should preserve task, comparator, units, and uncertainty.
+The results cover clinical tasks, input data and architectures, then cross evaluation settings with outcome and safety categories. Eight tables present the review map, taxonomy, task and evaluation summaries, comparison designs and model-reporting fields. Three figures show the selection flow, distribution of primary clinical tasks and the within-report myeloma concordance comparison. Each visual is introduced and interpreted in the surrounding text. The Word references link to their in-text citations and DOI/URL sources.
 
 ## Discussion
 
-Explain which comparisons the taxonomy makes possible and which distinctions the evidence cannot support. Separate architecture descriptions from evaluated effects. Discuss the information-rich subset, reporting gaps, source-verification limits, report dependence, and taxonomy coding uncertainty. Present unobserved constructs as research questions, rather than findings about a feature's clinical absence.
+The discussion interprets the contrasts in relation to previous reviews, then examines what transfers from a benchmark to clinical use. The limitations identify selection by reporting availability, incomplete verification, the overlap of D1 and D3 codes and the limits of report-level counts.
 
 ## Conclusion
 
-Answer the review questions at the level supported by the verified evidence. State the practical use and limits of the finalized taxonomy. Do not introduce a stronger clinical or novelty claim than the results establish.
+The conclusion returns to the reported counts and to what the taxonomy lets a reader compare across settings.
 
 ## Tables, figures, and supplements
 
@@ -36,7 +36,7 @@ Answer the review questions at the level supported by the verified evidence. Sta
 | --- | --- |
 | Study flow | Reconciled screening and selection records; forty/85 distinction |
 | Dimension definitions | Final codebook D1–D13, with D3 repair |
-| Attribution table | D10 by D11 for the 40 reports, with within-report contrasts |
+| Attribution analysis | The draft reports D10 and D11 counts, their overlap and source-checked examples |
 | Evidence map | Verified report-level codes and missing statuses |
 | Cross-topic profiles | Same codebook applied to all forty; clear descriptive scope |
 | Performance comparisons | Matched tasks, outcomes, comparators, denominators, and uncertainty |
