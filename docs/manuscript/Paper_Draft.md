@@ -2,7 +2,7 @@
 
 ## A 13-dimension taxonomy of 40 selected reports
 
-Ali Omar, Abdallah Mestrah, Hazar Keis, and Nada Jejieh
+Ali Omar, Abdallah Mestrah, Hazar Kais, and Nada Aljajieh
 
 Lebanese University, Lebanon
 
@@ -36,7 +36,7 @@ Artsi et al. focused on LLM applications in real-world clinical workflows and ex
 
 ### 2.2. Agent architectures and comparators
 
-Gorenshtein et al. examined how clinical agents use tools and how they compare with standalone LLMs [6]. Their synthesis grouped systems by architecture and clinical domain and considered the number of agents and tools. Mugambiwa and Ndlovu studied multi-agent retrieval-augmented generation (RAG) for clinical decision support, including how agents divide their roles, retrieve evidence and verify outputs [7]. Their scope centres on workflows with both multiple agents and retrieval. The selected reports in our review also include single agents that use tools and workflows that rely on symbolic rules or specialised predictive models.
+In a review released as a preprint, Gorenshtein et al. examined how clinical agents use tools and how they compare with standalone LLMs [6]. Their synthesis grouped systems by architecture and clinical domain and considered the number of agents and tools. Mugambiwa and Ndlovu studied multi-agent retrieval-augmented generation (RAG) for clinical decision support, including how agents divide their roles, retrieve evidence and verify outputs [7]. Their scope centres on workflows with both multiple agents and retrieval. The selected reports in our review also include single agents that use tools and workflows that rely on symbolic rules or specialised predictive models.
 
 The comparator determines which part of a system difference can be examined. Removing a tool or replacing a workflow while keeping the model fixed addresses a different question from testing the same workflow with a different backbone. We record both forms of comparison because a paper can test one without testing the other. We also retain the individual outcome and task so the presence of a comparison is distinguishable from its result.
 
@@ -75,7 +75,7 @@ The screening ledger lists 542 records, of which 339 came from PubMed and 203 fr
 
 ### 3.3. Selection for comparative analysis
 
-The analysis uses the published report as its unit. It includes 31 retained reports from an earlier 38-report selection and nine additions from the 85-report pool. To choose the nine additions, the team ranked reports on whether they contained information about data collection, adaptation, planning, tool use, human oversight and safety or privacy. Twelve more detailed extraction fields broke ties. The procedure favoured reports with more information available for coding. The other 45 reports remained in the pool outside this comparison.
+The analysis uses the published report as its unit. It includes 31 retained reports from an earlier 38-report selection and nine additions from the 85-report pool. To choose the nine additions, the team ranked reports on whether they contained information about data collection, adaptation, planning, tool use, human oversight and safety or privacy. Twelve more detailed extraction fields broke ties. The procedure favoured reports with more information available for coding. The other 45 reports remained in the pool outside this comparison. Table 9 in Appendix A lists the 40 selected reports.
 
 ### 3.4. Data extraction and taxonomy
 
@@ -123,7 +123,7 @@ Nineteen reports were coded as producing a diagnostic or management decision. Th
 
 ### 5.1. Performance and safety evidence by evaluation setting (RQ2)
 
-Fifteen reports evaluated systems retrospectively, 13 used clinician case evaluation, and two ran prospective silent evaluations. Ten described use in clinical practice. The origin of the test material and the setting of the evaluation differed. Thirteen of the 15 retrospective reports used real clinical sources exclusively, as did both silent evaluations and seven of the ten clinical practice reports. Four clinician case evaluations used constructed cases. Across the corpus, 28 reports used real clinical sources exclusively, eight combined real and constructed sources, and four relied on clinician-evaluated constructed cases.
+Fifteen reports evaluated systems retrospectively, 13 used clinician case evaluation, and two ran prospective silent evaluations. Ten described use in clinical practice. The origin of the test material and the setting of the evaluation differed. Thirteen of the 15 retrospective reports used real clinical sources exclusively, as did both silent evaluations and seven of the ten clinical practice reports. Among the clinician case evaluations, four relied only on constructed cases and three mixed real and constructed sources. Across the corpus, 28 reports used real clinical sources exclusively, eight combined real and constructed sources, and four relied on clinician-evaluated constructed cases.
 
 Table 3 cross-tabulates evaluation setting with the primary outcome family. Its purpose is to show which kinds of evidence were measured at each stage, rather than to rank the settings.
 
@@ -247,22 +247,71 @@ The 40-report comparison found 23 same-model baselines or ablations and 16 repor
 
 ## References
 
-1. Moll J, et al. Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance. *npj Precision Oncology*. 2026. https://doi.org/10.1038/s41698-026-01733-2.
-2. Loaiza-Bonilla A, et al. Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients. *ESMO Real World Data and Digital Oncology*. 2026. https://doi.org/10.1016/j.esmorw.2026.100706.
-3. Ekingen E, Ucdal M. Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study. *BMC Medical Informatics and Decision Making*. 2026. https://doi.org/10.1186/s12911-026-03555-5.
-4. Artsi Y, et al. Large language models in real-world clinical workflows: a systematic review of applications and implementation. *Frontiers in Digital Health*. 2025. https://doi.org/10.3389/fdgth.2025.1659134.
-5. Shool S, et al. A systematic review of large language model (LLM) evaluations in clinical medicine. *BMC Medical Informatics and Decision Making*. 2025. https://doi.org/10.1186/s12911-025-02954-4.
-6. Gorenshtein A, et al. AI Agents in Clinical Medicine: A Systematic Review. *medRxiv* [preprint]. 2025. https://doi.org/10.1101/2025.08.22.25334232.
-7. Mugambiwa T, Ndlovu B. Multi-Agent Retrieval Augmented Generation for Clinical Decision Support: A Systematic Review and Integrative Conceptual Framework. *Journal of Applied Informatics and Computing*. 2026. https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/11900.
-8. Prakash C, Sisodia A, Lind M. A Systematic Review of Agentic AI in Healthcare: An Evidence-Informed Seven-Principle Framework. *Journal of Computing Theories and Applications*. 2026. https://doi.org/10.62411/jcta.16171.
-9. Al Katat S, Zaki C, Hazimeh H, El Bitar I, Angarita R, Trojman L. Natural Language Processing for Arabic Sentiment Analysis: A Systematic Literature Review. *IEEE Transactions on Big Data*. 2024. https://doi.org/10.1109/TBDATA.2024.3366083.
-10. Page MJ, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. *BMJ*. 2021. https://doi.org/10.1136/bmj.n71.
-11. Gorenshtein A, et al. AI-Based EMG Reporting: A Randomized Controlled Trial. *Journal of Neurology*. 2025. https://doi.org/10.1007/s00415-025-13261-3.
-12. Liu S, et al. Optimizing Order Sets With a Large Language Model–Powered Multiagent System. *JAMA Network Open*. 2025. https://doi.org/10.1001/jamanetworkopen.2025.33277.
-13. Ferber D, et al. Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology. *Nature Cancer*. 2025. https://doi.org/10.1038/s43018-025-00991-6.
-14. Li J, et al. A Multidisciplinary Team–Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study. *Journal of Medical Internet Research*. 2026. https://doi.org/10.2196/91257.
-15. Zhang L, et al. On-premise medical AI agents for reliable clinical decision-making. *Nature Medicine*. 2026. https://doi.org/10.1038/s41591-026-04609-x.
-16. Abdaoui H, et al. Swin-Qwen3: a three-stage vision–language framework for automated radiology report generation with multi-agent verification. *Frontiers in Radiology*. 2026. https://doi.org/10.3389/fradi.2026.1875905.
+1. J. Moll et al., "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance," *npj Precis. Oncol.*, vol. 10, Art. no. 389, 2026. https://doi.org/10.1038/s41698-026-01733-2.
+2. A. Loaiza-Bonilla et al., "Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: A prospective evaluation in 3804 patients," *ESMO Real World Data Digit. Oncol.*, vol. 12, Art. no. 100706, 2026. https://doi.org/10.1016/j.esmorw.2026.100706.
+3. E. Ekingen and M. Ucdal, "Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: A simulation study," *BMC Med. Inform. Decis. Mak.*, vol. 26, Art. no. 231, 2026. https://doi.org/10.1186/s12911-026-03555-5.
+4. Y. Artsi, V. Sorin, B. S. Glicksberg, P. Korfiatis, G. N. Nadkarni, and E. Klang, "Large language models in real-world clinical workflows: A systematic review of applications and implementation," *Front. Digit. Health*, vol. 7, Art. no. 1659134, 2025. https://doi.org/10.3389/fdgth.2025.1659134.
+5. S. Shool, S. Adimi, R. Saboori Amleshi, E. Bitaraf, R. Golpira, and M. Tara, "A systematic review of large language model (LLM) evaluations in clinical medicine," *BMC Med. Inform. Decis. Mak.*, vol. 25, Art. no. 117, 2025. https://doi.org/10.1186/s12911-025-02954-4.
+6. A. Gorenshtein, M. Omar, B. S. Glicksberg, G. N. Nadkarni, and E. Klang, "AI agents in clinical medicine: A systematic review," medRxiv preprint, Aug. 2025. https://doi.org/10.1101/2025.08.22.25334232.
+7. T. Mugambiwa and B. Ndlovu, "Multi-agent retrieval augmented generation for clinical decision support: A systematic review and integrative conceptual framework," *J. Appl. Inform. Comput.*, vol. 10, no. 1, pp. 171–183, Feb. 2026. https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/11900.
+8. C. Prakash, A. Sisodia, and M. Lind, "A systematic review of agentic AI in healthcare: An evidence-informed seven-principle framework," *J. Comput. Theor. Appl.*, vol. 4, no. 1, Aug. 2026. https://doi.org/10.62411/jcta.16171.
+9. S. Al Katat, C. Zaki, H. Hazimeh, I. El Bitar, R. Angarita, and L. Trojman, "Natural language processing for Arabic sentiment analysis: A systematic literature review," *IEEE Trans. Big Data*, vol. 10, no. 5, pp. 576–594, 2024. https://doi.org/10.1109/TBDATA.2024.3366083.
+10. M. J. Page et al., "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews," *BMJ*, vol. 372, Art. no. n71, 2021. https://doi.org/10.1136/bmj.n71.
+11. A. Gorenshtein et al., "AI-based EMG reporting: A randomized controlled trial," *J. Neurol.*, vol. 272, Art. no. 586, 2025. https://doi.org/10.1007/s00415-025-13261-3.
+12. S. Liu, S. S. Huang, A. B. McCoy, A. P. Wright, S. Horst, and A. Wright, "Optimizing order sets with a large language model–powered multiagent system," *JAMA Netw. Open*, vol. 8, no. 9, Art. no. e2533277, 2025. https://doi.org/10.1001/jamanetworkopen.2025.33277.
+13. D. Ferber et al., "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology," *Nat. Cancer*, vol. 6, pp. 1337–1349, 2025. https://doi.org/10.1038/s43018-025-00991-6.
+14. J. Li et al., "A multidisciplinary team–based large language model framework for predicting postoperative neurological complications in acute type A aortic dissection: Model development and validation study," *J. Med. Internet Res.*, vol. 28, Art. no. e91257, 2026. https://doi.org/10.2196/91257.
+15. L. Zhang et al., "On-premise medical AI agents for reliable clinical decision-making," *Nat. Med.*, vol. 32, pp. 3705–3716, 2026. https://doi.org/10.1038/s41591-026-04609-x.
+16. H. Abdaoui, S. Barbaria, A. Al Kuwaiti, N. Raouafi, R. Ben Salah, and H. Boussi Rahmouni, "Swin-Qwen3: A three-stage vision–language framework for automated radiology report generation with multi-agent verification," *Front. Radiol.*, vol. 6, Art. no. 1875905, 2026. https://doi.org/10.3389/fradi.2026.1875905.
+
+## Appendix A. Selected reports
+
+The 40 reports analysed in this review, identified by the report numbers used in the extraction workbook. DOIs, full author lists and source pages are recorded in the project registry.
+
+Table 9. The 40 selected reports
+
+| ID | First author, year | Title | Journal |
+| --- | --- | --- | --- |
+| P6 | Moll et al., 2026 | Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance | npj Precis. Oncol. |
+| P7 | Wu et al., 2026 | Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting | J. Med. Syst. |
+| P8 | Zhang et al., 2026 | CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study | Front. Digit. Health |
+| P9 | Li et al., 2026 | An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings | iScience |
+| P10 | Shalmani et al., 2026 | CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction | J. Med. Syst. |
+| P11 | Li et al., 2026 | A Multidisciplinary Team–Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study | J. Med. Internet Res. |
+| P12 | Shang et al., 2026 | A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients | Cell Rep. Med. |
+| P13 | Abdaoui et al., 2026 | Swin-Qwen3: a three-stage vision–language framework for automated radiology report generation with multi-agent verification | Front. Radiol. |
+| P14 | Zhao et al., 2026 | An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis | Cell Rep. Med. |
+| P15 | Yan et al., 2026 | A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study | J. Med. Internet Res. |
+| P16 | Kini et al., 2026 | Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction | npj Digit. Med. |
+| P17 | Zoller et al., 2026 | Clinical decision support in hematological malignancies using a case-grounded AI agent | Nat. Med. |
+| P18 | Wu et al., 2026 | Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care | J. Am. Med. Inform. Assoc. |
+| P20 | Liévin et al., 2026 | Towards conversational artificial intelligence for disease management | Nature |
+| P21 | Lee et al., 2026 | Use of AI agents to assess preoperative frailty in cancer patients | npj Digit. Surg. |
+| P22 | Ucdal and Ekingen, 2026 | Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management | BMC Med. Inform. Decis. Mak. |
+| P23 | Silva et al., 2026 | DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant | Cureus |
+| P24 | Ekingen and Ucdal, 2026 | Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study | BMC Med. Inform. Decis. Mak. |
+| P25 | Grolleau et al., 2026 | Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries | JAMA Netw. Open |
+| P26 | Loaiza-Bonilla et al., 2026 | Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients | ESMO Real World Data Digit. Oncol. |
+| P29 | Hao et al., 2026 | UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models | Sci. Rep. |
+| P30 | Orkaby et al., 2026 | How do dialysis nurses and AI reason clinically? A scenario-based comparative study | BMC Nurs. |
+| P31 | Ji et al., 2026 | Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems | npj Digit. Med. |
+| P33 | Liu et al., 2026 | EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer | npj Digit. Med. |
+| P35 | Wu et al., 2025 | ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings | iScience |
+| P36 | Wang and Ye, 2025 | Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study | JMIR Med. Inform. |
+| P37 | Gorenshtein et al., 2025 | AI-Based EMG Reporting: A Randomized Controlled Trial | J. Neurol. |
+| P38 | Low et al., 2025 | Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems | Digit. Health |
+| P41 | Lu et al., 2026 | Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study | J. Med. Internet Res. |
+| P43 | Trujillo et al., 2026 | A medically grounded LLM agent–based tool to detect patient safety events in medical records | PLOS Digit. Health |
+| P45 | Lv et al., 2026 | MAGR-TCM: a knowledge graph-powered multi-agent model for intelligent home health consultation and triage in TCM gynecology | Chin. Med. |
+| P50 | Zhang et al., 2026 | On-premise medical AI agents for reliable clinical decision-making | Nat. Med. |
+| P56 | Maniscalco et al., 2026 | Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform | Mach. Learn. Health |
+| P57 | Zeng et al., 2026 | Real-World Analysis of Organ Transplantation-Specific Agent Based on Large Language Model in Post-Transplant Self-Management During Off-Hours: A Mixed-Methods Study | Curr. Med. Sci. |
+| P67 | Xu et al., 2026 | DxDirector: an agentic large language model driving the full-process clinical diagnosis | Nat. Commun. |
+| P68 | Qu et al., 2026 | Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework | Proc. SPIE |
+| P69 | Wu et al., 2026 | WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis | npj Digit. Med. |
+| P83 | Hu et al., 2025 | A self-correcting Agentic Graph RAG for clinical decision support in hepatology | Front. Med. |
+| P92 | Liu et al., 2025 | Optimizing Order Sets With a Large Language Model–Powered Multiagent System | JAMA Netw. Open |
+| P98 | Ferber et al., 2025 | Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology | Nat. Cancer |
 
 ---
 

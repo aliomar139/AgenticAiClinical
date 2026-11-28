@@ -9,7 +9,7 @@ from reportlab.lib import colors
 from reportlab.pdfgen import canvas
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]  # repository root (script lives in archive/2026-11-28_build_assets/manuscript)
 ACTIVE = ROOT / 'Agentic_AI_Clinical'
 LEDGER = ROOT / 'archive/2026-11-27_before_next_phase/working/phase4_2026-11-27/PRISMA_Record_Ledger.csv'
 
@@ -356,6 +356,8 @@ def build_word(output, figure, layout='two-column', task_chart=None, myeloma_cha
         first_header = rows[0][0].strip()
         if first_header == 'Dimensions':
             widths = [0.9, 5.45, 0.65]
+        elif first_header == 'ID':
+            widths = [0.45, 1.35, 3.75, 1.45]
         elif first_header == 'Review':
             widths = [1.35, 2.45, 3.2]
         elif first_header == 'Report and task':
@@ -380,7 +382,8 @@ def build_word(output, figure, layout='two-column', task_chart=None, myeloma_cha
             borders.append(element)
         table._tbl.tblPr.append(borders)
         margins = OxmlElement('w:tblCellMar')
-        for edge, value in [('top', '55'), ('bottom', '55'), ('start', '75'), ('end', '75')]:
+        pad = '20' if first_header == 'ID' else '55'  # compact rows for the long appendix table
+        for edge, value in [('top', pad), ('bottom', pad), ('start', '75'), ('end', '75')]:
             element = OxmlElement('w:' + edge)
             element.set(qn('w:w'), value)
             element.set(qn('w:type'), 'dxa')
@@ -521,9 +524,9 @@ if __name__ == '__main__':
     parser.add_argument('--figure', type=Path)
     parser.add_argument('--layout', choices=['two-column', 'one-column'], default='two-column')
     parser.add_argument('--task-chart', type=Path,
-                        default=ACTIVE / 'paper/figures/figure_2_task_distribution.png')
+                        default=ROOT / 'archive/2026-11-28_build_assets/figures/figure_2_task_distribution.png')
     parser.add_argument('--myeloma-chart', type=Path,
-                        default=ACTIVE / 'paper/figures/figure_3_myeloma_concordance.png')
+                        default=ROOT / 'archive/2026-11-28_build_assets/figures/figure_3_myeloma_concordance.png')
     args = parser.parse_args()
     if args.kind == 'pdf':
         build_figure(args.output)

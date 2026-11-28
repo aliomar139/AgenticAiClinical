@@ -7,4 +7,4 @@ The output documents remain in `Agentic_AI_Clinical/paper`. Their builder script
 - `presentation/`: presentation builder and HTML template. The finished presentation is in the paper folder.
 - `taxonomy_document/`: taxonomy-document builders, chart helpers, and geographic data. The finished Word document is in the paper folder.
 
-The country and publication-date input used by the taxonomy document remains at [Report_Country_Date.csv](../../docs/research/Report_Country_Date.csv). The historical builders are retained for reference and may need path updates before reuse.
+The country and publication-date input used by the taxonomy document remains at [Report_Country_Date.csv](../../docs/research/Report_Country_Date.csv). The manuscript builder runs from the repository root after `pip install python-docx`: `python archive/2026-11-28_build_assets/manuscript/build_current_manuscript.py docx Agentic_AI_Clinical/paper/paper.docx --figure <selection-flow PNG>` (add `--layout one-column` for the single-column version). The other historical builders may need path updates before reuse.
