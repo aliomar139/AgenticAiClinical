@@ -1,0 +1,649 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agentic AI in Clinical Care</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:wght@500;600;700&display=swap">
+<style>
+/* Layout: a 1280x720 slide stage scaled to the window; left-aligned editorial grid; a 13-square taxonomy strip marks the dimensions each slide uses.
+   Single light look by choice (slides are projected and the charts have white grounds), so every colour is set explicitly. */
+:root {
+  --ink: #0F172A; --muted: #475569; --faint: #64748B; --line: #CBD5E1; --paper: #FFFFFF; --ground: #DCE3EC;
+  --navy: #1E3A5F; --blue: #1D4ED8; --teal: #0F766E; --amber: #A16207;
+  --t-navy: #DCE5F0; --t-blue: #DBE7FE; --t-teal: #D5F0EC; --t-amber: #F6EBD3; --t-slate: #F1F5F9;
+  --display: 'Crimson Pro', Georgia, 'Times New Roman', serif;
+  --text: 'Atkinson Hyperlegible', 'Segoe UI', Calibri, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--ground); color: var(--ink); font-family: var(--text);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  overflow: hidden;
+}
+.viewport { position: fixed; inset: env(safe-area-inset-top, 0px) 0 calc(56px + env(safe-area-inset-bottom, 0px)) 0; overflow: hidden; }
+.stage { width: 1280px; height: 720px; position: absolute; left: 50%; top: 50%; transform-origin: center center; transform: translate(-50%, -50%); }
+.slide {
+  position: absolute; inset: 0; background: var(--paper); border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, .08), 0 12px 32px rgba(15, 23, 42, .12);
+  padding: 44px 64px 40px; display: none; flex-direction: column; gap: 18px; overflow: hidden;
+}
+.slide.active { display: flex; animation: enter .22s ease-out; }
+@keyframes enter { from { opacity: .4; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .slide.active { animation: none; } }
+
+/* slide furniture */
+.head { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 22px; }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
+.eyebrow b { color: var(--navy); font-weight: 700; }
+.rail { display: flex; gap: 10px; align-items: center; }
+.rail .grp { display: flex; gap: 3px; }
+.rail i { width: 13px; height: 13px; border-radius: 2px; border: 1.5px solid var(--line); display: block; }
+.rail .lab { font-size: 11px; color: var(--faint); letter-spacing: .06em; text-transform: uppercase; margin-right: 2px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; color: var(--ink); }
+h2 { font-size: 42px; font-weight: 600; line-height: 1.08; max-width: 1060px; }
+h3 { font-size: 24px; font-weight: 600; line-height: 1.15; }
+p { margin: 0; line-height: 1.45; }
+.lead { font-size: 22px; color: var(--muted); max-width: 980px; line-height: 1.4; }
+.foot { margin-top: auto; display: flex; justify-content: space-between; font-size: 13px; color: var(--faint); border-top: 1px solid var(--line); padding-top: 10px; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* content blocks */
+.cols { display: grid; gap: 36px; flex: 1; min-height: 0; }
+.cols > * { min-width: 0; min-height: 0; }
+.c2 { grid-template-columns: 1fr 1fr; }
+.c-wide { grid-template-columns: 1.55fr 1fr; }
+.c-narrow { grid-template-columns: 1fr 1.45fr; }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.facts { display: grid; gap: 14px; }
+.fact { display: grid; grid-template-columns: 92px 1fr; gap: 14px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.fact:last-child { border-bottom: 0; }
+.fact .n { font-family: var(--display); font-size: 46px; font-weight: 600; line-height: .9; color: var(--navy); font-variant-numeric: tabular-nums; }
+.fact .t { font-size: 18px; line-height: 1.35; color: var(--ink); }
+.fact .t small { display: block; font-size: 15px; color: var(--muted); margin-top: 3px; }
+.amber .fact .n { color: var(--amber); } .teal .fact .n { color: var(--teal); } .blue .fact .n { color: var(--blue); }
+ul.plain { margin: 0; padding: 0; list-style: none; display: grid; gap: 18px; align-content: start; }
+ul.plain li { font-size: 19px; line-height: 1.4; padding-left: 22px; position: relative; }
+ul.plain li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 8px; height: 8px; border-radius: 2px; background: var(--navy); }
+.chart { margin: 0; display: flex; flex-direction: column; gap: 8px; min-height: 0; height: 100%; }
+.chart img { width: 100%; height: 100%; min-height: 0; object-fit: contain; object-position: left top; }
+.chart figcaption { font-size: 13px; color: var(--faint); }
+.callout { background: var(--t-slate); border-left: 4px solid var(--navy); padding: 16px 20px; border-radius: 0 4px 4px 0; }
+.callout.amber { border-color: var(--amber); background: var(--t-amber); }
+.callout p { font-size: 18px; }
+.callout .k { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 6px; }
+.chip { display: inline-block; font-size: 14px; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: var(--t-navy); color: var(--navy); font-variant-numeric: tabular-nums; }
+
+/* title slide */
+.title-slide { padding: 0; display: none; }
+.title-slide.active { display: grid; grid-template-columns: 1.35fr 1fr; }
+.title-slide .left { padding: 64px 56px 48px 72px; display: flex; flex-direction: column; gap: 22px; }
+.title-slide .right { background: var(--navy); color: #FFFFFF; padding: 64px 56px 48px; display: flex; flex-direction: column; justify-content: space-between; }
+.title-slide h1 { font-size: 66px; font-weight: 600; line-height: 1.0; letter-spacing: -.01em; }
+.title-slide .sub { font-size: 25px; color: var(--muted); line-height: 1.35; max-width: 620px; }
+.mosaic { display: flex; gap: 10px; margin-top: 6px; }
+.mosaic .grp { display: flex; gap: 4px; }
+.mosaic i { width: 30px; height: 30px; border-radius: 3px; display: block; }
+.mosaic-key { font-size: 14px; color: var(--muted); }
+.people h4 { font-family: var(--text); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #BFD0E6; margin: 0 0 10px; font-weight: 700; }
+.people ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.people li { font-family: var(--display); font-size: 27px; font-weight: 500; }
+.people + .people { margin-top: 30px; }
+.title-slide .meta { font-size: 15px; color: #BFD0E6; line-height: 1.5; }
+
+/* RQ cards, flow, taxonomy grid */
+.rq { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; flex: 1; }
+.rq article { border: 1px solid var(--line); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; }
+.rq .code { font-family: var(--display); font-size: 30px; font-weight: 700; color: var(--navy); line-height: 1; }
+.rq p { font-size: 19px; }
+.rq .dims { margin-top: auto; font-size: 14px; color: var(--muted); }
+.flow { display: grid; grid-template-columns: 1fr 34px 1fr 34px 1fr 34px 1fr; align-items: stretch; gap: 0; }
+.flow .step { border: 1px solid var(--line); border-radius: 6px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 6px; }
+.flow .step .n { font-family: var(--display); font-size: 44px; font-weight: 600; color: var(--navy); line-height: 1; font-variant-numeric: tabular-nums; }
+.flow .step .l { font-size: 16px; line-height: 1.3; }
+.flow .step .x { font-size: 14px; color: var(--muted); line-height: 1.35; margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); }
+.flow .arrow { display: grid; place-items: center; color: var(--faint); font-size: 22px; }
+.flow .final { background: var(--navy); border-color: var(--navy); }
+.flow .final .n, .flow .final .l, .flow .final .x { color: #FFFFFF; } .flow .final .x { border-color: #4B6A90; }
+.tax { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; flex: 1; }
+.tax section { border-radius: 6px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 8px; }
+.tax h3 { font-size: 21px; color: #FFFFFF; }
+.tax .d { background: rgba(255, 255, 255, .92); border-radius: 4px; padding: 8px 10px; font-size: 15.5px; line-height: 1.25; display: grid; grid-template-columns: 40px 1fr auto; gap: 6px; align-items: baseline; color: var(--ink); }
+.tax .d b { font-variant-numeric: tabular-nums; }
+.tax .d span:last-child { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tax .src { margin-top: auto; font-size: 13px; color: #FFFFFF; opacity: .9; }
+.s-navy { background: var(--navy); } .s-blue { background: var(--blue); } .s-teal { background: var(--teal); } .s-amber { background: var(--amber); }
+.rule-list { display: grid; gap: 14px; }
+.rule { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; }
+.rule .i { width: 44px; height: 44px; border-radius: 50%; background: var(--navy); color: #FFFFFF; display: grid; place-items: center; font-family: var(--display); font-size: 24px; font-weight: 700; }
+.rule p { font-size: 19px; }
+table.mini { border-collapse: collapse; width: 100%; font-size: 15.5px; }
+table.mini th { text-align: left; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1.5px solid var(--ink); padding: 6px 8px; }
+table.mini td { padding: 7px 8px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+table.mini td:last-child, table.mini th:last-child { text-align: right; }
+.doclist { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.doc { border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; display: grid; gap: 6px; }
+.doc .f { font-size: 14px; font-family: Consolas, 'Courier New', monospace; color: var(--navy); }
+.doc p { font-size: 17px; color: var(--muted); }
+.closing { background: var(--navy); color: #FFFFFF; }
+.closing h2, .closing .lead { color: #FFFFFF; }
+.closing .lead { color: #D6E2F0; }
+.closing .foot { color: #BFD0E6; border-color: #3B5B82; }
+.closing .eyebrow, .closing .eyebrow b { color: #BFD0E6; }
+
+/* native stacked bars (RQ4) */
+.sbars { display: grid; gap: 9px; align-content: start; }
+.sbar { display: grid; grid-template-columns: 168px 1fr; gap: 4px 14px; align-items: start; }
+.sbar .lab { font-size: 16px; font-weight: 700; padding-top: 7px; line-height: 1.2; }
+.sbar .lab small { display: block; font-weight: 400; color: var(--muted); font-size: 13.5px; }
+.sbar .track { display: flex; height: 30px; border-radius: 3px; overflow: hidden; }
+.sbar .seg { display: grid; place-items: center; font-size: 15px; font-weight: 700; color: #FFFFFF; border-right: 2px solid #FFFFFF; font-variant-numeric: tabular-nums; min-width: 0; }
+.sbar .seg:last-child { border-right: 0; }
+.seg.a1 { background: #A16207; } .seg.a2 { background: #BD8B45; color: var(--ink); } .seg.a3 { background: #D6B07A; color: var(--ink); } .seg.a4 { background: #E9D3B0; color: var(--ink); }
+.seg.nr { background: repeating-linear-gradient(45deg, #FFFFFF 0 5px, #CBD5E1 5px 7px); color: var(--ink); border: 1.5px solid #64748B; }
+.sbar .key { grid-column: 2; font-size: 13px; color: var(--muted); line-height: 1.3; }
+.sbar .key em { font-style: italic; }
+.excl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 28px; }
+.excl div { display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: baseline; font-size: 15px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.excl b { font-family: var(--display); font-size: 24px; color: var(--navy); font-variant-numeric: tabular-nums; }
+
+/* controls */
+.controls {
+  position: fixed; left: 0; right: 0; bottom: 0; height: calc(56px + env(safe-area-inset-bottom, 0px));
+  padding: 0 max(16px, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(16px, env(safe-area-inset-left, 0px));
+  display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--ground);
+}
+.controls button {
+  font: inherit; font-size: 14px; font-weight: 700; color: var(--navy); background: var(--paper); border: 1px solid var(--line);
+  border-radius: 4px; height: 36px; min-width: 44px; padding: 0 14px; cursor: pointer; transition: background .15s, border-color .15s;
+}
+.controls button:hover { background: var(--t-navy); border-color: var(--navy); }
+.controls button:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.controls .count { font-size: 14px; color: var(--muted); min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+.controls .prog { position: absolute; left: 0; top: 0; height: 3px; background: var(--navy); transition: width .2s; }
+.hint { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); font-size: 12px; color: var(--faint); }
+@media (max-width: 760px) { .hint { display: none; } }
+
+/* print: one slide per page */
+@media print {
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { background: #FFFFFF; overflow: visible; padding: 0; }
+  .viewport { position: static; display: block; overflow: visible; }
+  .stage { transform: none !important; position: static; width: 1280px; height: auto; }
+  .slide, .title-slide { display: flex !important; position: relative; width: 1280px; height: 720px; box-shadow: none; border-radius: 0; break-after: page; animation: none; }
+  .title-slide { display: grid !important; }
+  .controls { display: none; }
+}
+</style>
+
+<div class="viewport" id="viewport">
+<main class="stage" id="stage" aria-live="polite">
+
+<!-- 1 Title -->
+<section class="slide title-slide" data-section="Title" aria-label="Title slide">
+  <div class="left">
+    <span class="eyebrow">Systematic literature review</span>
+    <h1>Agentic AI in Clinical Care</h1>
+    <p class="sub">A taxonomy of 40 reports on clinical LLM agents, coded on 13 dimensions to answer four research questions</p>
+    <div>
+      <div class="mosaic" id="mosaic" aria-hidden="true"></div>
+      <p class="mosaic-key" style="margin-top:10px">D1 to D13, grouped in four sections: clinical context, system and use, evaluation and safety, model and comparison reporting</p>
+    </div>
+    <p class="meta" style="color:var(--faint);margin-top:auto">November 2026</p>
+  </div>
+  <div class="right">
+    <div>
+      <div class="people">
+        <h4>Presented by</h4>
+        <ul><li>Abdallah Mestrah</li><li>Ali Omar</li><li>Hazar Kais</li><li>Nada Aljajieh</li></ul>
+      </div>
+      <div class="people">
+        <h4>Supervisor</h4>
+        <ul><li>Dr. Hussein Hazimeh</li></ul>
+      </div>
+    </div>
+    <p class="meta">Data: 40 reports selected from an extraction pool of 85, published 2025 to 2026</p>
+  </div>
+</section>
+
+<!-- 2 Problem -->
+<section class="slide" data-section="Background" data-dims="">
+  <div class="head"><span class="eyebrow"><b>Background</b> · Why this review</span><span class="rail"></span></div>
+  <h2>"Agent" is one label for very different systems</h2>
+  <div class="cols c-narrow">
+    <ul class="plain">
+      <li>LLM agents now appear in diagnosis, treatment planning, clinical documentation and patient support.</li>
+      <li>Two systems called agents can differ in their data, their model, how they are organised and how close they come to real care.</li>
+      <li>Reported gains are hard to compare. A newer model, extra tools or a better test set can each explain a result.</li>
+      <li>We need a shared way to describe these systems before we compare them.</li>
+    </ul>
+    <div class="stack">
+      <div class="callout amber">
+        <span class="k">Example from the corpus · P24</span>
+        <p>The agent used GPT-5.0, while the comparison models were GPT-4o and Gemini 2.0 Flash. The authors state that they cannot separate the effect of the newer model from the effect of the agent design.</p>
+      </div>
+      <div class="callout">
+        <span class="k">What this review adds</span>
+        <p>One taxonomy for all 40 reports, with four added dimensions on model attribution and reporting that existing reviews do not code for each study.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 3 RQs -->
+<section class="slide" data-section="Research questions" data-dims="D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13">
+  <div class="head"><span class="eyebrow"><b>Research questions</b></span><span class="rail"></span></div>
+  <h2>Four questions guide the analysis</h2>
+  <div class="rq">
+    <article><span class="code">RQ1</span><p>How are LLM-based agentic systems designed and applied across clinical tasks and workflows?</p><span class="dims">Dimensions D1 to D5</span></article>
+    <article><span class="code">RQ2</span><p>What evidence is reported on their performance and safety, and how does it vary by evaluation design and stage of clinical use?</p><span class="dims">Dimensions D6 to D9</span></article>
+    <article><span class="code">RQ3</span><p>To what extent do reported comparisons separate the contribution of the agent design from the choice of language model?</p><span class="dims">Dimensions D10 and D11</span></article>
+    <article><span class="code">RQ4</span><p>What model-selection and deployment practices are reported, and what gaps remain for reproducible evaluation and clinical integration?</p><span class="dims">Dimensions D9, D12 and D13</span></article>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 4 Method -->
+<section class="slide" data-section="Method" data-dims="">
+  <div class="head"><span class="eyebrow"><b>Method</b> · Search and selection</span><span class="rail"></span></div>
+  <h2>From 542 database records to 40 analysed reports</h2>
+  <p class="lead">PubMed and IEEE Xplore, searched on 13 November 2026 for English-language primary research from 2023 to 2026 that evaluates an LLM agent in clinical care.</p>
+  <div class="flow">
+    <div class="step"><span class="n">542</span><span class="l">Records identified</span><span class="x">PubMed 339, IEEE Xplore 203. Three duplicates removed.</span></div>
+    <div class="arrow" aria-hidden="true">&rarr;</div>
+    <div class="step"><span class="n">237</span><span class="l">Reports sought after title and abstract screening</span><span class="x">539 titles and 262 abstracts screened. 104 reports could not be retrieved.</span></div>
+    <div class="arrow" aria-hidden="true">&rarr;</div>
+    <div class="step"><span class="n">85</span><span class="l">Reports kept in the extraction pool</span><span class="x">133 assessed. 48 excluded: 20 on criteria, 28 unresolved at closure.</span></div>
+    <div class="arrow" aria-hidden="true">&rarr;</div>
+    <div class="step final"><span class="n">40</span><span class="l">Reports analysed</span><span class="x">31 from the earlier 38-report set and the 9 reports with the most complete reporting.</span></div>
+  </div>
+  <div class="stack" style="gap:10px">
+    <h3 style="font-size:20px">Why 48 reports were excluded at full-text assessment</h3>
+    <div class="excl">
+      <div><b>28</b><span>Eligibility still unresolved when screening closed</span></div>
+      <div><b>9</b><span>Outside clinical care</span></div>
+      <div><b>7</b><span>Agent behaviour not shown in the evaluation</span></div>
+      <div><b>2</b><span>Not primary research</span></div>
+      <div><b>1</b><span>No evaluation</span></div>
+      <div><b>1</b><span>No real clinical data and no clinicians involved</span></div>
+    </div>
+  </div>
+  <p style="font-size:15px;color:var(--muted)">The final 40 favour reports with more available information. This is not a quality ranking, and the counts describe these 40 reports, not the whole field.</p>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 5 Taxonomy -->
+<section class="slide" data-section="Taxonomy" data-dims="D1,D2,D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D13">
+  <div class="head"><span class="eyebrow"><b>Taxonomy</b> · 13 dimensions</span><span class="rail"></span></div>
+  <h2>Every report is coded on the same 13 dimensions</h2>
+  <div class="tax">
+    <section class="s-navy"><h3>Clinical context</h3>
+      <div class="d"><b>D1</b><span>Clinical purpose and users</span><span>40</span></div>
+      <div class="d"><b>D2</b><span>Clinical input data</span><span>40</span></div>
+      <div class="d"><b>D3</b><span>Outputs and interaction</span><span>40</span></div>
+      <span class="src">From the background reviews</span></section>
+    <section class="s-blue"><h3>System and use</h3>
+      <div class="d"><b>D4</b><span>LLM model and knowledge</span><span>40</span></div>
+      <div class="d"><b>D5</b><span>System and agent design</span><span>40</span></div>
+      <div class="d"><b>D6</b><span>Clinical integration and use</span><span>40</span></div>
+      <span class="src">From the background reviews</span></section>
+    <section class="s-teal"><h3>Evaluation and safety</h3>
+      <div class="d"><b>D7</b><span>Study and evaluation design</span><span>40</span></div>
+      <div class="d"><b>D8</b><span>Evaluation outcomes</span><span>40</span></div>
+      <div class="d"><b>D9</b><span>Safety and oversight</span><span>30</span></div>
+      <span class="src">From the background reviews</span></section>
+    <section class="s-amber"><h3>Model and comparison reporting</h3>
+      <div class="d"><b>D10</b><span>Attribution of agentic gain</span><span>31</span></div>
+      <div class="d"><b>D11</b><span>Backbone model comparison</span><span>27</span></div>
+      <div class="d"><b>D12</b><span>Model hosting</span><span>26</span></div>
+      <div class="d"><b>D13</b><span>Model choice and configuration</span><span>27</span></div>
+      <span class="src">Added by our team</span></section>
+  </div>
+  <p style="font-size:15px;color:var(--muted)">The number beside each dimension is how many of the 40 reports have an entry for it. Each report has one main category per dimension.</p>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 6 New dimensions -->
+<section class="slide" data-section="Taxonomy" data-dims="D10,D11,D12,D13">
+  <div class="head"><span class="eyebrow"><b>Taxonomy</b> · How we chose D10 to D13</span><span class="rail"></span></div>
+  <h2>Four added dimensions, chosen with two rules</h2>
+  <div class="cols c2">
+    <div class="stack">
+      <div class="rule-list">
+        <div class="rule"><span class="i">1</span><p><b>New.</b> The 27 background reviews do not code the aspect for each study. We screened the review texts by keyword and read every matched passage.</p></div>
+        <div class="rule"><span class="i">2</span><p><b>Common.</b> At least 20 of the 40 reports give information on it, so the dimension can be analysed.</p></div>
+      </div>
+      <div class="callout">
+        <span class="k">Retired</span>
+        <p>Five earlier candidates covered only 0 to 4 reports each: clinical meaning preservation, human and AI error overlap, provider diversity, scoring method and evaluator context.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <table class="mini">
+        <thead><tr><th>Tested aspect</th><th>Reason not added</th><th>Reports</th></tr></thead>
+        <tbody>
+          <tr><td>Explainability</td><td>Already in the reviews</td><td>about 26</td></tr>
+          <tr><td>Clinician evaluation of outputs</td><td>Already in the reviews</td><td>24</td></tr>
+          <tr><td>Prompting technique</td><td>Already in the reviews and D4</td><td>about 26</td></tr>
+          <tr><td>Run-to-run stability</td><td>Under 20 of 40</td><td>about 12</td></tr>
+          <tr><td>External validation</td><td>Under 20 of 40</td><td>about 10</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:15px;color:var(--muted)">Counts marked "about" come from a keyword screen. The four added dimensions are coded from the full text with PDF pages.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 7 Countries -->
+<section class="slide" data-section="The reports" data-dims="">
+  <div class="head"><span class="eyebrow"><b>The reports at a glance</b> · Where</span><span class="rail"></span></div>
+  <h2>Research groups in seven countries, led by China and the USA</h2>
+  <div class="cols c-wide">
+    <figure class="chart"><img src="{{IMG:map}}" alt="World map with circles sized by report count: China 17, USA 12, Germany 5, Turkey 2, Israel 2, Tunisia 1, Canada 1."><figcaption>Country of each report's corresponding or senior research group. Circle size shows the number of reports.</figcaption></figure>
+    <div class="facts">
+      <div class="fact"><span class="n">17</span><span class="t">China</span></div>
+      <div class="fact"><span class="n">12</span><span class="t">USA</span></div>
+      <div class="fact"><span class="n">5</span><span class="t">Germany</span></div>
+      <div class="fact"><span class="n">6</span><span class="t">Turkey 2, Israel 2, Tunisia 1, Canada 1</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 8 Timeline + specialty -->
+<section class="slide" data-section="The reports" data-dims="">
+  <div class="head"><span class="eyebrow"><b>The reports at a glance</b> · When and in which specialties</span><span class="rail"></span></div>
+  <h2>A recent body of work, spread across eight clinical domains</h2>
+  <div class="cols c2">
+    <figure class="chart"><img src="{{IMG:timeline}}" alt="Line chart: running total of reports from 1 in May 2025 to 35 in September 2026, most from April 2026 on."><figcaption>35 reports print a month (publication date, or acceptance date when none is printed). 5 print only the year.</figcaption></figure>
+    <figure class="chart"><img src="{{IMG:specialty}}" alt="Treemap of clinical domains: oncology and hematology 8, general hospital care 7, internal medicine 7, emergency and critical care 5, imaging 5, neurology and psychiatry 4, surgery and transplant 3, women's health 1."><figcaption>Clinical domain and specialty. Box size shows the number of reports.</figcaption></figure>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 9 RQ1 purpose -->
+<section class="slide" data-section="RQ1" data-dims="D1,D2,D3">
+  <div class="head"><span class="eyebrow"><b>RQ1</b> · Clinical tasks and data</span><span class="rail"></span></div>
+  <h2>Diagnosis and treatment advice are the most common tasks</h2>
+  <div class="cols c-wide">
+    <figure class="chart"><img src="{{IMG:D1}}" alt="Bar chart of clinical purpose: diagnostic reasoning 9, treatment recommendation 9, documentation 6, patient education 5, risk prediction 4, clinical queries 3, and four tasks with 1 report each."><figcaption>D1 clinical purpose and users (n = 40)</figcaption></figure>
+    <div class="facts">
+      <div class="fact"><span class="n">18</span><span class="t">reports do diagnostic reasoning or treatment recommendation<small>9 each</small></span></div>
+      <div class="fact"><span class="n">28</span><span class="t">reports work from clinical text alone or text with tables<small>Images appear in 8 reports, voice in 2</small></span></div>
+      <div class="fact"><span class="n">19</span><span class="t">reports output a diagnostic or management decision<small>D3 outputs and interaction</small></span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 10 RQ1 design -->
+<section class="slide" data-section="RQ1" data-dims="D4,D5">
+  <div class="head"><span class="eyebrow"><b>RQ1</b> · Models and agent design</span><span class="rail"></span></div>
+  <h2>Most systems are LLM workflows run by a team of role-based agents or by one agent with tools</h2>
+  <div class="cols c2">
+    <figure class="chart"><img src="{{IMG:D5}}" alt="Column chart of agent design: role-staged team 13, single tool-using agent 12, dynamic team 7, hybrid symbolic team 4, architecture incompletely reported 2, single conversational agent 2."><figcaption>D5 system and agent design (n = 40)</figcaption></figure>
+    <figure class="chart"><img src="{{IMG:D4}}" alt="Donut chart of model and knowledge: LLM workflow 24, LLM plus specialized models 12, neuro-symbolic workflow 4."><figcaption>D4 LLM model and knowledge (n = 40)</figcaption></figure>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 11 RQ1 mechanisms -->
+<section class="slide" data-section="RQ1" data-dims="D5">
+  <div class="head"><span class="eyebrow"><b>RQ1</b> · Agent mechanisms</span><span class="rail"></span></div>
+  <h2>Tools and adaptation are almost everywhere; memory is rare</h2>
+  <div class="cols c-wide">
+    <figure class="chart"><img src="{{IMG:mechanisms}}" alt="Evidence map of 40 reports by 7 mechanisms: adaptation 35, planning 29, memory 8, tools 37, collaboration 31, human control 32, privacy and safety 37."><figcaption>Agent mechanisms described in each report (filled square: described). Each column is one report.</figcaption></figure>
+    <div class="facts blue">
+      <div class="fact"><span class="n">37</span><span class="t">describe tool use</span></div>
+      <div class="fact"><span class="n">32</span><span class="t">describe human control over the system</span></div>
+      <div class="fact"><span class="n">8</span><span class="t">describe memory across steps or cases</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 12 RQ2 clinical use -->
+<section class="slide" data-section="RQ2" data-dims="D6,D7,D8">
+  <div class="head"><span class="eyebrow"><b>RQ2</b> · Evaluation and clinical use</span><span class="rail"></span></div>
+  <h2>Most evidence comes from past data and case reviews, not routine care</h2>
+  <div class="cols c-wide">
+    <figure class="chart"><img src="{{IMG:D6}}" alt="Column chart ordered by exposure to clinical care: retrospective evaluation 15, clinician case evaluation 13, prospective silent evaluation 2, clinical practice 10."><figcaption>D6 clinical integration and use, ordered from least to most exposure to clinical care</figcaption></figure>
+    <div class="facts teal">
+      <div class="fact"><span class="n">28</span><span class="t">reports test on past data or on cases reviewed by clinicians</span></div>
+      <div class="fact"><span class="n">10</span><span class="t">reports observe the system in clinical practice</span></div>
+      <div class="fact"><span class="n">20</span><span class="t">reports mix technical and clinical-process outcomes<small>D8; 11 report technical correctness only</small></span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 13 RQ2 flow -->
+<section class="slide" data-section="RQ2" data-dims="D4,D5,D6">
+  <div class="head"><span class="eyebrow"><b>RQ2</b> · From design to clinical use</span><span class="rail"></span></div>
+  <h2>Following each report from its model to its agent design and stage of clinical use</h2>
+  <div class="cols c-wide">
+    <figure class="chart"><img src="{{IMG:sankey}}" alt="Sankey diagram from three D4 model categories through six D5 agent designs to four D6 stages of clinical use."><figcaption>D4 model and knowledge to D5 agent design to D6 clinical use. Band width shows the number of reports.</figcaption></figure>
+    <div class="stack">
+      <p style="font-size:19px">Each band is a group of reports. Read from left to right: what model the system uses, how its agents are organised, and how close it came to real care.</p>
+      <div class="callout"><span class="k">Safety (D9)</span><p>20 reports measure safety or error outcomes and 10 describe safeguards. 10 report neither.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 14 RQ3 -->
+<section class="slide" data-section="RQ3" data-dims="D10,D11">
+  <div class="head"><span class="eyebrow"><b>RQ3</b> · Agent design or model?</span><span class="rail"></span></div>
+  <h2>In 17 of 40 reports, the gain cannot be credited to the agent design alone</h2>
+  <div class="cols c-narrow">
+    <div class="stack">
+      <figure class="chart" style="height:auto"><img src="{{IMG:D10}}" alt="Donut chart of D10: same-model baseline or ablation 23, no baseline without the agent design 9, baseline uses a different or unreported model 8." style="height:260px"><figcaption>D10 attribution of agentic gain (n = 40)</figcaption></figure>
+      <div class="facts amber">
+        <div class="fact"><span class="n">23</span><span class="t">compare the agent with the same LLM used without the agent parts</span></div>
+        <div class="fact"><span class="n">16</span><span class="t">run the same system on several LLMs<small>D11 backbone model comparison</small></span></div>
+      </div>
+    </div>
+    <figure class="chart"><img src="{{IMG:D10_D11}}" alt="Tree: each D10 category split into D11 categories with report identifiers."><figcaption>D10 split by D11, with report IDs. 15 reports both hold the model constant and test several LLMs.</figcaption></figure>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 15 RQ4 gaps -->
+<section class="slide" data-section="RQ4" data-dims="D9,D10,D11,D12,D13">
+  <div class="head"><span class="eyebrow"><b>RQ4</b> · Reporting gaps</span><span class="rail"></span></div>
+  <h2>A third of the reports do not say where the model runs or how it was set up</h2>
+  <div class="cols" style="grid-template-columns: 1.9fr 1fr">
+    <div class="sbars" role="img" aria-label="Stacked bars for D9 to D13. Not Reported: D9 10, D10 none, D11 2, D12 14, D13 13.">
+      <div class="sbar"><span class="lab">D9 Safety<small>and oversight</small></span>
+        <div class="track"><span class="seg a1" style="flex:20">20</span><span class="seg a3" style="flex:10">10</span><span class="seg nr" style="flex:10">10</span></div>
+        <span class="key">Safety or error outcomes measured 20 · Safeguards described 10 · <em>Not Reported 10</em></span></div>
+      <div class="sbar"><span class="lab">D10 Attribution<small>of agentic gain</small></span>
+        <div class="track"><span class="seg a1" style="flex:23">23</span><span class="seg a2" style="flex:9">9</span><span class="seg a4" style="flex:8">8</span></div>
+        <span class="key">Same-model baseline or ablation 23 · No baseline 9 · Different or unreported model 8</span></div>
+      <div class="sbar"><span class="lab">D11 Backbone<small>model comparison</small></span>
+        <div class="track"><span class="seg a1" style="flex:16">16</span><span class="seg a2" style="flex:11">11</span><span class="seg a4" style="flex:11">11</span><span class="seg nr" style="flex:2">2</span></div>
+        <span class="key">Same system on several LLMs 16 · Several LLMs, not swapped 11 · Single LLM 11 · <em>Not Reported 2</em></span></div>
+      <div class="sbar"><span class="lab">D12 Model<small>hosting</small></span>
+        <div class="track"><span class="seg a1" style="flex:12">12</span><span class="seg a2" style="flex:11">11</span><span class="seg a3" style="flex:2">2</span><span class="seg a4" style="flex:1"></span><span class="seg nr" style="flex:14">14</span></div>
+        <span class="key">Local 12 · Cloud API 11 · Mixed 2 · Web chat 1 · <em>Not Reported 14</em></span></div>
+      <div class="sbar"><span class="lab">D13 Model choice<small>and configuration</small></span>
+        <div class="track"><span class="seg a1" style="flex:12">12</span><span class="seg a2" style="flex:8">8</span><span class="seg a3" style="flex:7">7</span><span class="seg nr" style="flex:13">13</span></div>
+        <span class="key">Rationale and configuration 12 · Configuration only 8 · Rationale only 7 · <em>Not Reported 13</em></span></div>
+      <p style="font-size:13px;color:var(--faint)">Each bar is 40 reports. Hatched parts are Not Reported.</p>
+    </div>
+    <div class="facts amber">
+      <div class="fact"><span class="n">14</span><span class="t">do not state where the model runs<small>D12 model hosting</small></span></div>
+      <div class="fact"><span class="n">13</span><span class="t">give neither a reason for the model nor its settings<small>D13 model choice and configuration</small></span></div>
+      <div class="fact"><span class="n">10</span><span class="t">report no safety outcome and no safeguard<small>D9 safety and oversight</small></span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 16 RQ4 hosting and config -->
+<section class="slide" data-section="RQ4" data-dims="D12,D13">
+  <div class="head"><span class="eyebrow"><b>RQ4</b> · Hosting and model choice</span><span class="rail"></span></div>
+  <h2>Local and cloud hosting are about equally common; privacy is the reason most often given</h2>
+  <div class="cols c2">
+    <figure class="chart"><img src="{{IMG:hosting_country}}" alt="Stacked bars of hosting by country: China local 6, cloud 5, not reported 6; USA local 2, cloud 3, mixed 1, web 1, not reported 5; Germany local 3, cloud 1, not reported 1; other countries local 1, cloud 2, mixed 1, not reported 2."><figcaption>D12 model hosting by country of the research group</figcaption></figure>
+    <figure class="chart"><img src="{{IMG:D13}}" alt="Two-by-two matrix: rationale and configuration 12, rationale only 7, configuration only 8, neither 13."><figcaption>D13: is a reason for the model given, and are its settings reported? 8 of the 19 reasons cite privacy or local deployment.</figcaption></figure>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 17 Limitations -->
+<section class="slide" data-section="Limitations" data-dims="">
+  <div class="head"><span class="eyebrow"><b>Limitations</b></span><span class="rail"></span></div>
+  <h2>What these results can and cannot show</h2>
+  <div class="cols c2">
+    <ul class="plain">
+      <li>One reviewer coded the reports from the PDFs. A second, independent coding is still to be done.</li>
+      <li>The 40 reports were chosen for complete reporting, so the counts describe this set and not the whole literature.</li>
+      <li>Not Reported means we found no clear statement. It does not mean a system lacks the feature.</li>
+    </ul>
+    <ul class="plain">
+      <li>The check that D10 to D13 are new used a keyword screen of the reviews with passage reading, not a full framework mapping.</li>
+      <li>D3 (outputs) overlaps strongly with D1 (purpose) and needs a revised coding scheme.</li>
+      <li>A same-model comparison is a design feature. It does not prove that the agent improves care.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 18 Next steps -->
+<section class="slide" data-section="Next steps" data-dims="">
+  <div class="head"><span class="eyebrow"><b>Next steps</b></span><span class="rail"></span></div>
+  <h2>Four steps to finish the paper</h2>
+  <div class="rule-list" style="max-width:1000px">
+    <div class="rule"><span class="i">1</span><p>A second reader codes D10 to D13 for a sample of reports, and we record agreement.</p></div>
+    <div class="rule"><span class="i">2</span><p>For the 16 reports that test several LLMs, extract whether the agent's advantage holds across models (RQ3).</p></div>
+    <div class="rule"><span class="i">3</span><p>Revise D3 so that output type and interaction are coded separately.</p></div>
+    <div class="rule"><span class="i">4</span><p>Write the results and discussion for RQ1 to RQ4, then the abstract.</p></div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 19 Deliverables -->
+<section class="slide" data-section="Deliverables" data-dims="">
+  <div class="head"><span class="eyebrow"><b>Deliverables</b> · Documents with this presentation</span><span class="rail"></span></div>
+  <h2>Everything shown here is backed by these files</h2>
+  <div class="doclist">
+    <div class="doc"><h3>Full taxonomy</h3><span class="f">Full_taxonomy.xlsx</span><p>All 40 reports coded on D1 to D13, with evidence and PDF page numbers for each entry.</p></div>
+    <div class="doc"><h3>Yes/No coding form</h3><span class="f">Full_taxonomy_Form.xlsx</span><p>The same coding in the supervisor's form layout: 91 Yes/No questions per report.</p></div>
+    <div class="doc"><h3>Taxonomy charts</h3><span class="f">Taxonomy_Decomposition_40_Reports.docx</span><p>31 pages: one chart and table per dimension, a world map, a timeline and a report index.</p></div>
+    <div class="doc"><h3>Paper draft</h3><span class="f">paper.docx</span><p>Introduction and methods for the 40-report paper, with the PRISMA selection figure.</p></div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- 20 Thanks -->
+<section class="slide closing" data-section="Questions" data-dims="">
+  <div class="head"><span class="eyebrow"><b>Thank you</b></span></div>
+  <h2 style="font-size:64px;margin-top:60px">Questions and discussion</h2>
+  <p class="lead">Abdallah Mestrah, Ali Omar, Hazar Kais and Nada Aljajieh<br>Supervised by Dr. Hussein Hazimeh</p>
+  <div class="mosaic" id="mosaic2" aria-hidden="true" style="margin-top:28px"></div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+</main>
+</div>
+
+<nav class="controls" aria-label="Slide controls">
+  <span class="prog" id="prog"></span>
+  <button id="prev" type="button" aria-label="Previous slide">&larr; Back</button>
+  <span class="count" id="count">1 / 20</span>
+  <button id="next" type="button" aria-label="Next slide">Next &rarr;</button>
+  <button id="full" type="button" aria-label="Toggle full screen">Full screen</button>
+  <span class="hint">Arrow keys or space to move · F for full screen</span>
+</nav>
+
+<script>
+(function () {
+  var COLORS = { D1: 'navy', D2: 'navy', D3: 'navy', D4: 'blue', D5: 'blue', D6: 'blue', D7: 'teal', D8: 'teal', D9: 'teal', D10: 'amber', D11: 'amber', D12: 'amber', D13: 'amber' };
+  var GROUPS = [['D1', 'D2', 'D3'], ['D4', 'D5', 'D6'], ['D7', 'D8', 'D9'], ['D10', 'D11', 'D12', 'D13']];
+  var css = getComputedStyle(document.documentElement);
+  function col(name) { return css.getPropertyValue('--' + name).trim(); }
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var total = slides.length;
+
+  // taxonomy strip on each slide: filled squares are the dimensions the slide uses
+  slides.forEach(function (s, i) {
+    var rail = s.querySelector('.rail');
+    var pg = s.querySelector('.pg');
+    if (pg) pg.textContent = (i + 1) + ' / ' + total;
+    if (!rail) return;
+    var used = (s.getAttribute('data-dims') || '').split(',').filter(Boolean);
+    if (!used.length) { rail.remove(); return; }
+    rail.setAttribute('aria-label', 'Dimensions used on this slide: ' + used.join(', '));
+    var lab = document.createElement('span'); lab.className = 'lab'; lab.textContent = 'Dimensions'; rail.appendChild(lab);
+    GROUPS.forEach(function (g) {
+      var grp = document.createElement('span'); grp.className = 'grp';
+      g.forEach(function (d) {
+        var sq = document.createElement('i'); sq.title = d;
+        if (used.indexOf(d) >= 0) { sq.style.background = col(COLORS[d]); sq.style.borderColor = col(COLORS[d]); }
+        grp.appendChild(sq);
+      });
+      rail.appendChild(grp);
+    });
+  });
+  // title mosaic: the 13 dimensions in their section colours
+  ['mosaic', 'mosaic2'].forEach(function (id) {
+    var m = document.getElementById(id); if (!m) return;
+    GROUPS.forEach(function (g) {
+      var grp = document.createElement('span'); grp.className = 'grp';
+      g.forEach(function (d) { var sq = document.createElement('i'); sq.style.background = id === 'mosaic2' ? 'rgba(255,255,255,.18)' : col(COLORS[d]); if (id === 'mosaic2') sq.style.border = '1px solid rgba(255,255,255,.45)'; grp.appendChild(sq); });
+      m.appendChild(grp);
+    });
+  });
+
+  var stage = document.getElementById('stage');
+  var viewport = document.getElementById('viewport');
+  function fit() {
+    var r = viewport.getBoundingClientRect();
+    var s = Math.min(r.width / 1280, r.height / 720) * 0.96;
+    stage.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  window.addEventListener('resize', fit); fit();
+
+  var cur = 0;
+  function show(i, fromHash) {
+    cur = Math.max(0, Math.min(total - 1, i));
+    slides.forEach(function (s, k) { s.classList.toggle('active', k === cur); s.setAttribute('aria-hidden', k === cur ? 'false' : 'true'); });
+    document.getElementById('count').textContent = (cur + 1) + ' / ' + total;
+    document.getElementById('prog').style.width = ((cur + 1) / total * 100) + '%';
+    document.getElementById('prev').disabled = cur === 0;
+    document.getElementById('next').disabled = cur === total - 1;
+    if (!fromHash) { try { history.replaceState(null, '', '#slide-' + (cur + 1)); } catch (e) { location.hash = 'slide-' + (cur + 1); } }
+  }
+  function fromHash() { var m = /slide-(\d+)/.exec(location.hash); show(m ? parseInt(m[1], 10) - 1 : 0, true); }
+  window.addEventListener('hashchange', fromHash);
+  document.getElementById('prev').addEventListener('click', function () { show(cur - 1); });
+  document.getElementById('next').addEventListener('click', function () { show(cur + 1); });
+  document.getElementById('full').addEventListener('click', toggleFull);
+  function toggleFull() {
+    try {
+      if (!document.fullscreenElement) { var p = document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(); if (p && p.catch) p.catch(function () {}); }
+      else if (document.exitFullscreen) { document.exitFullscreen(); }
+    } catch (e) { /* full screen is optional */ }
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'Enter') { e.preventDefault(); show(cur + 1); }
+    else if (k === 'ArrowLeft' || k === 'PageUp' || k === 'Backspace') { e.preventDefault(); show(cur - 1); }
+    else if (k === 'Home') { show(0); } else if (k === 'End') { show(total - 1); }
+    else if (k === 'f' || k === 'F') { toggleFull(); }
+  });
+  var tx = null;
+  document.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (tx === null) return; var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+  });
+  fromHash();
+})();
+</script>
