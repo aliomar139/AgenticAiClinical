@@ -123,8 +123,8 @@ table.mini { border-collapse: collapse; width: 100%; font-size: 15.5px; }
 table.mini th { text-align: left; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1.5px solid var(--ink); padding: 6px 8px; }
 table.mini td { padding: 7px 8px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
 table.mini td:last-child, table.mini th:last-child { text-align: right; }
-.doclist { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.doc { border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; display: grid; gap: 6px; }
+.doclist { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.doc { border: 1px solid var(--line); border-radius: 6px; padding: 14px 20px; display: grid; gap: 5px; }
 .doc .f { font-size: 14px; font-family: Consolas, 'Courier New', monospace; color: var(--navy); }
 .doc p { font-size: 17px; color: var(--muted); }
 .closing { background: var(--navy); color: #FFFFFF; }
@@ -148,6 +148,53 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
 .excl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 28px; }
 .excl div { display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: baseline; font-size: 15px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
 .excl b { font-family: var(--display); font-size: 24px; color: var(--navy); font-variant-numeric: tabular-nums; }
+
+/* benchmark slides */
+.slide.dense { gap: 10px; padding: 30px 56px 24px; }
+.slide.dense h2 { font-size: 34px; }
+.subrow { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; margin-top: -4px; }
+.sublead { font-size: 17px; color: var(--muted); }
+table.bench { border-collapse: collapse; width: 100%; font-size: 14.5px; line-height: 1.3; }
+table.bench th { text-align: left; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-bottom: 1.5px solid var(--ink); padding: 4px 8px; }
+table.bench td { padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+table.bench tr:last-child td { border-bottom: 0; }
+table.bench td.id { width: 62px; white-space: nowrap; font-weight: 700; color: var(--navy); }
+table.bench td.sys { width: 450px; font-weight: 700; }
+table.bench td.sys small { display: block; font-weight: 400; color: var(--muted); font-size: 13px; margin-top: 1px; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--amber); margin-left: 5px; vertical-align: 1px; }
+.dot.off { background: transparent; border: 1.5px solid var(--line); }
+.legend { font-size: 13px; color: var(--muted); display: flex; gap: 14px; align-items: center; white-space: nowrap; }
+.takeaway { background: var(--t-amber); border-left: 4px solid var(--amber); padding: 10px 16px; border-radius: 0 4px 4px 0; font-size: 16px; line-height: 1.4; }
+.takeaway b { color: var(--amber); }
+.tag { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 2px 8px; border-radius: 3px; white-space: nowrap; }
+.tag.up { background: var(--t-teal); color: var(--teal); } .tag.flat { background: var(--t-slate); color: var(--muted); }
+.tag.down { background: #FBE3E0; color: #9F1D16; } .tag.mix { background: var(--t-amber); color: var(--amber); } .tag.conf { background: var(--t-navy); color: var(--navy); }
+.cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; flex: 1; min-height: 0; }
+.cards3 article { border: 1px solid var(--line); border-top: 5px solid var(--navy); border-radius: 6px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+.cards3 article:nth-child(2) { border-top-color: var(--amber); } .cards3 article:nth-child(3) { border-top-color: var(--teal); }
+.cards3 .q { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+.cards3 p { font-size: 18px; }
+.facts.wide .fact { grid-template-columns: 138px 1fr; }
+.facts.wide .fact .n { font-size: 40px; white-space: nowrap; }
+.cards3 .claim { font-family: var(--display); font-size: 21px; font-style: italic; color: var(--ink); line-height: 1.3; border-left: 3px solid var(--line); padding-left: 12px; }
+.conc .rule p { font-size: 23px; line-height: 1.4; }
+.cards3 .ex { margin-top: auto; font-size: 16px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 10px; }
+.groups { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.groups div { border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; }
+.groups .gn { font-size: 15px; font-weight: 700; line-height: 1.2; min-height: 36px; }
+.groups .gc { font-family: var(--display); font-size: 40px; font-weight: 600; color: var(--navy); line-height: 1; font-variant-numeric: tabular-nums; }
+.groups .gi { font-size: 13px; color: var(--muted); line-height: 1.35; }
+.groups .gs { font-size: 13px; color: var(--amber); font-weight: 700; }
+.hbars { display: grid; gap: 12px; align-content: start; }
+.hbar { display: grid; grid-template-columns: 150px 1fr 62px; gap: 12px; align-items: center; font-size: 17px; }
+.hbar .tr { height: 30px; background: var(--t-slate); border-radius: 3px; overflow: hidden; }
+.hbar .tr span { display: block; height: 100%; background: #94A3B8; }
+.hbar.agent .tr span { background: var(--navy); } .hbar.strong .tr span { background: var(--amber); }
+.hbar b { font-variant-numeric: tabular-nums; text-align: right; }
+.design { display: grid; grid-template-columns: 110px 1fr 1fr; gap: 8px; font-size: 16px; }
+.design > span { display: grid; place-items: center; padding: 8px; color: var(--muted); font-weight: 700; font-size: 14px; text-align: center; }
+.design .cell { border: 1.5px solid var(--navy); border-radius: 5px; padding: 14px 10px; text-align: center; background: var(--t-navy); color: var(--navy); font-weight: 700; }
+.design .cell.on { background: var(--navy); color: #FFFFFF; }
 
 /* controls */
 .controls {
@@ -186,7 +233,7 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
   <div class="left">
     <span class="eyebrow">Systematic literature review</span>
     <h1>Agentic AI in Clinical Care</h1>
-    <p class="sub">A taxonomy of 40 reports on clinical LLM agents, coded on 13 dimensions to answer four research questions</p>
+    <p class="sub">A systematic review of tasks, evaluation and deployment: 40 reports on clinical LLM agents, coded on 13 dimensions</p>
     <div>
       <div class="mosaic" id="mosaic" aria-hidden="true"></div>
       <p class="mosaic-key" style="margin-top:10px">D1 to D13, grouped in four sections: clinical context, system and use, evaluation and safety, model and comparison reporting</p>
@@ -241,7 +288,7 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
     <article><span class="code">RQ1</span><p>How are LLM-based agentic systems designed and applied across clinical tasks and workflows?</p><span class="dims">Dimensions D1 to D5</span></article>
     <article><span class="code">RQ2</span><p>What evidence is reported on their performance and safety, and how does it vary by evaluation design and stage of clinical use?</p><span class="dims">Dimensions D6 to D9</span></article>
     <article><span class="code">RQ3</span><p>To what extent do reported comparisons separate the contribution of the agent design from the choice of language model?</p><span class="dims">Dimensions D10 and D11</span></article>
-    <article><span class="code">RQ4</span><p>What model-selection and deployment practices are reported, and what gaps remain for reproducible evaluation and clinical integration?</p><span class="dims">Dimensions D9, D12 and D13</span></article>
+    <article><span class="code">RQ4</span><p>What model-selection and deployment practices are reported, and what gaps remain for reproducible evaluation and clinical integration?</p><span class="dims">Dimensions D12 and D13</span></article>
   </div>
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
 </section>
@@ -421,6 +468,33 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
 </section>
 
+<!-- RQ2 evidence by setting -->
+<section class="slide" data-section="RQ2" data-dims="D6,D7,D8,D9">
+  <div class="head"><span class="eyebrow"><b>RQ2</b> · Evidence at each stage of use</span><span class="rail"></span></div>
+  <h2>Closer to care, studies measure workflow more than correctness</h2>
+  <div class="cols c-wide">
+    <div class="stack">
+      <table class="mini">
+        <thead><tr><th>Evaluation setting</th><th>Reports</th><th>Real clinical sources only</th><th>Outcome includes workflow</th><th>Safety or error measured</th></tr></thead>
+        <tbody>
+          <tr><td>Retrospective</td><td>15</td><td>13</td><td>7</td><td>7</td></tr>
+          <tr><td>Clinician case evaluation</td><td>13</td><td>6</td><td>5</td><td>7</td></tr>
+          <tr><td>Prospective silent</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
+          <tr><td>Clinical practice</td><td>10</td><td>7</td><td>10</td><td>5</td></tr>
+          <tr><td><b>Total</b></td><td><b>40</b></td><td><b>28</b></td><td><b>23</b></td><td><b>20</b></td></tr>
+        </tbody>
+      </table>
+      <div class="callout"><span class="k">Example · P26 trial matching, 3,804 patients</span><p>F1 0.82 for matching, and screening took about 30 minutes per patient instead of 120. Enrolment and patient outcomes would need separate follow-up.</p></div>
+    </div>
+    <div class="facts teal wide">
+      <div class="fact"><span class="n">10/10</span><span class="t">clinical-practice reports include a workflow or process outcome</span></div>
+      <div class="fact"><span class="n">5</span><span class="t">of those 10 measured a safety or error outcome<small>Across all 40: 20 measured one, and 10 more only describe a safeguard</small></span></div>
+      <div class="fact"><span class="n">8</span><span class="t">of 15 retrospective reports measure technical correctness only</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
 <!-- 13 RQ2 flow -->
 <section class="slide" data-section="RQ2" data-dims="D4,D5,D6">
   <div class="head"><span class="eyebrow"><b>RQ2</b> · From design to clinical use</span><span class="rail"></span></div>
@@ -449,6 +523,25 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
     </div>
     <figure class="chart"><img src="{{IMG:D10_D11}}" alt="Tree: each D10 category split into D11 categories with report identifiers."><figcaption>D10 split by D11, with report IDs. 15 reports both hold the model constant and test several LLMs.</figcaption></figure>
   </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- RQ3 six matched comparisons -->
+<section class="slide" data-section="RQ3" data-dims="D10,D11">
+  <div class="head"><span class="eyebrow"><b>RQ3</b> · Inside-report comparisons</span><span class="rail"></span></div>
+  <h2>Six matched comparisons: the gain depends on what is compared</h2>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>Task and what the comparison changed</th><th>Reported result</th><th>Reading</th></tr></thead>
+    <tbody>
+          <tr><td class="id">P6</td><td class="sys">Moll et al., myeloma records<small>Same gpt-oss-120b and records. Skill-guided agent against other ways of giving the evidence.</small></td><td>80.1% for the agent, 75.8% for full context, 75.7% for iterative RAG.</td><td><span class="tag up">Gain, same model</span></td></tr>
+          <tr><td class="id">P98</td><td class="sys">Ferber et al., oncology decisions<small>GPT-4 alone against GPT-4 with tools.</small></td><td>87.2% of expected statements against 30.3%.</td><td><span class="tag up">Gain, tools as a package</span></td></tr>
+          <tr><td class="id">P11</td><td class="sys">Li et al., risk after surgery<small>Single agent against a multidisciplinary team, in matched settings.</small></td><td>The team alone gave no significant AUC gain in either cohort.</td><td><span class="tag flat">No clear gain</span></td></tr>
+          <tr><td class="id">P50</td><td class="sys">Zhang et al., diagnosis<small>A critic agent added to the workflow.</small></td><td>Accuracy 87.1% with the critic, 88.4% without it.</td><td><span class="tag down">Lower</span></td></tr>
+          <tr><td class="id">P13</td><td class="sys">Abdaoui et al., radiology reports<small>Draft, verify and refine stages against shorter workflows.</small></td><td>BLEU-4 rose 10.9%, but clinical recall fell from 0.836 to 0.804.</td><td><span class="tag mix">Depends on the metric</span></td></tr>
+          <tr><td class="id">P24</td><td class="sys">Ekingen and Ucdal, acid-base vignettes<small>GPT-5.0 workflow with Gemini checks against GPT-4o alone.</small></td><td>91.0% against 78.0%. There was no GPT-5.0-alone arm.</td><td><span class="tag conf">Model and design mixed</span></td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>Why it matters.</b> A claim that an agent "improves performance" needs its comparator and its exact outcome attached. The same report can show a gain on one measure and a loss on another.</div>
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
 </section>
 
@@ -495,20 +588,256 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
 </section>
 
+<!-- Benchmarks: what a score means (extended paper Table XIII) -->
+<section class="slide" data-section="Benchmarks" data-dims="D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · What a score means</span><span class="rail"></span></div>
+  <h2>Three kinds of benchmark support three different claims</h2>
+  <div class="cards3">
+    <article><span class="q">Task performance</span><h3>Does it get the answer right?</h3><p>Agreement with a reference answer on a fixed set of cases or questions.</p><p class="claim">"The system matches the reference on these cases."</p><p class="ex">P6: 469 expert-adjudicated patient-question pairs for myeloma record synthesis.</p></article>
+    <article><span class="q">Workflow contribution</span><h3>What does the agent part add?</h3><p>The change in score when one component is added or removed, with the same LLM.</p><p class="claim">"This part changed the score, with the model held fixed."</p><p class="ex">P50: diagnostic accuracy 87.1% with a critic agent and 88.4% without it.</p></article>
+    <article><span class="q">Clinical workflow</span><h3>What happens in real use?</h3><p>Performance and work during use: time, corrections and recorded errors.</p><p class="claim">"In real use, this is what happened to work and errors."</p><p class="ex">P26: F1 0.82, and about 30 minutes of screening per patient instead of 120.</p></article>
+  </div>
+  <div class="takeaway"><b>Read with care.</b> These benchmarks use different cases, units and outcomes, so their scores cannot be combined into one ranking. The next slides keep each result with its own test set.</div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: ten groups of similar reports -->
+<section class="slide" data-section="Benchmarks" data-dims="D1,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Similar reports</span><span class="rail"></span></div>
+  <h2>We compare benchmarks only inside groups of similar reports</h2>
+  <p class="lead">Inside one of the ten task groups the clinical problem is shared, so test sets can be set side by side. Across groups they cannot.</p>
+  <div class="groups">
+      <div><span class="gn">Diagnostic reasoning</span><span class="gc">9</span><span class="gi">P9 P10 P14 P18 P31 P41 P50 P67 P69</span><span class="gs">6 with a same-model test</span></div>
+      <div><span class="gn">Treatment recommendation</span><span class="gc">9</span><span class="gi">P8 P15 P17 P20 P22 P24 P30 P33 P98</span><span class="gs">5 with a same-model test</span></div>
+      <div><span class="gn">Documentation and report quality</span><span class="gc">6</span><span class="gi">P6 P7 P13 P25 P29 P37</span><span class="gs">4 with a same-model test</span></div>
+      <div><span class="gn">Patient education and support</span><span class="gc">5</span><span class="gi">P16 P35 P36 P45 P57</span><span class="gs">2 with a same-model test</span></div>
+      <div><span class="gn">Risk and clinical prediction</span><span class="gc">4</span><span class="gi">P11 P12 P21 P68</span><span class="gs">3 with a same-model test</span></div>
+      <div><span class="gn">Clinical queries and calculations</span><span class="gc">3</span><span class="gi">P23 P38 P83</span><span class="gs">1 with a same-model test</span></div>
+      <div><span class="gn">Trial matching</span><span class="gc">1</span><span class="gi">P26</span><span class="gs">1 with a same-model test</span></div>
+      <div><span class="gn">Medication safety</span><span class="gc">1</span><span class="gi">P43</span><span class="gs">1 with a same-model test</span></div>
+      <div><span class="gn">Radiotherapy planning</span><span class="gc">1</span><span class="gi">P56</span><span class="gs">0 with a same-model test</span></div>
+      <div><span class="gn">Workflow and imaging assistance</span><span class="gc">1</span><span class="gi">P92</span><span class="gs">0 with a same-model test</span></div>
+  </div>
+  <p style="font-size:15px;color:var(--muted)">A same-model test compares the agent with the same LLM used without the agent parts (D10). 23 of the 40 reports have one.</p>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Diagnostic reasoning -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Diagnostic reasoning</span><span class="rail"></span></div>
+  <h2>Diagnostic reasoning: 9 reports, 9 different test sets</h2>
+  <div class="subrow"><p class="sublead">Diagnosis from records, images or conversation, often with tools or specialist agents.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P9<span class="dot off" title="No same-model test"></span></td><td class="sys">Aortic dissection agent<small>200 external patients from five hospitals; 50 cases read by 18 physicians</small></td><td>External accuracy 0.715 with DeepSeek-R1. A machine-learning ensemble fell from 0.948 inside the hospital to 0.540 outside.</td></tr>
+      <tr><td class="id">P10<span class="dot" title="Same-model test"></span></td><td class="sys">CPS-Net<small>3,000 EHR test cases</small></td><td>Top-1 accuracy 48.8%, against 19.2% for one large transformer and 12.7% for one DeepSeek-flash agent.</td></tr>
+      <tr><td class="id">P14<span class="dot" title="Same-model test"></span></td><td class="sys">AgentEYE<small>302 eye cases; 200 also reviewed by 3 ophthalmologists</small></td><td>Diagnostic correctness 71.93 with the full agent, against 36.52 for the LLM alone.</td></tr>
+      <tr><td class="id">P18<span class="dot" title="Same-model test"></span></td><td class="sys">Headache red-flag team<small>90 secondary-headache cases</small></td><td>Red-flag F1 0.605 against 0.542 for a single agent (Qwen-30b). The team was best on every model tested.</td></tr>
+      <tr><td class="id">P31<span class="dot" title="Same-model test"></span></td><td class="sys">SpAgents<small>51 external test patients</small></td><td>Sensitivity 0.9375 and specificity 0.7368 in testing. Overall equal to senior rheumatologists.</td></tr>
+      <tr><td class="id">P41<span class="dot off" title="No same-model test"></span></td><td class="sys">Vestibular history agent<small>227 histories; 176 outpatients at five centres</small></td><td>The agent matched the reference diagnosis in 140 of 176 prospective patients (79.55%).</td></tr>
+      <tr><td class="id">P50<span class="dot" title="Same-model test"></span></td><td class="sys">On-premise agents<small>551 MIRA-v2, 2,400 MIMIC-IV CDM and 990 VivaBench cases</small></td><td>Accuracy 90.04% on MIRA-v2. Adding a critic agent lowered accuracy from 88.4% to 87.1%.</td></tr>
+      <tr><td class="id">P67<span class="dot off" title="No same-model test"></span></td><td class="sys">DxDirector-7B<small>RareArena, 344 NEJM and 1,500 ClinicalBench cases</small></td><td>Beat larger medical and general LLMs on full-process diagnosis and asked physicians for fewer operations.</td></tr>
+      <tr><td class="id">P69<span class="dot" title="Same-model test"></span></td><td class="sys">WiseMind<small>1,206 simulated conversations; 180 real-user sessions</small></td><td>Top-1 diagnostic accuracy 85.6% across both sources together.</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> P50 is the group&#x27;s matched test: architecture and backbone change one at a time. The nine test sets differ, so the scores cannot be ranked.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Treatment recommendation -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Treatment recommendation</span><span class="rail"></span></div>
+  <h2>Treatment recommendation: 9 reports, 9 different test sets</h2>
+  <div class="subrow"><p class="sublead">Guideline-based advice that moves from diagnosis to management.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P8<span class="dot" title="Same-model test"></span></td><td class="sys">CDTD-Agent<small>1 diabetes case rated by 30 experts</small></td><td>Treatment appropriateness 4.07 against 1.37 to 1.60 for three general LLMs.</td></tr>
+      <tr><td class="id">P15<span class="dot" title="Same-model test"></span></td><td class="sys">Stroke treatment team<small>1,055 and 721 hospital cases, 144 literature cases, 161 prospective cases</small></td><td>Accuracy rose from 0.546-0.737 to 0.687-0.851 (group A). Physicians went from 73.1% to 88.6% with support.</td></tr>
+      <tr><td class="id">P17<span class="dot" title="Same-model test"></span></td><td class="sys">HemaGuide<small>45 complex cases, 555 external cases, 64 silent prospective cases</small></td><td>Expert score 4.22 against 3.21 for plain gpt-oss-120b. 82.8% concordance in the silent trial.</td></tr>
+      <tr><td class="id">P20<span class="dot" title="Same-model test"></span></td><td class="sys">AMIE<small>100 virtual multivisit scenarios with 21 primary-care physicians</small></td><td>Non-inferior to the physicians in management reasoning.</td></tr>
+      <tr><td class="id">P22<span class="dot off" title="No same-model test"></span></td><td class="sys">Cholangitis neuro-symbolic system<small>30 ABIM-derived questions; 14 physicians</small></td><td>100% (30/30), against 90.0% for Claude 4.5 Sonnet and 95.7% for gastroenterologists.</td></tr>
+      <tr><td class="id">P24<span class="dot off" title="No same-model test"></span></td><td class="sys">Agentic GPT-5.0<small>45 vignettes (20 acid-base, 25 sepsis); 20 physicians</small></td><td>Acid-base accuracy 91.0% against 78.0% for GPT-4o and 83.0% for physicians. No GPT-5.0-alone arm.</td></tr>
+      <tr><td class="id">P30<span class="dot off" title="No same-model test"></span></td><td class="sys">MAI-DxO<small>4 haemodialysis scenarios; 110 nurses</small></td><td>Scores 84.5-91.2, against 75.4-80.8 for ChatGPT-4 and 63.1-76.4 for nurses.</td></tr>
+      <tr><td class="id">P33<span class="dot off" title="No same-model test"></span></td><td class="sys">EvoMDT<small>6 public oncology QA benchmarks and 4 real cancer datasets</small></td><td>Beat Llama-3-70B, Claude-3 and Med-PaLM 2. Response time 30-40% shorter than human teams.</td></tr>
+      <tr><td class="id">P98<span class="dot" title="Same-model test"></span></td><td class="sys">Oncology tool agent<small>20 realistic multimodal oncology cases</small></td><td>Gave 87.2% of the expected clinical statements, against 30.3% for GPT-4 alone.</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> P15 and P17 come closest to care. P8 rests on one case, and P24 changes the model and the design together.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Documentation and report quality -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Documentation and report quality</span><span class="rail"></span></div>
+  <h2>Documentation and report quality: 6 reports, 6 different test sets</h2>
+  <div class="subrow"><p class="sublead">Summaries, structured reports and record synthesis.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P6<span class="dot" title="Same-model test"></span></td><td class="sys">Skill-guided myeloma agent<small>100 patients and 469 question pairs; 89 MIMIC-IV pairs</small></td><td>Concordance 80.1% against 75.8% for full-context input with the same model.</td></tr>
+      <tr><td class="id">P7<span class="dot" title="Same-model test"></span></td><td class="sys">Audiometry reporting workflow<small>101 and 91 independent patients</small></td><td>99.4% of numeric thresholds exact, but only 9 of 15 no-response entries.</td></tr>
+      <tr><td class="id">P13<span class="dot" title="Same-model test"></span></td><td class="sys">Swin-Qwen3<small>321 IU X-Ray test samples</small></td><td>Three stages raised BLEU-4 by 10.9%, but clinical recall fell from 0.836 to 0.804.</td></tr>
+      <tr><td class="id">P25<span class="dot off" title="No same-model test"></span></td><td class="sys">MedAgentBrief<small>384 discharges and 1,274 summaries; 100 reviewed</small></td><td>Omissions 25%, inaccuracies 20%, hallucinations 2%. No severe harm was reported.</td></tr>
+      <tr><td class="id">P29<span class="dot" title="Same-model test"></span></td><td class="sys">UltraReporter<small>1,311 gold-standard cases</small></td><td>Accuracy 4.82/5, ahead of nine LLMs. 72% of prospective reports were rated equivalent to the originals.</td></tr>
+      <tr><td class="id">P37<span class="dot off" title="No same-model test"></span></td><td class="sys">EMG reporting agent<small>200 patients in a randomised trial</small></td><td>No significant quality difference from physician-only reports. Ease of use rated 1.7/5.</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> The scoring units differ: question pairs, records, images, summaries and patients. P6 is the cleanest matched test, with five workflows on the same backbone.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Patient education and support -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Patient education and support</span><span class="rail"></span></div>
+  <h2>Patient education and support: 5 reports, 5 different test sets</h2>
+  <div class="subrow"><p class="sublead">Explanations, preparation calls and follow-up help for patients.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P16<span class="dot off" title="No same-model test"></span></td><td class="sys">Sofiya<small>1,431 patients and 1,606 calls</small></td><td>Call completion 86.4% then 87.9%. System errors fell from 6.0% to 2.6% of calls.</td></tr>
+      <tr><td class="id">P35<span class="dot off" title="No same-model test"></span></td><td class="sys">ChatMyopia<small>150 exam and 85 open questions; a patient trial</small></td><td>Exam score 80.00 against 67.87 for general eye-care staff. Higher patient satisfaction than leaflets in the trial.</td></tr>
+      <tr><td class="id">P36<span class="dot" title="Same-model test"></span></td><td class="sys">Gastritis agents<small>Real patient questions, rated by physicians</small></td><td>Agents beat plain LLMs on hard questions (82.849 against 77.825), but small-model agents did worse.</td></tr>
+      <tr><td class="id">P45<span class="dot" title="Same-model test"></span></td><td class="sys">MAGR-TCM<small>30 diagnostic and 30 safety cases</small></td><td>100% sensitivity and specificity on the safety triage set.</td></tr>
+      <tr><td class="id">P57<span class="dot off" title="No same-model test"></span></td><td class="sys">Transplant follow-up agent<small>20,176 usage logs; 152 surveyed patients</small></td><td>63.8% were satisfied, and 48% would decide on hospital care from its advice.</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> Each report measures something different: satisfaction, call completion, exam scores or triage. Clear text alone does not show that the advice is reliable.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Risk and clinical prediction -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Risk and clinical prediction</span><span class="rail"></span></div>
+  <h2>Risk and clinical prediction: 4 reports, 4 different test sets</h2>
+  <div class="subrow"><p class="sublead">Predicting a complication or a diagnosis from records and features.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P11<span class="dot" title="Same-model test"></span></td><td class="sys">Aortic surgery MDT<small>230 internal and 120 prospective patients</small></td><td>AUC 0.8419 against 0.7857 for a random forest, not significant. The team alone added no significant gain.</td></tr>
+      <tr><td class="id">P12<span class="dot" title="Same-model test"></span></td><td class="sys">Delirium agent system<small>MIMIC-IV, eICU-CRD and a two-hospital cohort</small></td><td>Accuracy 0.749, 0.731 and 0.670 in the three cohorts.</td></tr>
+      <tr><td class="id">P21<span class="dot" title="Same-model test"></span></td><td class="sys">Frailty agents<small>204 patients; six models in two workflows</small></td><td>The agents beat the single LLM in 4 of 6 models for frailty, most for the small models.</td></tr>
+      <tr><td class="id">P68<span class="dot off" title="No same-model test"></span></td><td class="sys">Cohort-aware model selection<small>3,750 patients in nine cohorts</small></td><td>Overall AUC 0.832 when the agent picked the risk model by cohort.</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> Repeated runs do not add patients. The same system can score well in one cohort and lower in the next, as in P12.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Clinical queries and calculations -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Clinical queries and calculations</span><span class="rail"></span></div>
+  <h2>Clinical queries and calculations: 3 reports, 3 different test sets</h2>
+  <div class="subrow"><p class="sublead">Answering clinicians&#x27; questions from literature, data or calculators.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P23<span class="dot off" title="No same-model test"></span></td><td class="sys">DR. INFO<small>29 physicians over five working days; 16 completed the survey</small></td><td>Perceived time saving 4.27/5. There was no control group.</td></tr>
+      <tr><td class="id">P38<span class="dot off" title="No same-model test"></span></td><td class="sys">ChatRWD<small>50 clinical questions; 9 physician raters</small></td><td>Relevant, evidence-based answers: 58% for ChatRWD, 24% for OpenEvidence, 2-10% for general LLMs.</td></tr>
+      <tr><td class="id">P83<span class="dot" title="Same-model test"></span></td><td class="sys">Hepatology Graph RAG<small>30 clinician-checked questions</small></td><td>Faithfulness 0.94 and context recall 0.92. These are not decision accuracy.</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> Data access explains much of the gap. In P38 the agent queries a licensed patient database that the other systems cannot see.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: Single-report groups -->
+<section class="slide dense" data-section="Benchmarks" data-dims="D1,D7,D8,D10">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Single-report groups</span><span class="rail"></span></div>
+  <h2>Four tasks with one report each</h2>
+  <div class="subrow"><p class="sublead">Trial matching, medication safety, radiotherapy planning and workflow assistance: no comparison inside a group is possible.</p><span class="legend"><span><span class="dot"></span> same-model test (D10)</span><span><span class="dot off"></span> none</span></span></div>
+  <table class="bench">
+    <thead><tr><th>Report</th><th>System and test set</th><th>Headline result, as reported</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P26<span class="dot" title="Same-model test"></span></td><td class="sys">Trial matching<small>3,804 patients over 12 months, prospective</small></td><td>F1 0.82 against 0.67 for GPT-4 with chain of thought. Screening fell from 120 to 30 minutes per patient.</td></tr>
+      <tr><td class="id">P43<span class="dot" title="Same-model test"></span></td><td class="sys">Medication safety (SAFE-AI)<small>300 EMS charts with 18,402 lines</small></td><td>97.9% accuracy for epinephrine overdoses. The LLM alone flagged too many events.</td></tr>
+      <tr><td class="id">P56<span class="dot off" title="No same-model test"></span></td><td class="sys">Radiotherapy planning<small>60 retrospective brain, lung and prostate plans</small></td><td>Criteria met in 89.8% against 85.2% for clinical plans. IMRT improved; VMAT did not.</td></tr>
+      <tr><td class="id">P92<span class="dot off" title="No same-model test"></span></td><td class="sys">Order-set review<small>639 suggestions for 62 order sets, rated by physicians</small></td><td>122 of 639 rated suggestions were useful (19%).</td></tr>
+    </tbody>
+  </table>
+  <div class="takeaway"><b>What the group shows.</b> Each of these tests one system against its own baseline. The results describe that task and cannot be compared across groups.</div>
+  <div class="foot"><span>Source: Benchmarking sheet of Full_taxonomy.xlsx, numbers checked against each report's PDF</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: the baseline decides the gain (P6) -->
+<section class="slide" data-section="Benchmarks" data-dims="D8,D10,D11">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · A closer look at P6</span><span class="rail"></span></div>
+  <h2>The baseline decides how large the gain looks</h2>
+  <div class="cols c2">
+    <div class="stack">
+      <div class="hbars" role="img" aria-label="Concordance with expert answers on 469 question pairs: simple RAG 71.5%, iterative RAG 75.7%, full context 75.8%, skill RAG 79.0%, skill-guided agent 80.1%.">
+      <div class="hbar "><span>Simple RAG</span><div class="tr"><span style="width:71.5%"></span></div><b>71.5%</b></div>
+      <div class="hbar "><span>Iterative RAG</span><div class="tr"><span style="width:75.7%"></span></div><b>75.7%</b></div>
+      <div class="hbar "><span>Full context</span><div class="tr"><span style="width:75.8%"></span></div><b>75.8%</b></div>
+      <div class="hbar strong"><span>Skill RAG</span><div class="tr"><span style="width:79.0%"></span></div><b>79.0%</b></div>
+      <div class="hbar agent"><span>Skill-guided agent</span><div class="tr"><span style="width:80.1%"></span></div><b>80.1%</b></div>
+      </div>
+      <p style="font-size:14px;color:var(--faint)">Concordance with expert consensus on 469 adjudicated question pairs, same backbone (gpt-oss-120b). Scale 0 to 100%.</p>
+    </div>
+    <div class="facts wide">
+      <div class="fact"><span class="n">+4.3</span><span class="t">points over full context (p = 0.004)<small>A weak baseline makes the agent look strong</small></span></div>
+      <div class="fact"><span class="n">79.0%</span><span class="t">for skill RAG, which uses the same skill library<small>It matched the agent overall; the gap was not significant</small></span></div>
+      <div class="fact"><span class="n">+10.3</span><span class="t">points for the agent on the longest records (p = 0.017)</span></div>
+      <div class="fact"><span class="n">3 of 5</span><span class="t">local LLMs gave the agent the top score<small>With gemma-4-31B-it, iterative RAG was higher: 82.4% against 81.6%</small></span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- Benchmarks: what a fair benchmark needs -->
+<section class="slide" data-section="Benchmarks" data-dims="D10,D11,D12,D13">
+  <div class="head"><span class="eyebrow"><b>Benchmarks</b> · Recommendations</span><span class="rail"></span></div>
+  <h2>What a fair benchmark of an agent workflow needs</h2>
+  <div class="cols c-wide">
+    <div class="rule-list">
+      <div class="rule"><span class="i">1</span><p>The same cases, LLM, source material and scoring rules in every arm.</p></div>
+      <div class="rule"><span class="i">2</span><p>A strong baseline, plus a version that removes only the part under test.</p></div>
+      <div class="rule"><span class="i">3</span><p>The same contrast repeated on each LLM, with paired results and their uncertainty.</p></div>
+      <div class="rule"><span class="i">4</span><p>Clinically relevant errors reported apart from the task score, each with its own denominator.</p></div>
+      <div class="rule"><span class="i">5</span><p>The model version and host, data access, prompts, tool versions and evaluation rules.</p></div>
+    </div>
+    <div class="stack">
+      <h3 style="font-size:20px">Example design: does retrieval help, and for which model?</h3>
+      <div class="design" role="img" aria-label="Two by two design: models A and B, each run without and with retrieval, giving four arms.">
+        <span></span><span>Without retrieval</span><span>With retrieval</span>
+        <span>Model A</span><div class="cell">Arm 1</div><div class="cell on">Arm 2</div>
+        <span>Model B</span><div class="cell">Arm 3</div><div class="cell on">Arm 4</div>
+      </div>
+      <p style="font-size:16px;color:var(--muted)">Arm 2 minus arm 1 is the retrieval effect for model A, and arm 4 minus arm 3 for model B. Comparing the two shows whether the effect depends on the model. All four arms use the same cases and scoring.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
+<!-- Conclusions -->
+<section class="slide conc" data-section="Conclusions" data-dims="D6,D8,D9,D10,D11">
+  <div class="head"><span class="eyebrow"><b>Conclusions</b></span><span class="rail"></span></div>
+  <h2>What the 40 reports show</h2>
+  <div class="rule-list" style="max-width:1080px;gap:26px;margin-top:8px">
+    <div class="rule"><span class="i">1</span><p><b>23</b> reports compare the agent with the same LLM without it, and <b>16</b> run one workflow on several LLMs. The two tests do not always form one matched experiment.</p></div>
+    <div class="rule"><span class="i">2</span><p>Adding an agent part can help one outcome and hurt another. In P13, text overlap rose while clinical recall fell.</p></div>
+    <div class="rule"><span class="i">3</span><p>Benchmark gains depend on the baseline. In P6 the agent led full context by 4.3 points but matched skill RAG overall.</p></div>
+    <div class="rule"><span class="i">4</span><p>All <b>10</b> reports from clinical practice measured workflow, but only <b>5</b> measured safety or errors.</p></div>
+  </div>
+  <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
+</section>
+
 <!-- 17 Limitations -->
 <section class="slide" data-section="Limitations" data-dims="">
   <div class="head"><span class="eyebrow"><b>Limitations</b></span><span class="rail"></span></div>
   <h2>What these results can and cannot show</h2>
   <div class="cols c2">
     <ul class="plain">
-      <li>One reviewer coded the reports from the PDFs. A second, independent coding is still to be done.</li>
       <li>The 40 reports were chosen for complete reporting, so the counts describe this set and not the whole literature.</li>
+      <li>104 reports could not be retrieved, and 28 records were closed without a final decision.</li>
+      <li>One reviewer coded the reports. Independent coding, formal risk-of-bias appraisal and linking reports that share a cohort are still to be done.</li>
       <li>Not Reported means we found no clear statement. It does not mean a system lacks the feature.</li>
     </ul>
     <ul class="plain">
       <li>The check that D10 to D13 are new used a keyword screen of the reviews with passage reading, not a full framework mapping.</li>
-      <li>D3 (outputs) overlaps strongly with D1 (purpose) and needs a revised coding scheme.</li>
-      <li>A same-model comparison is a design feature. It does not prove that the agent improves care.</li>
+      <li>D3 (outputs) overlaps with D1 (purpose): the D1 group predicts the D3 code for 39 of 40 reports.</li>
+      <li>We did not compute a common effect size, and we have not checked that every comparison is a matched experiment.</li>
     </ul>
   </div>
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
@@ -517,12 +846,13 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
 <!-- 18 Next steps -->
 <section class="slide" data-section="Next steps" data-dims="">
   <div class="head"><span class="eyebrow"><b>Next steps</b></span><span class="rail"></span></div>
-  <h2>Four steps to finish the paper</h2>
-  <div class="rule-list" style="max-width:1000px">
-    <div class="rule"><span class="i">1</span><p>A second reader codes D10 to D13 for a sample of reports, and we record agreement.</p></div>
-    <div class="rule"><span class="i">2</span><p>For the 16 reports that test several LLMs, extract whether the agent's advantage holds across models (RQ3).</p></div>
-    <div class="rule"><span class="i">3</span><p>Revise D3 so that output type and interaction are coded separately.</p></div>
-    <div class="rule"><span class="i">4</span><p>Revise the manuscript after the supervisor's review and prepare it for submission.</p></div>
+  <h2>Five steps to finish the review</h2>
+  <div class="rule-list" style="max-width:1040px">
+    <div class="rule"><span class="i">1</span><p>A second, independent coder checks the categories and the page evidence.</p></div>
+    <div class="rule"><span class="i">2</span><p>For the 16 reports that test several LLMs, record each comparator arm by arm, to check that both sides used the same cases and endpoints (RQ3).</p></div>
+    <div class="rule"><span class="i">3</span><p>Split D3 into two fields: what the system produces, and how a person uses it.</p></div>
+    <div class="rule"><span class="i">4</span><p>Appraise risk of bias with a tool that fits each design (PROBAST+AI for prediction studies), and link reports from the same cohort.</p></div>
+    <div class="rule"><span class="i">5</span><p>Revise the manuscript after the supervisor's review and prepare it for submission.</p></div>
   </div>
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
 </section>
@@ -532,10 +862,11 @@ table.mini td:last-child, table.mini th:last-child { text-align: right; }
   <div class="head"><span class="eyebrow"><b>Deliverables</b> · Documents with this presentation</span><span class="rail"></span></div>
   <h2>Everything shown here is backed by these files</h2>
   <div class="doclist">
-    <div class="doc"><h3>Full taxonomy</h3><span class="f">Full_taxonomy.xlsx</span><p>All 40 reports coded on D1 to D13, with evidence and PDF page numbers for each entry.</p></div>
+    <div class="doc"><h3>Full taxonomy</h3><span class="f">Full_taxonomy.xlsx</span><p>All 40 reports coded on D1 to D13 with PDF pages, plus the Benchmarking and Group comparisons sheets.</p></div>
     <div class="doc"><h3>Yes/No coding form</h3><span class="f">Full_taxonomy_Form.xlsx</span><p>The same coding in the supervisor's form layout: 91 Yes/No questions per report.</p></div>
     <div class="doc"><h3>Taxonomy charts</h3><span class="f">Taxonomy_Decomposition_40_Reports.docx</span><p>31 pages: one chart and table per dimension, a world map, a timeline and a report index.</p></div>
-    <div class="doc"><h3>Manuscript</h3><span class="f">paper.docx · paper_one_column.docx</span><p>The full paper: methods, results for RQ1 to RQ4, discussion, 9 tables, 3 figures and a list of all 40 reports.</p></div>
+    <div class="doc"><h3>Manuscript</h3><span class="f">paper.docx · paper_one_column.docx</span><p>The IEEE-style paper: methods, results for RQ1 to RQ4, discussion, 9 tables, 3 figures and a list of all 40 reports.</p></div>
+    <div class="doc" style="grid-column:1 / -1"><h3>Extended manuscript</h3><span class="f">paper_extended.docx · paper_extended_one_column.docx</span><p>The longer version: 14 tables, 3 figures, the benchmark findings and recommendations, and the full database searches.</p></div>
   </div>
   <div class="foot"><span>Agentic AI in clinical care · 40 reports</span><span class="pg num"></span></div>
 </section>

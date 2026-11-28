@@ -1,8 +1,8 @@
 """Build the self-contained HTML presentation.
 
 Usage (from the repository root):
-    python tools/build_taxonomy_document.py <figure_dir>          # draws the charts (same as the Word document)
-    python tools/build_presentation.py <figure_dir> Agentic_AI_Clinical/paper/Presentation_Agentic_AI_Clinical.html
+    python archive/2026-11-28_build_assets/taxonomy_document/build_taxonomy_document.py <figure_dir>   # draws the charts
+    python archive/2026-11-28_build_assets/presentation/build_presentation.py <figure_dir> Agentic_AI_Clinical/Presentation_Agentic_AI_Clinical.html
 
 Charts are embedded as data URIs so the file opens offline. The numbers written in the slides are checked
 against taxonomy_data.json; the build stops if the coding has changed and a slide needs updating.
@@ -16,8 +16,7 @@ from pathlib import Path
 
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
-TEMPLATE = ROOT / 'tools/presentation_template.html'
+TEMPLATE = Path(__file__).resolve().with_name('presentation_template.html')
 
 
 def data_uri(path, max_w=1700):
