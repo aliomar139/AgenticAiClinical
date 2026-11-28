@@ -20,7 +20,7 @@ The current draft describes the recorded search, eligibility and separate 40-rep
 
 ## Results
 
-The results cover clinical tasks, input data and architectures, then cross evaluation settings with outcome and safety categories. Eight tables present the review map, taxonomy, task and evaluation summaries, comparison designs and model-reporting fields. Three figures show the selection flow, distribution of primary clinical tasks and the within-report myeloma concordance comparison. Each visual is introduced and interpreted in the surrounding text. The Word references link to their in-text citations and DOI/URL sources.
+The results cover clinical tasks, input data and architectures, then cross evaluation settings with outcome and safety categories. Eight tables present the review map, taxonomy, task and evaluation summaries, comparison designs and model-reporting fields. A ninth table in Appendix A lists all 40 selected reports. Three figures show the selection flow, distribution of primary clinical tasks and the within-report myeloma concordance comparison. Each visual is introduced and interpreted in the surrounding text. The Word references link to their in-text citations and DOI/URL sources.
 
 ## Discussion
 

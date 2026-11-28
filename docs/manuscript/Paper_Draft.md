@@ -1,7 +1,5 @@
 # Clinical Large Language Model Agents: A Systematic Review of Tasks, Evaluation, and Deployment
 
-## A 13-dimension taxonomy of 40 selected reports
-
 Ali Omar, Abdallah Mestrah, Hazar Kais, and Nada Aljajieh
 
 Lebanese University, Lebanon

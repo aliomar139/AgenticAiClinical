@@ -145,10 +145,9 @@ def build_word(output, figure, layout='two-column', task_chart=None, myeloma_cha
     manuscript = draft.split('\n---\n', 1)[0]
     blocks = manuscript.split('\n\n')
     title_text = blocks[0].removeprefix('# ')
-    subtitle_text = blocks[1].removeprefix('## ')
-    authors_text = blocks[2]
-    affiliation_text = blocks[3]
-    supervisor_text = blocks[4]
+    authors_text = blocks[1]
+    affiliation_text = blocks[2]
+    supervisor_text = blocks[3]
     doc = Document()
     doc.core_properties.title = title_text
     doc.core_properties.subject = 'Systematic review of 40 selected reports using a 13-dimension taxonomy'
@@ -329,8 +328,6 @@ def build_word(output, figure, layout='two-column', task_chart=None, myeloma_cha
 
     title = doc.add_paragraph(title_text, style='Title')
     title.paragraph_format.keep_with_next = True
-    subtitle = doc.add_paragraph(subtitle_text, style='Subtitle')
-    subtitle.paragraph_format.keep_with_next = True
     authors = doc.add_paragraph(authors_text)
     authors.alignment = WD_ALIGN_PARAGRAPH.CENTER
     authors.paragraph_format.space_after = Pt(3)
@@ -411,7 +408,7 @@ def build_word(output, figure, layout='two-column', task_chart=None, myeloma_cha
                     shade.set(qn('w:fill'), 'EEEEEE')
                     cell._tc.get_or_add_tcPr().append(shade)
 
-    blocks = blocks[5:]
+    blocks = blocks[4:]
     body_started = False
     abstract_heading = False
     table_full_width_started = False
