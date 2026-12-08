@@ -29,7 +29,7 @@ The research-paper-writing and humanizer passes linked every main result to a re
 | [Editable Word manuscript](paper.docx) | Generated from the revised LaTeX manuscript. Verified 16 figures, three numbered tables and all 36 references in the natural document flow. The text and tables are native Word elements. |
 | [Benchmark supplement](latex/benchmark_supplement.pdf) | Compiled and inspected seven relocated tables and their references. The 33 study rows and the two matched arm tables retain their values and source locators. |
 | [PowerPoint](../Presentation_Agentic_AI_Clinical_Final.pptx), [slide PDF](../Presentation_Agentic_AI_Clinical_Final.pdf) | Rendered and inspected all 24 slides. Verified a speaker-notes entry for each. The PDF is the slide-only export. |
-| [Standalone HTML deck](../Presentation_Agentic_AI_Clinical_Final.html) | Rendered and inspected 23 slides in Chrome. The two existing HTML filenames have identical contents. |
+| [Standalone HTML deck](../Presentation_Agentic_AI_Clinical_Final.html) | Rendered and inspected 23 slides in Chrome. |
 | [Source summaries](latex/source_summaries.pdf), [taxonomy companion](../Taxonomy_Decomposition_40_Reports.docx) | Updated the relevant benchmark descriptions in the source summaries. The taxonomy companion uses the existing 40-report codes. |
 
 ## Remaining research limits

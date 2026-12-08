@@ -6,7 +6,7 @@ The active work is in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). T
 
 - [2026-11-27_before_next_phase](2026-11-27_before_next_phase): prior numbered folders, scripts, research records, earlier workbooks, original larger PDF libraries, and the old manuscript. Paths below this folder mirror their former repository paths.
 - [2026-11-28_opening_draft](2026-11-28_opening_draft/): superseded opening-only manuscript retained before the full-paper revision.
-- [2026-11-28_build_assets](2026-11-28_build_assets/README.md): manuscript, presentation and taxonomy-document builders, chart PNGs and supporting map data moved out of the active paper folder.
+- [2026-11-28_build_assets](2026-11-28_build_assets/README.md): manuscript and taxonomy-document builders, chart PNGs and supporting map data.
 - `2026-12-02_before_ieee_reflow/`: local copies of the four Word drafts from before the synchronized IEEE manuscript.
 - [2026-11-27_before_new_dimensions](2026-11-27_before_new_dimensions/): the full taxonomy and Yes/No form immediately before D10–D14 were replaced by D10–D13. Checksums are in [Dimension_Update.json](../docs/research/Dimension_Update.json).
 - `local_snapshots/`: the earlier `AgenticAiClinical_Archive` and `version_pre_edit` folders, relocated intact. These large local checkpoints remain ignored by Git.

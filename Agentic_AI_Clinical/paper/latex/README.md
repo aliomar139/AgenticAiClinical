@@ -1,20 +1,18 @@
-﻿# Rebuild the review manuscript and presentation
+﻿# Rebuild the review manuscript
 
 The manuscript follows IEEE A4 conference format and compiles to 12 pages with references. The main text and bibliography share the normal two-column flow. The detailed benchmark tables compile as a separate supplement. The two report-level ledgers drive the figures on decision timing and shared errors. The selected-report registry and the benchmark transcriptions supply the remaining figures. Figure PDFs are included for compilation without Python.
 
 From this directory, with the repository requirements and Tectonic available, run:
 
 ~~~sh
-python build_figures.py --word-assets ../../../tmp/review-word --slide-assets ../../../tmp/review-slides
+python build_figures.py --word-assets ../../../tmp/review-word
 tectonic -X compile paper.tex
 tectonic -X compile benchmark_supplement.tex
 tectonic -X compile source_summaries.tex
 python build_word.py --images ../../../tmp/review-word
-python ../../build_powerpoint.py --assets ../../../tmp/review-word
-python ../../build_presentation.py --assets ../../../tmp/review-slides
 ~~~
 
-Export the PowerPoint to PDF with one slide per page. Speaker notes are in the PowerPoint file. The two HTML filenames contain the same standalone web deck. Its print stylesheet sets one 16:9 page per slide.
+The [paper and presentation index](../README.md) links to the finished PowerPoint, slide PDF and standalone HTML deck. Speaker notes are in the PowerPoint.
 
 The source bundle contains an evidence snapshot under the repository-relative paths used by the builders. Its manuscript sources are under Agentic_AI_Clinical/paper/latex. The regular repository contains the full evidence ledgers and original citation locators.
 
