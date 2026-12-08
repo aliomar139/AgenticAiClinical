@@ -1,12 +1,13 @@
 # Preserved project history
 
-The archived 85-report category workbook links to the 40 selected PDFs in the active project and the 45 retained PDFs in the archive. It preserves the earlier taxonomy and counts. [85-report category workbook](Taxonomy_By_Category_85.xlsx) · [Unselected reports](unselected_reports/README.md).
+The archived 85-report category workbook preserves the earlier taxonomy and counts. Its links point to the 40 selected PDFs and the 45 remaining retained PDFs in the active project. [85-report category workbook](Taxonomy_By_Category_85.xlsx) · [Retained reports](../Agentic_AI_Clinical/Research_papers/retained/).
 
 The active work is in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). This archive preserves the project before reorientation on 27 November 2026.
 
 - [2026-11-27_before_next_phase](2026-11-27_before_next_phase): prior numbered folders, scripts, research records, earlier workbooks, original larger PDF libraries, and the old manuscript. Paths below this folder mirror their former repository paths.
 - [2026-11-28_opening_draft](2026-11-28_opening_draft/): superseded opening-only manuscript retained before the full-paper revision.
 - [2026-11-28_build_assets](2026-11-28_build_assets/README.md): manuscript, presentation and taxonomy-document builders, chart PNGs and supporting map data moved out of the active paper folder.
+- `2026-12-02_before_ieee_reflow/`: local copies of the four Word drafts from before the synchronized IEEE manuscript.
 - [2026-11-27_before_new_dimensions](2026-11-27_before_new_dimensions/): the full taxonomy and Yes/No form immediately before D10–D14 were replaced by D10–D13. Checksums are in [Dimension_Update.json](../docs/research/Dimension_Update.json).
 - `local_snapshots/`: the earlier `AgenticAiClinical_Archive` and `version_pre_edit` folders, relocated intact. These large local checkpoints remain ignored by Git.
 - [Move_Manifest.csv](Move_Manifest.csv): old and new locations, file sizes, SHA-256 checksums, and recorded junctions.
@@ -18,4 +19,4 @@ Previous reductions to eight or forty reports, earlier 85-report taxonomies, the
 
 The later requested SLR layout is recorded in [2026-11-27_requested_layout](2026-11-27_requested_layout/). Supporting plans and audits moved to root-level docs, and tools moved to the repository root. The original category workbook, PRISMA, manuscript, source-title file, and complete 85-PDF library were restored to the active project without changing their content. The accepted full taxonomy and form remain the selected forty-report versions. Their PDF hyperlinks were adjusted for their new locations.
 
-Nothing was intentionally deleted. Archived tools may depend on their historical layout and should not be run against the active submission without review. Large PDFs outside the active project, old caches, and local checkpoints remain local under the ignore rules; archiving is not a remote backup or a Git commit.
+Archived tools use historical paths. PDF copies outside `Agentic_AI_Clinical` and local checkpoints are excluded from the current Git tree. Earlier tracked versions remain available through Git history.

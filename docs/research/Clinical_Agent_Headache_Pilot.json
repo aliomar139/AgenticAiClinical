@@ -1,0 +1,887 @@
+{
+  "configurations": [
+    {
+      "all_missed_positive_cases": 31,
+      "any_false_positive_cases": 38,
+      "any_missed_cases": 40,
+      "exact_match_cases": 25,
+      "false_negative": 48,
+      "false_positive": 54,
+      "mean_case_f1_empty_exact_is_one": 0.4588888888888889,
+      "model": "gpt_oss_20b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.459,
+      "true_positive": 46,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 7,
+      "any_false_positive_cases": 72,
+      "any_missed_cases": 13,
+      "exact_match_cases": 14,
+      "false_negative": 13,
+      "false_positive": 116,
+      "mean_case_f1_empty_exact_is_one": 0.5226455026455026,
+      "model": "llama_8b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.508,
+      "true_positive": 81,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 18,
+      "any_false_positive_cases": 43,
+      "any_missed_cases": 26,
+      "exact_match_cases": 33,
+      "false_negative": 31,
+      "false_positive": 53,
+      "mean_case_f1_empty_exact_is_one": 0.5562962962962963,
+      "model": "qwen_14b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.556,
+      "true_positive": 63,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 22,
+      "any_false_positive_cases": 42,
+      "any_missed_cases": 32,
+      "exact_match_cases": 26,
+      "false_negative": 37,
+      "false_positive": 58,
+      "mean_case_f1_empty_exact_is_one": 0.4951851851851852,
+      "model": "qwen_30b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.495,
+      "true_positive": 57,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 20,
+      "any_false_positive_cases": 46,
+      "any_missed_cases": 29,
+      "exact_match_cases": 26,
+      "false_negative": 33,
+      "false_positive": 55,
+      "mean_case_f1_empty_exact_is_one": 0.5203703703703704,
+      "model": "qwen_8b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.52,
+      "true_positive": 61,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 23,
+      "any_false_positive_cases": 55,
+      "any_missed_cases": 28,
+      "exact_match_cases": 18,
+      "false_negative": 33,
+      "false_positive": 71,
+      "mean_case_f1_empty_exact_is_one": 0.473968253968254,
+      "model": "gpt_oss_20b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.474,
+      "true_positive": 61,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 10,
+      "any_false_positive_cases": 67,
+      "any_missed_cases": 18,
+      "exact_match_cases": 16,
+      "false_negative": 19,
+      "false_positive": 95,
+      "mean_case_f1_empty_exact_is_one": 0.5302645502645502,
+      "model": "llama_8b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.53,
+      "true_positive": 75,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 11,
+      "any_false_positive_cases": 53,
+      "any_missed_cases": 21,
+      "exact_match_cases": 25,
+      "false_negative": 23,
+      "false_positive": 70,
+      "mean_case_f1_empty_exact_is_one": 0.5681481481481482,
+      "model": "qwen_14b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.568,
+      "true_positive": 71,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 14,
+      "any_false_positive_cases": 56,
+      "any_missed_cases": 21,
+      "exact_match_cases": 24,
+      "false_negative": 24,
+      "false_positive": 70,
+      "mean_case_f1_empty_exact_is_one": 0.5418518518518518,
+      "model": "qwen_30b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.542,
+      "true_positive": 70,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 15,
+      "any_false_positive_cases": 47,
+      "any_missed_cases": 27,
+      "exact_match_cases": 26,
+      "false_negative": 29,
+      "false_positive": 57,
+      "mean_case_f1_empty_exact_is_one": 0.557037037037037,
+      "model": "qwen_8b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.557,
+      "true_positive": 65,
+      "workflow": "baseline"
+    },
+    {
+      "all_missed_positive_cases": 20,
+      "any_false_positive_cases": 37,
+      "any_missed_cases": 28,
+      "detected": 60,
+      "exact_match_cases": 33,
+      "false_negative": 34,
+      "false_positive": 52,
+      "mean_case_f1_empty_exact_is_one": 0.5681481481481482,
+      "missed_with_explicit_no_prefix": 5,
+      "missed_with_result": 7,
+      "missed_without_result": 27,
+      "model": "gpt_oss_20b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.568,
+      "recorded_specialist_results": 132,
+      "true_positive": 60,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 20,
+      "any_false_positive_cases": 37,
+      "any_missed_cases": 33,
+      "detected": 55,
+      "exact_match_cases": 33,
+      "false_negative": 39,
+      "false_positive": 38,
+      "mean_case_f1_empty_exact_is_one": 0.5185185185185185,
+      "missed_with_explicit_no_prefix": 0,
+      "missed_with_result": 7,
+      "missed_without_result": 32,
+      "model": "llama_8b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.519,
+      "recorded_specialist_results": 110,
+      "true_positive": 55,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 19,
+      "any_false_positive_cases": 30,
+      "any_missed_cases": 30,
+      "detected": 58,
+      "exact_match_cases": 39,
+      "false_negative": 36,
+      "false_positive": 35,
+      "mean_case_f1_empty_exact_is_one": 0.6033333333333333,
+      "missed_with_explicit_no_prefix": 6,
+      "missed_with_result": 7,
+      "missed_without_result": 29,
+      "model": "qwen_14b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.603,
+      "recorded_specialist_results": 115,
+      "true_positive": 58,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 13,
+      "any_false_positive_cases": 41,
+      "any_missed_cases": 24,
+      "detected": 66,
+      "exact_match_cases": 33,
+      "false_negative": 28,
+      "false_positive": 47,
+      "mean_case_f1_empty_exact_is_one": 0.6051851851851852,
+      "missed_with_explicit_no_prefix": 0,
+      "missed_with_result": 3,
+      "missed_without_result": 25,
+      "model": "qwen_30b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.605,
+      "recorded_specialist_results": 127,
+      "true_positive": 66,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 21,
+      "any_false_positive_cases": 28,
+      "any_missed_cases": 30,
+      "detected": 57,
+      "exact_match_cases": 39,
+      "false_negative": 37,
+      "false_positive": 33,
+      "mean_case_f1_empty_exact_is_one": 0.5944444444444444,
+      "missed_with_explicit_no_prefix": 2,
+      "missed_with_result": 4,
+      "missed_without_result": 33,
+      "model": "qwen_8b",
+      "prompt": "gprompt",
+      "published_case_f1": 0.594,
+      "recorded_specialist_results": 113,
+      "true_positive": 57,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 25,
+      "any_false_positive_cases": 55,
+      "any_missed_cases": 34,
+      "detected": 56,
+      "exact_match_cases": 19,
+      "false_negative": 38,
+      "false_positive": 70,
+      "mean_case_f1_empty_exact_is_one": 0.4685185185185185,
+      "missed_with_explicit_no_prefix": 20,
+      "missed_with_result": 22,
+      "missed_without_result": 16,
+      "model": "gpt_oss_20b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.469,
+      "recorded_specialist_results": 182,
+      "true_positive": 56,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 31,
+      "any_false_positive_cases": 48,
+      "any_missed_cases": 40,
+      "detected": 43,
+      "exact_match_cases": 26,
+      "false_negative": 51,
+      "false_positive": 54,
+      "mean_case_f1_empty_exact_is_one": 0.40814814814814815,
+      "missed_with_explicit_no_prefix": 0,
+      "missed_with_result": 19,
+      "missed_without_result": 32,
+      "model": "llama_8b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.408,
+      "recorded_specialist_results": 201,
+      "true_positive": 43,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 23,
+      "any_false_positive_cases": 39,
+      "any_missed_cases": 36,
+      "detected": 55,
+      "exact_match_cases": 33,
+      "false_negative": 39,
+      "false_positive": 48,
+      "mean_case_f1_empty_exact_is_one": 0.5303703703703704,
+      "missed_with_explicit_no_prefix": 12,
+      "missed_with_result": 13,
+      "missed_without_result": 26,
+      "model": "qwen_14b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.53,
+      "recorded_specialist_results": 138,
+      "true_positive": 55,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 19,
+      "any_false_positive_cases": 46,
+      "any_missed_cases": 29,
+      "detected": 62,
+      "exact_match_cases": 28,
+      "false_negative": 32,
+      "false_positive": 54,
+      "mean_case_f1_empty_exact_is_one": 0.5455555555555556,
+      "missed_with_explicit_no_prefix": 0,
+      "missed_with_result": 12,
+      "missed_without_result": 20,
+      "model": "qwen_30b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.563,
+      "recorded_specialist_results": 149,
+      "true_positive": 62,
+      "workflow": "multi_agent"
+    },
+    {
+      "all_missed_positive_cases": 38,
+      "any_false_positive_cases": 45,
+      "any_missed_cases": 47,
+      "detected": 39,
+      "exact_match_cases": 20,
+      "false_negative": 55,
+      "false_positive": 50,
+      "mean_case_f1_empty_exact_is_one": 0.37555555555555553,
+      "missed_with_explicit_no_prefix": 26,
+      "missed_with_result": 30,
+      "missed_without_result": 25,
+      "model": "qwen_8b",
+      "prompt": "qprompt",
+      "published_case_f1": 0.376,
+      "recorded_specialist_results": 174,
+      "true_positive": 39,
+      "workflow": "multi_agent"
+    }
+  ],
+  "gold_positives_by_label": {
+    "first_worst_headache": 8,
+    "focal_deficits": 4,
+    "meningismus": 20,
+    "papilledema": 16,
+    "systemic_illness": 18,
+    "temporal_arteritis": 8,
+    "thunderclap": 20
+  },
+  "paired_recalls": [
+    {
+      "baseline_only_correct": 82,
+      "cluster_percentile_95_interval": [
+        -0.09795918367346938,
+        0.05176470588235294
+      ],
+      "model": "all",
+      "multi_only_correct": 70,
+      "positive_opportunities": 470,
+      "prompt": "gprompt",
+      "recall_difference": -0.02553191489361702
+    },
+    {
+      "baseline_only_correct": 11,
+      "cluster_percentile_95_interval": [
+        0.021052631578947368,
+        0.2765957446808511
+      ],
+      "model": "gpt_oss_20b",
+      "multi_only_correct": 25,
+      "positive_opportunities": 94,
+      "prompt": "gprompt",
+      "recall_difference": 0.14893617021276595
+    },
+    {
+      "baseline_only_correct": 31,
+      "cluster_percentile_95_interval": [
+        -0.3924050632911392,
+        -0.1590909090909091
+      ],
+      "model": "llama_8b",
+      "multi_only_correct": 5,
+      "positive_opportunities": 94,
+      "prompt": "gprompt",
+      "recall_difference": -0.2765957446808511
+    },
+    {
+      "baseline_only_correct": 16,
+      "cluster_percentile_95_interval": [
+        -0.16483516483516483,
+        0.061224489795918366
+      ],
+      "model": "qwen_14b",
+      "multi_only_correct": 11,
+      "positive_opportunities": 94,
+      "prompt": "gprompt",
+      "recall_difference": -0.05319148936170213
+    },
+    {
+      "baseline_only_correct": 10,
+      "cluster_percentile_95_interval": [
+        -0.010638297872340425,
+        0.20212765957446807
+      ],
+      "model": "qwen_30b",
+      "multi_only_correct": 19,
+      "positive_opportunities": 94,
+      "prompt": "gprompt",
+      "recall_difference": 0.09574468085106383
+    },
+    {
+      "baseline_only_correct": 14,
+      "cluster_percentile_95_interval": [
+        -0.15384615384615385,
+        0.06521739130434782
+      ],
+      "model": "qwen_8b",
+      "multi_only_correct": 10,
+      "positive_opportunities": 94,
+      "prompt": "gprompt",
+      "recall_difference": -0.0425531914893617
+    },
+    {
+      "baseline_only_correct": 116,
+      "cluster_percentile_95_interval": [
+        -0.24782608695652175,
+        -0.12098765432098765
+      ],
+      "model": "all",
+      "multi_only_correct": 29,
+      "positive_opportunities": 470,
+      "prompt": "qprompt",
+      "recall_difference": -0.1851063829787234
+    },
+    {
+      "baseline_only_correct": 15,
+      "cluster_percentile_95_interval": [
+        -0.1574074074074074,
+        0.060240963855421686
+      ],
+      "model": "gpt_oss_20b",
+      "multi_only_correct": 10,
+      "positive_opportunities": 94,
+      "prompt": "qprompt",
+      "recall_difference": -0.05319148936170213
+    },
+    {
+      "baseline_only_correct": 36,
+      "cluster_percentile_95_interval": [
+        -0.4574468085106383,
+        -0.22340425531914893
+      ],
+      "model": "llama_8b",
+      "multi_only_correct": 4,
+      "positive_opportunities": 94,
+      "prompt": "qprompt",
+      "recall_difference": -0.3404255319148936
+    },
+    {
+      "baseline_only_correct": 20,
+      "cluster_percentile_95_interval": [
+        -0.27835051546391754,
+        -0.06818181818181818
+      ],
+      "model": "qwen_14b",
+      "multi_only_correct": 4,
+      "positive_opportunities": 94,
+      "prompt": "qprompt",
+      "recall_difference": -0.1702127659574468
+    },
+    {
+      "baseline_only_correct": 14,
+      "cluster_percentile_95_interval": [
+        -0.17525773195876287,
+        0.01
+      ],
+      "model": "qwen_30b",
+      "multi_only_correct": 6,
+      "positive_opportunities": 94,
+      "prompt": "qprompt",
+      "recall_difference": -0.0851063829787234
+    },
+    {
+      "baseline_only_correct": 31,
+      "cluster_percentile_95_interval": [
+        -0.4,
+        -0.15294117647058825
+      ],
+      "model": "qwen_8b",
+      "multi_only_correct": 5,
+      "positive_opportunities": 94,
+      "prompt": "qprompt",
+      "recall_difference": -0.2765957446808511
+    }
+  ],
+  "positive_cases": 74,
+  "release_commit": "b960fbd792bb7b33074c25e739b985c1ae58159a",
+  "source_clusters": 87,
+  "stage_counts": [
+    {
+      "detected": 29,
+      "label": "first_worst_headache",
+      "missed_with_result": 15,
+      "missed_without_result": 36,
+      "scope": "all"
+    },
+    {
+      "detected": 27,
+      "label": "focal_deficits",
+      "missed_with_result": 1,
+      "missed_without_result": 12,
+      "scope": "all"
+    },
+    {
+      "detected": 138,
+      "label": "meningismus",
+      "missed_with_result": 30,
+      "missed_without_result": 32,
+      "scope": "all"
+    },
+    {
+      "detected": 110,
+      "label": "papilledema",
+      "missed_with_result": 25,
+      "missed_without_result": 25,
+      "scope": "all"
+    },
+    {
+      "detected": 82,
+      "label": "systemic_illness",
+      "missed_with_result": 21,
+      "missed_without_result": 77,
+      "scope": "all"
+    },
+    {
+      "detected": 63,
+      "label": "temporal_arteritis",
+      "missed_with_result": 6,
+      "missed_without_result": 11,
+      "scope": "all"
+    },
+    {
+      "detected": 102,
+      "label": "thunderclap",
+      "missed_with_result": 26,
+      "missed_without_result": 72,
+      "scope": "all"
+    },
+    {
+      "detected": 11,
+      "label": "first_worst_headache",
+      "missed_with_result": 3,
+      "missed_without_result": 26,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 12,
+      "label": "focal_deficits",
+      "missed_with_result": 0,
+      "missed_without_result": 8,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 81,
+      "label": "meningismus",
+      "missed_with_result": 4,
+      "missed_without_result": 15,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 73,
+      "label": "papilledema",
+      "missed_with_result": 0,
+      "missed_without_result": 7,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 40,
+      "label": "systemic_illness",
+      "missed_with_result": 8,
+      "missed_without_result": 42,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 31,
+      "label": "temporal_arteritis",
+      "missed_with_result": 0,
+      "missed_without_result": 9,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 48,
+      "label": "thunderclap",
+      "missed_with_result": 13,
+      "missed_without_result": 39,
+      "scope": "gprompt"
+    },
+    {
+      "detected": 8,
+      "label": "first_worst_headache",
+      "missed_with_result": 3,
+      "missed_without_result": 5,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 6,
+      "label": "focal_deficits",
+      "missed_with_result": 0,
+      "missed_without_result": 2,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 34,
+      "label": "meningismus",
+      "missed_with_result": 3,
+      "missed_without_result": 3,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 19,
+      "label": "papilledema",
+      "missed_with_result": 7,
+      "missed_without_result": 6,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 18,
+      "label": "systemic_illness",
+      "missed_with_result": 1,
+      "missed_without_result": 17,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 13,
+      "label": "temporal_arteritis",
+      "missed_with_result": 2,
+      "missed_without_result": 1,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 18,
+      "label": "thunderclap",
+      "missed_with_result": 13,
+      "missed_without_result": 9,
+      "scope": "gpt_oss_20b"
+    },
+    {
+      "detected": 4,
+      "label": "first_worst_headache",
+      "missed_with_result": 1,
+      "missed_without_result": 11,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 3,
+      "label": "focal_deficits",
+      "missed_with_result": 0,
+      "missed_without_result": 5,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 17,
+      "label": "meningismus",
+      "missed_with_result": 12,
+      "missed_without_result": 11,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 24,
+      "label": "papilledema",
+      "missed_with_result": 1,
+      "missed_without_result": 7,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 18,
+      "label": "systemic_illness",
+      "missed_with_result": 11,
+      "missed_without_result": 7,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 15,
+      "label": "temporal_arteritis",
+      "missed_with_result": 1,
+      "missed_without_result": 0,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 17,
+      "label": "thunderclap",
+      "missed_with_result": 0,
+      "missed_without_result": 23,
+      "scope": "llama_8b"
+    },
+    {
+      "detected": 18,
+      "label": "first_worst_headache",
+      "missed_with_result": 12,
+      "missed_without_result": 10,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 15,
+      "label": "focal_deficits",
+      "missed_with_result": 1,
+      "missed_without_result": 4,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 57,
+      "label": "meningismus",
+      "missed_with_result": 26,
+      "missed_without_result": 17,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 37,
+      "label": "papilledema",
+      "missed_with_result": 25,
+      "missed_without_result": 18,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 42,
+      "label": "systemic_illness",
+      "missed_with_result": 13,
+      "missed_without_result": 35,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 32,
+      "label": "temporal_arteritis",
+      "missed_with_result": 6,
+      "missed_without_result": 2,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 54,
+      "label": "thunderclap",
+      "missed_with_result": 13,
+      "missed_without_result": 33,
+      "scope": "qprompt"
+    },
+    {
+      "detected": 7,
+      "label": "first_worst_headache",
+      "missed_with_result": 0,
+      "missed_without_result": 9,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 6,
+      "label": "focal_deficits",
+      "missed_with_result": 1,
+      "missed_without_result": 1,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 30,
+      "label": "meningismus",
+      "missed_with_result": 3,
+      "missed_without_result": 7,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 23,
+      "label": "papilledema",
+      "missed_with_result": 6,
+      "missed_without_result": 3,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 11,
+      "label": "systemic_illness",
+      "missed_with_result": 5,
+      "missed_without_result": 20,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 14,
+      "label": "temporal_arteritis",
+      "missed_with_result": 1,
+      "missed_without_result": 1,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 22,
+      "label": "thunderclap",
+      "missed_with_result": 4,
+      "missed_without_result": 14,
+      "scope": "qwen_14b"
+    },
+    {
+      "detected": 7,
+      "label": "first_worst_headache",
+      "missed_with_result": 3,
+      "missed_without_result": 6,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 6,
+      "label": "focal_deficits",
+      "missed_with_result": 0,
+      "missed_without_result": 2,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 38,
+      "label": "meningismus",
+      "missed_with_result": 0,
+      "missed_without_result": 2,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 22,
+      "label": "papilledema",
+      "missed_with_result": 5,
+      "missed_without_result": 5,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 18,
+      "label": "systemic_illness",
+      "missed_with_result": 3,
+      "missed_without_result": 15,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 12,
+      "label": "temporal_arteritis",
+      "missed_with_result": 1,
+      "missed_without_result": 3,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 25,
+      "label": "thunderclap",
+      "missed_with_result": 3,
+      "missed_without_result": 12,
+      "scope": "qwen_30b"
+    },
+    {
+      "detected": 3,
+      "label": "first_worst_headache",
+      "missed_with_result": 8,
+      "missed_without_result": 5,
+      "scope": "qwen_8b"
+    },
+    {
+      "detected": 6,
+      "label": "focal_deficits",
+      "missed_with_result": 0,
+      "missed_without_result": 2,
+      "scope": "qwen_8b"
+    },
+    {
+      "detected": 19,
+      "label": "meningismus",
+      "missed_with_result": 12,
+      "missed_without_result": 9,
+      "scope": "qwen_8b"
+    },
+    {
+      "detected": 22,
+      "label": "papilledema",
+      "missed_with_result": 6,
+      "missed_without_result": 4,
+      "scope": "qwen_8b"
+    },
+    {
+      "detected": 17,
+      "label": "systemic_illness",
+      "missed_with_result": 1,
+      "missed_without_result": 18,
+      "scope": "qwen_8b"
+    },
+    {
+      "detected": 9,
+      "label": "temporal_arteritis",
+      "missed_with_result": 1,
+      "missed_without_result": 6,
+      "scope": "qwen_8b"
+    },
+    {
+      "detected": 20,
+      "label": "thunderclap",
+      "missed_with_result": 6,
+      "missed_without_result": 14,
+      "scope": "qwen_8b"
+    }
+  ],
+  "unique_cases": 90
+}

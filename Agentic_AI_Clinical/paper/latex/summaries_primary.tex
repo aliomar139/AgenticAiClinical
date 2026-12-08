@@ -1,0 +1,439 @@
+\record
+{P6}
+{Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance}
+{Johannes Moll, Jannik Lübberstedt, Christoph Nuernbergk, Jacob Stroh, Luisa Mertens, Anna Purcarea, Christopher Zirn, Zeineb Benchaaben, Fabian Drexel, Hartmut Häntze, Anirudh Narayanan, Friedrich Puttkammer, Andrei Zhukov, Jacqueline Lammert, Sebastian Ziegelmayer, Markus Graf, Marion Högner, Marcus Makowski, Florian Bassermann, Lisa C Adams, Jiazhen Pan, Daniel Rueckert, Krischan Braitsch, Keno K Bressem. \href{https://doi.org/10.1038/s41698-026-01733-2}{Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance}. NPJ precision oncology 10(1), 389 (2026).}
+{Measure expert agreement when an agent reconstructs longitudinal myeloma records.}
+{\item Index EHR documents  \item Select question-specific clinical skills and call retrieval or calculation tools  \item Compare five same-backbone workflows against adjudicated answers and explore transfer to MIMIC-IV. }
+{TUM myeloma records; MIMIC-IV. 811 source patients; 100 TUM patients / 469 question pairs; 20 MIMIC-IV patients / 89 question pairs. Clinical text and tables. Mixed: TUM myeloma EHR cohort is private; MIMIC-IV validation data are at PhysioNet (credentialed; DOI 10.13026/1n74-ne17).}
+{gpt-oss-120b primary; five local open-weight backbones. Local / on-premise. vLLM and one NVIDIA H200 for local inference (PDF p. 10).}
+{Expert concordance on 469 questions was 80.1\% for the skill-guided agent (95\% CI 77.0--83.1), 79.0\% for skill RAG, 75.8\% for full context, 75.7\% for iterative RAG and 71.5\% for simple RAG. The full-context contrast was 4.3 percentage points (p = .004). The skill RAG contrast was inconclusive.}
+{Source PDF pages for extraction --- 1,2,8,9,10,11. Results locator --- 1,2,8,9,10,11.}
+
+\record
+{P7}
+{Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting}
+{Xia Wu, Xiaoli Shen, Changgeng Mo, Shengyan Shao, Jie Wang, Shangqiguo Wang. \href{https://doi.org/10.1007/s10916-026-02463-5}{Audiologist-Guided Multimodal AI for Pure-Tone Audiometry and Tympanometry Interpretation and Reporting}. Journal of medical systems 50(1), 140 (2026).}
+{Evaluate audiologist-guided AI for audiometry and tympanometry transcription and reporting.}
+{\item Separate transcription from downstream interpretation  \item Lock the audiologist skill and schemas  \item Score transcription against reference fields and reporting against fixed rules. }
+{De-identified audiology outpatient records. 155 records / 151 patients; Module 1: 50 development records and 101 independent patients; Module 2: 60 refinement records and 91 independent patients. Images and structured clinical data. Private: hospital records/images are not shareable; de-identified derived cases need separate hospital and ethics approval.}
+{Codex GPT-5.5 workflow; DeepSeek-V4-Flash-Vision-Exp direct-API robustness conditions. Cloud API. Hardware details NR in this extraction.}
+{Module 1, Codex: 1809/1820 (99.4\%) exact numeric thresholds but 9/15 (60\%) no-response entries. Skill prompt raised hearing-loss-type agreement 85.0\% to 94.0\% (development). DeepSeek: skill raised type agreement 37.6\% to 70.3\%; numeric agreement 72.1\%; no-response 0\%. Module 2: all 25 rule fields correct in 91/91 Codex vs 87/91 DeepSeek cases. Authors state these were unmatched workflows, not a model comparison.}
+{Source PDF pages for extraction --- 1,3,4,5. Results locator --- 1,3,4,5.}
+
+\record
+{P8}
+{CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study}
+{Jieyi Zhang, Luqing Wu, Jielong Wu, Xiaoming Han, Lijin Lin, Nengjiang Zhao, Zhihai Zhang, Miaona Cai, Meiqi Chen, Shuyu Yang, Bo Li. \href{https://doi.org/10.3389/fdgth.2026.1923975}{CDTD-Agent: a retrieval-augmented multi-agent digital health framework for integrated diabetes care: a single-case expert-rated pilot study}. Frontiers in digital health 8, 1923975 (2026).}
+{Assess the quality of multidisciplinary recommendations for type 2 diabetes.}
+{\item Extract a structured case query  \item Retrieve guidelines and similar cases  \item Synthesize recommendations and obtain blinded clinician ratings of the outputs. }
+{Diabetes case library and single-case pilot. 183 retrieval cases; 1 evaluation case rated by 30 experts. Clinical text. Private: 183-case retrieval corpus withheld for privacy, governance and source-redistribution restrictions; some evaluation materials by request.}
+{Qwen3-30B-A3B extraction; Qwen3-235B-A22B reasoning; GPT-4o, DeepSeek-V3.2-Exp, Doubao comparators. Local / on-premise. Hardware details NR in this extraction.}
+{30 senior experts rated one standardized T2DM case on 8 dimensions. CDTD-Agent rated significantly higher than all three general LLMs in 5 dimensions; Western-medicine treatment appropriateness 4.07 \ensuremath{\pm} 0.94 vs 1.37-1.60 for the LLMs (adjusted p \textless{} 0.001). No significant difference vs Doctor 1. Full framework beat backbone-only Qwen3-235B in 7 of 8 dimensions.}
+{Source PDF pages for extraction --- 1,3,4,5,6,7. Results locator --- 1,3,4,5,6,7.}
+
+\record
+{P9}
+{An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings}
+{Hunian Li, Yuchen Pei, Tao Hu, Xiaoyu Hu, Jiazhen Luo, Manli Zhu, Jie Li, Yutao Ma, Li Yan. \href{https://doi.org/10.1016/j.isci.2026.117503}{An LLM-enhanced AI agent for rapid diagnosis of acute aortic dissection in multi-center settings}. iScience 29(10), 117503 (2026).}
+{Identify acute aortic dissection before definitive imaging in emergency care.}
+{\item Develop staged assessment from clinical observations and laboratory values  \item Compare backbones and an ML ensemble  \item Evaluate external cases and a clinician-comparison subset. }
+{Five-hospital AAD cohorts. 869 source patients (695 training, 174 internal validation); 200 external cases; physician comparison on 50 cases. Structured clinical data. Private: de-identified emergency EHR cohort from 5 Chinese hospitals; available from lead contact on request, not publicly released.}
+{DeepSeek-R1, GPT-3.5, GPT-4o and other backbone comparisons; multilayer conditional assessment. Cloud API. Hardware details NR in this extraction.}
+{External validation (200 patients): DeepSeek-R1 accuracy 0.715 / F1 0.820; GPT-3.5 0.715 / 0.825; GPT-4o 0.710 / 0.803; ML ensemble fell from 0.948 internal to 0.540 external. Vs 18 physicians on 50 cases: physicians missed 19.6\% and misdiagnosed 53.3\%; Claude-3.5 and DeepSeek-R1 (English) had the lowest miss rate (4.0\%); GPT-4o was most balanced (8.0\% miss, 4.0\% false positive).}
+{Source PDF pages for extraction --- 2,4,7,15,16. Results locator --- 2,4,7,15,16.}
+
+\record
+{P10}
+{CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction}
+{Mohammad Assadi Shalmani, Masoud Khani, Michael S Harris, Qiang Lu, Jake Luo. \href{https://doi.org/10.1007/s10916-026-02460-8}{CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction}. Journal of medical systems 50(1), 131 (2026).}
+{Predict the next diagnosis from longitudinal health records using a specialty-aware system.}
+{\item Train specialty-specific transformers  \item Route cases through a decentralized hierarchy of specialty agents  \item Compare ranked diagnoses with alternative pipelines on held-out cases. }
+{Froedtert / Medical College of Wisconsin EHR. 75,000 source patients, of whom 72,000 were allocated to training and validation; 3,000 test cases. Clinical text and tables. Private: Froedtert/Medical College of Wisconsin patient data used under license; summary results may be requested from authors.}
+{41 specialist transformers plus DeepSeek-flash agents; monolithic transformer and single-LLM baselines. Hosting NR. Hardware details NR in this extraction.}
+{On held-out records, CPS-Net top-1, top-3 and top-5 accuracies were 48.8\%, 71.00\% and 77.76\%. The strongest listed ablation baseline had 44.2\%, 52.23\% and 52.67\%, respectively. Clinical relevance was 94.2\% for CPS-Net and 68.7\% for the single-agent pipeline.}
+{Source PDF pages for extraction --- 1,6,7,9. Results locator --- 1,6,7,9.}
+
+\record
+{P11}
+{A Multidisciplinary Team--Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study}
+{Jili Li, Julin Zhang, Xingrui Tao, Yaoye Chen, Siqi Xun, Guangshuo Qin, Kaiyue Diao, Chaoyi Qin. \href{https://doi.org/10.2196/91257}{A Multidisciplinary Team--Based Large Language Model Framework for Predicting Postoperative Neurological Complications in Acute Type A Aortic Dissection: Model Development and Validation Study}. Journal of medical Internet research 28, e91257 (2026).}
+{Predict neurological complications after acute type A aortic dissection surgery.}
+{\item Develop conventional and LLM prediction variants  \item Cross team-based reasoning with population-level in-context examples  \item Assess internal validation and a later prospective cohort. }
+{West China Hospital ATAAD cohorts. 533 training; 230 internal validation; 120 prospective patients. Structured clinical data. Private: study data available from corresponding author on request; prompt schemas and examples are in Multimedia Appendix 1.}
+{DeepSeek-V3 and GPT-5; factorial MDT and population-level in-context learning; ML baselines. Cloud API. Hardware details NR in this extraction.}
+{Internal validation: GPT-5 + MDT + in-context learning had the highest LLM AUC 0.842 (95\% CI 0.740-0.944), sensitivity 80.0\%, specificity 87.0\%; random forest AUC 0.786. Better than unaided GPT-5 (P = .006), but adding MDT alone did not significantly improve AUC over matched single-agent settings, and it was not significantly better than random forest (P = .18).}
+{Source PDF pages for extraction --- 1,3,4,8. Results locator --- 1,3,4,8.}
+
+\record
+{P12}
+{A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients}
+{Wen Shang, Tongyue Shi, Qingbian Ma, Guilan Kong. \href{https://doi.org/10.1016/j.xcrm.2026.102986}{A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients}. Cell reports. Medicine 7(9), 102986 (2026).}
+{Predict delirium risk in critically ill patients in emergency care.}
+{\item Combine a machine learning risk model with emergency, neurology and psychiatry agents  \item Retrieve medical evidence to produce a joint risk assessment  \item Validate on MIMIC-IV and two external cohorts. }
+{MIMIC-IV, PKU and eICU-CRD. Derivation 3,100; internal validation 1,329; external PKU 1,054 and eICU 5,151. Clinical text and tables. MIMIC-IV and eICU-CRD can be accessed through PhysioNet. The PKU hospital cohort is restricted.}
+{DeepSeek-R1-0528 plus CatBoost and RAG; Qwen3.5-35B-A3B sensitivity analysis. Hosting NR. Hardware details NR in this extraction.}
+{Accuracy / sensitivity / specificity: MIMIC-IV 0.749 / 0.762 / 0.747; PKU cohort 0.731 / 0.708 / 0.736; eICU-CRD 0.670 / 0.708 / 0.665. DeepSeek-R1 version outperformed the Qwen3.5 version on PKU; both outperformed the best ML model. Repeat-run agreement kappa 0.950.}
+{Source PDF pages for extraction --- 2,3,4,10,17,21,24. Results locator --- 2,3,4,10,17,21,24.}
+
+\record
+{P13}
+{Swin-Qwen3: a three-stage vision--language framework for automated radiology report generation with multi-agent verification}
+{Hamida Abdaoui, Sabri Barbaria, Ahmed Al Kuwaiti, Noureddine Raouafi, Ridha Ben Salah, Hanene Boussi Rahmouni. \href{https://doi.org/10.3389/fradi.2026.1875905}{Swin-Qwen3: a three-stage vision--language framework for automated radiology report generation with multi-agent verification}. Frontiers in radiology 6, 1875905 (2026).}
+{Test whether adding verification improves automated chest X-ray reports.}
+{\item Align Swin image features with Qwen language generation  \item Draft, verify and refine reports  \item Compare one-, two- and three-stage systems using text and clinical metrics. }
+{IU X-Ray. 321 held-out test samples. Images and clinical text. Public: IU X-Ray via OpenI (\url{https://openi.nlm.nih.gov/}); other repository/accession details are in the Supplement.}
+{Swin visual encoder, Q-Former-style alignment, Qwen3-0.6B with LoRA; draft-verifier-refiner prompts. Local / on-premise. FP16 training on NVIDIA GPU hardware (PDF p. 4).}
+{IU X-Ray test set (321): three-stage CheXpert-F1 0.704 (one-stage 0.715, two-stage 0.712); Clinical-F1 0.540 (0.548 / 0.545); hallucination rate 0.612 (0.611 / 0.611); clinical recall fell to 0.804 from 0.836. The clinical verifier corrected 85.6\% of identified hallucinations; BLEU-4 0.063 (+10.9\% vs one-stage), METEOR 0.373.}
+{Source PDF pages for extraction --- 1,3,4,5,7,8. Results locator --- 1,3,4,5,7,8.}
+
+\record
+{P14}
+{An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis}
+{Kaikai Zhao, Qixuan Sun, Daohuan Kang, Tao Yu, Wenzheng Han, Rui Yao, Rupesh Agrawal, Gui-Shuang Ying, Andrzej Grzybowski, Kai Jin. \href{https://doi.org/10.1016/j.xcrm.2026.102969}{An autonomous multimodal AI agent for evidence-grounded ophthalmic diagnosis}. Cell reports. Medicine 7(8), 102969 (2026).}
+{Assess a multimodal clinical agent for ophthalmic diagnosis.}
+{\item Route image and text inputs to specialist modules  \item Combine findings with a reasoning core and evidence retrieval  \item Score diagnostic outputs on held-out cases and obtain blinded clinician review. }
+{SAHZU-Internal ophthalmic cohort. 9,049 source patients; 302 evaluation cases; 200 cases independently reviewed by 3 ophthalmologists. Images and clinical text. Private: SAHZU-Internal ophthalmic cohort (9,049 patients; fundus/B-scan images); no public release is stated in the PDF.}
+{GPT-4o-2024-11-20 routing and reasoning; DeepSeek-V4-Flash and Qwen3-235B-A22B sensitivity cores. Cloud API. Hardware details NR in this extraction.}
+{302-case benchmark: full AgentEYE diagnostic correctness 71.9 (95\% CI 68.7-75.1) and completeness 75.6 vs LLM-only 36.5 and 48.6. Comorbidity subset: 71.0 vs 50.4 (p \textless{} 0.001). Performance was comparable across the three reasoning cores. Blinded review of 200 cases by 3 ophthalmologists favoured AgentEYE on correctness, completeness, safety and citation grounding.}
+{Source PDF pages for extraction --- 2,4,6,7,17. Results locator --- 2,4,6,7,17.}
+
+\record
+{P15}
+{A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study}
+{Bicong Yan, Ruipeng Zhang, Li Chen, Xinyu Song, Zhongzheng Cao, Yuehua Li. \href{https://doi.org/10.2196/96304}{A Multiagent Large Language Model Framework for Emergency Treatment Recommendation in Acute Ischemic Stroke: Development and Validation Study}. Journal of medical Internet research 28, e96304 (2026).}
+{Evaluate LLM-assisted treatment recommendations for acute ischaemic stroke.}
+{\item Build and compare specialist agent workflows across model families  \item Evaluate retrospective and literature-derived cases  \item Compare physician treatment recommendations with and without LLM support. }
+{Two-hospital AIS cohorts; literature-derived cases. A 1,055; B 721; C 144 literature cases; D 161 prospective cases; physician-case observations have separate denominators. Clinical text and tables. Private: raw study data by author request; PubMed cohort references open-access source articles, but raw cases are not shared here.}
+{Baichuan, Qwen, DeepSeek and GPT families; DeepSeek-R1 selected for prospective physician arm. Local / on-premise. Eight NVIDIA H20 141 GB GPUs supported deployment of open-weight models (PDF p. 3).}
+{Multi-agent framework raised treatment-recommendation accuracy ranges from 0.546-0.737 to 0.687-0.851 (group A), 0.587-0.698 to 0.671-0.813 (group B) and 0.507-0.646 to 0.667-0.750 (group C). Mean safety score 3.70 to 4.01; hallucination 33.6\% to 20.6\%; omission 38.5\% to 24.5\%. Prospective physician study: accuracy 73.1\% to 88.6\% with LLM support (OR 2.86, P \textless{} .001).}
+{Source PDF pages for extraction --- 1,3,4,5,6,10. Results locator --- 1,3,4,5,6,10.}
+
+\record
+{P16}
+{Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction}
+{Annapoorna Kini, Andriy Vengrenyuk, Derek Pineda Np, Yuliya Vengrenyuk, Beth Oliver Dnp, Grace Poon, Yolanda Balce, Jeffrey Bander, Amanda Rhee, Bruce Darrow, Samin Sharma, Nicholas Gavin. \href{https://doi.org/10.1038/s41746-026-02959-x}{Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction}. NPJ digital medicine 9(1), 817 (2026).}
+{Evaluate an AI voice assistant used to prepare patients for cardiac catheterization.}
+{\item Develop a conversational preparation workflow  \item Deploy it through stabilization and routine use  \item Measure completion, call errors and satisfaction by phase. }
+{Sofiya pre-catheterization calls. 1,431 patients; 1,606 calls; 806 stabilization calls and 800 routine-use calls. Voice and clinical text. Private: call data are not shared; de-identified data may be requested with proposal review and approval.}
+{Sofiya customized LLM; base model and version Not Reported. Hosting NR. Hardware details NR in this extraction.}
+{1,431 patients, 1,606 calls. Call completion 86.4\% (Phase I) and 87.9\% (Phase II); AI system errors in 6.0\% and 2.6\% of calls. Overall patient satisfaction 94.6\% and 98.1\%. No comparison with another model.}
+{Source PDF pages for extraction --- 1,2,3,7. Results locator --- 1,2,3,7.}
+
+\record
+{P17}
+{Clinical decision support in hematological malignancies using a case-grounded AI agent}
+{Julian Zoller, Michael Kalz, Xuewei Wu, Sven Cuntz, Linus Kruk, Niklas Kehl, Julius J Michel, Cornelius Funk, Sarah Richter, Tobias Tix, David Sedloev, Jonathan Naboschni, Jan H Frenking, Silvia Barbosa, Oliver L Saldanha, Alanna Kirschner, Anna D Metzler, Antonia Schach, René Onken, Tim R Wagner, Martin Dugas, Andreas Trumpp, Martin Dreyling, Michael von Bergwelt-Baildon, Kai Rejeski, Tim Sauer, Peter Dreger, Marc S Raab, Carsten Müller-Tidow, Jakob N Kather, Mirco J Friedrich. \href{https://doi.org/10.1038/s41591-026-04494-4}{Clinical decision support in hematological malignancies using a case-grounded AI agent}. Nature medicine 32(9), 3224-3234 (2026).}
+{Assess agent support for decisions in haematological malignancies.}
+{\item Build a specialist tool and case-memory workflow  \item Benchmark several backbones with and without the agent  \item Evaluate external cases and prospective silent outputs. }
+{HemaGuide tumor-board case memory; internal and external hematology cases. 45 complex benchmark cases; 70 variants; 555 external cases; 64 silent prospective cases. Clinical text and tables. Public in supplement: constructed benchmark cases and agent outputs; HemaGuide code: \url{https://github.com/Friedrich-Lab/HemaGuide}.}
+{gpt-oss-120b, gpt-oss-20b, qwen3-next-80b, qwen3-32b, gpt-5-mini, gpt-5-nano. Local / on-premise. Hardware details NR in this extraction.}
+{45 complex cases, expert-rated: gpt-oss-120b in HemaGuide 4.22 \ensuremath{\pm} 0.06 vs plain 3.21 \ensuremath{\pm} 0.39 (P = 0.0015); smaller open models gained most. External validation (555 cases): 81.8\% concordance; prospective silent trial (64 eligible of 92 consecutive cases): 82.8\% (53/64); hallucinations 2/664 (0.3\%). Proprietary models benefited less from the agent than open-weight models.}
+{Source PDF pages for extraction --- 1,2,3,4,10,12. Results locator --- 1,2,3,4,10,12.}
+
+\record
+{P18}
+{Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care}
+{Xizhi Wu, Hang Zhang, Nelly Estefanie Garduno-Rapp, Justin F Rousseau, Mounika Thakkallapally, Yuelyu Ji, Shyam Visweswaran, Yifan Peng, Yanshan Wang. \href{https://doi.org/10.1093/jamia/ocag111}{Orchestrator multi-agent clinical decision support system for secondary headache diagnosis in primary care}. Journal of the American Medical Informatics Association : JAMIA 33(10), 1910-1920 (2026).}
+{Test multi-agent recognition of secondary-headache red flags.}
+{\item Develop seven guideline-based specialist roles  \item Run single-agent and orchestrated variants using multiple models and prompts  \item Score red-flag F1 on expert-validated cases. }
+{Expert-validated secondary-headache case benchmark. 90 cases. Clinical text. Public: test cases and gold-standard labels: \url{https://github.com/PittNAIL/Jamia-Headache-Paper-Gold-Standard-Data-and-Result}.}
+{Qwen 8B/14B/30B, GPT-OSS-20B, Llama-3.1-8B; LangGraph orchestrator and seven red-flag specialists. Local / on-premise. Hardware details NR in this extraction.}
+{For Qwen-30B, guideline-prompt F1 was 0.605 for the multi-agent workflow and 0.495 for the single LLM. The corresponding question-only prompt scores were 0.563 and 0.542. Table 3 reports both prompt conditions for each backbone.}
+{Source PDF pages for extraction --- 1,3,6,7. Results locator --- 1,3,6,7.}
+
+\record
+{P20}
+{Towards conversational artificial intelligence for disease management}
+{Valentin Liévin, Anil Palepu, Wei-Hung Weng, Khaled Saab, David Stutz, Yong Cheng, Kavita Kulkarni, S Sara Mahdavi, Joëlle Barral, Dale R Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Ryutaro Tanno, Vivek Natarajan, Adam Rodman, Tao Tu, Alan Karthikesalingam, Mike Schaekermann. \href{https://doi.org/10.1038/s41586-026-10764-5}{Towards conversational artificial intelligence for disease management}. Nature 655(8125), 1292-1299 (2026).}
+{Compare AI and physician management over multiple ambulatory visits.}
+{\item Simulate longitudinal visits using standardized patients  \item Generate management plans with AMIE or physicians  \item Assign blinded specialist ratings and evaluate medication QA separately. }
+{Multivisit OSCE; RxQA; medical QA and note corpora. 100 multivisit scenarios; 21 primary-care physicians; RxQA is a separate medication benchmark. Clinical text. Mixed: MedQA, MultiMedQA, MIMIC-III and OpenFDA RxQA (\url{https://github.com/google-health/rxqa}); BNF data restricted; OSCE materials in Supplement.}
+{AMIE using Gemini 1.5 Flash; dialogue and management reasoning agents with long-context guidelines. Hosting NR. Hardware details NR in this extraction.}
+{In visit 1, specialists rated management plans appropriate in 95\% of AMIE encounters and 72\% of physician encounters (p \textless{} .001). Corresponding visit 2 values were 96\% and 80\%, and visit 3 values were 98\% and 81\% (Figure 4). RxQA was assessed separately.}
+{Source PDF pages for extraction --- 1,2,9,10. Results locator --- 1,2,9,10.}
+
+\record
+{P21}
+{Use of AI agents to assess preoperative frailty in cancer patients}
+{Denise T Lee, Steven Yen, Georgia Smits, David S Matteson, Noah Cohen, Eyal Klang, Girish N Nadkarni, Michael L Marin. \href{https://doi.org/10.1038/s44484-026-00012-8}{Use of AI agents to assess preoperative frailty in cancer patients}. npj digital surgery 1(1), 9 (2026).}
+{Estimate preoperative frailty from routine clinical notes.}
+{\item Extract Risk Analysis Index variables from note sections  \item Aggregate section-level findings into scores  \item Compare one-pass and decomposed workflows across six backbones. }
+{Preoperative cancer EHR notes. 204 patients; six models under two workflows. Clinical text. Private: dataset contains protected patient health information; PDF says it is not publicly available.}
+{Open-weight models including Llama-3.1-8B and Qwen2.5-7B/72B; section-specific RAI extraction and aggregation. Hosting NR. Hardware details NR in this extraction.}
+{For Mistral-Small-24B, classification accuracy was 0.83 for the agent and 0.58 for the single LLM (adjusted p \textless{} .001). Qwen2.5-72B reached 0.82 and 0.84, respectively. Classification improved significantly on four of six backbones. The Llama 3.1 8B single condition failed on 41 of 204 cases (20.10\%).}
+{Source PDF pages for extraction --- 1,2,3,4,5. Results locator --- 1,2,3,4,5.}
+
+\record
+{P22}
+{Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management}
+{Mete Ucdal, Evren Ekingen. \href{https://doi.org/10.1186/s12911-026-03593-z}{Performance comparison of a neuro-symbolic large language model system versus conventional AI models and human experts in cholangitis management}. BMC medical informatics and decision making 26(1), 294 (2026).}
+{Compare a rule-supported LLM with models and clinicians on cholangitis management.}
+{\item Encode guideline logic in a neuro-symbolic workflow  \item Administer fixed board-style questions to systems and physicians  \item Score question-level accuracy across runs. }
+{ABIM-derived cholangitis case questions. 30 questions; 10 gastroenterologists and 4 emergency physicians. Clinical text. Private: de-identified benchmark data by author request under data-use agreement; ABIM source questions have copyright restrictions.}
+{Neuro-symbolic LangGraph system: underlying LLM Not Reported; Claude 4.5 Sonnet, ChatGPT 5.2, Gemini 2.0 Flash comparators. Hosting NR. Hardware details NR in this extraction.}
+{30 ABIM cholangitis questions, 3 runs: neuro-symbolic system 100\% (30/30); Claude 4.5 Sonnet 90.0\%; Gemini 2.0 Flash 63.3\%; ChatGPT 5.2 60.0\%; gastroenterologists 95.7\% \ensuremath{\pm} 3.2\%; emergency physicians 84.2\% \ensuremath{\pm} 8.8\%.}
+{Source PDF pages for extraction --- 1,3,4,5. Results locator --- 1,3,4,5.}
+
+\record
+{P23}
+{DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant}
+{Rogério Corga da Silva, Miguel Romano, Tiago Mendes, Marta Isidoro, Sandhanakrishnan Ravichandran, Shivesh Kumar, Michiel Van der Heijden, Olivier Fail, Valentine Emmanuel Gnanapragasam. \href{https://doi.org/10.7759/cureus.107449}{DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic Artificial Intelligence Clinical Assistant}. Cureus (2026).}
+{Assess feasibility and perceived usefulness of an evidence-based clinical query assistant.}
+{\item Provide DR. INFO to clinicians during routine work  \item Collect use and feasibility feedback over five working days  \item Summarize completed questionnaires and response sensitivity. }
+{DR. INFO physician-use pilot. 29 physicians and medical students; five working days; 16 final respondents. Clinical text. Mixed: public medical literature/curated knowledge bases (specific repositories not named); 29-user pilot feedback data are not released in the PDF.}
+{DR. INFO v1.0; underlying LLM Not Reported; companion HealthBench claims kept separate. Hosting NR. Hardware details NR in this extraction.}
+{Among 16 final respondents, perceived time savings scored 4.27/5 (95\% CI 3.97--4.57) and decision support 4.16/5. Net promoter score was 81.2 among completers and 44.8 under conservative response assumptions.}
+{Source PDF pages for extraction --- 1,2,3,4. Results locator --- 1,2,3,4.}
+
+\record
+{P24}
+{Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study}
+{Evren Ekingen, Mete Ucdal. \href{https://doi.org/10.1186/s12911-026-03555-5}{Agentic GPT-5.0 system outperforms standard large language models and human experts in critical care clinical decision-making: a simulation study}. BMC medical informatics and decision making 26(1), 231 (2026).}
+{Compare a verification workflow with standalone LLMs and experts in critical-care simulations.}
+{\item Prepare expert-panel acid-base and sepsis vignettes  \item Compare GPT-5.0 with Gemini verification, standalone models and physicians  \item Score diagnostic accuracy and bundle compliance. }
+{Expert-panel critical-care vignettes. 20 acid-base plus 25 sepsis vignettes; 20 board-certified physicians. Clinical text. Mixed: case bank/rubrics in Multimedia Appendix 1; de-identified response data by author request; vignettes adapted from board exams.}
+{GPT-5.0 plus Gemini 2.0 Flash cross-verification; GPT-4o and Gemini standalone comparators. Cloud API. Hardware details NR in this extraction.}
+{45 vignettes. Acid-base: agentic system 91.0\% accuracy (95\% CI 85.2-96.8) vs GPT-4o 78.0\%, Gemini 74.5\%, physicians 83.0\%. Sepsis hour-1 bundle compliance: 96.8\% vs 82.4\%, 79.2\%, 90.4\% (all P \textless{} .05). AUC 0.932 vs physicians 0.856, GPT-4o 0.814, Gemini 0.786.}
+{Source PDF pages for extraction --- 1,2,8,9. Results locator --- 1,2,8,9.}
+
+\record
+{P25}
+{Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries}
+{François Grolleau, April S Liang, Timothy Keyes, Stephen P Ma, Thomas Lew, Tridu R Huynh, Natasha Steele, Philip Chung, Paige Qin, Gowri Chandra, Stephanie F Wang, Evan Mullen, Lauren Carpenter, Mita Hoppenfeld, Matthew Morrin, Baffour A Kyerematen, Nerissa Ambers, Nikesh Kotecha, Emily Alsentzer, Jason Hom, Nigam H Shah, Kevin Schulman, Jonathan H Chen. \href{https://doi.org/10.1001/jamanetworkopen.2026.16556}{Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries}. JAMA network open 9(5), e2616556 (2026).}
+{Evaluate adoption, clinician workload and errors in AI-generated hospital-course summaries.}
+{\item Generate and verify discharge narratives  \item Offer the output in routine inpatient documentation  \item Measure use, sample clinician-reported safety and compare time with historical estimates. }
+{MedAgentBrief inpatient hospital-course notes. 384 discharges; 1,274 summaries; feedback on 100 summaries. Clinical text. Unconfirmed: Data Sharing Statement points to Supplement 2; that supplement is not among the available files, so access terms need checking.}
+{Gemini 2.5 Pro; iterative draft-building and verification on secure institutional infrastructure. Cloud API. Hardware details NR in this extraction.}
+{384 discharges, 1,274 summaries; AI content used in 57.0\%. In 100 reviewed summaries: omissions 25\%, inaccuracies 20\%, hallucinations 2\%; 88\% judged no harm potential, 1\% moderate harm, none severe. Burnout fell 1.75 to 1.20 (P = .03); documentation time 10.7 to 7.8 min (P = .13, not significant). No comparison with another model.}
+{Source PDF pages for extraction --- 1,3,4,6. Results locator --- 1,3,4,6.}
+
+\record
+{P26}
+{Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients}
+{A Loaiza-Bonilla, C Yost, S Kurnaz, E Tuysuz, N G Thaker, D Giritlioglu, J P Noel Meza. \href{https://doi.org/10.1016/j.esmorw.2026.100706}{Transforming oncology clinical trial matching through neuro-symbolic, multi-agent AI and an oncology-specific knowledge graph: a prospective evaluation in 3804 patients}. ESMO real world data and digital oncology 12, 100706 (2026).}
+{Assess whether neuro-symbolic agents improve oncology trial prescreening.}
+{\item Map records and trial criteria to an oncology knowledge graph  \item Generate ranked candidate matches and reasons  \item Compare predictions with clinician confirmation and measure workflow time. }
+{OncoSet; oncology patient charts; ClinicalTrials.gov. 3,804 patients; 23,912 candidate patient-trial pairs; 17,912 confirmed matches. Clinical text and tables. Mixed: 3,804-patient cohort and expert-curated OncoSet are not identified as public; open trial records are ingested from ClinicalTrials.gov.}
+{OncoAgents underlying LLM Not Reported; OncoGraph, OncoRecommend; GPT-4 and GPT-4o baselines. Mixed hosting. Hardware details NR in this extraction.}
+{3,804 patients: F1 0.82 (95\% CI 0.81-0.83) vs GPT-4 zero-shot 0.47 and GPT-4 chain-of-thought 0.67. Screening time per patient 120 to 30 min; 17,912 oncologist-confirmed matches; no demographic subgroup F1 gap above 10 points.}
+{Source PDF pages for extraction --- 1,2,3,4,6. Results locator --- 1,2,3,4,6.}
+
+\record
+{P29}
+{UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models}
+{Pengyi Hao, Jilong Zhang, Siyuan Zhang, Fuli Wu, Shuyuan Tian. \href{https://doi.org/10.1038/s41598-026-41439-w}{UltraReporter for transforming spoken diagnostic cues into structured ultrasound reports with large language models}. Scientific reports 16(1), 13662 (2026).}
+{Convert spoken ultrasound findings into structured reports.}
+{\item Use agents to synthesize cue-report pairs  \item Fine-tune and preference-optimize a compact reporting model  \item Benchmark against nine LLMs and evaluate with blinded readers and prospective reports. }
+{UltraReporter source narratives and generated cue-report pairs. 30,000 source narratives; 21,540 synthetic training pairs; 1,311 gold-standard evaluation cases. Voice and clinical text. Public: dataset at \url{https://huggingface.co/datasets/null4785/UltraReporter}; code at GitHub UltraReporter.}
+{Qwen3-8B-based reporting model with template fine-tuning and preference optimization; agents create development data. Local / on-premise. Training server with two Intel Xeon Gold 6530 CPUs and four NVIDIA L40 GPUs (PDF p. 8).}
+{1,311 gold-standard cases: UltraReporter beat all nine LLMs (accuracy 4.82/5; BLEU-4 89.42; ROUGE-L 93.76), significantly better than GPT-4.1 and Claude-Sonnet-4 on all six criteria (p \textless{} 0.001). Blinded readers rated its reports above chief physicians; 72\% of prospective reports equivalent to the originals; about 1 second per report.}
+{Source PDF pages for extraction --- 1,3,4,5,8,9. Results locator --- 1,3,4,5,8,9.}
+
+\record
+{P30}
+{How do dialysis nurses and AI reason clinically? A scenario-based comparative study}
+{Brurya Orkaby, Ronen Segev, Mor Saban. \href{https://doi.org/10.1186/s12912-026-04348-x}{How do dialysis nurses and AI reason clinically? A scenario-based comparative study}. BMC nursing 25(1), 183 (2026).}
+{Compare nurse and AI decision-making in haemodialysis scenarios.}
+{\item Construct and validate four case scenarios  \item Collect responses from nurses, MAI-DxO and ChatGPT-4  \item Obtain expert ratings on treatment reasoning and contextual handling. }
+{Validated hemodialysis scenarios. 4 scenarios; 110 dialysis nurses. Clinical text. Private: study-generated/analyzed data are not public for ethics/confidentiality reasons; request from corresponding author.}
+{MAI-DxO agent system with underlying LLM Not Reported; ChatGPT-4 comparator. Hosting NR. Hardware details NR in this extraction.}
+{Four haemodialysis scenarios, 0-100 expert scores: MAI-DxO 84.5-91.2; ChatGPT-4 75.4-80.8; nurses 63.1-76.4. MAI-DxO aligned best with expert evaluations; nurses were stronger in contextual interpretation.}
+{Source PDF pages for extraction --- 1,2,5,7. Results locator --- 1,2,5,7.}
+
+\record
+{P31}
+{Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems}
+{Xiaojian Ji, Zhuofeng Li, Lulu Zeng, Lidong Hu, Yanyan Wang, Kui Zhang, Lianjie Shi, Meng Wei, Lifeng Chen, Lin Guo, Jing Dong, An'an Wang, Lei Sun, Yimin Song, Huatao Wang, Jingming Wang, Ying Lei, Wenqian Yue, Zheng Zhao, Jian Zhu, Feng Huang, Jing Zhang, Tao Li, Kunpeng Li. \href{https://doi.org/10.1038/s41746-026-02372-4}{Early diagnosis of axial spondyloarthritis in primary care using multi-agent systems}. NPJ digital medicine 9(1), 185 (2026).}
+{Evaluate AI support for early axial spondyloarthritis diagnosis in primary care.}
+{\item Coordinate data, imaging and clinical reasoning agents  \item Train and validate on multicentre cohorts  \item Test held-out patients and run a separate clinician-assistance comparison. }
+{Six-hospital axSpA cohorts. 359 training; 186 validation; 51 external test patients. Images and clinical text. Private: data are not public under institutional confidentiality/privacy rules; corresponding-author request; code at GitHub SpAgents.}
+{DeepSeek-Chat planner/data/tools; DeepSeek-Reasoner DoctorAgent; imaging models. Hosting NR. Hardware details NR in this extraction.}
+{DeepSeek-Chat + DeepSeek-Reasoner was the best combination (training: sensitivity 0.923, accuracy 0.908, F1 0.937). SpAgents validation sensitivity 0.862 / specificity 0.800; test cohort (51) 0.938 / 0.737. Higher sensitivity (0.940) and accuracy (0.860) than PCPs and junior rheumatologists; equivalent to senior rheumatologists.}
+{Source PDF pages for extraction --- 1,2,5,9,10. Results locator --- 1,2,5,9,10.}
+
+\record
+{P33}
+{EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer}
+{Qicai Liu, Zhichao Hu, Tao Huang, Yupeng Niu, Xinche Zhang, Shanwu Ma, Chutong Lin, Goh Kim Huat, Hyeokkoo Eric Kwon, Feng Gao, Xianfu Sun, Zhitao Ying, Guangliang Qiang. \href{https://doi.org/10.1038/s41746-025-02304-8}{EvoMDT: a self-evolving multi-agent system for structured clinical decision-making in multi-cancer}. NPJ digital medicine 9(1), 124 (2026).}
+{Improve oncology decision support with a system organized around an evolving multidisciplinary team.}
+{\item Coordinate diagnosis, treatment, safety and monitoring roles  \item Update prompts, model weights or retrieval from feedback  \item Evaluate public QA, cancer cohort plans and blinded physician ratings separately. }
+{Six public oncology QA benchmarks; breast, liver, lung and lymphoma cohorts. Four real-world cancer datasets plus six QA benchmarks; source-specific samples in passages. Clinical text and tables. Private: data are not public for privacy/confidentiality; author request subject to data-protection approval. EvoMDT code/prompts on GitHub.}
+{DeepSeek V3/R1; diagnostic, treatment, safety, monitoring and coordinator roles; prompt/weight/retrieval updates. Hosting NR. Ubuntu, PyTorch 2.1.0 and CUDA 12.1 on eight NVIDIA RTX 4090 GPUs (PDF p. 2).}
+{Outperformed Llama-3-70B, Claude-3 and Med-PaLM 2 on six oncology QA benchmarks and four real-world datasets, with better guideline concordance, BERTScore 0.62-0.68 against expert plans, and fewer safety violations. Physician review: decision quality comparable to human MDTs, with 30-40\% shorter response time.}
+{Source PDF pages for extraction --- 1,3,4,10,11. Results locator --- 1,3,4,10,11.}
+
+\record
+{P35}
+{ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings}
+{Yue Wu, Xiaolan Chen, Weiyi Zhang, Shunming Liu, Wing Man Rita Sum, Xinyuan Wu, Xianwen Shang, Chea-Su Kee, Mingguang He, Danli Shi. \href{https://doi.org/10.1016/j.isci.2025.113768}{ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings}. iScience 28(11), 113768 (2025).}
+{Evaluate a multimodal myopia consultation and patient-education agent.}
+{\item Integrate a myopia classifier and evidence retrieval  \item Compare with LLMs and clinicians on examination and open questions  \item Evaluate an education intervention against leaflets. }
+{MMAC; HPMI; ZOC cases; myopia questions and patient trial. 150 examination questions; 85 open questions; image and patient-trial denominators kept separate in source passages. Images and clinical text. Mixed: public MMAC (Zenodo DOI 10.5281/zenodo.11025749) and HPMI (Figshare DOI 10.6084/m9.figshare.24800232.v2); ZOC cohort is private.}
+{Mistral-123B; image classifier and RAG; GPT-4 and eye-care professional comparisons. Hosting NR. Hardware details NR in this extraction.}
+{Myopic maculopathy grading: AUROC 0.967, accuracy 0.934. Exam (150 questions): ChatMyopia 80.00 vs general ECPs 67.87 (p = 0.003) and specialists 78.67 (p = 0.664). 85 open questions: higher manual scores than GPT-4 (p \textless{} 0.001), comparable to ECPs; GPT-4 had the most clinically significant omissions (5.89\%). RCT: higher patient satisfaction than leaflets (p = 0.018).}
+{Source PDF pages for extraction --- 2,3,4,11,12,13,14. Results locator --- 2,3,4,11,12,13,14.}
+
+\record
+{P36}
+{Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study}
+{Shurui Wang, Qing Ye. \href{https://doi.org/10.2196/73857}{Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study}. JMIR medical informatics 13, e73857 (2025).}
+{Assess an LLM agent for chronic-gastritis questions.}
+{\item Add retrieval and search to Qwen backbones  \item Generate answers on patient questions of varying complexity  \item Compare text similarity and collect clinician ratings on sampled responses. }
+{Real chronic-gastritis patient questions. Difficulty/task strata and repeated-run samples differ; full sample in source passages. Clinical text. Public: core data and code at \url{https://github.com/472404420/JMI-codes} (repository cited by the paper).}
+{Qwen2 instruct 1.5B/7B/72B with retrieval and search; medical/general model comparisons. Local / on-premise. Hardware details NR in this extraction.}
+{On 63 chronic gastritis questions, Agent 72B had a median embedding score of 88.574 versus 86.887 for MedGemma-27B (Table 3). The 72B agent had a physician safety rating of 4.98/5 (SD 0.15, Table 4). Performance varied with backbone size.}
+{Source PDF pages for extraction --- 1,3,4,8,9,10. Results locator --- 1,3,4,8,9,10.}
+
+\record
+{P37}
+{AI-Based EMG Reporting: A Randomized Controlled Trial}
+{Alon Gorenshtein, Yana Weisblat, Mohamed Khateb, Gilad Kenan, Irina Tsirkin, Galina Fayn, Semion Geller, Shahar Shelly. \href{https://doi.org/10.1007/s00415-025-13261-3}{AI-Based EMG Reporting: A Randomized Controlled Trial}. Journal of neurology 272(9), 586 (2025).}
+{Test whether an agent improves clinical EMG and nerve conduction reporting.}
+{\item Integrate the reporting assistant into the physician workflow  \item Randomise eligible patients to assisted or usual reporting  \item Score report quality and collect clinician experience ratings. }
+{INSPIRE prospective EDX randomized trial. 200 patients: 100 physician-AI and 100 physician-only; 3 physicians. Clinical text and tables. Private: anonymized study data are available from the corresponding author on reasonable request.}
+{Same GPT-4o-class backbone via Azure; AutoGen SelectorGroupChat speaker selection and iterative retrieval. Cloud API. Hardware details NR in this extraction.}
+{Mean report quality on the AIGERS scale was 0.94 for assisted physicians and 0.94 for physicians alone (p = .32). The separate AI-only outputs averaged 0.70. Physicians rated efficiency 2.0/5 and workload reduction 1.7/5.}
+{Source PDF pages for extraction --- 1,3,4,5,9. Results locator --- 1,3,4,5,9.}
+
+\record
+{P38}
+{Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems}
+{Yen Sia Low, Michael L Jackson, Rebecca J Hyde, Robert E Brown, Neil M Sanghavi, Julian D Baldwin, C William Pike, Jananee Muralidharan, Gavin Hui, Natasha Alexander, Hadeel Hassan, Rahul V Nene, Morgan Pike, Courtney J Pokrzywa, Shivam Vedak, Adam Paul Yan, Dong-Han Yao, Amy R Zipursky, Christina Dinh, Philip Ballentine, Dan C Derieg, Vladimir Polony, Rehan N Chawdry, Jordan Davies, Brigham B Hyde, Nigam H Shah, Saurabh Gombar. \href{https://doi.org/10.1177/20552076251348850}{Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems}. Digital health 11, 20552076251348850 (2025).}
+{Compare evidence-backed answers from an agent querying real-world data with other LLM systems.}
+{\item Assemble 50 clinical questions  \item Query an agent with licensed data, a literature-backed system and general LLMs  \item Have physicians judge relevance and actionability. }
+{50 clinical questions; licensed Eversana real-world database. 50 questions; 5 systems; 9 physician raters. Clinical text. Private: Eversana data are used under license and are not public; author request requires Eversana permission.}
+{ChatRWD data extraction/analysis agent; OpenEvidence RAG; ChatGPT-4, Claude 3 Opus, Gemini 1.5 Pro. Web chat interface. Hardware details NR in this extraction.}
+{50 clinical questions: general-purpose LLMs gave relevant, evidence-based answers for 2-10\% of questions; OpenEvidence 24\%; ChatRWD 58\%. Actionable answers where literature existed: OpenEvidence 48\%, ChatRWD 37\%, general LLMs \textless{} 5\%. Where no literature existed: ChatRWD 52\% vs \textless{} 10\% for the others.}
+{Source PDF pages for extraction --- 1,2,3,4,5. Results locator --- 1,2,3,4,5.}
+
+\record
+{P41}
+{Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study}
+{Chongkai Lu, Ruiqi Zhang, Huaili Jiang, Yanping Yu, Sulin Zhang, Qin Lin, Peixia Wu, Huawei Li. \href{https://doi.org/10.2196/100442}{Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study}. Journal of medical Internet research 28, e100442 (2026).}
+{Evaluate conversational history-taking for vestibular diagnosis.}
+{\item Benchmark LLMs on vestibular histories  \item Run adaptive DeepSeek-R1 history-taking in a five-centre outpatient cohort  \item Compare output with the reference clinical diagnosis. }
+{Vestibular histories; five-centre prospective outpatients. 227 histories (138 real, 89 simulated); 176 prospective patients. Clinical text. Private: participant-level data are not public; qualified researchers may request access subject to IRB review and data-use agreement.}
+{Ten benchmark LLMs; locally deployed DeepSeek-R1 adaptive history-taking agent. Local / on-premise. Hardware details NR in this extraction.}
+{Benchmark (227 histories): Gemini-2.5-pro and o1 had the highest top-1 accuracy (69.6\% each); no LLM significantly beat the specialist majority vote (63.9\%). Prospective (176 outpatients, 5 centres): DeepSeek-R1 agent matched the reference diagnosis in 79.6\%; BPPV 97.7\%, Meniere disease 90.0\%, vestibular migraine 71.1\%, PPPD 67.9\%.}
+{Source PDF pages for extraction --- 1,2,3,4,7. Results locator --- 1,2,3,4,7.}
+
+\record
+{P43}
+{A medically grounded LLM agent--based tool to detect patient safety events in medical records}
+{Diego Trujillo, Dulin Wang, Nathan Bahr, Tina Yi-Jin Hsieh, Byeongyeon Cho, Garth Meckler, Matthew Hansen, Carl Eriksson, Kyu Seo Kim, Steven Bedrick, Xiaoqian Jiang, Jeanne-Marie Guise. \href{https://doi.org/10.1371/journal.pdig.0001174}{A medically grounded LLM agent--based tool to detect patient safety events in medical records}. PLOS digital health 5(9), e0001174 (2026).}
+{Detect two epinephrine-related medication safety events in EMS records.}
+{\item Extract medication events with an LLM  \item Apply executable ontology rules for dose and timing  \item Compare chart-level detection against physician review. }
+{AMR emergency medical service charts. 409 charts screened; final 300 charts / 18,402 lines. Page 8 additionally says reviewed 144 charts without clear reconciliation. Clinical text and tables. Private: AMR medical records are under a data-use agreement and cannot be redistributed; required approvals apply.}
+{SAFE-AI using GPT-5.4-mini extraction and executable ontology rules. Hosting NR. Hardware details NR in this extraction.}
+{300 EMS charts (18,402 lines), double physician review: 97.9\% accuracy for epinephrine overdoses and 91.6\% for administration delays, similar to human experts and 'greatly outperforming baseline LLM models'. The LLM-only baseline over-called events (high sensitivity, low specificity).}
+{Source PDF pages for extraction --- 1,3,4,6,7,8,10. Results locator --- 1,3,4,6,7,8,10.}
+
+\record
+{P45}
+{MAGR-TCM: a knowledge graph-powered multi-agent model for intelligent home health consultation and triage in TCM gynecology}
+{Ming Lv, Xu Pan, Yishan Li, Yalan Hu, Wei Xu, Li Jin, Fang Fang. \href{https://doi.org/10.1186/s13020-026-01485-y}{MAGR-TCM: a knowledge graph-powered multi-agent model for intelligent home health consultation and triage in TCM gynecology}. Chinese medicine 21(1), 238 (2026).}
+{Evaluate a knowledge-graph and multi-agent TCM consultation workflow.}
+{\item Construct a gynaecology case knowledge graph  \item Combine retrieval and reasoning roles with answer checks  \item Test clinical outputs and safety triage on separate case sets. }
+{TCM gynecology case knowledge graph and consultation tests. 741 knowledge-source cases; 30 diagnostic test cases (A); 30 safety cases (B: 10 emergencies, 20 routine); latency evaluated on all 60. Clinical text. Public: Ancient and Modern Medical Case Cloud Platform (\url{https://www.yiankb.com/home}); paper says cases are publicly accessible/anonymized.}
+{Four retrieval/reasoning agents; DeepSeek and GPT-4 repair; Gemini extraction cross-check. Cloud API. Hardware details NR in this extraction.}
+{Significantly outperformed all baselines on RAGAS automatic metrics and expert human evaluation; 100\% sensitivity and specificity on the safety (triage) test set.}
+{Source PDF pages for extraction --- 1,6,8,9,12,13,14,16. Results locator --- 1,6,8,9,12,13,14,16.}
+
+\record
+{P50}
+{On-premise medical AI agents for reliable clinical decision-making}
+{Li Zhang, Georg Wölflein, Dyke Ferber, Junhao Liang, Zunamys I Carrero, Xuewei Wu, Julien Vibert, Jan Clusmann, Lino Möhrmann, Elena E Möhrmann, Catharina Wichmann, Fabian Wolf, Tim Lenz, Jakob Nikolas Kather. \href{https://doi.org/10.1038/s41591-026-04609-x}{On-premise medical AI agents for reliable clinical decision-making}. Nature medicine 32(10), 3705-3716 (2026).}
+{Evaluate local clinical diagnostic agents and measures of reliability.}
+{\item Simulate physician and patient agents on diagnostic cases  \item Test multiple backbones in the same architecture and ablate the critic  \item Assess diagnostic accuracy and accuracy at different deferral thresholds. }
+{MIRA-v2; MIMIC-IV CDM; VivaBench. 551 MIRA-v2 cases; 2,400 CDM cases; 990 independent VivaBench cases. Clinical text and tables. MIRA-v2 and CDM derive from credentialed MIMIC-IV. CDM is at \url{https://www.physionet.org/content/mimic-iv-ext-cdm/1.0/}. VivaBench is public at \url{https://huggingface.co/datasets/chychiu/VivaBench}.}
+{GLM-4.5-Air, GLM-5, Qwen-3.5, GPT-OSS-120b local agents; GPT-5.2 cloud baseline; optional MedGemma critic. Local / on-premise. Local models served with vLLM on H200 or RTX PRO 6000 GPUs (PDF pp. 14, 19).}
+{MIRA-v2 accuracy reached 90.04\% with Qwen-3.5. In the critic ablation, accuracy was 88.4\% without versus 87.1\% with the critic. A 0.90 consistency threshold retained 49.4\% of cases at 98.9\% accuracy.}
+{Source PDF pages for extraction --- 1,2,6,13,14,15,16,27. Results locator --- 1,2,6,14,27.}
+
+\record
+{P56}
+{Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform}
+{Austen Matthew Maniscalco, Yang Kyun Park, Sean J Domal, Mu-Han Lin, Sanda Harabagiu, Steve B Jiang, Dan Nguyen. \href{https://doi.org/10.1088/3049-477X/ae7978}{Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform}. Machine learning. Health 2(2), 025005 (2026).}
+{Test autonomous radiotherapy planning with a treatment planning system.}
+{\item Predict dose and define plan objectives  \item Iterate optimisation with orchestrated agents and TPS tools  \item Compare dosimetric constraints for AI-generated and clinical plans. }
+{Brain, lung and prostate radiotherapy plans. 60 retrospective evaluation cases; 10 IMRT and 10 VMAT per site; separate 700-patient dose-predictor training cohort. Images and structured clinical data. Patient data are available by reasonable request. The study publishes general dose constraints at \url{https://doi.org/10.1088/3049-477X/ae7978/data1}.}
+{Seven GPT-5.2 agents, deterministic sequencing and five optimization iterations; 3D U-Net/transformer dose predictor, RAG and TPS tools. Cloud API. Hardware details NR in this extraction.}
+{Dosimetric criteria satisfied: AI 89.8\% versus clinical plans 85.2\% (p\textless{}0.001). IMRT improved (94.1\% versus 84.3\%); VMAT did not (85.6\% versus 86.1\%, p=0.770). Mean iteration time 20.2 minutes.}
+{Source PDF pages for extraction --- 1,3,4,5,6,7,8,9. Results locator --- 1,2,10,11.}
+
+\record
+{P57}
+{Real-World Analysis of Organ Transplantation-Specific Agent Based on Large Language Model in Post-Transplant Self-Management During Off-Hours: A Mixed-Methods Study}
+{Cheng Zeng, Xin Zhou, Hong-Yun Xu, Xiao-Ping Zhu, Yue Shi, Guang-le Dai, Zhi-Gao Deng, Yan Xu, Li Xu, Hui Xiao, Shao-Jun Ye. \href{https://doi.org/10.1007/s11596-026-00219-3}{Real-World Analysis of Organ Transplantation-Specific Agent Based on Large Language Model in Post-Transplant Self-Management During Off-Hours: A Mixed-Methods Study}. Current medical science 46(4), 1004-1013 (2026).}
+{Describe use and perceived utility of an agent for transplant self-management.}
+{\item Deploy two patient-facing assistants using a dual-source knowledge base  \item Analyse interaction logs  \item Survey transplant patients about satisfaction and intended use of suggestions. }
+{Doctor Xiao Yi and Nan Xiao Yi usage logs; transplant patient survey. 20,176 logs June-December 2025; 152 survey participants. Clinical text. The authors provide data on reasonable request (PDF p. 9).}
+{Dual-source knowledge base, GraphRAG and multi-agent framework; Tongyi Qianwen framework identified in PDF p. 2. Hosting NR. Hardware details NR in this extraction.}
+{63.8\% of surveyed transplant patients were satisfied; 48\% said they would decide on further hospital treatment based on AI suggestions. These are survey responses, not demonstrated clinical safety.}
+{Source PDF pages for extraction --- 1,3,4,5,8. Results locator --- 1,5,6.}
+
+\record
+{P67}
+{DxDirector: an agentic large language model driving the full-process clinical diagnosis}
+{Shicheng Xu, Xin Huang, Zihao Wei, Liang Pang, Huawei Shen, Xueqi Cheng. \href{https://doi.org/10.1038/s41467-026-71928-5}{DxDirector: an agentic large language model driving the full-process clinical diagnosis}. Nature communications 17(1), 5614 (2026).}
+{Assess an agent that directs a diagnostic workup from the chief complaint.}
+{\item Adapt Llama-2 for iterative diagnostic workup  \item Request clinician observations and tests as needed  \item Evaluate diagnostic accuracy and physician operations on separate simulated case collections. }
+{Rare-disease and complex real-world diagnostic cases. RareArena, 344 NEJM source cases, 1,500 ClinicalBench source cases. Evaluated samples differ from source pools; use reported task-specific denominators. Clinical text. Public data include RareArena (\url{https://github.com/zhao-zy15/RareArena}) and ClinicalBench (\url{https://github.com/WeixiangYAN/ClinicalLab}). The Data Availability section links the NEJM and USMLE sources.}
+{DxDirector-7B based on Llama-2-7B; slow-thinking diagnostic workflow with physician requests for clinical operations. Local / on-premise. Four NVIDIA A100 80 GB GPUs for training (Methods).}
+{DxDirector-7B reached 36.23\% on RareArena, 38.4\% on NEJM clinicopathologic cases and 63.46\% on ClinicalBench. Figure 3 reports the different case sets separately.}
+{Source PDF pages for extraction --- 1,3,4,5,6,7. Results locator --- 1,5,6,7.}
+
+\record
+{P68}
+{Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework}
+{Chongyu Qu, Allen J Luna, Thomas Z Li, Junchao Zhu, Junlin Guo, Juming Xiong, Kim L Sandler, Bennett A Landman, Yuankai Huo. \href{https://doi.org/10.1117/12.3087567}{Cohort-Aware Agents for Individualized Lung Cancer Risk Prediction Using a Retrieval-Augmented Model Selection Framework}. Proceedings of SPIE--the International Society for Optical Engineering 13926, 139262M (2026).}
+{Select a lung-cancer risk model suited to the patient's cohort.}
+{\item Retrieve comparable patients using image and clinical embeddings  \item Choose among eight prediction models  \item Compare patient-level retrieval, cohort oracle and fixed predictors on held-out cases. }
+{Nine lung-cancer risk cohorts. 3,750 patients across nine cohorts (104-868 per cohort); 70\% retrieval database, 30\% held-out validation. Images and structured clinical data. Access to the assembled nine-cohort dataset was NR in the extraction.}
+{TinyLlama-1.1B-Chat-v1.0 FP16 selects among eight risk models after FAISS cohort retrieval. Local / on-premise. Retrieval and inference on one NVIDIA A6000 GPU (PDF p. 6).}
+{Retrieval-based model selection yielded overall AUC 0.843, compared with 0.832 for assignment to the best model by known cohort and 0.785 for a fixed Sybil model. Mean cohort-level AUC difference versus per-cohort selection was 0.0117 (95\% bootstrap CI -0.0136 to 0.0457). Total retrieval-strategy runtime was 5,041.12 seconds (Table 3).}
+{Source PDF pages for extraction --- 1,3,4,5,6,7. Results locator --- 6,7,8.}
+
+\record
+{P69}
+{WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis}
+{Yuqi Wu, Guangya Wan, Jingjing Li, Shengming Zhao, Lingfeng Ma, Tianyi Ye, Mike Zhang, Ion Pop, Yanbo Zhang, Jie Chen. \href{https://doi.org/10.1038/s41746-026-02559-9}{WiseMind: a knowledge-guided multi-agent framework for accurate and empathetic psychiatric diagnosis}. NPJ digital medicine 9(1), 575 (2026).}
+{Evaluate a psychiatric interview agent's diagnostic and empathy capabilities.}
+{\item Combine rational assessment and empathy roles  \item Obtain simulated conversations and real-user sessions  \item Score diagnosis and conversational quality under the reported protocols. }
+{WiseMind simulated and real psychiatric conversations. 1,206 simulated conversations; 180 real-user sessions. Clinical text. Participant data are available by reasonable request subject to the ethics agreement. Simulated interviews are at \url{https://github.com/YWU99u/WiseMind-DDx-Psyc}.}
+{GPT-4o reasonable/emotional mind agents; DSM-5 structured knowledge graph. Mixed hosting. Python 3.10, LangChain and vLLM. Local cluster with two NVIDIA RTX A6000 GPUs (Table 4).}
+{In the simulated Tier 1 interviews, the mixed-backbone configuration reached 85.67\% top-1 accuracy (Table 3). The study describes 1,206 simulated sessions and a separate corpus of 180 sessions with human actors (Table 2).}
+{Source PDF pages for extraction --- 1,3,4,5,6,7. Results locator --- 1,4,6,7,8.}
+
+\record
+{P83}
+{A self-correcting Agentic Graph RAG for clinical decision support in hepatology}
+{Yalan Hu, Wenjie Xuan, Qingqing Zhou, Zhi Li, Ya Li, Jili Hu, Fang Fang. \href{https://doi.org/10.3389/fmed.2025.1716327}{A self-correcting Agentic Graph RAG for clinical decision support in hepatology}. Frontiers in medicine 12, 1716327 (2025).}
+{Evaluate a self-correcting hepatology question-answering agent.}
+{\item Build a clinically checked knowledge graph  \item Retrieve, evaluate and refine context iteratively  \item Score responses with clinician-validated benchmark questions. }
+{Hepatology clinical-QA benchmark and clinically verified knowledge graph. 30 clinician-validated test questions: 10 factual, 10 multihop and 10 ambiguous/colloquial. Clinical text. Authors identify PubMed as a public source (\url{https://pubmed.ncbi.nlm.nih.gov/}). Access to the constructed evaluation set was NR in the extraction.}
+{GPT-4-1106-preview for all experimental conditions; state-driven retrieve-evaluate-refine loop. Hosting NR. Hardware details NR in this extraction.}
+{Reported faithfulness 0.94, context recall 0.92 and answer relevancy 0.91 on the custom 30-question set. These reference-dependent QA metrics are not clinical decision accuracy.}
+{Source PDF pages for extraction --- 1,4,5,6,7. Results locator --- 1,9,10.}
+
+\record
+{P92}
+{Optimizing Order Sets With a Large Language Model--Powered Multiagent System}
+{Siru Liu, Sean S Huang, Allison B McCoy, Aileen P Wright, Sara Horst, Adam Wright. \href{https://doi.org/10.1001/jamanetworkopen.2025.33277}{Optimizing Order Sets With a Large Language Model--Powered Multiagent System}. JAMA network open 8(9), e2533277 (2025).}
+{Identify candidates for improvement in electronic clinical order sets.}
+{\item Review historical usage and propose changes  \item Retrieve and verify supporting evidence through specialist agents  \item Have clinicians assess the suggestions. }
+{VUMC order sets and historical ordering data. 71 order sets; 735 suggestions; 3 physicians; nine sets double/multirated, 62 single-rated. Clinical text and tables. The study directs readers to Supplement 2 for its data-sharing statement. The evaluated historical order data are institutional.}
+{GPT-4o critique, dynamic search, retrieval, medication verification and summarization agents. Cloud API. Hardware details NR in this extraction.}
+{122/639 suggestions (19\%) useful in the larger evaluation. Aligned LLM judge kappa improved 0.06 to 0.41; filtering removed 29\% of suggestions while retaining 92\% of useful ones. Suggestion usefulness is not a measured patient outcome.}
+{Source PDF pages for extraction --- 1,2,3,4,5,6. Results locator --- 1,4,5,6,7.}
+
+\record
+{P98}
+{Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology}
+{Dyke Ferber, Omar S M El Nahhas, Georg Wölflein, Isabella C Wiest, Jan Clusmann, Marie-Elisabeth Leßmann, Sebastian Foersch, Jacqueline Lammert, Maximilian Tschochohei, Dirk Jäger, Manuel Salto-Tellez, Nikolaus Schultz, Daniel Truhn, Jakob Nikolas Kather. \href{https://doi.org/10.1038/s43018-025-00991-6}{Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology}. Nature cancer 6(8), 1337-1349 (2025).}
+{Evaluate an autonomous agent for multimodal oncology decision support.}
+{\item Give a GPT-4 agent access to imaging, pathology and knowledge tools  \item Run it on realistic oncology cases  \item Score tool choice, expected clinical statements and conclusions. }
+{Realistic multimodal oncology cases. 20 realistic multimodal cases; 64 required tool invocations; 109 expected clinical statements. Tool-use accuracy, statement completeness and conclusion correctness have different units. Images and clinical text. The authors link radiology images in the Supplement. Histopathology data use the TCGA Research Network (\url{https://www.cancer.gov/tcga}). The paper provides source data.}
+{GPT-4/GPT-4-Vision agent with pathology vision transformers, MedSAM, OncoKB, PubMed and Google tools. Cloud API. Hardware details NR in this extraction.}
+{56/64 required tools invoked correctly (87.5\%); expected clinical statements 87.2\% versus GPT-4 alone 30.3\%; clinical conclusions 91.0\%; guideline citation correctness 75.5\%. These have different scoring units.}
+{Source PDF pages for extraction --- 1,2,3,4,5,6. Results locator --- 1,3,4,5.}

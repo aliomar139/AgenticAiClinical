@@ -29,6 +29,10 @@ def sha(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+def repo_path(relative):
+    return root / relative.replace('\\', '/')
+
+
 scope = json.loads((research / 'Project_Scope.json').read_text(encoding='utf-8'))
 assert scope['report_count'] == 40
 assert scope['core_dimensions'] == [f'D{i}' for i in range(1, 10)]
@@ -48,22 +52,31 @@ registry = rows(research / 'Selected_Reports_40.csv')
 assert len(registry) == 40 and [row['Paper ID'] for row in registry] == ids
 pdfs = {p.name for p in (active / 'Research_papers').glob('*.pdf')}
 assert len(pdfs) == 40 and {row['PDF filename'] for row in registry} == pdfs
-unselected_dir = root / 'archive/unselected_reports'
+unselected_dir = active / 'Research_papers/retained'
 unselected = {p.name for p in unselected_dir.glob('*.pdf')}
 historical_dir = root / 'archive/2026-11-27_before_next_phase/Agentic_AI_Clinical'
 assert len(unselected) == 45 and not pdfs & unselected
-assert pdfs | unselected == {p.name for p in (historical_dir / 'Research_papers').glob('*.pdf')}
+historical_pdfs = {p.name for p in (historical_dir / 'Research_papers').glob('*.pdf')}
+assert historical_pdfs <= pdfs | unselected
 reviews = {p.name for p in (active / 'paper/SLRs').glob('*.pdf')}
 assert len(reviews) == 27
 assert {row['PDF filename'] for row in rows(research / 'Review_Comparison_Worklist.csv')} == reviews
 
 sources = rows(research / 'Source_Files.csv')
 assert len(sources) == 112
-assert {(root / r['file']).resolve() for r in sources} == {
+assert {repo_path(r['file']).resolve() for r in sources} == {
     p.resolve() for folder in [active / 'Research_papers', active / 'paper/SLRs', unselected_dir]
     for p in folder.glob('*.pdf')}
 for record in sources:
-    assert sha(root / record['file']) == record['sha256'], record['file']
+    assert sha(repo_path(record['file'])) == record['sha256'], record['file']
+
+for filename, field in [('Workflow_Comparison_Audit_85.csv', 'Source PDF'),
+                        ('Clinical_Agent_Shared_Error_Evidence.csv', 'source_pdf')]:
+    evidence_paths = {repo_path(row[field]).resolve() for row in rows(research / filename)}
+    assert evidence_paths == {
+        p.resolve() for folder in (active / 'Research_papers', unselected_dir)
+        for p in folder.glob('*.pdf')
+    }, filename
 
 category_path = active / 'Taxonomy_By_Category.xlsx'
 archived_category_path = root / 'archive/Taxonomy_By_Category_85.xlsx'
@@ -79,7 +92,7 @@ for path in [full_path, form_path, category_path, archived_category_path]:
                 if rel.attrib.get('Type', '').endswith('/hyperlink'):
                     target = unquote(rel.attrib['Target'])
                     if path == archived_category_path:
-                        assert target in {f'unselected_reports/{Path(target).name}',
+                        assert target in {f'../Agentic_AI_Clinical/Research_papers/retained/{Path(target).name}',
                                           f'../Agentic_AI_Clinical/Research_papers/{Path(target).name}'}
                         assert Path(target).name in pdfs | unselected
                     else:
@@ -95,7 +108,7 @@ new = b'Target="Research_papers/'
 update = {r['file']: r for r in json.loads((research / 'Dimension_Update.json').read_text(encoding='utf-8'))['files']}
 for record in json.loads((research / 'Workbook_Link_Repair.json').read_text(encoding='utf-8')):
     # The link repair is checked on the archived copy taken before D10-D14 were replaced by D10-D13.
-    current = root / update[record['file']]['before_file']
+    current = repo_path(update[record['file']]['before_file'])
     original = root / 'archive/2026-11-27_before_next_phase/submission' / record['original_file']
     assert sha(current) == record['relocated_sha256'] == update[record['file']]['before_sha256']
     assert sha(active / record['file']) == update[record['file']]['after_sha256'], record['file']
@@ -170,20 +183,22 @@ assert len(rows(research / 'Review_Coverage_Scan.csv')) == 15
 rows(root / 'docs/manuscript/Claim_Evidence.csv')
 
 for record in json.loads((root / 'archive/2026-11-27_requested_layout/Restored_Files.json').read_text(encoding='utf-8'))['restored_existing_artifacts']:
-    path = root / record['file']
-    assert record['sha256'] == sha(root / record['source'])
+    path = repo_path(record['file'])
+    original = repo_path(record['source'])
+    if original.suffix.lower() != '.pdf' or original.is_file():
+        assert record['sha256'] == sha(original)
     if path.name in {'Prisma.pdf', 'paper.docx'}:
         path = root / 'archive/2026-11-27_before_manuscript_update' / path.name
     if path.name == 'Taxonomy_By_Category.xlsx':
-        with ZipFile(root / record['source']) as before, ZipFile(archived_category_path) as after:
+        with ZipFile(original) as before, ZipFile(archived_category_path) as after:
             assert before.namelist() == after.namelist()
             for name in before.namelist():
                 data = after.read(name)
                 if name.endswith('.rels'):
-                    data = data.replace(b'Target="unselected_reports/', b'Target="Research_papers/')
+                    data = data.replace(b'Target="../Agentic_AI_Clinical/Research_papers/retained/', b'Target="Research_papers/')
                     data = data.replace(b'Target="../Agentic_AI_Clinical/Research_papers/', b'Target="Research_papers/')
                 assert before.read(name) == data, name
-    else:
+    elif path.suffix.lower() != '.pdf' or path.is_file():
         assert sha(path) == record['sha256']
 title_file = active / 'Research_papers/paper_title.txt'
 titles = [line.strip().removeprefix('•').strip()
@@ -191,7 +206,7 @@ titles = [line.strip().removeprefix('•').strip()
 assert titles == [row['Published title'] for row in registry]
 assert {p.name for p in active.iterdir() if p.is_dir()} == {'Research_papers', 'paper'}
 
-docs = [root / 'README.md', root / 'archive/README.md', unselected_dir / 'README.md',
+docs = [root / 'README.md', root / 'archive/README.md', root / 'archive/unselected_reports/README.md',
         *root.glob('docs/**/*.md'), *active.rglob('*.md')]
 markdown_links = 0
 for path in docs:
@@ -203,7 +218,7 @@ for path in docs:
         markdown_links += 1
 
 print(json.dumps({'result': 'PASS', 'selected_reports': 40, 'source_library_reports': 85, 'background_reviews': 27,
-                  'archived_unselected_reports': len(unselected),
+                  'retained_outside_comparison': len(unselected),
                   'active_workbook_pdf_hyperlinks': links - link_counts[archived_category_path.name],
                   'historical_workbook_pdf_hyperlinks': link_counts[archived_category_path.name],
                   'source_pdf_hashes_checked': len(sources), 'resolved_pdf_hyperlinks': links,

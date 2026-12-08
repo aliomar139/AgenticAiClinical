@@ -10,6 +10,6 @@ The recorded flow starts at 542 database records and reaches 85 retained reports
 
 The [selected registry](Selected_Reports_40.csv) identifies all forty. [Source_Files.csv](Source_Files.csv) records PDF provenance. A source review must still check duplicate/cohort linkage, study design, risk of bias, and whether an excerpt describes implemented behavior, an evaluation, a limitation, or future work.
 
-The earlier screening report retains the full exclusion and search history. [Archived screening report](../../archive/2026-11-27_before_manuscript_update/Prisma.pdf).
+The earlier screening report remains in the local archive. The record ledger and search strategy linked above retain the screening and search history.
 
-The active PDF folder contains the 40 selected reports. The 45 retained outside the comparison have a dedicated [archive folder](../../archive/unselected_reports/README.md).
+The active PDF folder contains the 40 selected reports. The 45 retained outside the comparison are in the [retained subfolder](../../Agentic_AI_Clinical/Research_papers/retained/).

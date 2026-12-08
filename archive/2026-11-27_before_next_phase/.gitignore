@@ -75,8 +75,9 @@ __pycache__/
 Thumbs.db
 [Dd]esktop.ini
 
-# Track the complete submission package, including PDFs and other binary files.
+# Preserve the historical submission package while keeping its PDFs local.
 # Re-include directories too so broader rules cannot hide their contents.
 !/Agentic_AI_Clinical/
 !/Agentic_AI_Clinical/**/
 !/Agentic_AI_Clinical/**
+*.[pP][dD][fF]

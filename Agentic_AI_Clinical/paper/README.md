@@ -1,9 +1,16 @@
 # Paper and presentation files
 
-- [Two-column manuscript](paper.docx): current 40-report review with nine tables, three figures, and clickable citations and references.
-- [One-column manuscript](paper_one_column.docx): the same content in a single-column layout.
-- [Presentation](../Presentation_Agentic_AI_Clinical.html) opens in a browser. Use the arrow keys or Space to move and F for full screen.
-- [Taxonomy decomposition](../Taxonomy_Decomposition_40_Reports.docx) contains charts and tables for the 40 reports across the 13 dimensions.
-- [SLRs](SLRs/README.md): the 27 collected background systematic reviews.
+| File | Contents |
+| --- | --- |
+| [Paper PDF](latex/paper.pdf) | 12 pages total in IEEE A4 two-column format. The references follow the conclusion in the same flow. |
+| [Editable Word manuscript](paper.docx) | Same text, figures and tables in Word. Pagination follows Word. |
+| [Benchmark supplement](latex/benchmark_supplement.pdf) | Seven detailed tables covering 33 primary reports and the matched headache and frailty arm scores. |
+| [LaTeX sources and build instructions](latex/README.md) | Manuscript and supplement sources, compiled figure assets and evidence inputs. |
+| [PowerPoint](../Presentation_Agentic_AI_Clinical_Final.pptx) and [slide PDF](../Presentation_Agentic_AI_Clinical_Final.pdf) | 24 slides on the clinical problem, both audits, worked benchmarks and the proposed evaluation. The PowerPoint has speaker notes on every slide. |
+| [HTML deck](../Presentation_Agentic_AI_Clinical_Final.html) | Standalone web presentation with keyboard navigation. |
+| [Source summaries](latex/source_summaries.pdf) | Primary and review summaries plus the recorded database search. |
+| [Verification report](Verification_Report.md) | Benchmark provenance, document checks and remaining research limitations. |
 
-The manuscript follows the current four review-based research questions and the selected-report taxonomy. Its charts and build scripts are kept in the [archive](../../archive/2026-11-28_build_assets/README.md). See the [paper draft](../../docs/manuscript/Paper_Draft.md), [research questions](../../docs/manuscript/Research_Questions.md), and [outline](../../docs/manuscript/Outline.md). The earlier 85-report manuscript is also [archived](../../archive/2026-11-27_before_next_phase/Agentic_AI_Clinical/paper/paper.docx).
+[Build instructions](latex/README.md) · [Taxonomy companion](../Taxonomy_Decomposition_40_Reports.docx) · [Collected reviews](SLRs/README.md)
+
+The main audit asks what happened at the decision when evidence was still arriving. The secondary audit asks which mistakes two evaluated arms share. Both counts come from the retained 85-report pool. The taxonomy and benchmark tables give context from the selected 40 reports.

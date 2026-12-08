@@ -1,0 +1,15 @@
+The decision-time audit found an eligible case-specific evaluation in 61 of the 85 retained reports. These comprised 30 of the selected 40 and 31 of the other 45. Twenty-one reports fell outside the audit's scope and three were unresolved. Nineteen of the 61 stated an input timing rule. Fourteen evaluated staged or interactive inputs and five of those scored a clinical action within that evaluation (Fig.~\ref{fig:decision-flow}).
+
+\figurepanel{decision-audit-compact}{Report counts from the retained corpus to a clinical action scored during a staged or interactive evaluation. The bars represent successively narrower sets.}{fig:decision-flow}
+
+Figure~\ref{fig:decision-design} identifies the types of evaluation behind the five action scores. Four came from simulated interactions and one from a real patient interaction. The two reports with information gathering in real encounters examined pre-procedure calls and vestibular history-taking \cite{P16,P41}. In a sensitivity check, treating all three unresolved reports as eligible puts the staged or interactive share between 14 of 64 and 17 of 64, depending on their input designs.
+
+\figurepanel{decision-action-matrix}{Input design and action scoring in the 14 staged or interactive reports. Action scoring must occur within a qualifying evaluation of the given design.}{fig:decision-design}
+
+\subsection{Diagnostic yield across the workup}
+In the history-only SpAgents evaluation, the agent was unsure on 90.09\% of assignments. Its accuracy among definite answers was 83.33\%, while 8.26\% of all assignments received a correct definite diagnosis. After adding inflammatory markers, HLA-B27 and MRI, 85.32\% received a correct definite diagnosis \cite{P31}. Figure~\ref{fig:decision-denom} shows how these denominators separate. The early yield leaves open whether a decision to defer or request a test was clinically appropriate.
+
+\figurepanel{decision-denominators-compact}{Two denominators across four stages of the SpAgents workup. The upper line uses definite answers. The other line uses every assigned case. Markers refers to inflammatory markers. Both series come from Ji et al., Table~5 \cite{P31}.}{fig:decision-denom}
+
+\subsection{Timing of the reference}
+In a retrospective simulation, physicians reviewed cases in which a reasonable admission diagnosis differed from the label established after later workup \cite{P50}. In CARE-AD, the first coded diagnosis anchored the forecast, and clinical diagnoses preceded that date in some reviewed cases \cite{P95}. HemaGuide received the case document a day before the tumor board, whose members were blinded to its recommendation. Of 92 consecutive cases, 64 met inclusion criteria. The agent agreed with the board in 53 of those 64 cases (82.8\%) \cite{P17}. The documented timing makes it possible to read the later board decision as a reference for a recommendation made with earlier inputs.

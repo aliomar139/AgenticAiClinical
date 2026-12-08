@@ -1,0 +1,6 @@
+backbone,single_question,multi_question,single_guideline,multi_guideline,source
+Qwen-30B,0.542,0.563,0.495,0.605,P18 Table 3
+GPT-OSS-20B,0.474,0.469,0.459,0.568,P18 Table 3
+Qwen-14B,0.568,0.530,0.556,0.603,P18 Table 3
+Qwen-8B,0.557,0.376,0.520,0.594,P18 Table 3
+Llama-3.1-8B,0.530,0.408,0.508,0.519,P18 Table 3

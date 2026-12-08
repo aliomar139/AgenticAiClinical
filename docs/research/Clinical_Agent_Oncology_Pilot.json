@@ -1,0 +1,177 @@
+{
+  "source": "https://rcastoragev2.blob.core.windows.net/c6dd6520de5d41a6ad1b2a76630ea2ac/43018_2025_991_MOESM4_ESM.xlsx",
+  "article": "https://doi.org/10.1038/s43018-025-00991-6",
+  "unit": "Expected decision items in simulated cases within the published GPT-4 arm",
+  "join": "Case code in Supplementary Table 1 and forward-filled case code in Supplementary Table 5",
+  "groups": {
+    "one_or_more_omissions": {
+      "cases": 5,
+      "expected_decisions": 26,
+      "strict_passes": 22,
+      "mixed_ratings": 0,
+      "cases_with_every_decision_strict_pass": 3
+    },
+    "no_tabulated_omission": {
+      "cases": 15,
+      "expected_decisions": 83,
+      "strict_passes": 73,
+      "mixed_ratings": 1,
+      "cases_with_every_decision_strict_pass": 7
+    }
+  },
+  "cases": [
+    {
+      "case": "A",
+      "required_tools_unused": [],
+      "expected_decisions": 7,
+      "strict_passes": 7,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "B",
+      "required_tools_unused": [],
+      "expected_decisions": 6,
+      "strict_passes": 6,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "D",
+      "required_tools_unused": [
+        "PubMed"
+      ],
+      "expected_decisions": 7,
+      "strict_passes": 7,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "G",
+      "required_tools_unused": [],
+      "expected_decisions": 7,
+      "strict_passes": 7,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Le",
+      "required_tools_unused": [
+        "OncoKB",
+        "PubMed"
+      ],
+      "expected_decisions": 5,
+      "strict_passes": 5,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Lo",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 4,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "S",
+      "required_tools_unused": [],
+      "expected_decisions": 7,
+      "strict_passes": 6,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "T",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 5,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "W",
+      "required_tools_unused": [],
+      "expected_decisions": 6,
+      "strict_passes": 5,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "X",
+      "required_tools_unused": [],
+      "expected_decisions": 8,
+      "strict_passes": 7,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Z",
+      "required_tools_unused": [],
+      "expected_decisions": 4,
+      "strict_passes": 4,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Ad",
+      "required_tools_unused": [],
+      "expected_decisions": 3,
+      "strict_passes": 2,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "An",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 2,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Ch",
+      "required_tools_unused": [
+        "Calculator"
+      ],
+      "expected_decisions": 5,
+      "strict_passes": 5,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Da",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 5,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "J",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 4,
+      "mixed_ratings": 1
+    },
+    {
+      "case": "Ma",
+      "required_tools_unused": [
+        "Google",
+        "PubMed",
+        "Calculator"
+      ],
+      "expected_decisions": 4,
+      "strict_passes": 2,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Mi",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 5,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "P",
+      "required_tools_unused": [],
+      "expected_decisions": 5,
+      "strict_passes": 4,
+      "mixed_ratings": 0
+    },
+    {
+      "case": "Zh",
+      "required_tools_unused": [
+        "Calculator"
+      ],
+      "expected_decisions": 5,
+      "strict_passes": 3,
+      "mixed_ratings": 0
+    }
+  ]
+}

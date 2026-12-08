@@ -1,0 +1,296 @@
+Writing analysis for the clinical-agent systematic review
+
+Corpus
+
+The main folder contains 24 PDFs and 21 Markdown files. Twenty-three
+PDFs list Hussein Hazimeh as an author. Twenty of those papers have a
+matching Markdown transcription. SocialMatching++, FedGATSage and the
+Lebanese satellite-channel study are PDF-only in this folder. SmartNews
+is single-authored and provides a useful check on habits also visible
+in the coauthored work.
+
+The review folder adds a second copy of the deposited Arabic sentiment
+analysis SLR and an IEEE author version of the same paper. These were
+checked together and counted as one paper. The profile-linking summary
+points to a full paper already in the main folder. The mobile-app survey
+has an abstract only, and the fake-account survey entry has bibliographic
+metadata only. The mobile-app abstract informed the scope analysis.
+The fake-account entry could only be used for identification.
+
+Both Leveraging_Co_authorship_and_Biographica files contain an education
+essay by Gladys Cristina Cardenas Perez. I checked the title and byline
+in both formats and excluded the pair from the writing sample.
+
+How the papers were assessed
+
+I used the PDFs to verify titles, bylines, section order and the original
+wording where a Markdown rendering had added page markers, captions or
+editorial notes. For each relevant full paper I examined the opening,
+the organization of the explanation or method, the treatment of
+comparisons and the closing claims. The two full reviews drove the
+manuscript structure. The other papers checked whether the same choices
+appeared in technical articles, and supplied examples of how to explain
+a figure, comparator or limitation. Because most papers are coauthored,
+the analysis describes recurring choices in the supplied corpus.
+
+A text scan found explicit paper-roadmap language in 16 of 23 PDFs and
+baseline or comparison language in 20 of 23. These are phrase matches
+used to locate passages. They do not measure authorship or the quality
+of the comparisons.
+
+What carries over to the clinical-agent manuscript
+
+The abstract follows the Arabic sentiment-analysis review's order.
+It defines the task, explains what makes the results difficult to
+interpret, gives the review scope and extracted dimensions, states the
+purpose of the comparison, then reports a corpus finding and two
+specific results. The last sentence gives the selection and appraisal
+limits for this review.
+
+The introduction follows the sequence of the two full reviews.
+
+1. Clinical setting and terms. The myeloma task gives a concrete
+   example before the opening defines backbone and evaluation arm.
+   This follows the profile-linking review's move from a practical
+   scenario to the terms needed to describe it (PDF pp. 2–4).
+2. Technical challenge. The two baselines in the same myeloma study
+   show why the comparison depends on the evidence each arm can use.
+   The difference narrows from 4.3 to 1.1 percentage points.
+3. Prior reviews and the open question. Each review is introduced by
+   its scope. Table I provides the comparison, and the paragraph
+   identifies the question our extraction was designed to answer.
+4. Objectives. The introduction moves from classifying reports to
+   comparing test results and then to safety and reproducibility.
+   This follows the ordered objectives after the related-review
+   paragraph in the Arabic sentiment-analysis review (IEEE author
+   version, PDF p. 2).
+5. Roadmap. The final paragraph links the objectives to the methods,
+   taxonomy, comparisons and discussion.
+
+The results keep the same order of explanation at paragraph level.
+For example, the headache reanalysis states the question about the
+prompt, gives the cases and test conditions, defines the arithmetic
+comparison and then interprets the observed difference. The frailty
+reanalysis uses the same logic for accuracy and missing outputs.
+
+1. Define the task and the comparison before making a claim. The
+   profile-linking review begins with the ordinary act of opening
+   accounts on different platforms, then formulates what a match is
+   and illustrates it before classifying the literature. SmartNews and
+   the knowledge-graph embedding paper use the same movement from a
+   concrete input to the technical task. The revised introduction
+   starts with the myeloma task, defines the terms for the comparison
+   and then examines the two baselines.
+
+2. Put the questions, selection rules and extracted fields in the
+   order a reader would reproduce them. The Arabic sentiment-analysis
+   SLR does this in Section 2 of the IEEE author version (PDF pp. 2–3).
+   It distinguishes a paper from a record of one model evaluation.
+   The clinical review now distinguishes a report, the taxonomy unit,
+   from a pair of evaluation arms, the unit of a direct comparison.
+   The question list has a short, linked guide to the analysis.
+
+3. Group the findings by what varies. The Arabic SLR organizes its
+   performance section around the approach, dataset size, feature
+   extraction and other factors (Section 7, starting on PDF p. 10).
+   The profile-linking review separates features, metrics and datasets
+   before discussing performance (PDF pp. 3, 13–14). The revised
+   clinical review keeps clinical purpose, system design and evaluation
+   evidence distinct, then compares published outcomes within five
+   clinical topics. It describes what was held constant for the two
+   reanalyses and keeps F1, imputed accuracy and failed-output counts
+   in their original units.
+
+4. Explain a table through an observed case. The most transferable
+   passages give the reader the setting or denominator before
+   interpreting the result. The revised paper puts the 90 headache
+   cases before the within-prompt F1 contrasts, and the 204 frailty
+   patients before the accuracy and failure comparisons. The clinical
+   safety section distinguishes an event per patient-question pair
+   from an event per call and gives the original source of each rate.
+
+5. Bring the conclusion back to the questions and the tests they need.
+   The Arabic SLR identifies which results depend on the dataset,
+   representation or model. The profile-linking review relates its
+   next research questions to the features and metrics it compared.
+   The satellite-channel paper also returns to its research questions
+   explicitly (PDF p. 19). The clinical discussion now ties the
+   comparator, safety and reproducibility findings to their research
+   questions and proposes shared cases and failure reporting where
+   the current tests leave uncertainty.
+
+Paper-by-paper observations
+
+01  REDUCE
+    The introduction explains duplicate results through a search query.
+    Sections 3–4 describe the pipeline in execution order, then give
+    separate comparisons for baseline, scalability and classifier.
+
+02  TransModE
+    The introduction defines the knowledge-graph triple before posing
+    link prediction. Sections 3–4 separate relation types and the model
+    from the experimental setting, named baselines and results.
+
+03  SmartNews
+    The single-author paper describes what a query returns, traces the
+    steps from sources to classification and then evaluates 500
+    labelled examples (PDF p. 9). Its conclusion names the three
+    events used to check the system.
+
+04  Social Networks Serving Web Feeds
+    The paper first describes the fields a conventional feed contains.
+    The NERVES method follows the order of the data, and Section 4
+    gives the dataset and experiments before the performance measures.
+
+05  Automatic Embedding of Social Network Profile Links
+    A separate motivating example precedes the framework diagram
+    (PDF pp. 2–3). The evaluation connects specific baselines and
+    metrics to the two matching tasks.
+
+06  Reliable User Profile Analytics and Discovery
+    The authors establish that profiles represent the same users
+    before comparing measurements across platforms. Sections 3–4
+    define each measure and the type of evidence it counts.
+
+07  Temporal Sentiment Tracking and Analysis
+    The method distinguishes text and platform signals and spells
+    out how scores are combined before assessing feature choices,
+    dataset scale and time trends in separate parts of Section 6.
+
+08  SAGE
+    The abstract connects an Arabic-language difficulty to a
+    particular mechanism. Section IV separates the test corpus,
+    component analysis and performance across entity types.
+
+09  Natural Language Processing for Arabic Sentiment Analysis SLR
+    The closest model for this revision. Section 2 puts research
+    questions, search and inclusion, the extraction fields and the
+    record unit in sequence. Sections 7–8 interpret comparisons in
+    relation to what was measured and what features changed. The
+    deposit and IEEE author version were checked against each other.
+
+10  CARP
+    The figure organizes the method by what each component produces.
+    The performance section names the implementation context, and
+    the closing discussion specifies the remaining disambiguation
+    problem.
+
+11  Fuzzy SVM Fall Detection
+    The paper makes the clinical problem and the sources of ambiguous
+    signals concrete. The evaluation specifies the metrics before
+    comparing configurations with and without fuzzy membership.
+
+12  CAMAA
+    The method explains information flow from sensors through an
+    agent layer to an application. Sections III–IV separate the
+    architecture from the case study and simulation used to show it.
+
+13  KEMA
+    The paper defines the task, introduces the operation used by the
+    model and illustrates it with an analytical example. The results
+    name the competing models and state the test setting.
+
+14  KEMA++
+    Prior models are grouped by the relation patterns they can
+    represent. Section 4 separates experimental settings, the main
+    results and further analysis.
+
+15  Knowledge Graph-Driven Aspect-Based Sentiment Analysis
+    The methods describe pipeline stages and the experiments specify
+    the shared backbone and the embedding variants. The discussion
+    interprets differences in relation to which representation changed.
+
+16  Incorrectly filed education essay
+    The Markdown and PDF agree that the paper is an education essay
+    by a different author. It provided no style evidence for this task.
+
+17  Lexicon-Based Ranking of Event Entities
+    Section 3 defines what is being ranked. The method assigns a role
+    to each type of input before the experiments and discussion
+    interpret the resulting rankings.
+
+18  Linking User Profiles in Social Networks
+    The closest professor-led review. It moves from a basic scenario to
+    a taxonomy, then to similarities, metrics and datasets. The later
+    comparison and the discussion are organized around the evidence a
+    matcher can use (PDF pp. 3, 13–14, 27).
+
+19  SocialMatching++
+    The PDF introduction explains the problem through account creation
+    and the signals people may share. Sections 4–5 distinguish the
+    evaluated datasets and metrics and name the direction of matching
+    as a limit on the result (PDF pp. 13–14).
+
+20  FedGATSage
+    The methods and results connect the diagram to the evaluation.
+    It separates data settings, configuration variants and computation
+    as distinct reasons for reporting comparisons.
+
+21  SHOLO
+    Two levels of the architecture are introduced in the order they
+    operate. Section III treats the dataset, simulation and level-wise
+    evaluation separately, so the reported result can be traced to a
+    specific setup.
+
+22  Metaverse Technology and Lebanese Satellite Channels
+    The survey defines its question, sample and analysis before
+    presenting subgroup results. The conclusion returns to the
+    questions and distinguishes the study's observations from possible
+    future adoption (PDF pp. 5, 19 onward).
+
+23  SPARKLE
+    Section 3 follows the steps shown in the pipeline figure. Section
+    4 separates entity recognition, network structure and sentiment
+    counts, giving each result its own unit and context.
+
+24  Multi-Feature Expert Seeking
+    The opening defines the output as a ranked list and names a
+    practical use. The evaluation gives a baseline and the same
+    metric before explaining what the added features contribute.
+
+Additional review entries
+
+The mobile-app survey abstract states why the review must limit the
+technologies it covers and names its selection criteria as part of the
+approach. That choice supports the explicit scope and selection limits
+in the clinical review. The profile-linking abstract and the alternate
+Arabic SLR copies corroborate their corresponding full papers.
+
+Manuscript checks
+
+The contribution concerns how published results can be compared.
+Neither reanalysis is a new clinical experiment. The review distinguishes
+observed differences from uncertainty, keeps unmatched cross-paper
+rankings out of the benchmarking, and discloses the reporting-based
+selection and pending appraisal. The two clinical reanalyses use the
+same data and reported outcomes as the previous revision. The final
+language edit removed stock transitions and used original wording
+throughout the revised passages.
+
+Decision-time revision
+
+The Al Katat et al. review informs the order of the abstract: introduce the
+task, explain the evaluation problem, give the corpus and extraction,
+and report selected numerical findings. The introduction follows the
+profile-linking review by starting with a clinical situation and defining
+the comparison before the literature review. The decision-time and
+shared-error results now precede the taxonomy. The comparison tables retain
+the original evaluation units. Each example states the cases or assignments
+before comparing scores.
+
+Claim check
+- Decision-time screening: 85 retained, 61 eligible, 14 staged or interactive,
+  five with action scoring. See the decision-time CSV and first results section.
+- SpAgents: 83.33% conditional accuracy and 8.26% per-assignment yield refer
+  to different denominators. See Ji et al., Table 5 and the workup transcription.
+- Shared errors: 79 eligible, nine linked joint tables and one exact from an
+  error-free arm, with 24 additional ranges. See the shared-error CSV.
+- ADAM: the contrast comes from released experiment 01, on 30 matched
+  samples. The paper states that the agent takes the baseline output as input.
+
+Editorial check
+The abstract and results describe report counts and original case-level
+outcomes. The main novelty claim concerns reporting coverage within the
+retained pool. The method specifies the unit, primary contrast and rule
+for deriving bounds. Worked examples retain their distinct populations.
+Scientific appraisal and independent extraction remain pending.

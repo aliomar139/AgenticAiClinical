@@ -1,0 +1,39 @@
+We classified the outcomes by setting to distinguish technical tests from evaluations of how people use an agent (Table~\ref{tab:setting}). Technical correctness was the sole primary outcome in eight of 15 retrospective reports. In all ten clinical-practice reports, the primary outcomes included workflow, usability or clinical process. Five also measured safety or errors. The two prospective silent studies ran agents without showing their outputs to clinicians during care.
+
+\begin{table*}[!t]
+\centering
+\caption{What studies measured at each stage of evaluation. Each block classifies the same reports and sums to the row's report count. Shaded cells identify the contrasts discussed in the text.}\label{tab:setting}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.28}
+\begin{tabularx}{\linewidth}{@{}Yr*{7}{c}@{}}
+\toprule
+ & & \multicolumn{4}{c}{\textbf{Primary outcome category}} & \multicolumn{3}{c}{\textbf{Safety and oversight}}\\
+\cmidrule(lr){3-6}\cmidrule(l){7-9}
+\rowcolor{pale}\textbf{Setting} & \textbf{Reports} &
+\shortstack{Technical\\correctness} & \shortstack{Human rating\\+ technical} & \shortstack{Workflow\\or usability} &
+\shortstack{Technical +\\clinical process} & \shortstack{Safety/error\\measured} &
+\shortstack{Safeguards\\only} & \shortstack{None\\reported}\\
+\midrule
+Retrospective & 15 & \tablekey{8} & 0 & 0 & 7 & 7 & 5 & 3\\
+Clinician case & 13 & 2 & 6 & 0 & 5 & 7 & 3 & 3\\
+Prospective silent & 2 & 1 & 0 & 0 & 1 & 1 & 0 & 1\\
+\textbf{Clinical practice} & 10 & 0 & 0 & \tablekey{3} & \tablekey{7} & \tablekey{5} & 2 & 3\\
+\midrule
+\textbf{Total} & 40 & 11 & 6 & 3 & 20 & 20 & 10 & 10\\
+\bottomrule
+\end{tabularx}}
+\end{table*}
+
+\subsection{Workflow attribution and model portability}
+To examine workflow attribution, we counted reports with a fixed-model baseline or ablation and checked which also repeated the workflow on another backbone. Fifteen of the 23 reports with a fixed-model baseline or ablation did so. The remaining 17 reports comprised eight with a different or unreported baseline model and nine without a workflow-free baseline. One of those nine swapped the backbone.
+
+The two checks overlapped in 15 reports. Eight reports used a fixed-model comparison without a documented swap. Figure~\ref{fig:coverage} identifies the scope of each group.
+
+\figurewide{comparator-coverage-tree}{How fixed-model comparisons and backbone swaps overlap in the 40 selected reports (D10 against D11). No swap shown groups reports that used one model, used several without swapping them inside the workflow, or gave insufficient detail.}{fig:coverage}
+
+\subsection{Deployment and reproducibility}
+We examined the host, model rationale and configuration together to see which details were available for replication. Twenty-six reports named a host, including 12 local deployments, 11 cloud API deployments, two on mixed infrastructure and one through web chat. Twelve gave both the model rationale and configuration. Eleven of those also named the host, while six reports supplied none of the three fields.
+
+\subsection{What counts as an error}
+The meaning of an error rate depends on the event counted and its denominator. In the retrospective myeloma study, 33 of 469 patient-question pairs had an incorrect answer that could alter a clinical decision \cite{P6}. In the preprocedural voice-assistant study, the unit was a call and the reliability measure included technical problems and failed patient validation \cite{P16}.
+
+In the call study, the abstract assigns 2.6\% to 24 events in Phase II. The study's Table 1 distinguishes 24 reliability issues in 800 calls (3.0\%) from 21 technical errors (2.6\%). The \emph{Benchmark Supplement} uses the reported count and rate for reliability issues.

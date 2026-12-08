@@ -1,36 +1,14 @@
-# Current research questions
+﻿# Research questions
 
-The four review-based questions guide the analysis of 40 selected reports using 13 dimensions. The [source proposal](Research_Questions_Review_Based_Proposal.md) records the systematic review objectives and PDF pages behind this wording.
+The two evaluation audits cover all 85 retained reports. The taxonomy and numerical comparison describe 40 selected reports that had fuller reporting. The review counts reports because some papers may use the same cohorts or benchmarks.
 
-## RQ1. Clinical applications and design
+| Question | Evidence used |
+| --- | --- |
+| **RQ1. Decisions made with incomplete information.** What decisions can published evaluations support, given the patient information available at the time and what the study scored? | Decision target, initial or acquired inputs, timing rule, reference and action scoring in the [decision-time ledger](../research/Clinical_Agent_Decision_Time_Evidence.csv). |
+| **RQ2. Shared errors.** On common inputs with a common endpoint, how often can readers recover shared errors and cases only one arm got right? | Paired counts, bounds, preferences and unresolved outcomes in the [shared-error ledger](../research/Clinical_Agent_Shared_Error_Evidence.csv). |
+| **RQ3. Tasks and comparison design.** How do clinical tasks, model controls and comparator conditions affect the interpretation of results? | D1 to D5, D10 and D11, plus clinical-topic benchmark tables and same-case examples. |
+| **RQ4. Use and reproducibility.** What safety, hosting and configuration evidence supports interpretation or repetition of the evaluated workflow? | D6 to D9, D12 and D13, plus original evidence for workflow consequences. |
 
-How are LLM-based agentic systems designed and applied across clinical tasks and workflows?
+A later outcome can establish whether an earlier prediction was correct. Assessing an immediate action requires a reference for that action. Compare systems on the same unit and scoring rule when counting shared errors. Each audit reports the scope of its selected comparison. The results describe the retained corpus and await independent extraction and formal appraisal.
 
-## RQ2. Performance and safety evidence
-
-What evidence is reported on their performance and safety, and how does this evidence vary by evaluation design and stage of clinical use?
-
-## RQ3. Agent design and backbone comparisons
-
-To what extent do reported comparisons distinguish the contribution of agentic design from the choice of backbone language model?
-
-## RQ4. Deployment and reproducibility
-
-What model-selection and deployment practices are reported, and what gaps remain for reproducible evaluation and clinical integration?
-
-## Analysis mapping
-
-| Question | Main dimensions | Intended answer |
-| --- | --- | --- |
-| RQ1 | D1–D5 | Map clinical tasks, users, inputs, outputs, model roles, grounding, tools and coordination. |
-| RQ2 | D6–D9 | Describe evaluated outcomes and safety evidence by study design and observed stage of clinical use. |
-| RQ3 | D10–D11 and supporting methods and outcomes | Compare baseline and ablation designs. Examine within-report results in light of whether the model is held constant or varied. |
-| RQ4 | D9, D12–D13 and supporting reporting fields | Describe model rationale, configuration, hosting, validation and clinician control, including what the reports leave unspecified. |
-
-## Interpretation rules
-
-A same-model baseline or ablation is a comparison design, not automatic evidence of a positive or isolated agentic benefit. Assess the evaluated contrast, data, outcome and protocol before interpreting any difference. Testing several backbones does not establish consistent performance without the corresponding results.
-
-Not Reported is a reporting status; it does not establish that a capability or safeguard was absent. Hosting and configuration descriptions do not by themselves demonstrate security or successful reproduction. Counts describe the selected reports, rather than prevalence across the field.
-
-The manuscript answers these questions using the current extraction. D3 refinement, source checks and independent coding remain pending. [Manuscript draft](Paper_Draft.md).
+[Manuscript](../../Agentic_AI_Clinical/paper/latex/paper.pdf) · [Source summaries](../../Agentic_AI_Clinical/paper/latex/source_summaries.pdf) · [Original question proposal](Research_Questions_Review_Based_Proposal.md)

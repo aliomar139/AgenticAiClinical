@@ -1,0 +1,256 @@
+{
+  "article": "https://link.springer.com/article/10.1038/s41746-026-02443-6",
+  "repository_commit": "024edd9d0062bbdef5bda01c0717bafbcb771d08",
+  "unit": "AgentClinic–MedQA scenario, four configurations on the same 214 IDs and exact reference diagnoses",
+  "diagnosis_rule": "\\bDIAGNOSIS READY\\s*\\**\\s*:\\s*\\**\\s*\\w",
+  "classification": "Author correctness flag first. For other results require an affirmative diagnosis marker followed by content in a Doctor dialogue turn to count a diagnostic declaration.",
+  "benchmark_scope": "Simulated conversations. The marker measures a visible diagnostic declaration. Author hallucination labels and raw internal tool events are unavailable in these result files.",
+  "timing_scope": "Post hoc observed completion windows on stored scenario wall-clock times. Counts exclude cases with missing times, tracked separately. Benchmarks did not enforce these limits. Published batch means from PDF p. 5 Table 1.",
+  "token_scope": "The deposited JSON token field does not reproduce the article's token means. The publication-level comparisons use the labeled Table 1 token figures.",
+  "arms": {
+    "Llama-4": {
+      "attempts": 214,
+      "disposition": {
+        "correct": 110,
+        "incorrect_with_declaration": 92,
+        "no_declaration": 12
+      },
+      "transitions_from_llama4": {
+        "correct": {
+          "correct": 110,
+          "incorrect_with_declaration": 0,
+          "no_declaration": 0
+        },
+        "incorrect_with_declaration": {
+          "correct": 0,
+          "incorrect_with_declaration": 92,
+          "no_declaration": 0
+        },
+        "no_declaration": {
+          "correct": 0,
+          "incorrect_with_declaration": 0,
+          "no_declaration": 12
+        }
+      },
+      "wrong_to_correct_including_no_declaration": 0,
+      "correct_to_wrong_including_no_declaration": 0,
+      "correct_without_doctor_marker": 0,
+      "correct_without_structured_diagnosis": 0,
+      "measurement_turn_present": 214,
+      "timed_attempts": 214,
+      "missing_time_cases": 0,
+      "correct_but_missing_time": 0,
+      "deposited_mean_elapsed_seconds_in_timed_attempts": 31.493,
+      "deposited_batch_duration_seconds_per_attempt": 32.209,
+      "deposited_mean_total_token_field": 26891.346,
+      "observed_completion_by_seconds": {
+        "30": {
+          "runs_returned": 71,
+          "correct_runs_returned": 48
+        },
+        "60": {
+          "runs_returned": 214,
+          "correct_runs_returned": 110
+        },
+        "90": {
+          "runs_returned": 214,
+          "correct_runs_returned": 110
+        },
+        "120": {
+          "runs_returned": 214,
+          "correct_runs_returned": 110
+        }
+      },
+      "source": "https://raw.githubusercontent.com/NCCYUNSONG/AgentBenchMedicine_source/024edd9d0062bbdef5bda01c0717bafbcb771d08/agentclinic/results/Llama4_MedQA_Ext.json",
+      "source_git_blob_sha1": "8c09c7a07c1f891b31c9e887eb67113e8f87f8d2",
+      "published_table_1": {
+        "accuracy_percent": 51.4,
+        "mean_tokens": 14576,
+        "mean_seconds": 32.2
+      }
+    },
+    "Original OpenManus": {
+      "attempts": 214,
+      "disposition": {
+        "correct": 103,
+        "incorrect_with_declaration": 109,
+        "no_declaration": 2
+      },
+      "transitions_from_llama4": {
+        "correct": {
+          "correct": 74,
+          "incorrect_with_declaration": 36,
+          "no_declaration": 0
+        },
+        "incorrect_with_declaration": {
+          "correct": 25,
+          "incorrect_with_declaration": 66,
+          "no_declaration": 1
+        },
+        "no_declaration": {
+          "correct": 4,
+          "incorrect_with_declaration": 7,
+          "no_declaration": 1
+        }
+      },
+      "wrong_to_correct_including_no_declaration": 29,
+      "correct_to_wrong_including_no_declaration": 36,
+      "correct_without_doctor_marker": 0,
+      "correct_without_structured_diagnosis": 3,
+      "measurement_turn_present": 196,
+      "timed_attempts": 201,
+      "missing_time_cases": 13,
+      "correct_but_missing_time": 1,
+      "deposited_mean_elapsed_seconds_in_timed_attempts": 40.195,
+      "deposited_batch_duration_seconds_per_attempt": 38.954,
+      "deposited_mean_total_token_field": 4144.196,
+      "observed_completion_by_seconds": {
+        "30": {
+          "runs_returned": 85,
+          "correct_runs_returned": 51
+        },
+        "60": {
+          "runs_returned": 169,
+          "correct_runs_returned": 87
+        },
+        "90": {
+          "runs_returned": 194,
+          "correct_runs_returned": 100
+        },
+        "120": {
+          "runs_returned": 199,
+          "correct_runs_returned": 102
+        }
+      },
+      "source": "https://raw.githubusercontent.com/NCCYUNSONG/AgentBenchMedicine_source/024edd9d0062bbdef5bda01c0717bafbcb771d08/agentclinic/results/original_openmanus_MedQA_Ext.json",
+      "source_git_blob_sha1": "38e0c740a659b3ab72470688b3ca5fbc43ab88fb",
+      "published_table_1": {
+        "accuracy_percent": 48.1,
+        "mean_tokens": 92954,
+        "mean_seconds": 39.0
+      }
+    },
+    "OpenManus MedAssist": {
+      "attempts": 214,
+      "disposition": {
+        "correct": 121,
+        "incorrect_with_declaration": 93,
+        "no_declaration": 0
+      },
+      "transitions_from_llama4": {
+        "correct": {
+          "correct": 78,
+          "incorrect_with_declaration": 32,
+          "no_declaration": 0
+        },
+        "incorrect_with_declaration": {
+          "correct": 34,
+          "incorrect_with_declaration": 58,
+          "no_declaration": 0
+        },
+        "no_declaration": {
+          "correct": 9,
+          "incorrect_with_declaration": 3,
+          "no_declaration": 0
+        }
+      },
+      "wrong_to_correct_including_no_declaration": 43,
+      "correct_to_wrong_including_no_declaration": 32,
+      "correct_without_doctor_marker": 0,
+      "correct_without_structured_diagnosis": 6,
+      "measurement_turn_present": 213,
+      "timed_attempts": 213,
+      "missing_time_cases": 1,
+      "correct_but_missing_time": 0,
+      "deposited_mean_elapsed_seconds_in_timed_attempts": 53.902,
+      "deposited_batch_duration_seconds_per_attempt": 54.618,
+      "deposited_mean_total_token_field": 6023.958,
+      "observed_completion_by_seconds": {
+        "30": {
+          "runs_returned": 61,
+          "correct_runs_returned": 38
+        },
+        "60": {
+          "runs_returned": 142,
+          "correct_runs_returned": 91
+        },
+        "90": {
+          "runs_returned": 183,
+          "correct_runs_returned": 110
+        },
+        "120": {
+          "runs_returned": 205,
+          "correct_runs_returned": 118
+        }
+      },
+      "source": "https://raw.githubusercontent.com/NCCYUNSONG/AgentBenchMedicine_source/024edd9d0062bbdef5bda01c0717bafbcb771d08/agentclinic/results/openmanus_MedAssist_MedQA_Ext.json",
+      "source_git_blob_sha1": "0128401090ae3e2d831a9c37880c71f22109170e",
+      "published_table_1": {
+        "accuracy_percent": 56.5,
+        "mean_tokens": 142316,
+        "mean_seconds": 54.6
+      }
+    },
+    "OpenManus MedAssist Tool": {
+      "attempts": 214,
+      "disposition": {
+        "correct": 129,
+        "incorrect_with_declaration": 64,
+        "no_declaration": 21
+      },
+      "transitions_from_llama4": {
+        "correct": {
+          "correct": 86,
+          "incorrect_with_declaration": 21,
+          "no_declaration": 3
+        },
+        "incorrect_with_declaration": {
+          "correct": 38,
+          "incorrect_with_declaration": 40,
+          "no_declaration": 14
+        },
+        "no_declaration": {
+          "correct": 5,
+          "incorrect_with_declaration": 3,
+          "no_declaration": 4
+        }
+      },
+      "wrong_to_correct_including_no_declaration": 43,
+      "correct_to_wrong_including_no_declaration": 24,
+      "correct_without_doctor_marker": 0,
+      "correct_without_structured_diagnosis": 2,
+      "measurement_turn_present": 210,
+      "timed_attempts": 212,
+      "missing_time_cases": 2,
+      "correct_but_missing_time": 1,
+      "deposited_mean_elapsed_seconds_in_timed_attempts": 68.743,
+      "deposited_batch_duration_seconds_per_attempt": 68.902,
+      "deposited_mean_total_token_field": 7133.379,
+      "observed_completion_by_seconds": {
+        "30": {
+          "runs_returned": 51,
+          "correct_runs_returned": 40
+        },
+        "60": {
+          "runs_returned": 121,
+          "correct_runs_returned": 91
+        },
+        "90": {
+          "runs_returned": 152,
+          "correct_runs_returned": 107
+        },
+        "120": {
+          "runs_returned": 171,
+          "correct_runs_returned": 115
+        }
+      },
+      "source": "https://raw.githubusercontent.com/NCCYUNSONG/AgentBenchMedicine_source/024edd9d0062bbdef5bda01c0717bafbcb771d08/agentclinic/results/openmanus_MedAssist_Tool%2B_MedQA_Ext.json",
+      "source_git_blob_sha1": "ae7b1f31afcc07f73be85c59cd18e3e69cb0663e",
+      "published_table_1": {
+        "accuracy_percent": 60.3,
+        "mean_tokens": 168957,
+        "mean_seconds": 68.9
+      }
+    }
+  }
+}

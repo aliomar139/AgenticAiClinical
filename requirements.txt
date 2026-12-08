@@ -5,3 +5,5 @@ matplotlib
 numpy
 reportlab
 Pillow
+python-docx
+python-pptx

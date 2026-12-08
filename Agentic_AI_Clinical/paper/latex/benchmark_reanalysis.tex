@@ -1,0 +1,20 @@
+\subsection{Headache red flags}
+We first examined whether the prompt changes the observed gain from a multi-agent workflow. Wu et al. evaluated single-LLM and multi-agent workflows on the same 90 headache cases \cite{P18}. Each of the five backbones used a question-only prompt and a prompt grounded in clinical guidelines. For each model and prompt condition, we subtracted the single-LLM macro F1 from the multi-agent macro F1. The cases, reference labels and scoring were fixed within each comparison. The workflow change includes the specialist roles and the prompts those roles receive.
+
+Figure~\ref{fig:factorial} shows the differences by prompt. All five backbones gained F1 with guideline prompts. With question-only prompts, only Qwen-30B gained F1. On Qwen-8B, the difference changed from a loss of 0.181 to a gain of 0.074, a change of 0.255 F1. These are differences between aggregate scores. Paired uncertainty estimates would require the two outputs for each case. Table~VI in the \emph{Benchmark Supplement} gives the arm scores.
+
+\figurewide{headache-bars}{Change in macro F1 after switching to the multi-agent workflow. Bars left of zero indicate lower F1. Each bar uses the same cases, backbone and prompt condition as its single-LLM baseline.}{fig:factorial}
+
+\subsection{Preoperative frailty}
+We next examined whether a workflow changes how often a system returns a usable output. The frailty study evaluated both workflows on the same 204 preoperative patients \cite{P21}. The authors estimated classification accuracy using bootstrap and multiple imputation for missing Risk Analysis Index scores and adjusted the accuracy tests across backbones. We calculated the accuracy difference within each backbone and counted missing scores separately. Table~VII in the \emph{Benchmark Supplement} gives the arm scores.
+
+Observed accuracy was higher with the agent on five backbones. The adjusted $p$ was below 0.05 for four comparisons. For Llama 3.1 8B, the accuracy increase was nine percentage points and failures fell from 41 to one. For Mistral-Small 3.1 24B, both arms returned all 204 scores and accuracy rose by 25 points. Qwen2.5 72B had a two-point decrease with an adjusted $p$ of 0.18. Figure~\ref{fig:frailty-pairs} shows these two outcomes on separate scales.
+
+\figurewide{frailty-pairs}{Paired arm scores by backbone in the frailty benchmark. Each pair uses the same 204 patients. Accuracy estimates use imputation and the missing-output panel gives observed counts. We retain the source table's Llama 3.3 72B label. Its Methods section lists 70B \cite{P21}.}{fig:frailty-pairs}
+
+\subsection{Response time and token use in simulated diagnosis}
+Liu et al. report accuracy, response time and token use for diagnostic configurations on AgentClinic--MedQA \cite{P79}. We linked four released configurations by the same 214 scenario identifiers and checked that the reference diagnoses matched. The tool-enabled OpenManus configuration got 129 cases right, compared with 110 for Llama-4. It corrected 43 of Llama-4's errors and missed 24 cases that Llama-4 solved. The authors did not find a statistically significant overall accuracy gain over Llama-4 on MedQA.
+
+\figurepanel{medqa-resources-compact}{Diagnostic accuracy, mean elapsed time and mean token use in four configurations evaluated on the same 214 AgentClinic--MedQA scenarios. All plotted values come from Liu et al., Table~1 \cite{P79}.}{fig:medqa-resources}
+
+Figure~\ref{fig:medqa-resources} shows the resource difference behind the 8.9-percentage-point accuracy difference. Mean response time went from 32.2 to 68.9 seconds and mean token use from 14,576 to 168,957. Using those published means and the observed correct counts gives about 9.9 times as many tokens per correct diagnosis for the tool-enabled configuration. The released run files use a token field that does not reproduce the published means. We therefore use the released runs for paired outcomes and Table~1 for the resource comparison. The benchmark measured simulated interviews under the authors' execution conditions, which leaves clinical deadlines and local deployment costs open.

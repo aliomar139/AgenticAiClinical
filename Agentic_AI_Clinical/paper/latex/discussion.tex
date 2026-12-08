@@ -1,0 +1,50 @@
+Table~\ref{tab:gaps} summarizes the evidence gaps and the changes to study design or reporting that would address them.
+
+\begin{table*}[!b]
+\centering
+\caption{Gaps in the evidence and ways to address them. Counts refer to reports. The first two rows use the audits of the full retained pool.}\label{tab:gaps}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}P{34mm}YY@{}}
+\toprule
+\rowcolor{pale}\textbf{Research gap} & \textbf{What the review found} & \textbf{What would address it}\\
+\midrule
+\textbf{Point of decision} & \textbf{5/61} eligible reports scored a clinical action in a staged or interactive evaluation. & Specify which evidence was available at the intended decision. Score the next action and final diagnosis separately when both are relevant.\\
+\textbf{Shared errors} & \textbf{10/79} shared-input comparisons yielded a complete joint result for the selected contrast, and 24 permitted ranges. & Keep per-case correctness or give the four paired counts. Report which units scored and how failures and deferrals were handled.\\
+\textbf{Workflow effects} & \textbf{17/40} lacked a qualifying fixed-model comparison. & Hold the backbone, cases and scoring fixed. Test retrieval, routing or verification separately and specify each arm's sources.\\
+\textbf{Transfer between models} & \textbf{16/40} ran the same workflow on multiple LLMs. & Repeat each workflow variant on each model and report how the paired differences vary by model.\\
+\textbf{Stage of evaluation} & \textbf{28/40} were retrospective or clinician-case evaluations. Two ran prospectively in silent mode. & Use concurrent controls and record who saw the outputs, what decisions changed and which outcomes followed.\\
+\textbf{Safety and oversight} & \textbf{5/10} reports in clinical practice measured safety or errors. & Count errors and grade severity. Record clinician detection, correction and escalation when the output enters care \cite{decide}.\\
+\textbf{Shared benchmarks} & \textbf{5} topics met the size threshold. None had comparable tests for cross-paper rankings. & Share fixed cases, specify allowable inputs and define scoring. Report paired uncertainty and subgroup estimates where the data support them.\\
+\textbf{Deployment and settings} & \textbf{14/40} gave no host. Thirteen gave neither model rationale nor settings, and six omitted all three details. & Record the host, model and tool versions, prompts, settings, data paths and timeouts for each arm.\\
+\textbf{Replication and access} & \textbf{24/40} used restricted institutional data. & Publish cohort criteria and access procedures, provide a runnable scoring protocol, and test at another site where feasible.\\
+\bottomrule
+\end{tabularx}}
+\end{table*}
+
+\subsection{What the evaluation supports at the point of care}
+Fourteen of the 61 decision-evaluation reports tested staged or interactive patient information. Five also assessed a clinical action within the same evaluation. The distinction matters when an agent is intended to help before a workup is complete. For example, performance on a supplied imaging study can support claims about interpretation after imaging. Evidence about ordering or deferring imaging requires evaluation of that decision at the earlier point. The SpAgents results show how counts of definite answers can change as evidence accumulates \cite{P31}. The time-point mismatches described by Zhang et al. also show why agreement with a later diagnosis may answer a different question from the appropriateness of an admission assessment \cite{P50}.
+
+A useful evaluation states what the clinician or agent could obtain at the intended decision, whether any additional evidence required a request, and which outcomes were judged. If the evaluation uses the same patients at more than one stage, report the outcome at each stage and retain the full denominator, including deferrals. For an early assessment, separately measure whether requests for information, escalations or decisions to defer were appropriate. These results complement process-aware benchmark guidance \cite{benchmarkPerspective} by showing how often the corresponding evidence was identifiable in the retained clinical-agent reports.
+
+\subsection{Shared outcomes on fixed inputs}
+For RQ2, the 10 exact contrasts and 24 compatible ranges show what readers can establish about comparative errors from the retained evidence. The range for delirium sets an upper limit on the number of agent errors CatBoost could have handled correctly on those cases. The headache and ADAM tables additionally identify whether the two outputs agree when they fail \cite{P12,P18,P90}. To evaluate a clinical checking policy, one would need to observe how a reviewer resolves discordant outputs and which changes reach care.
+
+\subsection{Clinical purpose and reported output}
+The taxonomy supports RQ3 by describing what each system was built to do, what information it received and what it produced. In the selected reports, assigning the most frequent D3 output to every report in its D1 task group reproduces 39 of 40 output codes. The output dimension adds little independent variation to these counts. A primary code can also conceal secondary tasks or outputs.
+
+\subsection{Scope of the workflow comparisons}
+For RQ3, 15 reports included both a fixed-model comparison and a backbone swap (Fig.~\ref{fig:coverage}). The two codes can both apply where the baseline ran on one model. To estimate how a workflow difference varies across models, the same contrast must be repeated on each backbone within the task.
+
+\subsection{Safety evidence in clinical practice}
+For RQ4, the stage of evaluation determines which consequences a study can observe. A silent study can measure disagreement with a reference. A study in practice can also record whether a clinician detected the error or acted on the output. Of the ten clinical-practice reports, five measured safety or errors, two described safeguards alone, and three reported neither (Table~\ref{tab:setting}).
+
+\subsection{Reporting and future evaluations}
+RQ4 concerns the information another team needs to repeat an evaluation. Reporting model versions, sources and failed outputs helps document an existing test. Other gaps require a change in design. Studies can use shared cases and scoring for cross-paper comparisons or concurrent controls to examine clinical use (Table~\ref{tab:gaps}).
+
+\subsection{Strengths and limitations of this review}
+Xu et al. classify inputs, capabilities and clinical applications \cite{R17}. Yao and Yu relate multi-agent handoffs to safety and clinical operations \cite{R18}. In our extraction, the same fields cover single agents and teams. They connect each reported score to the arms tested, the stage of use and, when specified, the host of the evaluated system. The companion records the source page or table for each result.
+
+The search covered two databases and English-language reports. We could not retrieve some reports and had unresolved cases at administrative closure. The eligibility change and selection of more fully described reports can affect the observed frequencies. The two post hoc audits depend on what the papers report. Their counts describe the retained corpus and the selected comparisons. Divergent outcomes, repeated case banks and variations in the comparisons limit synthesis across studies. Cohort linkage, independent extraction and risk-of-bias assessment remain pending. The comparisons in Table~\ref{tab:prior} apply to the background sources we examined.
+
+\subsection{Conclusion}
+Five of the 14 staged or interactive evaluations scored a clinical action while the information changed. Of 79 reports with shared inputs and a common endpoint, 10 supported exact paired outcomes for the selected contrast and 24 supported ranges. Together, the audits identify what is missing from evaluations intended to guide an incomplete workup or justify a second opinion. Such studies should document the information and tools available at each decision, score the immediate action as well as the final diagnosis where appropriate, and report paired outcomes for every assigned case, including deferrals and failures to return an answer.

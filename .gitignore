@@ -12,13 +12,18 @@
 *.[bB][zZ]2
 *.[xX][zZ]
 !/Agentic_AI_Clinical/Research_papers/*.pdf
+!/Agentic_AI_Clinical/Research_papers/retained/*.pdf
 !/Agentic_AI_Clinical/paper/SLRs/*.pdf
+!/Agentic_AI_Clinical/paper/latex/*.pdf
+!/Agentic_AI_Clinical/paper/latex/figures/*.pdf
 !/Agentic_AI_Clinical/Prisma.pdf
-!/archive/unselected_reports/*.pdf
-!/archive/2026-11-27_before_manuscript_update/Prisma.pdf
+!/Agentic_AI_Clinical/Presentation_Agentic_AI_Clinical_Final.pdf
 
 # Frozen local checkpoints and historical scratch material.
 /archive/local_snapshots/
+/archive/2026-12-02_before_ieee_reflow/
+/professor_papers/
+/professor_systematic_reviews/
 /archive/2026-11-27_before_next_phase/tmp/
 /archive/2026-11-27_before_next_phase/outputs/
 /archive/2026-11-27_before_next_phase/paper-notes/

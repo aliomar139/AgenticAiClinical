@@ -1,4 +1,8 @@
-Proposed claim,Current evidence,Status,Required before paper
+﻿Proposed claim,Current evidence,Status,Required before paper
+61 of 85 reports evaluated a clinical decision; 14 of 61 had staged or interactive inputs and five of 14 also scored a clinical action,Clinical_Agent_Decision_Time_Evidence.csv; unique report IDs and same-evaluation action rule,Verified report counts,Independent coding and formal appraisal
+History-only SpAgents yielded 83.33% accuracy among definite answers and 8.26% correct definite answers per assignment,Ji et al. Table 5; decision_time_spagents.csv,Verified original denominators,Keep appropriateness of deferral separate
+79 reports had shared-input scored comparisons; 10 selected contrasts were exact and 24 permitted ranges,Clinical_Agent_Shared_Error_Evidence.csv; nine linked joint results plus one zero-error margin,Verified report counts,Keep comparison selection and source caveats visible
+The published comparisons establish the benefit of deploying a second checker,The audits evaluate outputs against a reference; they do not observe which answer is adopted in care,Unsupported,"Observe the checking rule, acceptance and clinical consequences"
 The comparative corpus contains forty reports,Submitted Registry and Selected_Reports_40.csv,Supported as report count,Verify cohort and independent-study linkage
 The taxonomy has thirteen dimensions: nine from the background reviews (D1-D9) and four added (D10-D13),Project_Scope.json; New_Dimensions.md; both workbooks,Agreed project scope,Freeze codebook version before results; second-reader check of D10-D13
 D3 requires clearer separation from clinical purpose,D1_D3_Cross_Tab.csv and taxonomy_audit.json plus source pilot,Supported as descriptive coding concern,Complete revised-field pilot and full source verification

@@ -1,27 +1,16 @@
-# Agentic AI in clinical care
+﻿# Clinical agentic AI review
 
-The working files are in **[Agentic_AI_Clinical](Agentic_AI_Clinical/README.md)**, arranged around the requested SLR structure:
+The paper asks what a clinical agent can be evaluated to do at the time of a decision, given the patient information available then. The second audit asks which errors an agent and an alternative share when evaluated on the same inputs.
 
-```text
-Agentic_AI_Clinical/
-  Research_papers/             The 40 selected PDFs and paper_title.txt
-  Full_taxonomy.xlsx           Accepted 40-report full extraction
-  Full_taxonomy_Form.xlsx      Accepted 40-report Yes/No form
-  Taxonomy_By_Category.xlsx    The 40 selected reports, sheets by dimension
-  Prisma.pdf                  Screening and selection of 40 reports
-  Presentation_...html       Self-contained 20-slide presentation
-  Taxonomy_Decomposition...  Supplementary taxonomy document
-  paper/
-    SLRs/                     Collected review PDFs
-    paper.docx                 Current two-column manuscript
-    paper_one_column.docx      Same manuscript in one-column layout
-archive/                      Unselected reports, previous versions and local snapshots
-docs/                         Plans, audits, scope notes, and paper outline
-tools/                        Local checks and extraction-audit scripts
-```
+| Deliverable | Use |
+| --- | --- |
+| [PowerPoint with notes](Agentic_AI_Clinical/Presentation_Agentic_AI_Clinical_Final.pptx), [slide PDF](Agentic_AI_Clinical/Presentation_Agentic_AI_Clinical_Final.pdf), and [HTML presentation](Agentic_AI_Clinical/Presentation_Agentic_AI_Clinical_Final.html) | Present the two audits, benchmark comparisons, and proposed evaluation. |
+| [Paper PDF](Agentic_AI_Clinical/paper/latex/paper.pdf), [Word manuscript](Agentic_AI_Clinical/paper/paper.docx), and [LaTeX sources](Agentic_AI_Clinical/paper/latex/README.md) | Read, edit, or reproduce the manuscript. |
+| [Benchmark supplement](Agentic_AI_Clinical/paper/latex/benchmark_supplement.pdf) | Full comparison tables accompanying the paper. |
+| [Verification report](Agentic_AI_Clinical/paper/Verification_Report.md) | Check what changed, how the results were verified, and what remains pending. |
+| [Source summaries](Agentic_AI_Clinical/paper/latex/source_summaries.pdf) and [taxonomy companion](Agentic_AI_Clinical/Taxonomy_Decomposition_40_Reports.docx) | Consult the 40 primary report summaries, the review summaries, the search record and the 13-dimension taxonomy. |
+| [Decision-time evidence](docs/research/Clinical_Agent_Decision_Time_Evidence.csv) and [shared-error evidence](docs/research/Clinical_Agent_Shared_Error_Evidence.csv) | Trace each headline count back to the source comparison. |
 
-The full taxonomy, coded form, category workbook and active PDF library cover the 40 selected reports. The archive holds the earlier 85-report category workbook and the 45 PDFs outside the comparison. The flow diagram records the selection, and the Word draft uses the current review-based questions. [Selected report registry](docs/research/Selected_Reports_40.csv) · [Archive](archive/README.md).
+Of 61 retained reports with a clinical decision evaluation, 14 used staged or interactive patient information and five scored a clinical action in that evaluation. Among 79 reports with a shared-input scored contrast, 10 gave an exact paired result and 24 permitted a range for the selected contrast.
 
-The taxonomy has **13 dimensions**. The four added dimensions cover agentic gain attribution, backbone model comparison, hosting, and model choice and configuration. The manuscript has nine tables and three figures. Its in-text citations link to the references, and DOI/URL entries open the cited sources. The presentation and taxonomy document are in `Agentic_AI_Clinical/`. Their build scripts and standalone chart PNGs are preserved in the [build-assets archive](archive/2026-11-28_build_assets/README.md). [Current research questions](docs/manuscript/Research_Questions.md) · [Taxonomy additions](docs/research/New_Dimensions.md) · [Word manuscript](Agentic_AI_Clinical/paper/paper.docx) · [Presentation](Agentic_AI_Clinical/Presentation_Agentic_AI_Clinical.html) · [PRISMA](Agentic_AI_Clinical/Prisma.pdf).
-
-[Documents](docs/README.md) and [archive](archive/README.md) stay outside the working project folder. Run `python tools/check_project.py` from this repository root to check files and links. Dependencies are in [requirements.txt](requirements.txt).
+The accepted workbooks describe the selected forty. The audits use the full set of 85 retained reports. [Working files](Agentic_AI_Clinical/README.md) · [Supporting documents](docs/README.md) · [Archive](archive/README.md).

@@ -1,0 +1,5 @@
+configuration,accuracy_percent,mean_seconds,mean_tokens,correct_out_of_214,gained_vs_llama4,lost_vs_llama4
+Llama-4,51.4,32.2,14576,110,0,0
+Original OpenManus,48.1,39.0,92954,103,29,36
+OpenManus MedAssist,56.5,54.6,142316,121,43,32
+OpenManus MedAssist Tool,60.3,68.9,168957,129,43,24

@@ -1,0 +1,41 @@
+﻿Report ID,Principal model family category,Models sheet entry,Assignment note
+P6,gpt-oss,gpt-oss-120b primary; five local open-weight backbones,The extraction names gpt-oss-120b as the primary backbone.
+P7,GPT (excluding gpt-oss),Codex GPT-5.5 workflow; DeepSeek-V4-Flash-Vision-Exp direct-API robustness conditions,GPT-5.5 ran the Codex workflow. DeepSeek served in separate direct-API robustness conditions.
+P8,Qwen / Tongyi Qianwen,"Qwen3-30B-A3B extraction; Qwen3-235B-A22B reasoning; GPT-4o, DeepSeek-V3.2-Exp, Doubao comparators",Both workflow stages used Qwen. The other families were comparators.
+P9,Multiple model families,"DeepSeek-R1, GPT-3.5, GPT-4o and other backbone comparisons; multilayer conditional assessment","The paper runs AAD-Agent with DeepSeek, GPT and Claude without one lead backbone. PDF pp. 4–7."
+P10,DeepSeek,41 specialist transformers plus DeepSeek-flash agents; monolithic transformer and single-LLM baselines,Assignment follows the principal workflow described in the Models sheet.
+P11,Multiple model families,DeepSeek-V3 and GPT-5; factorial MDT and population-level in-context learning; ML baselines,DeepSeek and GPT were both used in the principal factorial workflow comparison.
+P12,DeepSeek,DeepSeek-R1-0528 plus CatBoost and RAG; Qwen3.5-35B-A3B sensitivity analysis,Assignment follows the principal workflow described in the Models sheet.
+P13,Qwen / Tongyi Qianwen,"Swin visual encoder, Q-Former-style alignment, Qwen3-0.6B with LoRA; draft-verifier-refiner prompts",Assignment follows the principal workflow described in the Models sheet.
+P14,GPT (excluding gpt-oss),GPT-4o-2024-11-20 routing and reasoning; DeepSeek-V4-Flash and Qwen3-235B-A22B sensitivity cores,GPT-4o was the core of the main workflow. Other cores were sensitivity analyses.
+P15,DeepSeek,"Baichuan, Qwen, DeepSeek and GPT families; DeepSeek-R1 selected for prospective physician arm",DeepSeek-R1 was selected for the prospective physician arm.
+P16,Main family not identified,Sofiya customized LLM; base model and version Not Reported,Assignment follows the principal workflow described in the Models sheet.
+P17,gpt-oss,"gpt-oss-120b, gpt-oss-20b, qwen3-next-80b, qwen3-32b, gpt-5-mini, gpt-5-nano","gpt-oss-120b ran the final full HemaGuide configuration. PDF pp. 4, 7."
+P18,Multiple model families,"Qwen 8B/14B/30B, GPT-OSS-20B, Llama-3.1-8B; LangGraph orchestrator and seven red-flag specialists","Qwen, gpt-oss and Llama were tested in the orchestrated workflow. PDF pp. 1, 6."
+P20,Gemini,AMIE using Gemini 1.5 Flash; dialogue and management reasoning agents with long-context guidelines,Assignment follows the principal workflow described in the Models sheet.
+P21,Multiple model families,Open-weight models including Llama-3.1-8B and Qwen2.5-7B/72B; section-specific RAI extraction and aggregation,"Llama, Qwen and Mistral were evaluated in the agent setup. PDF pp. 2, 5."
+P22,Main family not identified,"Neuro-symbolic LangGraph system: underlying LLM Not Reported; Claude 4.5 Sonnet, ChatGPT 5.2, Gemini 2.0 Flash comparators",Named models are external comparators. The main system's LLM was unidentified.
+P23,Main family not identified,DR. INFO v1.0; underlying LLM Not Reported; companion HealthBench claims kept separate,Assignment follows the principal workflow described in the Models sheet.
+P24,Multiple model families,GPT-5.0 plus Gemini 2.0 Flash cross-verification; GPT-4o and Gemini standalone comparators,GPT-5.0 and Gemini 2.0 Flash held different roles in the principal workflow.
+P25,Gemini,Gemini 2.5 Pro; iterative draft-building and verification on secure institutional infrastructure,Assignment follows the principal workflow described in the Models sheet.
+P26,Main family not identified,"OncoAgents underlying LLM Not Reported; OncoGraph, OncoRecommend; GPT-4 and GPT-4o baselines",GPT-4 and GPT-4o were baselines. The model behind OncoAgents was unidentified.
+P29,Qwen / Tongyi Qianwen,Qwen3-8B-based reporting model with template fine-tuning and preference optimization; agents create development data,"Qwen3-8B was the basis for the principal reporting model in the agent-assisted approach. PDF pp. 4, 6."
+P30,Main family not identified,MAI-DxO agent system with underlying LLM Not Reported; ChatGPT-4 comparator,ChatGPT-4 was a comparator. The model behind MAI-DxO was unidentified.
+P31,DeepSeek,DeepSeek-Chat planner/data/tools; DeepSeek-Reasoner DoctorAgent; imaging models,Assignment follows the principal workflow described in the Models sheet.
+P33,DeepSeek,"DeepSeek V3/R1; diagnostic, treatment, safety, monitoring and coordinator roles; prompt/weight/retrieval updates",Assignment follows the principal workflow described in the Models sheet.
+P35,Mistral,Mistral-123B; image classifier and RAG; GPT-4 and eye-care professional comparisons,Assignment follows the principal workflow described in the Models sheet.
+P36,Qwen / Tongyi Qianwen,Qwen2 instruct 1.5B/7B/72B with retrieval and search; medical/general model comparisons,Assignment follows the principal workflow described in the Models sheet.
+P37,GPT (excluding gpt-oss),Same GPT-4o-class backbone via Azure; AutoGen SelectorGroupChat speaker selection and iterative retrieval,Assignment follows the principal workflow described in the Models sheet.
+P38,Main family not identified,"ChatRWD data extraction/analysis agent; OpenEvidence RAG; ChatGPT-4, Claude 3 Opus, Gemini 1.5 Pro",The paper identifies ChatRWD and standalone comparison models. The ChatRWD language model family was not established in the checked methods. PDF pp. 1–4.
+P41,DeepSeek,Ten benchmark LLMs; locally deployed DeepSeek-R1 adaptive history-taking agent,Assignment follows the principal workflow described in the Models sheet.
+P43,GPT (excluding gpt-oss),SAFE-AI using GPT-5.4-mini extraction and executable ontology rules,Assignment follows the principal workflow described in the Models sheet.
+P45,Multiple model families,Four retrieval/reasoning agents; DeepSeek and GPT-4 repair; Gemini extraction cross-check,"The principal workflow includes DeepSeek, GPT-4 and Gemini roles."
+P50,GLM,"GLM-4.5-Air, GLM-5, Qwen-3.5, GPT-OSS-120b local agents; GPT-5.2 cloud baseline; optional MedGemma critic","GLM-4.5-Air was selected for the main configuration and used for the component comparisons. Other backbones were additional tests. PDF pp. 4, 13–14."
+P56,GPT (excluding gpt-oss),"Seven GPT-5.2 agents, deterministic sequencing and five optimization iterations; 3D U-Net/transformer dose predictor, RAG and TPS tools",Assignment follows the principal workflow described in the Models sheet.
+P57,Qwen / Tongyi Qianwen,"Dual-source knowledge base, GraphRAG and multi-agent framework; base LLM Not Reported in reviewed architecture","PDF p. 2 names a fine-tuned Tongyi Qianwen framework, although the Models sheet does not specify the base model."
+P67,Llama,DxDirector-7B based on Llama-2-7B; slow-thinking diagnostic workflow with physician requests for clinical operations,The reported DxDirector-7B model is based on Llama-2-7B.
+P68,TinyLlama,TinyLlama-1.1B-Chat-v1.0 FP16 selects among eight risk models after FAISS cohort retrieval,TinyLlama is counted separately from the Llama series.
+P69,GPT (excluding gpt-oss),GPT-4o reasonable/emotional mind agents; DSM-5 structured knowledge graph,GPT-4o was the base for the principal ablation and human evaluations. PDF pp. 5–7.
+P83,GPT (excluding gpt-oss),GPT-4-1106-preview for all experimental conditions; state-driven retrieve-evaluate-refine loop,Assignment follows the principal workflow described in the Models sheet.
+P92,GPT (excluding gpt-oss),"GPT-4o critique, dynamic search, retrieval, medication verification and summarization agents",Assignment follows the principal workflow described in the Models sheet.
+P98,GPT (excluding gpt-oss),"GPT-4/GPT-4-Vision agent with pathology vision transformers, MedSAM, OncoKB, PubMed and Google tools",The principal agent uses GPT-4/GPT-4-Vision. Other specialist models are auxiliary tools.
