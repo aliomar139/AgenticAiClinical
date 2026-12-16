@@ -1,6 +1,6 @@
 ﻿# Rebuild the review manuscript
 
-The manuscript follows IEEE A4 conference format and compiles to 12 pages with references. The main text and bibliography share the normal two-column flow. The detailed benchmark tables compile as a separate supplement. The two report-level ledgers drive the figures on decision timing and shared errors. The selected-report registry and the benchmark transcriptions supply the remaining figures. Figure PDFs are included for compilation without Python.
+The manuscript follows IEEE A4 conference format and compiles to 13 pages with references. `headache_paired_intervals.csv` holds the paired bootstrap intervals from `tools/paired_reanalysis.py`, which the headache figure draws as whiskers. The main text and bibliography share the normal two-column flow. The detailed benchmark tables compile as a separate supplement. The two report-level ledgers drive the figures on decision timing and shared errors. The selected-report registry and the benchmark transcriptions supply the remaining figures. Figure PDFs are included for compilation without Python.
 
 From this directory, with the repository requirements and Tectonic available, run:
 
@@ -12,7 +12,14 @@ tectonic -X compile source_summaries.tex
 python build_word.py --images ../../../tmp/review-word
 ~~~
 
-The [paper and presentation index](../README.md) links to the finished PowerPoint, slide PDF and standalone HTML deck. Speaker notes are in the PowerPoint.
+The [paper and presentation index](../README.md) links to the finished PowerPoint, slide PDF and standalone HTML deck. Both decks come from one slide list in `build_presentation.py`, so they share order, wording and speaker notes. To rebuild them, export the figures as slide assets first:
+
+~~~sh
+python build_figures.py --slide-assets ../../../tmp/deck/svg --word-assets ../../../tmp/deck/png
+python build_presentation.py --assets ../../../tmp/deck
+~~~
+
+Export the slide PDF from the PowerPoint file (File, Export, PDF).
 
 The source bundle contains an evidence snapshot under the repository-relative paths used by the builders. Its manuscript sources are under Agentic_AI_Clinical/paper/latex. The regular repository contains the full evidence ledgers and original citation locators.
 

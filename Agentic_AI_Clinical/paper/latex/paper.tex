@@ -10,7 +10,7 @@
 \hypersetup{pdftitle={Clinical Large Language Model Agents},pdfauthor={Ali Omar, Abdallah Mestrah, Hazar Kais, Nada Aljajieh}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
-\newcommand{\figurepanel}[3]{\begin{figure}[!tb]\centering\includegraphics[width=.98\columnwidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
+\newcommand{\figurepanel}[3]{\begin{figure}[!tb]\centering\includegraphics[width=\columnwidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure}}
 \newcommand{\figurewide}[3]{\begin{figure*}[!t]\centering\includegraphics[width=\textwidth]{figures/#1.pdf}\caption{#2}\label{#3}\end{figure*}}
 \newcommand{\winner}[1]{\textbf{\textcolor{benchmarkbest}{#1}}}
 \newcommand{\tablekey}[1]{\cellcolor{keycell}\textbf{#1}}
@@ -23,26 +23,23 @@
 \maketitle
 \raggedbottom
 
+
 \begin{abstract}
-Clinical large language model (LLM) agents can recommend an action while patient information is still incomplete. The information available at that decision and the outcome used to score the answer determine what the evaluation establishes. We searched PubMed and IEEE Xplore through 13 November 2026. We audited 85 retained reports for the timing of patient information and for recoverable shared errors, and classified 40 of the reports across 13 dimensions. Of 61 reports with an eligible clinical decision evaluation, 19 specified an input timing rule and 14 evaluated staged or interactive inputs. Five of those 14 scored a clinical action within that evaluation. In a staged diagnostic study, history alone yielded 83.33\% accuracy among definite answers and 8.26\% correct definite answers across all assignments. The latter measure reached 85.32\% after the workup included MRI. Of 79 reports with a shared-input scored comparison, 10 supported an exact joint result for the selected contrast and 24 supported ranges. These counts show which published tests can inform a decision in progress and which let readers determine how often an alternative handles agent errors. The audits are descriptive and post hoc. Independent extraction and formal appraisal remain pending.
+Large language model (LLM) agents now take part in clinical work: they read records, call tools, question patients and recommend the next step. However, a reported accuracy rarely tells a clinician what the agent knew when it acted, or whether another system would have caught its mistakes. To address these challenges, we conducted a systematic review of clinical LLM agents evaluated on real clinical data or with practising clinicians, searching PubMed and IEEE Xplore to November 2026. From 542 records, we retained 85 reports, audited all of them for decision timing and shared errors, classified 40 across 13 dimensions and reanalysed public benchmark releases case by case. The results showed that only 5 of 61 eligible reports (8\%) scored the agent's action while patient information was still arriving. In one staged diagnostic study, 83\% of definite answers were correct at the history stage, yet only 8\% of patients received a correct diagnosis. Only 10 of 79 shared-input comparisons (13\%) let readers count the agent errors that the alternative answered correctly. Furthermore, comparator access, prompts and failed outputs changed the size, and sometimes the direction, of reported gains. In a headache benchmark, only one of five reported workflow gains had a paired 95\% confidence interval excluding zero, and two of 20 published scores could not be reproduced from the authors' release. Based on these findings, we propose a decision-time reporting protocol that states what the agent knew, what it did and which of its errors the alternative shared.
 \end{abstract}
 
 \begin{IEEEkeywords}
-Clinical agents, decision-time evaluation, large language models, shared errors, benchmarking.
+Clinical agents, large language models, decision-time evaluation, shared errors, benchmarking, systematic review.
 \end{IEEEkeywords}
 
 \section{Introduction}
-A patient reaches primary care with back pain. The clinician can review the history, request further tests, or refer the patient before imaging is available. An LLM agent intended to assist at this visit faces the same sequence of information. Ji et al. evaluated a diagnostic agent at the history stage and after laboratory and imaging results had been supplied \cite{P31}. We call the time when a recommendation or action is expected its \emph{decision point}. Each configuration tested on a task is an \emph{arm}, and the underlying LLM is its \emph{backbone}.
+Large language models (LLMs) have moved quickly from answering examination questions to supporting clinical work. A growing group of systems now goes beyond a single prompt and a single answer. These systems, which we call clinical LLM agents, plan a sequence of steps, retrieve records or guidelines, call tools and specialist models, and in some cases question the patient before they recommend what to do next \cite{R01,R13,R17}. Earlier reviews describe their use in diagnosis, treatment planning, documentation and patient support \cite{R14,R18}.
 
-The evaluation must specify what evidence was available at the decision point and what outcome was scored. A later result can establish the diagnosis used as a reference for an earlier prediction. The choice of whether to request a test or defer a recommendation is a separate outcome. In the history-only arm of the staged SpAgents evaluation, 83.33\% of definite diagnoses were correct. Only 8.26\% of all assigned cases received a correct definite answer because the agent was unsure on most cases \cite{P31}. Both percentages describe the same arm and answer different questions about its output.
+For example, consider a patient who reaches primary care with back pain. The clinician can take a history, order laboratory tests or imaging, or refer the patient, and often has to choose before any imaging result exists. An agent meant to help at this visit faces the same incomplete information. Ji et al. evaluated such an agent at the history stage and again after laboratory and imaging results had been added \cite{P31}. In this paper, we call the moment at which a recommendation or action is expected the \emph{decision point}. Each configuration tested on a task is an \emph{arm}, and the LLM that runs underneath an arm is its \emph{backbone}.
 
-Comparisons introduce a further question. When an agent and an alternative receive the same cases, their separate correctness totals give the number of errors in each arm. Those totals usually leave open how many cases both missed and how many agent errors the alternative answered correctly. That information requires a paired result or a defensible bound. Comparisons can also change access to records, guidance or tools between arms. In Moll et al., the myeloma agent's observed advantage fell from 4.3 percentage points against a full-context baseline to 1.1 points against skill-matched retrieval \cite{P6}.
+However, a single reported score can hide what matters at the decision point. In the history-only arm of the SpAgents evaluation, 83.33\% of the agent's definite diagnoses were correct. Because the agent answered ``unsure'' for most patients, only 8.26\% of all assigned patients received a correct definite diagnosis \cite{P31}. Both figures are accurate, and they answer different questions. A second problem appears when two systems are compared on the same cases. Two accuracy totals give the number of errors in each arm, but not how many of those errors the arms share, and that overlap is what a clinician needs to know before using one system to check the other. The comparison itself can also change between arms. In the myeloma evaluation of Moll et al., the agent's advantage fell from 4.3 percentage points against a full-context baseline to an inconclusive 1.1 points once the baseline could consult the same skill library \cite{P6}.
 
-Earlier reviews examine use in clinical workflows \cite{R01,R14}, agent-to-LLM comparisons \cite{R06} and deployment readiness \cite{R13}. Ren et al. distinguish fixed and sequential reasoning evaluations, El Arab et al. examine what comparisons attribute to agency, and Ruhrberg Estévez et al. recommend evaluating actions and trajectories \cite{renReasoning,elArabClinical,benchmarkPerspective}. Shared errors also appear in reviews and proposed evaluation methods \cite{chowLi,amoei}. Table~\ref{tab:prior} relates those lines of work to the questions we can extract across the retained clinical-agent reports.
-
-Our contribution is a report-level audit of two properties of clinical-agent evaluations. The first is whether the study tests a decision at a stated point in care and observes an action as patient information changes. The second is whether the comparison can identify which errors an alternative handled. The 40-report taxonomy locates these properties in the clinical tasks and systems under study. The benchmark reanalyses test how the interpretation changes when prompts, comparators, outcome definitions or resources change.
-
-Section~\ref{sec:methods} specifies the review and the two audits. Sections~\ref{sec:decision-time} and~\ref{sec:shared-errors} present the report counts and benchmark examples. Sections~\ref{sec:tasks}--\ref{sec:reanalysis} describe the selected reports and the numerical comparisons. Section~\ref{sec:discussion} discusses what the observed tests can establish and how to design the next evaluations.
+Earlier reviews give a broad view of LLMs and agents in clinical care. Artsi et al.\ \cite{R01} examine LLMs used inside real clinical workflows, while Shool et al.\ \cite{R14} summarise how clinical LLM studies are evaluated across system types. Gorenshtein et al.\ \cite{R06} group comparisons between agents and plain LLMs by study design and application. Mugambiwa and Ndlovu \cite{R09} focus on multi-agent retrieval-augmented generation (RAG) for decision support, and Prakash et al.\ \cite{R13} assess deployment readiness, transparency and governance. On the methodological side, Ren et al.\ \cite{renReasoning} separate fixed from sequential reasoning benchmarks, El Arab et al.\ \cite{elArabClinical} ask what a comparison can attribute to agency, and Ruhrberg Estévez et al.\ \cite{benchmarkPerspective} recommend evaluating the actions and trajectories of an agent. Shared errors have been studied as well. Chow and Li \cite{chowLi} measure pairwise failures, and Amoei et al.\ \cite{amoei} examine the overlap between clinician and model errors. To our knowledge, however, none of these reviews counts, across a defined corpus of clinical-agent reports, how often a reader can tell what the agent knew when it acted or which errors two arms share. Table~\ref{tab:prior} relates each line of work to the questions we extract.
 
 \begin{table*}[!t]
 \centering
@@ -63,82 +60,130 @@ Chow and Li \cite{chowLi} and Amoei et al.\ \cite{amoei} & Pairwise failure meas
 \end{tabularx}}
 \end{table*}
 
+The overarching goal of this study is to show what published evaluations of clinical LLM agents can and cannot establish at the point of decision. To accomplish this objective, firstly, we audit all 85 retained reports for the patient information available at each scored decision and for whether the evaluation scored a clinical action. Secondly, we audit the same reports for shared errors, recording whether a reader can recover the paired outcomes of a comparison or at least bound them. Thirdly, we classify 40 of the reports across 13 dimensions, which places both properties within the clinical tasks, system designs and evaluation settings of the field. Finally, we reanalyse published benchmarks, linking arms case by case where the data are public, to test how comparators, prompts and failed outputs change the reading of a reported gain.
+
+The remainder of the paper is organized as follows. Section~\ref{sec:methods} describes the review methodology and the two audits. Section~\ref{sec:overview} gives an overview of clinical LLM agents and of the problems that arise when they are evaluated. Section~\ref{sec:taxonomy} presents the taxonomy of the selected reports, and Section~\ref{sec:settings} the outcomes and settings they used. Sections~\ref{sec:decision-time} and~\ref{sec:shared-errors} report the decision-time and shared-error audits. Section~\ref{sec:reanalysis} compares performance by clinical topic and presents the benchmark reanalysis. Finally, Section~\ref{sec:discussion} discusses the findings, proposes a reporting protocol and concludes the paper.
+
 \section{Systematic review methodology}\label{sec:methods}
+In this section, we describe the research questions, the search and selection of reports, the attributes we extracted and the two audits.
+
 \subsection{Research questions}
+The review aims to answer four research questions.
+
 \noindent\begin{tabularx}{\linewidth}{@{}P{11mm}Y@{}}
-\textbf{RQ1} & What can published evaluations establish about a clinical decision given the patient information available at that point and the action or outcome scored?\\
+\textbf{RQ1} & What can published evaluations establish about a clinical decision, given the patient information available at that point and the action or outcome scored?\\
 \textbf{RQ2} & On shared inputs and a common endpoint, how often can readers recover shared errors and the cases where only one arm is correct?\\
 \textbf{RQ3} & How do clinical tasks, model controls and comparator conditions affect the interpretation of the reported results?\\
 \textbf{RQ4} & What safety, hosting and configuration evidence do reports provide for interpreting or repeating the evaluated workflow?\\
 \end{tabularx}
 
 \subsection{Search, eligibility and selection}
-We searched PubMed and IEEE Xplore for publications from 2023 to 2026 using terms for agents, LLMs and clinical applications. The search ledger dated 13 November 2026 lists 339 PubMed records and 203 IEEE Xplore records. We included peer-reviewed primary studies in English that evaluated an LLM agent with real clinical data or practising clinicians. We removed the prospective or randomised design requirement on 26 November, after screening began. The companion gives the database queries and recorded filters. Figure~\ref{fig:flow} shows the selection steps using PRISMA 2020 \cite{prisma}.
+We searched the literature with the following settings.
 
-\figurewide{selection-flow}{Flow from records to the comparative corpus. Three duplicates, 277 title exclusions, 25 abstract exclusions and 104 unretrieved reports precede the 133 assessments. Of the 48 assessment exclusions, 20 had a criterion-based reason and 28 were unresolved at administrative closure. Forty-five retained reports remained outside the detailed comparison.}{fig:flow}
+\begin{itemize}
+\item \textbf{Databases:} PubMed and IEEE Xplore, last searched on 13 November 2026.
+\item \textbf{Time frame:} publications from 2023 to 2026.
+\item \textbf{Keywords:} terms for agents, such as ``AI agent'', ``agentic'', ``multi-agent'' and ``LLM agent'', combined with terms for LLMs and for clinical settings. The companion search record gives both queries in full.
+\item \textbf{Language and type:} English-language, peer-reviewed primary studies.
+\end{itemize}
 
-After title and abstract screening, we sought 237 reports and assessed 133. We retained 85, of which 40 entered the detailed comparison. These comprised 31 from an earlier set of 38 and nine selected for fuller descriptions of data collection, adaptation, planning, tool use, human oversight and safety or privacy. Twelve additional fields broke ties. The resulting sample may overstate reporting completeness in the retained set. We count reports because shared patient cohorts have yet to be established.
+We included studies that evaluated an LLM agent with real clinical data or with practising clinicians. An initial requirement for a prospective or randomised design was removed on 26 November, after screening had begun. Section~\ref{sec:discussion} discusses the effect of this change. As shown in Fig.~\ref{fig:flow}, the search returned 542 records, 339 from PubMed and 203 from IEEE Xplore. After removing duplicates and screening titles and abstracts, we sought 237 reports, retrieved and assessed 133 of them, and retained 85. Of the 48 reports excluded at assessment, 20 had a criterion-based reason and 28 were still unresolved at administrative closure. We report the selection following PRISMA 2020 \cite{prisma}.
 
-\subsection{Extraction and source summaries}
-The extraction covers 40 primary reports for the analysis and 27 background reviews for context. The companion follows Hassan Hareb's templates 5.1 and 5.2. Each entry gives the reference, objective, sequence of methods, dataset or review corpus, simulation or review environment, and results. For test results, it records the original unit, denominator and page or table, with development data listed separately from evaluation data. NR denotes a detail the extraction could not establish.
+\figurepanel{selection-flow}{PRISMA 2020 flow from database records to the comparative corpus. Of the 48 assessment exclusions, 20 had a criterion-based reason and 28 were unresolved at administrative closure. Both audits use the 85 retained reports. Forty-five of them remained outside the detailed comparison.}{fig:flow}
 
-The extraction follows the progression from datasets and methods to evaluation used by Al Katat et al. \cite{alkatat}. We derived D1--D9 from the primary studies and background reviews to describe clinical tasks, system design and evaluation. A search of the 27 background reviews for terms and passages on comparators, backbone testing, hosting and model reporting informed D10--D13. For each dimension, we assigned one primary category per report and recorded a supporting passage or page in the workbook.
+Both audits use all 85 retained reports. For the detailed comparison, we selected 40 of them. Thirty-one came from an earlier set of 38, and nine were chosen for fuller descriptions of data collection, adaptation, planning, tool use, human oversight and safety or privacy, with twelve further fields used to break ties. Because this selection favoured fuller reporting, the 40 reports may overstate how completely the retained set describes its methods. We count reports rather than patients, since several reports may share a cohort and cohort linkage is not yet established.
 
-\subsection{Numerical synthesis and appraisal}
-The unit of the taxonomy is a report. The unit of a direct performance comparison is a pair of arms evaluated on the same cases with the same endpoint and scoring protocol. Figure~\ref{fig:comparisontree} orders these checks. We treated changes in backbone or available sources as comparisons of complete systems. Following SWiM, we grouped results by clinical topic and kept them in their original outcome units \cite{swim}. The post hoc checks compare published arm-level results for headache red flags \cite{P18} and preoperative frailty, and join the released MedQA runs by scenario. Formal risk-of-bias assessment, independent screening and a second extraction remain pending.
+\subsection{Data extraction}
+Following the progression from datasets and methods to evaluation used by Al Katat et al.\ \cite{alkatat}, we built an extraction record with the following attributes for each report.
 
-\figurewide{comparison-tree}{Conditions for interpreting a workflow comparison. A cross-paper ranking also requires comparable inputs, evaluation conditions and reference standards.}{fig:comparisontree}
+\begin{itemize}
+\item \textbf{Report information:} reference, objective, publication date and source of the evaluated data.
+\item \textbf{Clinical task (D1--D3):} clinical purpose and users, primary input and observable output.
+\item \textbf{System design and use (D4--D6):} models and knowledge sources, organisation of the agent and clinical setting.
+\item \textbf{Evaluation (D7--D9):} study data, outcome measures, and safety or oversight.
+\item \textbf{Comparison and deployment (D10--D13):} workflow attribution, backbone comparison, hosting, and model choice and settings.
+\item \textbf{Results:} each test result in its original unit, with its denominator and the page or table where it appears. Development data are listed apart from evaluation data.
+\end{itemize}
+
+We derived D1--D9 from the primary studies and from 27 background reviews. Dimensions D10--D13 came from a search of those reviews for terms and passages on comparators, backbone testing, hosting and model reporting. For each dimension, we assigned one primary category per report and recorded the passage or page that supports it. NR marks a detail that the extraction could not establish. A companion document summarises every report with a fixed template covering the objective, the sequence of methods, the dataset, the evaluation environment and the results.
 
 \subsection{Decision-time audit}
-We conducted a post hoc audit of the 85 retained reports. Evaluations qualified if they scored or assessed a case-specific diagnosis, risk estimate, clinical action or care plan. The evidence table records the intended decision, patient information initially supplied or acquired later, the scoring reference and source locations. We treated evidence from real encounters separately from simulated interviews, and predefined input stages separately from interactions in which the agent had to request information. We coded an explicit timing rule when the evaluation documented a cutoff or a planned rule for releasing patient information. A later result can serve as a valid reference for an earlier prediction, so we assessed the timing of inputs separately from what the reference graded. Unresolved cases remain visible. We count a report once per indicator if it contains a qualifying evaluation, with the selected and other retained reports shown separately.
+The decision-time audit asks what each evaluation scored and which patient information the agent had at that moment. An evaluation qualified if it scored or assessed a case-specific diagnosis, risk estimate, clinical action or care plan. For each qualifying evaluation, we recorded the intended decision, the patient information supplied at the start or acquired later, the scoring reference and the source location. We then coded three indicators. The first is an explicit timing rule, present when the evaluation documented a cutoff or a planned rule for releasing patient information. The second is the input design: staged inputs are released in predefined steps, whereas interactive inputs must be requested by the agent from a simulated or real patient. The third records whether the same evaluation also scored a clinical action, such as ordering a test, deferring or referring. We kept real encounters apart from simulated interviews.
+
+Note that a result obtained after the decision can still be a valid reference for it. For this reason, we coded the timing of inputs separately from what the reference graded. A report counts once per indicator if any of its evaluations qualifies, and unresolved cases remain visible in the counts.
 
 \subsection{Shared-error audit}
-We screened the 85 retained reports for common starting inputs and a common scored endpoint. We selected one contrast per report, giving priority to the authors' principal agent and designated comparator and then to comparable backbones and access to information. We distinguished parallel answers, sequential stages, and outcomes reconstructed across repeated runs. The ledger records the comparison, unit, reference and source so that changes in scope can be examined.
+The shared-error audit asks whether a reader can tell which errors two arms share. We screened the 85 reports for a comparison in which both arms started from the same inputs and were scored on the same endpoint. We selected one contrast per report, giving priority to the authors' principal agent and designated comparator, and then to comparable backbones and access to information. We also distinguished parallel answers, sequential stages and outcomes reconstructed across repeated runs.
 
-For each binary outcome, we recorded the cases on which both arms were correct, only the agent was correct, only the alternative was correct, or both were wrong. If a report gave only the two error totals, the number of shared errors could be as low as their sum minus the number of cases, or zero when that difference is negative. The upper bound is the smaller error total. We tightened these bounds only when the reported strata, paired summaries, or compatible paired statistics provided additional constraints. Paired preferences and scores without an aligned absolute binary outcome remain visible in the ledger. We kept the original evaluation units and did not pool overlap across reports.
+For a binary outcome, every case falls into one of four cells: both arms correct, only the agent correct, only the alternative correct, or both wrong. When a report gives these four counts, or enough linked information to derive them, the result is exact. When it gives only the two error totals $e_A$ and $e_B$ on $n$ cases, the number of shared errors $s$ is bounded by $\max(0, e_A + e_B - n) \le s \le \min(e_A, e_B)$. For example, in the headache benchmark the multi-agent arm made 57 errors and the single-LLM arm 64 errors on 90 cases. The two totals allow anywhere from 31 to 57 shared errors, while the released outputs show 46 \cite{P18}. We tightened such bounds only when class-specific totals, paired summaries or a compatible paired test added constraints. Paired preferences and continuous scores without an aligned binary outcome remained in the ledger as not recoverable. We kept each evaluation in its original units and did not pool overlap across reports.
 
-\section{Clinical decisions and the evidence available at the time}\label{sec:decision-time}
-\input{decision_time.tex}
+\subsection{Numerical synthesis and statistical analysis}
+The unit of the taxonomy is a report. The unit of a direct performance comparison is a pair of arms evaluated on the same cases with the same endpoint and scoring protocol. Fig.~\ref{fig:comparisontree} orders the conditions that such a comparison must meet. If the backbone or the available sources change between arms, we treat the result as a comparison of complete systems. Following the SWiM guideline \cite{swim}, we grouped results by clinical topic and kept them in their original units.
 
-\section{Shared errors on the same evaluation inputs}\label{sec:shared-errors}
-\input{shared_error.tex}
+\figurepanel{comparison-tree}{Conditions for interpreting a workflow comparison. A cross-paper ranking also requires comparable inputs, evaluation conditions and reference standards.}{fig:comparisontree}
 
-\section{Overview of clinical tasks and agent design}\label{sec:tasks}
-Figure~\ref{fig:tax1} begins with the clinical purpose, input and output, then identifies the models and knowledge sources, agent design and stage of use. Each dimension accounts for 40 reports. A shared input can support different purposes. Clinical text, for example, can provide evidence for a diagnosis or material for a discharge summary.
+For report-level proportions, we give Wilson 95\% confidence intervals. These intervals treat the retained reports as a sample of the literature and do not correct for the selection described above. Where the case-level outputs of a benchmark are public, we linked the arms by case. On the headache release \cite{P18}, we estimated the paired difference in mean case F1 between the multi-agent workflow and the single LLM. Its 95\% percentile interval comes from a cluster bootstrap that resamples the 87 source publications of the 90 vignettes (10,000 resamples). For binary paired outcomes, we used the exact two-sided McNemar test. Formal risk-of-bias assessment, independent screening and a second extraction remain pending.
 
-\figurewide{taxonomy-clinical}{Clinical context and system design. D1--D3 describe the intended purpose, primary input and observable output. D4--D6 describe the models and knowledge, organisation of the agent and observed clinical use.}{fig:tax1}
+\section{Clinical LLM agents: overview}\label{sec:overview}
+In this section, we describe what a clinical LLM agent does and why its evaluation raises problems that a single-model benchmark does not.
 
-We distinguish what a workflow contains (D4) from how it runs (D5). A specialist classifier changes the components a workflow uses and can leave their execution order intact. The two most frequent designs were teams with fixed roles (13 reports) and single agents with tools (12). Seven reports used teams that could change routing or coordination during a run. Two gave too little detail to classify the architecture.
+\subsection{From a language model to a clinical agent}
+A single LLM receives a prompt and returns an answer. A clinical agent places one or more LLMs inside a workflow that decides what to do next. In the reports we reviewed, this workflow usually combines four steps. The agent first receives the patient information available at the start, such as a note, a table of results or an image. It then plans the task, either through a fixed sequence of roles or through a planner that chooses the next step. Next, it acts: it retrieves guidelines or records, calls a calculator, a classifier or another model, or asks the patient a question. Finally, it returns an output, which may be a diagnosis, a recommendation, a report or a message to the patient.
 
-\section{Evaluation data and model reporting}
-Figure~\ref{fig:tax2} classifies evaluation sources, outcomes and comparison designs. Twenty-eight reports primarily used real clinical sources, and ten recorded clinical use. D7 identifies the primary source. The extraction workbook also records study design and validation.
+The selected reports organise these steps in five ways. In a \emph{role-staged team}, specialist agents run in a fixed order. The headache system of Wu et al., for instance, gives each red flag to a specialist agent and combines their findings into one answer \cite{P18}. A \emph{single tool-using agent} works alone but calls tools; HemaGuide grounds its treatment recommendations for hematological malignancies in the case documents \cite{P17}. In a \emph{dynamic team}, agents can change routing or coordination during a run, as in SpAgents \cite{P31} and in the order-set system of Liu et al.\ \cite{P92}. \emph{Hybrid symbolic teams} combine LLM agents with rules or knowledge structures, as in the neuro-symbolic trial-matching system of Loaiza-Bonilla et al.\ \cite{P26}. Finally, a \emph{single conversational agent} talks with the patient directly, for example to prepare patients for a procedure \cite{P16} or to take a vestibular history \cite{P41}. Section~\ref{sec:taxonomy} gives the frequency of each design.
 
-\figurewide{taxonomy-evidence}{Evaluation, safety and model reporting. D9 distinguishes measured error or safety outcomes from described safeguards. D10--D13 distinguish comparator design, backbone testing, hosting and model reporting. Not reported indicates that the extraction established no qualifying information.}{fig:tax2}
+\subsection{Challenges in evaluating clinical agents}
+Clinical agents raise evaluation problems that stay hidden in fixed question-and-answer benchmarks. We group them into five problems and illustrate each with a report from our corpus.
 
-\subsection{Interpreting the comparison branches}
-D10 records whether the authors used a same-model baseline or ablation. Interpretation still depends on whether the arms had the same cases, scoring and access to evidence. D11 records whether the authors repeated the same workflow on another backbone. Eleven reports used several models in different roles or as comparators without making that test. The final dimensions describe where the evaluated system ran and what the report says about model choice and configuration.
+\textbf{Timing of patient information.} An agent can be tested on the full chart, including results that would not exist at the time of the decision. Zhang et al.\ describe cases in which a reasonable admission diagnosis differed from the label set after the later workup \cite{P50}. Agreement with the later label then answers a different question from whether the admission assessment was appropriate.
 
-\section{Clinical applications and 2026 publications}\label{sec:applications}
-Nine reports addressed diagnosis and nine addressed treatment recommendations. Seventeen used clinical text as their sole primary input, and 11 combined text with tables. Twenty-four reports used restricted institutional data. Six used open data, six used mixed sources, and one used data requiring credentials. Three did not specify access.
+\textbf{Action versus diagnosis.} At an early decision point, ordering a test or deferring may be the right answer. A score that counts only final diagnoses treats such answers as failures, or removes them from the denominator, as the SpAgents example above shows \cite{P31}.
+
+\textbf{Shared errors.} Two arms can reach similar accuracy and still fail on different patients. Only the paired outcomes show whether one system could check the other.
+
+\textbf{Comparator access.} If the agent can consult sources that the baseline cannot, the comparison measures access to information as well as the workflow \cite{P6}.
+
+\textbf{Failed outputs and units of error.} Agents can time out or return no usable answer. In the frailty study, the single-LLM arm on Llama 3.1 8B failed to return 41 of 204 scores \cite{P21}. The unit of an error also varies between studies. In the pre-procedure call study it was a call, and the reliability measure included technical problems as well as failed patient validation \cite{P16}.
+
+Sections~\ref{sec:decision-time} to~\ref{sec:reanalysis} measure how often the reviewed reports address these problems.
+
+\section{Taxonomy of the selected reports}\label{sec:taxonomy}
+In this section, we present the 13-dimension taxonomy of the 40 selected reports. Each dimension classifies all 40 reports, so the counts in every branch sum to 40.
+
+\subsection{Clinical tasks and publication dates}
+Diagnosis and treatment recommendation were the most frequent topics, with nine reports each (Fig.~\ref{fig:tasks}). Documentation followed with six reports, patient education and support with five, and risk prediction with four. These five topics, each with at least four reports, entered the numerical comparison of Section~\ref{sec:reanalysis}. Seventeen reports used clinical text as their sole primary input, and 11 combined text with tables. Twenty-four reports (60\%) used restricted institutional data. Six used open data, six used mixed sources and one used data that required credentials, while three did not state how the data could be accessed.
 
 \figurepanel{clinical-tasks}{Primary clinical topics. Each report appears once. The five topics with at least four reports proceed to numerical benchmarking.}{fig:tasks}
 
-\subsection{Publication date audit}
-To describe when the selected reports appeared, we used the publisher's online article date when available. Thirty-three reports appeared in 2026 and seven in 2025. The date audit records the source for each 2026 entry. Figure~\ref{fig:trend} groups those entries by month and clinical topic. November covers only the first 13 days, so its count has a shorter observation period than October's.
+To describe when the reports appeared, we used the publisher's online article date when available. Thirty-three of the 40 reports appeared in 2026 and seven in 2025. Fig.~\ref{fig:trend} groups the 2026 reports by month and clinical topic. November covers only the first 13 days, so its count has a shorter observation period than October's.
 
-\figurewide{publication-trend}{Monthly 2026 distribution by primary clinical topic. November is observed only through 13 November, the documented search cutoff. The shaded portion of November and December lies beyond observation. Series coincide at zero when no selected report in a topic was published in an observed month.}{fig:trend}
+\figurepanel{publication-trend}{Selected 2026 reports by month of first publication and primary clinical topic. Each cell counts reports, the top row gives the monthly total and blank cells are zero. November is observed only through 13 November, the documented search cutoff, and December lies beyond observation.}{fig:trend}
+
+\subsection{Clinical context and system design}
+Fig.~\ref{fig:tax1} begins with the clinical purpose, input and output, then identifies the models and knowledge sources, the agent design and the stage of use. The same input can serve different purposes. Clinical text, for example, can provide evidence for a diagnosis or material for a discharge summary.
+
+\figurewide{taxonomy-clinical}{Clinical context and system design. D1--D3 describe the intended purpose, primary input and observable output. D4--D6 describe the models and knowledge, organisation of the agent and observed clinical use.}{fig:tax1}
+
+We separate what a workflow contains (D4) from how it runs (D5). Adding a specialist classifier changes the components of a workflow, yet it can leave their order of execution intact. Twenty-four reports used workflows built only from LLMs, 12 added specialised models and four used neuro-symbolic workflows. The two most frequent designs were teams with fixed roles (13 reports) and single agents with tools (12). Seven reports used teams that could change routing during a run, and two gave too little detail to classify the architecture. Only ten of the 40 reports (25\%) observed the agent in clinical practice.
+
+\subsection{Evaluation data and model reporting}
+Fig.~\ref{fig:tax2} classifies the evaluation sources, outcomes and comparison designs. Twenty-eight reports (70\%) used real clinical sources, eight combined real and constructed sources, and four relied on constructed cases rated by clinicians. Half of the reports measured a safety or error outcome (D9). Ten only described safeguards and ten reported neither.
+
+\figurewide{taxonomy-evidence}{Evaluation, safety and model reporting. D9 distinguishes measured error or safety outcomes from described safeguards. D10--D13 distinguish comparator design, backbone testing, hosting and model reporting. Not reported indicates that the extraction established no qualifying information.}{fig:tax2}
+
+D10 records whether the authors compared the workflow with the same model working without it, either as a baseline or as an ablation. Such a comparison was present in 23 reports. However, its interpretation still depends on whether the arms received the same cases, scoring and access to evidence. D11 records whether the authors repeated the workflow on another backbone, which 16 reports did. Eleven others used several LLMs in different roles or as comparators without making that test. The last two dimensions describe where the evaluated system ran and what the report says about the choice and configuration of its model.
 
 \section{Outcome measures and evaluation settings}\label{sec:settings}
 \input{evidence.tex}
 
-\section{Performance comparison by clinical topic}
-The separate \emph{Benchmark Supplement} groups 33 reports by clinical topic and gives each evaluation unit, outcome measure, comparator and source location. Differences in cases, reference standards or scoring rules prevented a ranking across reports. The comparisons below retain the conditions of each study.
+\section{Decision-time audit: what the agent knew when it acted}\label{sec:decision-time}
+\input{decision_time.tex}
 
-Seven reports fell below the four-report threshold in their topics. These covered clinical queries (three \cite{P23,P38,P83}) and trial matching, medication safety, radiotherapy planning and workflow assistance (one each \cite{P26,P43,P56,P92}). Their evaluations remain available in the companion. The radiotherapy study, for example, met 89.8\% of dosimetric criteria with the agent and 85.2\% with clinical plans across 60 cases. The gain was concentrated in intensity-modulated plans \cite{P56}. The trial-matching and medication-safety studies used different units and references, so their reported errors answer different questions \cite{P26,P43}.
+\section{Shared-error audit: which errors two arms share}\label{sec:shared-errors}
+\input{shared_error.tex}
 
+\section{Performance comparison and benchmark reanalysis}\label{sec:reanalysis}
 \input{benchmark_interpretation.tex}
-
-\section{Benchmark reanalysis}\label{sec:reanalysis}
 \input{benchmark_reanalysis.tex}
 
 \section{Discussion and conclusion}\label{sec:discussion}

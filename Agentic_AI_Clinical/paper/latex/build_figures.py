@@ -60,9 +60,55 @@ SHORT_LEAVES = {
     'No baseline without the agent design': 'No workflow-free baseline',
     'Same system run on several LLMs': 'One workflow, several LLMs',
 }
-mpl.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9, 'text.color': INK,
+mpl.rcParams.update({'font.family': 'sans-serif',
+                     'font.sans-serif': ['Arial', 'Liberation Sans', 'Helvetica', 'DejaVu Sans'],
+                     'font.size': 9, 'text.color': INK,
                      'axes.labelcolor': INK, 'xtick.color': MUTED, 'ytick.color': MUTED,
                      'pdf.fonttype': 42, 'savefig.facecolor': 'white'})
+# Figures used in the manuscript are drawn at their printed width (IEEE A4: column 252 pt,
+# text block 516 pt) so that one type scale holds across all of them.
+COL, WIDE = 252/72.27, 516/72.27
+LABEL, TICK, NOTE, TITLE = 7.5, 7, 6.8, 8
+LIGHT, ORANGE = '#edf5f5', '#ad4b23'
+
+
+def paper_axes(ax, grid='x'):
+    """Shared look for manuscript charts: no box, light grid behind the data."""
+    ax.spines[['top', 'right', 'left']].set_visible(False)
+    ax.spines['bottom'].set_color('#b4c9d3')
+    ax.tick_params(axis='both', length=0, labelsize=TICK, colors=MUTED)
+    ax.xaxis.label.set_size(LABEL)
+    ax.yaxis.label.set_size(LABEL)
+    if grid:
+        ax.grid(axis=grid, color=GRID, linewidth=.6)
+    ax.set_axisbelow(True)
+
+
+def box(ax, x, y, w, h, text, *, fc=LIGHT, color=INK, size=NOTE, weight='normal', ha='center', ec='none'):
+    """Rounded box centred on (x, y) in data units (inches on the flow canvases)."""
+    ax.add_patch(FancyBboxPatch((x-w/2, y-h/2), w, h, boxstyle='round,pad=0,rounding_size=.04',
+                                fc=fc, ec=ec, lw=.6, zorder=2))
+    tx = x if ha == 'center' else x-w/2+.07
+    ax.text(tx, y, text, ha=ha, va='center', color=color, fontsize=size, fontweight=weight,
+            linespacing=1.25, zorder=3)
+
+
+def arrow(ax, start, end, label=None, *, side='right'):
+    ax.annotate('', end, start, arrowprops={'arrowstyle': '-|>,head_length=.35,head_width=.18',
+                                            'lw': .8, 'color': '#8198a8', 'shrinkA': 0, 'shrinkB': 0})
+    if label:
+        mx, my = (start[0]+end[0])/2, (start[1]+end[1])/2
+        dx, dy = (.05, 0) if start[0] == end[0] else (0, .07)
+        ax.text(mx+dx, my+dy, label, fontsize=NOTE, color=MUTED, fontweight='bold',
+                ha='left' if side == 'right' else 'center', va='center' if start[0] == end[0] else 'bottom')
+
+
+def flow_canvas(width, height):
+    fig, ax = plt.subplots(figsize=(width, height))
+    fig.subplots_adjust(left=0, right=1, bottom=0, top=1)
+    ax.set(xlim=(0, width), ylim=(0, height))
+    ax.axis('off')
+    return fig, ax
 
 
 def records(path):
@@ -71,23 +117,27 @@ def records(path):
 
 
 def medqa_resources(rows, compact=False):
-    fig, ax = plt.subplots(figsize=(3.42, 2.42) if compact else (6.8, 2.52), layout='constrained')
+    fig, ax = plt.subplots(figsize=(COL, 2.05) if compact else (6.8, 2.52), layout='constrained')
     names = ['Llama-4', 'OpenManus', 'MedAssist', 'MedAssist Tool']
     for row, name, color in zip(rows, names, [INK, BLUE, TEAL, '#ad4b23']):
         seconds = float(row['mean_seconds'])
         accuracy = float(row['accuracy_percent'])
         tokens = int(row['mean_tokens'])
-        ax.scatter(seconds, accuracy, s=68, color=color, zorder=3)
+        ax.scatter(seconds, accuracy, s=38 if compact else 68, color=color, zorder=3)
         rightmost = name == 'MedAssist Tool'
         offset = (-8, 0) if rightmost else (8, -4 if name == 'MedAssist' else 2)
         token_label = f'{tokens / 1000:.1f}k tokens' if compact else f'{tokens:,} tokens'
         ax.annotate(f'{name}\n{token_label}', (seconds, accuracy),
                     xytext=offset, textcoords='offset points',
-                    ha='right' if rightmost else 'left', va='center', fontsize=7.1 if compact else 8)
+                    ha='right' if rightmost else 'left', va='center', fontsize=NOTE if compact else 8)
     ax.set(xlim=(28, 75), ylim=(45, 64), yticks=[45, 50, 55, 60],
            xlabel='Mean time per scenario (s)', ylabel='Diagnostic accuracy (%)')
     ax.spines[['top', 'right']].set_visible(False)
     ax.grid(color=GRID, linewidth=.6)
+    if compact:
+        paper_axes(ax, grid='both')
+        ax.spines['left'].set_visible(True)
+        ax.spines['left'].set_color('#b4c9d3')
     save(fig, 'medqa-resources-compact' if compact else 'medqa-resources')
 
 
@@ -101,23 +151,56 @@ def save(fig, name):
 
 
 def selection_flow():
-    labels = [('542','Records found'),('539','Titles screened'),('262','Abstracts screened'),
-              ('237','Reports sought'),('133','Reports assessed'),('85','Retained'),('40','Analysed')]
-    fig, ax = plt.subplots(figsize=(7.16,.65))
-    fig.subplots_adjust(left=0,right=1,bottom=0,top=1)
-    ax.set(xlim=(0,7),ylim=(0,1))
-    ax.axis('off')
-    for i,(count,label) in enumerate(labels):
-        ax.add_patch(plt.Rectangle((i+.055,.11),.89,.78,fc='#eaf4f3' if i<6 else TEAL,ec='none'))
-        ax.text(i+.5,.62,count,ha='center',va='center',fontsize=12,fontweight='bold',color=INK if i<6 else 'white')
-        ax.text(i+.5,.34,label,ha='center',va='center',fontsize=6.25,color=INK if i<6 else 'white')
-        if i<6:
-            ax.annotate('',(i+1.05,.5),(i+.945,.5),arrowprops={'arrowstyle':'->','lw':.7,'color':MUTED})
-    save(fig,'selection-flow')
+    """PRISMA 2020 flow: main path on the left, exclusions on the right (counts from Prisma.pdf)."""
+    main = [(542, 'Records identified', 'PubMed 339\nIEEE Xplore 203'),
+            (539, 'Records screened by title', None), (262, 'Records screened by abstract', None),
+            (237, 'Reports sought for retrieval', None), (133, 'Reports assessed for eligibility', None),
+            (85, 'Reports retained', 'Both evaluation audits'),
+            (40, 'Reports in detailed comparison', 'Taxonomy and benchmarks')]
+    # side[i] removes the drop from main[i] to main[i + 1].
+    side = [(3, 'Duplicates removed', None), (277, 'Excluded at title', None),
+            (25, 'Excluded at abstract', None), (104, 'Not retrieved', None),
+            (48, 'Excluded at assessment', 'Criterion-based 20: scope 9, agent\nbehaviour 7, not primary 2, no\n'
+                 'evaluation 1, data source 1\nUnresolved at closure 28'),
+            (45, 'Retained for audits only', None)]
+    assert all(a[0]-b[0] == s[0] for a, b, s in zip(main, main[1:], side))
+    assert 9+7+2+1+1 == 20 and 20+28 == 48
+    height = 4.12
+    fig, ax = flow_canvas(COL, height)
+    band_w, mx, mw, sx, sw = .16, 1.20, 1.86, 2.735, 1.47
+    hs = [.56, .26, .26, .26, .26, .36, .36]
+    gaps = [.17, .17, .17, .17, .66, .29]
+    ys, y = [], height-.04
+    for h, g in zip(hs, gaps+[0]):
+        ys.append(y-h/2)
+        y -= h+g
+    def label(n, title, sub):
+        return f'{title} (n = {n})' + (f'\n{sub}' if sub else '')
+    for i, ((n, title, sub), y, h) in enumerate(zip(main, ys, hs)):
+        final = i == len(main)-1
+        box(ax, mx, y, mw, h, label(n, title, sub), fc=TEAL if final else LIGHT,
+            color='white' if final else INK, weight='bold' if final else 'normal')
+        if i:
+            arrow(ax, (mx, ys[i-1]-hs[i-1]/2), (mx, y+h/2))
+    for i, (n, title, sub) in enumerate(side):
+        mid = ((ys[i]-hs[i]/2)+(ys[i+1]+hs[i+1]/2))/2
+        h = .74 if sub else .24
+        text = label(n, title, sub)
+        box(ax, sx, mid, sw, h, text, fc='white', ec='#b4c9d3', ha='left' if sub else 'center',
+            size=6.3 if sub else NOTE)
+        arrow(ax, (mx, mid), (sx-sw/2, mid))
+    for first, last, name in [(0, 0, 'Identification'), (1, 4, 'Screening'), (5, 6, 'Included')]:
+        top, bottom = ys[first]+hs[first]/2, ys[last]-hs[last]/2
+        ax.add_patch(FancyBboxPatch((.01, bottom), band_w, top-bottom,
+                                    boxstyle='round,pad=0,rounding_size=.04', fc=INK, ec='none'))
+        ax.text(.01+band_w/2, (top+bottom)/2, name, rotation=90, ha='center', va='center',
+                color='white', fontsize=6.3, fontweight='bold')
+    assert ys[-1]-hs[-1]/2 > 0, ys
+    save(fig, 'selection-flow')
 
 
 def tree(rows, groups, filename, height):
-    fig, ax = plt.subplots(figsize=(7.16, height))
+    fig, ax = plt.subplots(figsize=(WIDE, height))
     fig.subplots_adjust(left=0, right=1, bottom=0, top=1)
     ax.set(xlim=(0, 1), ylim=(0, height*72))
     ax.axis('off')
@@ -126,20 +209,20 @@ def tree(rows, groups, filename, height):
         x = .007 + col / 3
         color = (TEAL, BLUE, INK)[col]
         ax.add_patch(plt.Rectangle((x,top-19),.313,19,ec='none',fc=color))
-        ax.text(x+.012,top-10,heading,color='white',fontsize=9.4,fontweight='bold',va='center')
+        ax.text(x+.012,top-10,heading,color='white',fontsize=8.5,fontweight='bold',va='center')
         y = top-36
         parent_positions = []
         for code in codes:
             counts = Counter(r[code] for r in rows)
             assert sum(counts.values()) == 40 and '' not in counts
             parent_positions.append(y)
-            ax.text(x+.025,y,f'{code}  {DIMENSIONS[code]}',fontsize=8.45,fontweight='bold',va='center')
+            ax.text(x+.025,y,f'{code}  {DIMENSIONS[code]}',fontsize=8,fontweight='bold',va='center')
             leaf_y = [y-13-i*11.6 for i in range(len(counts))]
             ax.plot([x+.029,x+.029],[y-5,leaf_y[-1]],color='#b4c9d3',linewidth=.65)
             for yy, (key, value) in zip(leaf_y, sorted(counts.items(), key=lambda kv:(kv[0]=='Not Reported', -kv[1], kv[0]))):
                 ax.plot([x+.029,x+.041],[yy,yy],color='#b4c9d3',linewidth=.65)
-                ax.text(x+.047,yy,SHORT_LEAVES.get(key,key),fontsize=8,va='center')
-                ax.text(x+.306,yy,str(value),color=color,ha='right',fontsize=8.3,va='center',fontweight='bold')
+                ax.text(x+.047,yy,SHORT_LEAVES.get(key,key),fontsize=7.5,va='center')
+                ax.text(x+.306,yy,str(value),color=color,ha='right',fontsize=7.8,va='center',fontweight='bold')
             y = leaf_y[-1]-17
         assert y >= -6
         ax.plot([x+.010,x+.010],[top-19,parent_positions[-1]],color=color,linewidth=.7)
@@ -149,23 +232,23 @@ def tree(rows, groups, filename, height):
 
 
 def task_chart(rows):
-    fig, ax = plt.subplots(figsize=(3.45, 1.89))
-    fig.subplots_adjust(left=.46, right=.98, bottom=.22, top=.995)
+    fig, ax = plt.subplots(figsize=(COL, 2.0))
+    fig.subplots_adjust(left=.47, right=.97, bottom=.17, top=.99)
     counts = Counter(r['D1'] for r in rows)
     vals = [counts[task] for task in reversed(TASKS)]
-    ax.barh(list(reversed(TASKS.values())), vals, color=list(reversed(COLORS)), height=.61)
+    ax.barh(list(reversed(TASKS.values())), vals, color=list(reversed(COLORS)), height=.66)
     for n, v in enumerate(vals):
-        ax.text(v+.22, n, str(v), va='center', fontweight='bold', fontsize=6.8)
+        ax.text(v+.2, n, str(v), va='center', fontweight='bold', fontsize=NOTE, color=INK)
+    ax.axhline(4.5, color=MUTED, lw=.6, ls=(0, (2, 2)))
+    ax.text(9.9, 4.62, 'benchmarked (4 or more)', ha='right', va='top', fontsize=6.3, color=MUTED)
     ax.set(xlim=(0, 10), xticks=range(0, 11, 2), xlabel='Selected reports')
-    ax.xaxis.label.set_size(7)
-    ax.tick_params(axis='both', length=0, labelsize=6.6)
-    ax.grid(axis='x', color=GRID, lw=.65)
-    ax.set_axisbelow(True)
-    ax.spines[:].set_visible(False)
+    paper_axes(ax)
+    ax.tick_params(axis='y', labelcolor=INK)
     save(fig, 'clinical-tasks')
 
 
 def trend(rows, dates):
+    """Topic-by-month grid of the 2026 reports; replaces a ten-series line chart."""
     cutoff = date(2026, 11, 13)
     by_id = {r['Paper ID']: r['D1'] for r in rows if r['Year'] == '2026'}
     assert set(by_id) == {r['report'] for r in dates} and len(dates) == len(by_id)
@@ -177,25 +260,38 @@ def trend(rows, dates):
             day = record['first_publication']
             assert len(day) == 7 or date.fromisoformat(day) <= cutoff
             counts[by_id[record['report']], int(month[-2:])] += 1
-    fig, ax = plt.subplots(figsize=(7.4, 2.85))
-    fig.subplots_adjust(left=.11, right=.97, bottom=.32, top=.92)
-    cutoff_x = 11 + 13/30
-    ax.axvspan(cutoff_x, 12.5, color='#eef2f5', zorder=0)
-    stop = {'marker': 'o', 'markersize': 2.8, 'linewidth': 1.55}
-    styles = ['-', '--', '-.', ':', '-', '--', '-.', ':', '--', '-.']
-    for i, (task, label) in enumerate(TASKS.items()):
-        nums = [counts[task, month] for month in range(1, 12)]
-        ax.plot(range(1, 12), nums, color=COLORS[i], linestyle=styles[i], **stop, label=label)
-    ax.axvline(cutoff_x, ls='--', lw=1, color=MUTED)
-    ax.text(cutoff_x-.07, .97, '13 Nov cutoff', transform=ax.get_xaxis_transform(), ha='right', va='top', fontsize=8, color=MUTED)
-    ax.set(xlim=(.55, 12.48), ylim=(-.12, max(counts.values())+.7), xticks=range(1, 13),
-           xticklabels=list(calendar.month_abbr)[1:], yticks=range(max(counts.values())+1), ylabel='Published reports')
-    ax.grid(axis='y', color=GRID, lw=.65)
-    ax.set_axisbelow(True)
-    ax.spines[['top','right','left']].set_visible(False)
-    ax.spines['bottom'].set_color(GRID)
-    ax.tick_params(axis='both', length=0, labelsize=8)
-    ax.legend(loc='upper center', bbox_to_anchor=(.50, -.17), ncol=3, frameon=False, fontsize=7.1, handlelength=2.8)
+    topics = list(TASKS)
+    grid = np.array([[counts[t, m] for m in range(1, 13)] for t in topics])
+    totals = grid.sum(axis=0)
+    fig, ax = plt.subplots(figsize=(COL, 2.55))
+    fig.subplots_adjust(left=.405, right=.995, bottom=.115, top=.935)
+    cmap = mpl.colors.LinearSegmentedColormap.from_list('teal', ['#e3f1ef', TEAL])
+    for i, topic in enumerate(topics):
+        for m in range(12):
+            value = grid[i, m]
+            y = i+1.35
+            if m == 11:
+                ax.add_patch(plt.Rectangle((m+.06, y-.44), .88, .88, fc='white', ec=GRID, hatch='/////', lw=0))
+                continue
+            fc = cmap((value-1)/2) if value else '#f6f8f9'
+            ax.add_patch(plt.Rectangle((m+.06, y-.44), .88, .88, fc=fc, ec='none'))
+            if value:
+                ax.text(m+.5, y, value, ha='center', va='center', fontsize=6.5, fontweight='bold',
+                        color='white' if value >= 2 else INK)
+    for m in range(11):
+        ax.text(m+.5, 0, totals[m], ha='center', va='center', fontsize=NOTE, fontweight='bold', color=INK)
+    ax.text(11.5, 0, '—', ha='center', va='center', fontsize=NOTE, color=MUTED)
+    ax.axhline(.67, color='#b4c9d3', lw=.6)
+    ax.set(xlim=(0, 12), ylim=(len(topics)+.85, -.5))
+    ax.set_yticks([0]+[i+1.35 for i in range(len(topics))], ['All topics']+list(TASKS.values()))
+    ax.get_yticklabels()[0].set_fontweight('bold')
+    ax.set_xticks(np.arange(12)+.5, [*'JFMAMJJASO', 'N*', 'D'])
+    ax.xaxis.tick_top()
+    ax.tick_params(length=0, labelsize=6.5, colors=MUTED)
+    ax.tick_params(axis='y', labelcolor=INK)
+    ax.spines[:].set_visible(False)
+    fig.text(.995, .01, 'Months of 2026. *Observed to 13 November; December not observed', ha='right', va='bottom',
+             fontsize=6.2, color=MUTED)
     save(fig, 'publication-trend')
     print('Trend total:', sum(counts.values()), 'window:', cutoff)
 
@@ -237,50 +333,59 @@ def evidence_profiles(rows):
 
 
 def myeloma():
-    fig, ax = plt.subplots(figsize=(3.45,1.72))
-    fig.subplots_adjust(left=.33, right=.945, top=.98, bottom=.26)
+    fig, ax = plt.subplots(figsize=(COL, 1.62))
+    fig.subplots_adjust(left=.29, right=.90, top=.97, bottom=.25)
     labels = ['Skill-guided agent', 'Skill RAG', 'Full context', 'Iterative RAG', 'Simple RAG']
     values = [80.1, 79.0, 75.8, 75.7, 71.5]
-    ax.barh(labels, values, height=.55, color=[TEAL]+[BLUE]*4)
-    for label,value in zip(labels, values):
-        ax.text(value-2.4,label,f'{value:.1f}%',va='center',ha='right',color='white',
-                fontsize=7.5,fontweight='bold')
-    ax.set(xlim=(0,100), xticks=np.arange(0,101,25), xlabel='Expert concordance (%)')
+    ax.barh(labels, values, height=.6, color=[TEAL, '#559b97']+[BLUE]*3)
+    for label, value in zip(labels, values):
+        ax.text(value-1.8, label, f'{value:.1f}%', va='center', ha='right', color='white',
+                fontsize=NOTE, fontweight='bold')
+    ax.plot([82.5, 84, 84, 82.5], [0, 0, 1, 1], color=MUTED, lw=.7)
+    ax.text(85.5, .5, '1.1 pp', va='center', ha='left', fontsize=NOTE, color=MUTED, fontweight='bold')
+    ax.set(xlim=(0, 100), xticks=np.arange(0, 101, 25), xlabel='Expert concordance (%)')
     ax.invert_yaxis()
-    ax.xaxis.label.set_size(8)
-    ax.tick_params(axis='both', length=0, labelsize=7.5)
-    ax.spines[:].set_visible(False)
-    ax.grid(axis='x',color=GRID,linewidth=.65)
-    ax.set_axisbelow(True)
-    save(fig,'myeloma-comparison')
+    paper_axes(ax)
+    ax.tick_params(axis='y', labelcolor=INK)
+    save(fig, 'myeloma-comparison')
 
 
 def headache_contrasts(rows):
-    question = [round(float(r['multi_question'])-float(r['single_question']),3) for r in rows]
-    guideline = [round(float(r['multi_guideline'])-float(r['single_guideline']),3) for r in rows]
-    assert len(rows) == 5 and sum(v>0 for v in question) == 1 and all(v>0 for v in guideline)
-    fig, ax = plt.subplots(figsize=(7.16,2.44))
-    fig.subplots_adjust(left=.16, right=.98, top=.86, bottom=.23)
+    question = [round(float(r['multi_question'])-float(r['single_question']), 3) for r in rows]
+    guideline = [round(float(r['multi_guideline'])-float(r['single_guideline']), 3) for r in rows]
+    assert len(rows) == 5 and sum(v > 0 for v in question) == 1 and all(v > 0 for v in guideline)
+    # Paired 95% intervals from the public case-level release (tools/paired_reanalysis.py).
+    paired = {(r['backbone'], r['prompt']): r for r in records(HERE / 'headache_paired_intervals.csv')}
+    assert len(paired) == 10
+    fig, ax = plt.subplots(figsize=(COL, 2.35))
+    fig.subplots_adjust(left=.235, right=.845, top=.86, bottom=.18)
     places = np.arange(len(rows))
-    for counts,offset,color,label in (
-        (question,-.18,BLUE,'Question-only prompt'), (guideline,.18,TEAL,'Guideline prompt')
+    for counts, offset, color, label, prompt in (
+        (question, -.19, BLUE, 'Question-only prompt', 'question'),
+        (guideline, .19, TEAL, 'Guideline prompt', 'guideline')
     ):
-        ax.barh(places+offset,counts,height=.29,color=color,label=label)
-        for y,value in zip(places+offset,counts):
-            ax.text(value+(.004 if value>0 else -.004), y, f'{value:+.3f}', color=color,
-                    ha='left' if value>0 else 'right', va='center', fontsize=7.7)
-    ax.axvline(0, lw=.9, color=MUTED)
-    ax.set(yticks=places, yticklabels=[r['backbone'] for r in rows], xlim=(-.23,.162),
-           xticks=[-.20,-.15,-.10,-.05,0,.05,.10,.15], xlabel='Change in macro F1')
+        ax.barh(places+offset, counts, height=.34, color=color, alpha=.85, label=label)
+        for y, value, row in zip(places+offset, counts, rows):
+            p = paired[row['backbone'], prompt]
+            est, low, high = float(p['release_difference']), float(p['ci_low']), float(p['ci_high'])
+            ax.plot([low, high], [y, y], color=INK, lw=.8)
+            ax.plot([est, est], [y-.12, y+.12], color=INK, lw=1.1)
+            mark = '' if p['matches_published'] == 'True' else '†'
+            ax.text(1.02, y, f'{value:+.3f}'.replace('-', '−') + mark, color=color, ha='left', va='center',
+                    fontsize=6.3, transform=ax.get_yaxis_transform())
+    ax.axvline(0, lw=.8, color=MUTED)
+    ax.set(yticks=places, yticklabels=[r['backbone'] for r in rows], xlim=(-.29, .25),
+           xticks=[-.2, -.1, 0, .1, .2], xticklabels=['−0.2', '−0.1', '0', '+0.1', '+0.2'],
+           xlabel='Change in macro F1 (multi-agent − single LLM)')
     ax.invert_yaxis()
-    ax.xaxis.label.set_size(9)
-    ax.tick_params(axis='both', length=0,labelsize=8.5)
-    ax.spines[:].set_visible(False)
-    ax.grid(axis='x', color=GRID, linewidth=.6)
-    ax.set_axisbelow(True)
-    ax.legend(loc='lower center', bbox_to_anchor=(.50,1.01), ncol=2, frameon=False, fontsize=8.2,
-              handlelength=1.5, columnspacing=2)
-    save(fig,'headache-bars')
+    paper_axes(ax)
+    ax.tick_params(axis='y', labelcolor=INK)
+    handles, labels = ax.get_legend_handles_labels()
+    handles.append(plt.Line2D([], [], color=INK, lw=.8, marker='|', markersize=5))
+    labels.append('Release, paired 95% CI')
+    ax.legend(handles, labels, loc='lower center', bbox_to_anchor=(.50, 1.0), ncol=3, frameon=False,
+              fontsize=6.2, handlelength=1.1, columnspacing=.9)
+    save(fig, 'headache-bars')
 
 
 def tree_canvas(height):
@@ -308,64 +413,79 @@ def branch(ax,x,start,end,children):
 
 
 def comparison_tree():
-    fig, ax = tree_canvas(2.28)
-    tree_node(ax,.50,.88,.66,.15,'Do the arms share cases, endpoint and scoring?',dark=True)
-    branch(ax,.50,.80,.61,[.177,.658])
-    tree_node(ax,.177,.51,.31,.19,'No. Report each result\nwith its own test conditions.')
-    tree_node(ax,.658,.51,.57,.19,'Yes. Are the backbone and permitted sources\nalso held fixed?')
-    branch(ax,.658,.41,.24,[.481,.822])
-    tree_node(ax,.481,.135,.322,.19,'Yes. Compare workflows\nor components.')
-    tree_node(ax,.822,.135,.322,.19,'No. Compare the\ncomplete systems.')
-    save(fig,'comparison-tree')
+    """Two yes/no checks read top to bottom; a 'No' exits to the right."""
+    fig, ax = flow_canvas(COL, 1.78)
+    lx, lw, rx, rw = .95, 1.80, 2.71, 1.44
+    q1, q2, end = 1.52, .91, .27
+    box(ax, lx, q1, lw, .40, 'Do the arms share cases,\nendpoint and scoring?', fc=INK, color='white', weight='bold')
+    box(ax, rx, q1, rw, .40, 'Report each result with\nits own test conditions')
+    box(ax, lx, q2, lw, .40, 'Are the backbone and permitted\nsources also held fixed?', fc=INK, color='white',
+        weight='bold')
+    box(ax, rx, q2, rw, .40, 'Compare the\ncomplete systems')
+    box(ax, lx, end, lw, .40, 'Compare workflows\nor components', fc=TEAL, color='white', weight='bold')
+    for y in (q1, q2):
+        arrow(ax, (lx+lw/2, y), (rx-rw/2, y), 'No', side='center')
+    arrow(ax, (lx, q1-.20), (lx, q2+.20), 'Yes')
+    arrow(ax, (lx, q2-.20), (lx, end+.20), 'Yes')
+    save(fig, 'comparison-tree')
 
 
-def count_tree(total,groups,filename,root_label,height=2.10):
-    fig, ax = tree_canvas(height)
-    step = 1/len(groups)
+def count_tree(total, groups, filename, root_label, height=2.10, width=None):
+    width = width or 7.16
+    fig, ax = flow_canvas(width, height)
+    step = width/len(groups)
     positions = [(i+.5)*step for i in range(len(groups))]
-    tree_node(ax,.50,.89,.48,.15,f'{root_label}  ({total})',dark=True)
-    branch(ax,.50,.81,.64,positions)
-    for x,(label,leaves) in zip(positions,groups):
-        tree_node(ax,x,.55,step-.037,.17,f'{label}  ({sum(v for _,v in leaves)})',size=8.45)
-        stem = x-step/2+.027
-        y = [.355-i*.124 for i in range(len(leaves))]
-        ax.plot([stem,stem],[.461,y[-1]],color='#8198a8',lw=.8)
-        for (leaf,n),yy in zip(leaves,y):
-            ax.plot([stem,stem+.037],[yy,yy],color='#8198a8',lw=.8)
-            ax.text(stem+.043,yy,leaf,va='center',fontsize=8)
-            ax.text(x+step/2-.031,yy,str(n),ha='right',va='center',
-                    color=TEAL,fontweight='bold',fontsize=9)
-    assert sum(v for _,leaves in groups for _,v in leaves)==total
-    save(fig,filename)
+    top = height-.2
+    box(ax, width/2, top, min(2.4, width*.6), .3, f'{root_label} ({total})', fc=INK, color='white', weight='bold',
+        size=LABEL)
+    mid = top-.32
+    ax.plot([width/2, width/2], [top-.15, mid], color='#8198a8', lw=.8)
+    ax.plot([positions[0], positions[-1]], [mid, mid], color='#8198a8', lw=.8)
+    node_y, node_h = mid-.33, .42
+    for x, (label, leaves) in zip(positions, groups):
+        arrow(ax, (x, mid), (x, node_y+node_h/2))
+        n = sum(v for _, v in leaves)
+        box(ax, x, node_y, step-.12, node_h, f'{label} ({n})', weight='bold', size=NOTE)
+        left = x-(step-.12)/2+.09
+        ys = [node_y-node_h/2-.2-i*.24 for i in range(len(leaves))]
+        ax.plot([left, left], [node_y-node_h/2, ys[-1]], color='#8198a8', lw=.8)
+        for (leaf, value), y in zip(leaves, ys):
+            ax.plot([left, left+.1], [y, y], color='#8198a8', lw=.8)
+            ax.text(left+.15, y, leaf, va='center', fontsize=NOTE)
+            ax.text(x+(step-.12)/2-.05, y, str(value), ha='right', va='center', color=TEAL,
+                    fontweight='bold', fontsize=LABEL)
+        assert ys[-1] > .05
+    assert sum(v for _, leaves in groups for _, v in leaves) == total
+    save(fig, filename)
 
 
 def evidence_trees(reports):
     controlled = 'Same-model baseline or ablation'
     swapped = 'Same system run on several LLMs'
-    compare = Counter((r['D10']==controlled,r['D11']==swapped) for r in reports)
+    compare = Counter((r['D10'] == controlled, r['D11'] == swapped) for r in reports)
     count_tree(len(reports), [
-        ('Same-model baseline or ablation', [
-            ('Backbone swapped',compare[True,True]),
-            ('No swap shown',compare[True,False])]),
-        ('No same-model baseline or ablation', [
-            ('Backbone swapped',compare[False,True]),
-            ('No swap shown',compare[False,False])]),
-    ], 'comparator-coverage-tree', 'Selected reports', 1.80)
+        ('Same-model baseline\nor ablation', [
+            ('Backbone swapped', compare[True, True]),
+            ('No swap shown', compare[True, False])]),
+        ('No same-model baseline\nor ablation', [
+            ('Backbone swapped', compare[False, True]),
+            ('No swap shown', compare[False, False])]),
+    ], 'comparator-coverage-tree', 'Selected reports', 1.62, COL)
 
-    safety = Counter((r['D6'],r['D9']) for r in reports)
+    safety = Counter((r['D6'], r['D9']) for r in reports)
     stages = [
-        ('Retrospective evaluation','Retrospective'),
-        ('Clinician case evaluation','Clinician case'),
-        ('Prospective silent evaluation','Prospective silent'),
-        ('Clinical practice','Clinical practice'),
+        ('Retrospective evaluation', 'Retrospective'),
+        ('Clinician case evaluation', 'Clinician case'),
+        ('Prospective silent evaluation', 'Prospective silent'),
+        ('Clinical practice', 'Clinical practice'),
     ]
     states = [
-        ('Safety or error outcomes measured','Measured'),
-        ('Safeguards described','Safeguards only'),
-        ('Not Reported','Unreported'),
+        ('Safety or error outcomes measured', 'Measured'),
+        ('Safeguards described', 'Safeguards only'),
+        ('Not Reported', 'Unreported'),
     ]
     count_tree(len(reports), [
-        (name,[(short,safety[stage,state]) for state,short in states]) for stage,name in stages
+        (name, [(short, safety[stage, state]) for state, short in states]) for stage, name in stages
     ], 'clinical-safety-tree', 'Selected reports', 2.10)
 
 
@@ -464,32 +584,47 @@ def audit_figures():
     ax.tick_params(length=0)
     save(fig, 'decision-audit-flow')
 
-    fig, ax = plt.subplots(figsize=(3.42, 1.40), layout='constrained')
-    ax.barh(['Retained', 'Eligible', 'Staged or interactive', 'Action scored'], counts,
-            color=[GRID, BLUE, '#559b97', TEAL], height=.67)
-    for i, count in enumerate(counts):
-        ax.text(count+2, i, str(count), va='center', fontweight='bold')
+    fig, ax = plt.subplots(figsize=(COL, 1.30))
+    fig.subplots_adjust(left=.30, right=.99, top=.99, bottom=.03)
+    names = ['Retained reports', 'Eligible evaluation', 'Staged or interactive', 'Action scored']
+    ax.barh(names, counts, color=['#c9d8e0', BLUE, '#559b97', TEAL], height=.66)
+    shares = ['', f'{counts[1]/counts[0]:.0%} of retained', f'{counts[2]/counts[1]:.0%} of eligible',
+              f'{counts[3]/counts[2]:.0%} of staged or interactive']
+    for i, (count, share) in enumerate(zip(counts, shares)):
+        ax.text(count+1.5, i, str(count), va='center', fontweight='bold', fontsize=LABEL, color=INK)
+        if share:
+            ax.annotate(share, (count, i), xytext=(7+5*len(str(count)), 0), textcoords='offset points',
+                        va='center', fontsize=NOTE, color=MUTED)
     ax.set(xlim=(0, 96), xticks=[])
     ax.invert_yaxis()
     ax.spines[:].set_visible(False)
-    ax.tick_params(length=0, labelsize=8)
+    ax.tick_params(length=0, labelsize=TICK, labelcolor=INK)
     save(fig, 'decision-audit-compact')
 
-    fig, ax = plt.subplots(figsize=(7.16, 2.12), layout='constrained')
     count_matrix = np.zeros((3, 2), dtype=int)
     for i, design in enumerate(staged_designs):
         matches = {r['Report ID'] for r in staged if r['Patient information design'] == design}
         actions = {r['Report ID'] for r in clinical_action if r['Patient information design'] == design}
         count_matrix[i] = len(matches - actions), len(actions)
     assert count_matrix.tolist() == [[3, 0], [5, 4], [1, 1]]
-    ax.imshow(count_matrix, cmap='BuGn', vmin=0, vmax=6, aspect='auto')
-    ax.set(xticks=[0, 1], xticklabels=['Without an action score', 'With an action score'],
-           yticks=[0, 1, 2], yticklabels=['Staged inputs', 'Simulated interaction', 'Real interaction'])
-    ax.tick_params(length=0)
-    for (i, j), value in np.ndenumerate(count_matrix):
-        ax.text(j, i, value, ha='center', va='center', fontsize=14,
-                color='white' if value >= 4 else INK, fontweight='bold')
-    ax.spines[:].set_visible(False)
+    fig, ax = plt.subplots(figsize=(COL, 1.28))
+    fig.subplots_adjust(left=.30, right=.99, top=.80, bottom=.24)
+    designs = ['Staged inputs', 'Simulated interaction', 'Real interaction']
+    ax.barh(designs, count_matrix[:, 1], color=TEAL, height=.6, label='Action scored in that evaluation')
+    ax.barh(designs, count_matrix[:, 0], left=count_matrix[:, 1], color='#c9d8e0', height=.6,
+            label='No action score')
+    for i, (without, with_) in enumerate(count_matrix):
+        if with_:
+            ax.text(with_/2, i, with_, ha='center', va='center', color='white', fontweight='bold', fontsize=LABEL)
+        ax.text(with_+without/2, i, without, ha='center', va='center', color=INK, fontweight='bold',
+                fontsize=LABEL)
+        ax.text(with_+without+.15, i, f'{with_} of {with_+without}', va='center', fontsize=NOTE, color=MUTED)
+    ax.set(xlim=(0, 10.6), xticks=range(0, 11, 2), xlabel='Reports (14 staged or interactive)')
+    ax.invert_yaxis()
+    paper_axes(ax)
+    ax.tick_params(axis='y', labelcolor=INK)
+    fig.legend(loc='upper left', bbox_to_anchor=(.01, 1.0), ncol=2, frameon=False, fontsize=NOTE,
+               handlelength=1, columnspacing=1.2)
     save(fig, 'decision-action-matrix')
 
     stages = records(HERE / 'decision_time_spagents.csv')
@@ -509,19 +644,27 @@ def audit_figures():
     ax.grid(axis='y', color=GRID)
     save(fig, 'decision-denominators')
 
-    fig, ax = plt.subplots(figsize=(3.42, 2.12), layout='constrained')
+    fig, ax = plt.subplots(figsize=(COL, 1.95))
+    fig.subplots_adjust(left=.14, right=.97, top=.86, bottom=.14)
     for key, label, color, marker in [
-        ('accuracy_among_definite_percent', 'Among definite answers', BLUE, 's'),
-        ('correct_definite_percent', 'Across all assignments', TEAL, 'o'),
+        ('accuracy_among_definite_percent', 'Correct among definite answers', BLUE, 's'),
+        ('correct_definite_percent', 'Correct across all assignments', TEAL, 'o'),
     ]:
-        ax.plot(x, [float(row[key]) for row in stages], color=color, marker=marker,
-                lw=1.7, markersize=4, label=label)
-    ax.set(ylim=(0, 123), ylabel='Correct (%)', yticks=[0, 25, 50, 75, 100], xticks=list(x),
-           xticklabels=['History', '+ Markers', '+ HLA-B27', '+ MRI'])
-    ax.legend(loc='upper center', ncol=2, frameon=False, fontsize=7.3, columnspacing=.8)
-    ax.tick_params(labelsize=8)
-    ax.spines[['right', 'top']].set_visible(False)
-    ax.grid(axis='y', color=GRID)
+        values = [float(row[key]) for row in stages]
+        ax.plot(x, values, color=color, marker=marker, lw=1.6, markersize=3.8, label=label)
+        for i in (0, len(values)-1):
+            ax.annotate(f'{values[i]:.1f}', (i, values[i]), xytext=(0, -10 if color == TEAL else 5),
+                        textcoords='offset points', ha='center', fontsize=6.3, color=color, fontweight='bold')
+    ax.fill_between(x, [float(r['correct_definite_percent']) for r in stages],
+                    [float(r['accuracy_among_definite_percent']) for r in stages], color=GRID, alpha=.45, lw=0)
+    ax.text(.55, 46, 'gap = unsure answers', fontsize=6.3, color=MUTED, ha='left', va='center')
+    ax.set(ylim=(0, 100), ylabel='Correct (%)', yticks=[0, 25, 50, 75, 100], xticks=list(x),
+           xticklabels=['History', '+ Markers', '+ HLA-B27', '+ MRI'], xlim=(-.25, 3.25))
+    ax.legend(loc='lower center', bbox_to_anchor=(.45, 1.0), ncol=2, frameon=False, fontsize=NOTE,
+              columnspacing=1, handlelength=1.8)
+    paper_axes(ax, grid='y')
+    ax.spines['left'].set_visible(False)
+    ax.tick_params(axis='x', labelcolor=INK)
     save(fig, 'decision-denominators-compact')
 
     statuses = ['measured overlap', 'constrained overlap', 'margins only',
@@ -553,24 +696,28 @@ def audit_figures():
     save(fig, 'shared-error-coverage')
 
     by_id = {r['report_id']: r for r in errors}
-    fig, axes = plt.subplots(1, 2, figsize=(7.16, 2.15), layout='constrained')
-    for ax, ident, title in zip(axes, ('P18', 'P90'), ('A  Headache red flags (90 vignettes)',
-                                                    'B  ADAM run 01 (30 samples)')):
+    fig, axes = plt.subplots(1, 2, figsize=(COL, 1.72), sharey=True)
+    fig.subplots_adjust(left=.20, right=.995, top=.86, bottom=.20, wspace=.07)
+    # Concordant cells stay neutral; the agent-wrong/alternative-right cell carries the colour.
+    cell_colors = [['#e3ecef', '#f3f6f7'], [TEAL, '#d9dfe3']]
+    for ax, ident, title in zip(axes, ('P18', 'P90'), ('A  Headache (n = 90)', 'B  ADAM run 01 (n = 30)')):
         data = np.array([int(by_id[ident][key+'_observed']) for key in
                          ('both_right', 'agent_only_correct', 'alternative_only_correct', 'both_wrong')]).reshape(2,2)
         assert data.sum() == int(by_id[ident]['n_common'])
-        ax.imshow(data, cmap='BuGn', vmin=0, vmax=data.max()*1.15, aspect='auto')
         for (i, j), value in np.ndenumerate(data):
-            ax.text(j, i, value, ha='center', va='center', fontweight='bold', fontsize=14,
-                    color='white' if value >= .68*data.max() else INK)
-        ax.set(xticks=[0,1], xticklabels=['Alternative right', 'Alternative wrong'],
-               yticks=[0,1], yticklabels=['Agent right', 'Agent wrong'])
-        ax.set_title(title, fontsize=9.5, loc='left', fontweight='bold')
-        ax.tick_params(length=0)
+            ax.add_patch(plt.Rectangle((j-.47, i-.47), .94, .94, fc=cell_colors[i][j], ec='none'))
+            ax.text(j, i, value, ha='center', va='center', fontweight='bold', fontsize=10,
+                    color='white' if (i, j) == (1, 0) else INK)
+        ax.set(xlim=(-.5, 1.5), ylim=(1.5, -.5), xticks=[0, 1], xticklabels=['Right', 'Wrong'],
+               yticks=[0, 1], yticklabels=['Agent\nright', 'Agent\nwrong'])
+        ax.set_xlabel('Alternative', fontsize=NOTE, color=MUTED, labelpad=2)
+        ax.set_title(title, fontsize=TITLE-.5, loc='left', fontweight='bold', color=INK)
+        ax.tick_params(length=0, labelsize=NOTE, labelcolor=INK)
         ax.spines[:].set_visible(False)
     save(fig, 'shared-error-matrices')
 
-    fig, ax = plt.subplots(figsize=(7.16, 2.48), layout='constrained')
+    fig, ax = plt.subplots(figsize=(COL, 1.78))
+    fig.subplots_adjust(left=.31, right=.97, top=.98, bottom=.22)
     for y, (ident, label) in enumerate([
         ('P12','Delirium risk'), ('P18','Headache red flags'), ('P38','Evidence responses'),
         ('P79','Simulated diagnosis'), ('P90','ADAM run 01')]):
@@ -578,44 +725,44 @@ def audit_figures():
         n = int(row['agent_errors'])
         lo, hi = (int(row[key]) for key in ('alternative_only_correct_min','alternative_only_correct_max'))
         color = TEAL if lo == hi else BLUE
-        ax.plot([lo/n*100, hi/n*100], [y,y], color=color, lw=2.2, marker='o', markersize=4.5)
-        fraction = f'{lo}/{n}' if lo == hi else f'{lo}–{hi}/{n}'
-        ax.text(hi/n*100+2.5 if hi<n else 97, y, fraction, color=color, va='center',
-                ha='left' if hi<n else 'right')
-        ax.text(-3, y, label, ha='right', va='center', clip_on=False)
-    ax.set(xlim=(-1, 102), yticks=[], xlabel='Agent errors the alternative handled correctly (%)')
-    ax.invert_yaxis()
-    ax.spines[['right', 'top', 'left']].set_visible(False)
-    ax.grid(axis='x', color=GRID)
+        ax.plot([lo/n*100, hi/n*100], [y,y], color=color, lw=2.4, marker='o', markersize=4.2,
+                solid_capstyle='round')
+        fraction = f'{lo}/{n}' if lo == hi else f'{lo}–{hi} of {n}'
+        ax.text(hi/n*100+3 if hi<n else 96.5, y, fraction, color=color, va='center', fontsize=NOTE,
+                fontweight='bold', ha='left' if hi<n else 'right')
+    ax.set(xlim=(-2, 102), ylim=(4.5, -.5), yticks=range(5),
+           yticklabels=['Delirium risk (range)', 'Headache red flags', 'Evidence responses',
+                        'Simulated diagnosis', 'ADAM run 01'],
+           xticks=[0, 25, 50, 75, 100], xlabel='Agent errors the alternative got right (%)')
+    paper_axes(ax)
+    ax.tick_params(axis='y', labelcolor=INK)
     save(fig, 'shared-error-ranges')
 
 
 def frailty_pairs(rows):
-    fig, (accuracy, failures) = plt.subplots(1, 2, figsize=(7.16, 2.4), sharey=True,
-                                            gridspec_kw={'width_ratios': [1.2, 1]},
-                                            layout='constrained')
-    fields = [('accuracy', accuracy, 'Imputed accuracy (%)', 100),
-              ('failures', failures, 'Missing scores out of 204', 1)]
+    fig, (accuracy, failures) = plt.subplots(1, 2, figsize=(WIDE, 1.95), sharey=True,
+                                            gridspec_kw={'width_ratios': [1.25, 1]})
+    fig.subplots_adjust(left=.135, right=.99, top=.86, bottom=.21, wspace=.06)
+    fields = [('accuracy', accuracy, 'A   Imputed accuracy (%)', 100),
+              ('failures', failures, 'B   Missing scores (of 204 patients)', 1)]
     for metric, ax, title, scale in fields:
         for i, row in enumerate(rows):
             single = float(row[f'single_{metric}']) * scale
             agent = float(row[f'agent_{metric}']) * scale
-            ax.hlines(i, single, agent, color=MUTED, lw=1.1)
-            ax.scatter(single, i, s=25, facecolors='none', edgecolors=BLUE,
+            worse = (agent < single) if metric == 'accuracy' else (agent > single)
+            ax.hlines(i, single, agent, color=ORANGE if worse else '#9fc9c5', lw=2.2, zorder=1)
+            ax.scatter(single, i, s=22, facecolors='white', edgecolors=BLUE, lw=1, zorder=2,
                        label='Single LLM' if i == 0 else None)
-            ax.scatter(agent, i, s=20, color=TEAL, marker='D',
-                       label='Agent' if i == 0 else None)
-        ax.set_xlabel(title)
-        ax.set_axisbelow(True)
-        ax.grid(axis='x', color=GRID)
-        ax.spines[['top', 'right', 'left']].set_visible(False)
-        ax.tick_params(axis='y', length=0)
+            ax.scatter(agent, i, s=20, color=TEAL, marker='D', zorder=3, label='Agent' if i == 0 else None)
+        ax.set_title(title, loc='left', fontsize=TITLE, fontweight='bold', color=INK)
+        paper_axes(ax)
     accuracy.set(yticks=range(len(rows)), yticklabels=[row['backbone'] for row in rows])
+    accuracy.tick_params(axis='y', labelcolor=INK)
     accuracy.invert_yaxis()
     accuracy.set_xlim(54, 89)
     failures.set_xlim(-2, 45)
-    handles, labels = failures.get_legend_handles_labels()
-    fig.legend(handles, labels, loc='outside upper right', ncol=2, frameon=False, fontsize=8)
+    accuracy.text(81.0, 3.0, 'lower with agent', color=ORANGE, fontsize=6.3, ha='right', va='center')
+    failures.legend(loc='lower right', ncol=2, frameon=False, fontsize=NOTE, handletextpad=.3)
     save(fig, 'frailty-pairs')
 
 

@@ -1,6 +1,13 @@
-\subsection{Comparison by workflow and outcome}
-Two comparisons illustrate how a workflow change can affect the result. In MIRA-v2, the authors tested a diagnostic critic on the same evaluation. Accuracy was 88.4\% without the critic and 87.1\% with it \cite{P50}. In chest X-ray reporting, the one-stage workflow scored higher on CheXpert-F1 and Clinical-F1, while the three-stage workflow scored higher on BLEU-4 \cite{P13}. In the second study, the choice of outcome determines which workflow has the higher score.
+In this section, we answer RQ3. We first compare the reported performance within clinical topics and then reanalyse three benchmarks whose releases or tables allow a case-level or arm-level check.
 
-In the myeloma evaluation, full-context input and iterative retrieval gave 75.8\% and 75.7\% concordance, respectively. Adding the skill library to iterative retrieval raised its score to 79.0\%, compared with 80.1\% for the skill-guided agent \cite{P6}. Figure~\ref{fig:myeloma} shows how the difference changes when both arms can consult the skills.
+\subsection{Comparison by clinical topic}
+The separate \emph{Benchmark Supplement} groups 33 reports by clinical topic and gives, for each one, the evaluation unit, outcome measure, comparator and source location. Cases, reference standards and scoring rules differed across reports, so we did not rank them. Each comparison below keeps the conditions of its own study.
+
+Seven reports fell below the threshold of four reports per topic. They covered clinical queries (three reports \cite{P23,P38,P83}) and, with one report each, trial matching, medication safety, radiotherapy planning and workflow assistance \cite{P26,P43,P56,P92}. Their evaluations remain in the companion. For instance, the radiotherapy agent met 89.8\% of dosimetric criteria across 60 cases, against 85.2\% for the clinical plans, and most of the gain came from intensity-modulated plans \cite{P56}. The trial-matching and medication-safety studies, on the other hand, used different units and references, so their reported errors answer different questions \cite{P26,P43}.
+
+\subsection{Comparison by workflow and outcome}
+A change to the workflow can move the result in either direction. In MIRA-v2, the authors added a diagnostic critic and evaluated it on the same cases; accuracy was 88.4\% without the critic and 87.1\% with it \cite{P50}. In chest X-ray reporting, the one-stage workflow scored higher on CheXpert-F1 and Clinical-F1, whereas the three-stage workflow scored higher on BLEU-4 \cite{P13}. Hence, in the second study, the choice of outcome decides which workflow wins.
+
+Comparator access matters as much. In the myeloma evaluation, full-context input and iterative retrieval reached 75.8\% and 75.7\% concordance. When the skill library was added to iterative retrieval, its score rose to 79.0\%, against 80.1\% for the skill-guided agent \cite{P6}. As shown in Fig.~\ref{fig:myeloma}, a gap of 4.3 points shrinks to 1.1 points once both arms can consult the same skills.
 
 \figurepanel{myeloma-comparison}{Five workflows on 469 adjudicated myeloma questions using the same backbone \cite{P6}. Skill RAG and the agent differed by 1.1 percentage points. The authors reported an inconclusive statistical comparison for that pair.}{fig:myeloma}

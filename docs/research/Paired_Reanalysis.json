@@ -1,0 +1,327 @@
+{
+  "headache_workflow_minus_single_llm": {
+    "release_commit": "b960fbd792bb7b33074c25e739b985c1ae58159a",
+    "cases": 90,
+    "source_clusters": 87,
+    "resamples": 10000,
+    "seed": 20261215,
+    "contrasts": [
+      {
+        "model": "gpt_oss_20b",
+        "prompt": "gprompt",
+        "mean_case_f1_difference": 0.1093,
+        "published_difference": 0.109,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.0129,
+          0.2285
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 22,
+        "exact_match_single_only": 14,
+        "exact_match_mcnemar_p": 0.243
+      },
+      {
+        "model": "llama_8b",
+        "prompt": "gprompt",
+        "mean_case_f1_difference": -0.0041,
+        "published_difference": 0.011,
+        "matches_published": false,
+        "cluster_bootstrap_95": [
+          -0.1067,
+          0.0996
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 29,
+        "exact_match_single_only": 10,
+        "exact_match_mcnemar_p": 0.0034
+      },
+      {
+        "model": "qwen_14b",
+        "prompt": "gprompt",
+        "mean_case_f1_difference": 0.047,
+        "published_difference": 0.047,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.0597,
+          0.1602
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 21,
+        "exact_match_single_only": 15,
+        "exact_match_mcnemar_p": 0.405
+      },
+      {
+        "model": "qwen_30b",
+        "prompt": "gprompt",
+        "mean_case_f1_difference": 0.11,
+        "published_difference": 0.11,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          0.0193,
+          0.2029
+        ],
+        "interval_excludes_zero": true,
+        "exact_match_multi_only": 18,
+        "exact_match_single_only": 11,
+        "exact_match_mcnemar_p": 0.2649
+      },
+      {
+        "model": "qwen_8b",
+        "prompt": "gprompt",
+        "mean_case_f1_difference": 0.0741,
+        "published_difference": 0.074,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.0127,
+          0.1629
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 19,
+        "exact_match_single_only": 6,
+        "exact_match_mcnemar_p": 0.0146
+      },
+      {
+        "model": "gpt_oss_20b",
+        "prompt": "qprompt",
+        "mean_case_f1_difference": -0.0054,
+        "published_difference": -0.005,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.0909,
+          0.0785
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 11,
+        "exact_match_single_only": 10,
+        "exact_match_mcnemar_p": 1.0
+      },
+      {
+        "model": "llama_8b",
+        "prompt": "qprompt",
+        "mean_case_f1_difference": -0.1221,
+        "published_difference": -0.122,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.2095,
+          -0.0341
+        ],
+        "interval_excludes_zero": true,
+        "exact_match_multi_only": 17,
+        "exact_match_single_only": 7,
+        "exact_match_mcnemar_p": 0.0639
+      },
+      {
+        "model": "qwen_14b",
+        "prompt": "qprompt",
+        "mean_case_f1_difference": -0.0378,
+        "published_difference": -0.038,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.122,
+          0.0468
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 16,
+        "exact_match_single_only": 8,
+        "exact_match_mcnemar_p": 0.1516
+      },
+      {
+        "model": "qwen_30b",
+        "prompt": "qprompt",
+        "mean_case_f1_difference": 0.0037,
+        "published_difference": 0.021,
+        "matches_published": false,
+        "cluster_bootstrap_95": [
+          -0.0704,
+          0.0795
+        ],
+        "interval_excludes_zero": false,
+        "exact_match_multi_only": 15,
+        "exact_match_single_only": 11,
+        "exact_match_mcnemar_p": 0.5572
+      },
+      {
+        "model": "qwen_8b",
+        "prompt": "qprompt",
+        "mean_case_f1_difference": -0.1815,
+        "published_difference": -0.181,
+        "matches_published": true,
+        "cluster_bootstrap_95": [
+          -0.2701,
+          -0.094
+        ],
+        "interval_excludes_zero": true,
+        "exact_match_multi_only": 6,
+        "exact_match_single_only": 12,
+        "exact_match_mcnemar_p": 0.2379
+      }
+    ]
+  },
+  "exact_mcnemar": {
+    "headache_qwen30b_guideline_exact_match": {
+      "agent_only": 18,
+      "alternative_only": 11,
+      "p": 0.2649
+    },
+    "adam_run01_vs_xgboost": {
+      "agent_only": 1,
+      "alternative_only": 8,
+      "p": 0.0391
+    },
+    "medqa_linked_runs": [
+      {
+        "configuration": "Original OpenManus",
+        "correct": 103,
+        "versus": "Llama-4 (110 correct)",
+        "gained": 29,
+        "lost": 36,
+        "mcnemar_p": 0.457
+      },
+      {
+        "configuration": "OpenManus MedAssist",
+        "correct": 121,
+        "versus": "Llama-4 (110 correct)",
+        "gained": 43,
+        "lost": 32,
+        "mcnemar_p": 0.248
+      },
+      {
+        "configuration": "OpenManus MedAssist Tool",
+        "correct": 129,
+        "versus": "Llama-4 (110 correct)",
+        "gained": 43,
+        "lost": 24,
+        "mcnemar_p": 0.0271
+      }
+    ]
+  },
+  "audit_proportions": {
+    "eligible decision evaluation / retained": {
+      "k": 61,
+      "n": 85,
+      "percent": 71.8,
+      "wilson_95_percent": [
+        61.4,
+        80.2
+      ]
+    },
+    "explicit timing rule / eligible": {
+      "k": 19,
+      "n": 61,
+      "percent": 31.1,
+      "wilson_95_percent": [
+        20.9,
+        43.6
+      ]
+    },
+    "staged or interactive / eligible": {
+      "k": 14,
+      "n": 61,
+      "percent": 23.0,
+      "wilson_95_percent": [
+        14.2,
+        34.9
+      ]
+    },
+    "action scored / eligible": {
+      "k": 5,
+      "n": 61,
+      "percent": 8.2,
+      "wilson_95_percent": [
+        3.6,
+        17.8
+      ]
+    },
+    "action scored / staged or interactive": {
+      "k": 5,
+      "n": 14,
+      "percent": 35.7,
+      "wilson_95_percent": [
+        16.3,
+        61.2
+      ]
+    },
+    "exact paired result / shared-input comparisons": {
+      "k": 10,
+      "n": 79,
+      "percent": 12.7,
+      "wilson_95_percent": [
+        7.0,
+        21.8
+      ]
+    },
+    "range / shared-input comparisons": {
+      "k": 24,
+      "n": 79,
+      "percent": 30.4,
+      "wilson_95_percent": [
+        21.3,
+        41.2
+      ]
+    },
+    "exact or range / shared-input comparisons": {
+      "k": 34,
+      "n": 79,
+      "percent": 43.0,
+      "wilson_95_percent": [
+        32.7,
+        54.0
+      ]
+    },
+    "no qualifying fixed-model comparison / selected": {
+      "k": 17,
+      "n": 40,
+      "percent": 42.5,
+      "wilson_95_percent": [
+        28.5,
+        57.8
+      ]
+    },
+    "same workflow on several LLMs / selected": {
+      "k": 16,
+      "n": 40,
+      "percent": 40.0,
+      "wilson_95_percent": [
+        26.3,
+        55.4
+      ]
+    },
+    "safety or errors measured / selected": {
+      "k": 20,
+      "n": 40,
+      "percent": 50.0,
+      "wilson_95_percent": [
+        35.2,
+        64.8
+      ]
+    },
+    "safety measured / clinical practice": {
+      "k": 5,
+      "n": 10,
+      "percent": 50.0,
+      "wilson_95_percent": [
+        23.7,
+        76.3
+      ]
+    },
+    "no host reported / selected": {
+      "k": 14,
+      "n": 40,
+      "percent": 35.0,
+      "wilson_95_percent": [
+        22.1,
+        50.5
+      ]
+    },
+    "restricted institutional data / selected": {
+      "k": 24,
+      "n": 40,
+      "percent": 60.0,
+      "wilson_95_percent": [
+        44.6,
+        73.7
+      ]
+    }
+  }
+}

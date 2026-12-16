@@ -77,7 +77,9 @@ INLINE = re.compile(r'\\(textbf|textit|emph|winner|cite|ref|href)\{([^{}]*)\}(?:
 def plain(value):
     return (value.replace('~','\u00a0').replace(r'\%','%').replace(r'\&','&').replace(r'\_', '_')
             .replace(r'\textless{}','<').replace(r'\textgreater{}','>').replace(r'\ ', ' ')
-            .replace('---','—').replace('--','–').replace('``','“').replace("''",'”').replace('$',''))
+            .replace('---','—').replace('--','–').replace('``','“').replace("''",'”')
+            .replace(r'\le ', '≤ ').replace(r'\max', 'max').replace(r'\min', 'min').replace(r'\times', '×')
+            .replace('_{A}', 'A').replace('_{B}', 'B').replace('_A', 'A').replace('_B', 'B').replace('$',''))
 
 
 def link(par,text,anchor=None,url=None):
@@ -205,7 +207,7 @@ def word_table(doc, rows, widths, cite, labels, numeric=False):
     return table
 
 
-BLOCK = re.compile(r'(\\section\{[^}]+\}(?:\\label\{sec:[^}]+\})?|\\subsection\{[^}]+\}|\\figure(?:wide|panel)\{[^}]+\}\{[^\n]+\}\{fig:[^}]+\}|\\begin\{table\*\}.*?\\end\{table\*\}|\\begin\{tabularx\}[^\n]*\n.*?\\end\{tabularx\})',re.S)
+BLOCK = re.compile(r'(\\section\{[^}]+\}(?:\\label\{sec:[^}]+\})?|\\subsection\{[^}]+\}|\\figure(?:wide|panel)\{[^}]+\}\{[^\n]+\}\{fig:[^}]+\}|\\begin\{table\*\}.*?\\end\{table\*\}|\\begin\{tabularx\}[^\n]*\n.*?\\end\{tabularx\}|\\begin\{itemize\}.*?\\end\{itemize\})',re.S)
 
 
 def build(output, images):
@@ -333,6 +335,15 @@ def build(output, images):
             note=content[2].split(r'\end{table*}',1)[0].strip().rstrip('}').strip()
             if note:
                 runs(doc.add_paragraph(style='IEEE Note'),note,cite,labels)
+        elif value.startswith(r'\begin{itemize}'):
+            cols(2)
+            items = value.split(r'\item')[1:]
+            for item in items:
+                par = doc.add_paragraph()
+                par.paragraph_format.first_line_indent = Mm(-3.4)
+                par.paragraph_format.left_indent = Mm(3.4)
+                par.add_run('•\t')
+                runs(par, item.replace(r'\end{itemize}', ''), cite, labels)
         elif value.startswith(r'\begin{tabularx}'):
             cols(2)
             contents = value.split('\n', 1)[1].rsplit(r'\end{tabularx}', 1)[0]
