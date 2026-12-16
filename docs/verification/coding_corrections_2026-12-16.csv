@@ -1,0 +1,14 @@
+﻿Paper ID,Field,Before,After,Evidence,Source of the check
+P12,D12,Not Reported,Cloud API,LLMs were run through API services provided by VolcEngine and Alibaba Cloud (PDF p. 10),Second-reviewer flag
+P12,D13,Rationale only,Rationale and configuration reported,Dated model version DeepSeek-R1-0528 (PDF p. 21) counts as configuration under the D13 rule,Second-reviewer flag
+P12,Sample and units,Nonnumeric summary,"MIMIC-IV 4,429 (3,100 / 1,329); PKU 1,054; eICU 5,151",PDF p. 3,Second-reviewer flag
+P16,Reported findings,AI system errors 6.0% and 2.6%,Reliability issues 6.0% and 24/800 (3.0%); 21 technical errors (2.6%),Abstract attaches 2.6% to 24 events; Table 1 separates them (PDF pp. 1-2),Second-reviewer flag
+P20,D7,Real and constructed sources,Clinician-evaluated constructed cases,100 guideline-based scenarios enacted by patient actors; no real patient records (PDF pp. 1-2),Second-reviewer flag
+P21,D4,LLM plus specialized models,LLM workflow,Only LLMs plus a simple summing function; no specialised model (PDF pp. 4-5),Second-reviewer flag
+P21,D9,Not Reported,Safety or error outcomes measured,LLM failure rate: up to 41 of 204 outputs failed (PDF p. 2),Second-reviewer flag
+P25,D12,Cloud API,Cloud API (unchanged),Gemini 2.5 Pro reached through a HIPAA-compliant institutional gateway via LiteLLM (PDF p. 3); Gemini is Google-hosted,Second-reviewer flag; confirmed
+P41,D6,Clinical practice,Prospective silent evaluation,Attending clinicians were blinded to the agent output (PDF p. 1),Second-reviewer flag
+P41,D9,Not Reported,Safety or error outcomes measured,Safety categorisation of the 36 discordant cases (PDF pp. 9-10),Second-reviewer flag
+P29,D6,Clinical practice,Clinician case evaluation,Standalone prototype; deployment workflow proposed for the future (PDF p. 7); blinded reader study (PDF p. 1),Check of the 24 unchecked reports
+P29,D9,Not Reported,Safeguards described,"Confidence-based flagging for physician verification (PDF pp. 4, 8); error taxonomy defined but no counts reported",Check of the 24 unchecked reports
+P69,D6,Clinical practice,Clinician case evaluation,"Simulated interviews and evaluators role-playing virtual patients; doctor evaluation (PDF pp. 1, 4)",Check of the 24 unchecked reports

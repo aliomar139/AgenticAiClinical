@@ -1,10 +1,9 @@
-"""Rebuild the vector figures from the selected-report registry and date audit."""
+"""Rebuild the vector figures from the selected-report registry and publication window."""
 
-import calendar
 import argparse
 import csv
+import textwrap
 from collections import Counter
-from datetime import date
 from pathlib import Path
 
 import matplotlib as mpl
@@ -16,6 +15,13 @@ from matplotlib.patches import FancyBboxPatch
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 FIGURES = HERE / 'figures'
+# The analysis keeps reports first published in the 12 months before the search (Dec 2025 to Nov 2026).
+with (ROOT / 'docs/research/Publication_Window_Dec2025_Nov2026.csv').open(encoding='utf-8-sig') as _stream:
+    _window = list(csv.DictReader(_stream))
+WINDOW = {r['report'] for r in _window if r['in_window'] == 'yes'}
+WINDOW_DATES = {r['report']: r['first_date'] for r in _window}
+MONTHS = [(2025, 12)] + [(2026, m) for m in range(1, 12)]
+assert len(_window) == 85 and len(WINDOW) == 63
 WORD_ASSETS = None
 SLIDE_ASSETS = None
 INK, MUTED, GRID, TEAL, BLUE = '#18334a', '#536b7d', '#dce6ec', '#007b75', '#3d5a91'
@@ -155,21 +161,23 @@ def selection_flow():
     main = [(542, 'Records identified', 'PubMed 339\nIEEE Xplore 203'),
             (539, 'Records screened by title', None), (262, 'Records screened by abstract', None),
             (237, 'Reports sought for retrieval', None), (133, 'Reports assessed for eligibility', None),
-            (85, 'Reports retained', 'Both evaluation audits'),
-            (40, 'Reports in detailed comparison', 'Taxonomy and benchmarks')]
+            (85, 'Reports retained', None),
+            (63, 'Reports in the 12-month window', 'Dec 2025 to Nov 2026; both audits'),
+            (34, 'Reports in detailed comparison', 'Taxonomy and benchmarks')]
     # side[i] removes the drop from main[i] to main[i + 1].
     side = [(3, 'Duplicates removed', None), (277, 'Excluded at title', None),
             (25, 'Excluded at abstract', None), (104, 'Not retrieved', None),
             (48, 'Excluded at assessment', 'Criterion-based 20: scope 9, agent\nbehaviour 7, not primary 2, no\n'
                  'evaluation 1, data source 1\nUnresolved at closure 28'),
-            (45, 'Retained for audits only', None)]
+            (22, 'Before Dec 2025', None),
+            (29, 'Retained for audits only', None)]
     assert all(a[0]-b[0] == s[0] for a, b, s in zip(main, main[1:], side))
-    assert 9+7+2+1+1 == 20 and 20+28 == 48
-    height = 4.12
+    assert 9+7+2+1+1 == 20 and 20+28 == 48 and len(WINDOW) == 63
+    height = 4.62
     fig, ax = flow_canvas(COL, height)
     band_w, mx, mw, sx, sw = .16, 1.20, 1.86, 2.735, 1.47
-    hs = [.56, .26, .26, .26, .26, .36, .36]
-    gaps = [.17, .17, .17, .17, .66, .29]
+    hs = [.56, .26, .26, .26, .26, .26, .36, .36]
+    gaps = [.17, .17, .17, .17, .66, .19, .23]
     ys, y = [], height-.04
     for h, g in zip(hs, gaps+[0]):
         ys.append(y-h/2)
@@ -189,7 +197,7 @@ def selection_flow():
         box(ax, sx, mid, sw, h, text, fc='white', ec='#b4c9d3', ha='left' if sub else 'center',
             size=6.3 if sub else NOTE)
         arrow(ax, (mx, mid), (sx-sw/2, mid))
-    for first, last, name in [(0, 0, 'Identification'), (1, 4, 'Screening'), (5, 6, 'Included')]:
+    for first, last, name in [(0, 0, 'Identification'), (1, 4, 'Screening'), (5, 7, 'Included')]:
         top, bottom = ys[first]+hs[first]/2, ys[last]-hs[last]/2
         ax.add_patch(FancyBboxPatch((.01, bottom), band_w, top-bottom,
                                     boxstyle='round,pad=0,rounding_size=.04', fc=INK, ec='none'))
@@ -214,7 +222,7 @@ def tree(rows, groups, filename, height):
         parent_positions = []
         for code in codes:
             counts = Counter(r[code] for r in rows)
-            assert sum(counts.values()) == 40 and '' not in counts
+            assert sum(counts.values()) == len(rows) and '' not in counts
             parent_positions.append(y)
             ax.text(x+.025,y,f'{code}  {DIMENSIONS[code]}',fontsize=8,fontweight='bold',va='center')
             leaf_y = [y-13-i*11.6 for i in range(len(counts))]
@@ -235,65 +243,62 @@ def task_chart(rows):
     fig, ax = plt.subplots(figsize=(COL, 2.0))
     fig.subplots_adjust(left=.47, right=.97, bottom=.17, top=.99)
     counts = Counter(r['D1'] for r in rows)
-    vals = [counts[task] for task in reversed(TASKS)]
-    ax.barh(list(reversed(TASKS.values())), vals, color=list(reversed(COLORS)), height=.66)
+    tasks = [t for t in TASKS if counts[t]]
+    vals = [counts[task] for task in reversed(tasks)]
+    ax.barh([TASKS[t] for t in reversed(tasks)], vals,
+            color=[COLORS[list(TASKS).index(t)] for t in reversed(tasks)], height=.66)
     for n, v in enumerate(vals):
         ax.text(v+.2, n, str(v), va='center', fontweight='bold', fontsize=NOTE, color=INK)
-    ax.axhline(4.5, color=MUTED, lw=.6, ls=(0, (2, 2)))
-    ax.text(9.9, 4.62, 'benchmarked (4 or more)', ha='right', va='top', fontsize=6.3, color=MUTED)
+    single = sum(v == 1 for v in vals)
+    assert vals[:single] == [1]*single and min(vals[single:]) >= 2
+    ax.axhline(single-.5, color=MUTED, lw=.6, ls=(0, (2, 2)))
+    ax.text(9.9, single-.38, 'cross-paper benchmark (2 or more)', ha='right', va='top', fontsize=6.3, color=MUTED)
     ax.set(xlim=(0, 10), xticks=range(0, 11, 2), xlabel='Selected reports')
     paper_axes(ax)
     ax.tick_params(axis='y', labelcolor=INK)
     save(fig, 'clinical-tasks')
 
 
-def trend(rows, dates):
-    """Topic-by-month grid of the 2026 reports; replaces a ten-series line chart."""
-    cutoff = date(2026, 11, 13)
-    by_id = {r['Paper ID']: r['D1'] for r in rows if r['Year'] == '2026'}
-    assert set(by_id) == {r['report'] for r in dates} and len(dates) == len(by_id)
+def trend(rows):
+    """Topic-by-month grid over the 12-month window, December 2025 to November 2026."""
     counts = Counter()
-    for record in dates:
-        if record['include'] == 'yes':
-            month = record['first_publication'][:7]
-            assert month <= cutoff.isoformat()[:7]
-            day = record['first_publication']
-            assert len(day) == 7 or date.fromisoformat(day) <= cutoff
-            counts[by_id[record['report']], int(month[-2:])] += 1
-    topics = list(TASKS)
-    grid = np.array([[counts[t, m] for m in range(1, 13)] for t in topics])
+    for r in rows:
+        parts = WINDOW_DATES[r['Paper ID']].split('-')
+        month = (int(parts[0]), int(parts[1]))
+        assert month in MONTHS, (r['Paper ID'], parts)
+        counts[r['D1'], MONTHS.index(month)] += 1
+    assert sum(counts.values()) == len(rows)
+    topics = [t for t in TASKS if any(counts[t, m] for m in range(12))]
+    grid = np.array([[counts[t, m] for m in range(12)] for t in topics])
     totals = grid.sum(axis=0)
-    fig, ax = plt.subplots(figsize=(COL, 2.55))
-    fig.subplots_adjust(left=.405, right=.995, bottom=.115, top=.935)
+    fig, ax = plt.subplots(figsize=(COL, 2.40))
+    fig.subplots_adjust(left=.405, right=.995, bottom=.115, top=.925)
     cmap = mpl.colors.LinearSegmentedColormap.from_list('teal', ['#e3f1ef', TEAL])
     for i, topic in enumerate(topics):
         for m in range(12):
             value = grid[i, m]
             y = i+1.35
-            if m == 11:
-                ax.add_patch(plt.Rectangle((m+.06, y-.44), .88, .88, fc='white', ec=GRID, hatch='/////', lw=0))
-                continue
             fc = cmap((value-1)/2) if value else '#f6f8f9'
             ax.add_patch(plt.Rectangle((m+.06, y-.44), .88, .88, fc=fc, ec='none'))
             if value:
                 ax.text(m+.5, y, value, ha='center', va='center', fontsize=6.5, fontweight='bold',
                         color='white' if value >= 2 else INK)
-    for m in range(11):
+    for m in range(12):
         ax.text(m+.5, 0, totals[m], ha='center', va='center', fontsize=NOTE, fontweight='bold', color=INK)
-    ax.text(11.5, 0, '—', ha='center', va='center', fontsize=NOTE, color=MUTED)
     ax.axhline(.67, color='#b4c9d3', lw=.6)
+    ax.axvline(1, color='#b4c9d3', lw=.6, ymin=0, ymax=1)
     ax.set(xlim=(0, 12), ylim=(len(topics)+.85, -.5))
-    ax.set_yticks([0]+[i+1.35 for i in range(len(topics))], ['All topics']+list(TASKS.values()))
+    ax.set_yticks([0]+[i+1.35 for i in range(len(topics))], ['All topics']+[TASKS[t] for t in topics])
     ax.get_yticklabels()[0].set_fontweight('bold')
-    ax.set_xticks(np.arange(12)+.5, [*'JFMAMJJASO', 'N*', 'D'])
+    ax.set_xticks(np.arange(12)+.5, ['D', *'JFMAMJJASO', 'N*'])
     ax.xaxis.tick_top()
     ax.tick_params(length=0, labelsize=6.5, colors=MUTED)
     ax.tick_params(axis='y', labelcolor=INK)
     ax.spines[:].set_visible(False)
-    fig.text(.995, .01, 'Months of 2026. *Observed to 13 November; December not observed', ha='right', va='bottom',
+    fig.text(.995, .01, 'December 2025, then months of 2026. *Observed to 13 November', ha='right', va='bottom',
              fontsize=6.2, color=MUTED)
     save(fig, 'publication-trend')
-    print('Trend total:', sum(counts.values()), 'window:', cutoff)
+    print('Trend total:', sum(counts.values()), 'by month:', totals.tolist())
 
 
 def evidence_profiles(rows):
@@ -492,9 +497,11 @@ def evidence_trees(reports):
 def decision_time():
     research = ROOT / 'docs/research'
     report_groups = {row['Report ID']: row['Corpus group']
-                     for row in records(research / 'Workflow_Comparison_Audit_85.csv')}
-    audit = records(research / 'Clinical_Agent_Decision_Time_Evidence.csv')
-    assert set(report_groups) == {row['Report ID'] for row in audit}
+                     for row in records(research / 'Workflow_Comparison_Audit_85.csv')
+                     if row['Report ID'] in WINDOW}
+    audit = [row for row in records(research / 'Clinical_Agent_Decision_Time_Evidence.csv')
+             if row['Report ID'] in WINDOW]
+    assert set(report_groups) == {row['Report ID'] for row in audit} == WINDOW
     assert len({(row['Report ID'], row['Evaluation ID']) for row in audit}) == len(audit)
     stages = records(HERE / 'decision_time_spagents.csv')
     unsure = np.array([float(row['unsure_percent']) for row in stages])
@@ -509,6 +516,7 @@ def decision_time():
     indicators = ['Explicit input timing', 'Staged or interactive inputs', 'Also scored a clinical action']
     positions = np.arange(len(indicators))
     for offset, group, label, color in [
+        # Registry labels keep their original names; in the window they hold 34 and 29 reports.
         (-.17, 'Selected 40', 'Selected', TEAL), (.17, 'Other retained 45', 'Other retained', BLUE)
     ]:
         eligible = [row for row in audit if row['Screen'] == 'Eligible'
@@ -558,10 +566,10 @@ def decision_time():
 
 def audit_figures():
     research = ROOT / 'docs/research'
-    timing = records(research / 'Clinical_Agent_Decision_Time_Evidence.csv')
-    errors = records(research / 'Clinical_Agent_Shared_Error_Evidence.csv')
+    timing = [r for r in records(research / 'Clinical_Agent_Decision_Time_Evidence.csv') if r['Report ID'] in WINDOW]
+    errors = [r for r in records(research / 'Clinical_Agent_Shared_Error_Evidence.csv') if r['report_id'] in WINDOW]
     ids = {r['Report ID'] for r in timing}
-    assert len(ids) == len(errors) == 85 and ids == {r['report_id'] for r in errors}
+    assert len(ids) == len(errors) == 63 and ids == {r['report_id'] for r in errors}
     staged_designs = ('Staged', 'Interactive simulated', 'Interactive clinical')
     eligible = [r for r in timing if r['Screen'] == 'Eligible']
     staged = [r for r in eligible if r['Patient information design'] in staged_designs]
@@ -569,16 +577,16 @@ def audit_figures():
     cohorts = (ids, {r['Report ID'] for r in eligible}, {r['Report ID'] for r in staged},
                {r['Report ID'] for r in clinical_action})
     counts = [len(group) for group in cohorts]
-    assert counts == [85, 61, 14, 5]
+    assert counts == [63, 50, 12, 4]
 
     fig, ax = plt.subplots(figsize=(7.16, 2.05), layout='constrained')
-    labels = ('Retained reports', 'Eligible decision evaluation', 'Staged or interactive inputs',
+    labels = ('Retained reports in the window', 'Eligible decision evaluation', 'Staged or interactive inputs',
               'Scored an action during that evaluation')
     ax.barh(labels, counts, color=[GRID, BLUE, '#559b97', TEAL], height=.68)
     for y, value in enumerate(counts):
-        note = '    5 of 14' if y == 3 else ''
-        ax.text(value+1.3, y, f'{value}{note}', va='center', fontweight='bold')
-    ax.set(xlim=(0, 94), xticks=[])
+        note = f'    {counts[3]} of {counts[2]}' if y == 3 else ''
+        ax.text(value+1.0, y, f'{value}{note}', va='center', fontweight='bold')
+    ax.set(xlim=(0, 70), xticks=[])
     ax.invert_yaxis()
     ax.spines[:].set_visible(False)
     ax.tick_params(length=0)
@@ -591,11 +599,11 @@ def audit_figures():
     shares = ['', f'{counts[1]/counts[0]:.0%} of retained', f'{counts[2]/counts[1]:.0%} of eligible',
               f'{counts[3]/counts[2]:.0%} of staged or interactive']
     for i, (count, share) in enumerate(zip(counts, shares)):
-        ax.text(count+1.5, i, str(count), va='center', fontweight='bold', fontsize=LABEL, color=INK)
+        ax.text(count+1.1, i, str(count), va='center', fontweight='bold', fontsize=LABEL, color=INK)
         if share:
             ax.annotate(share, (count, i), xytext=(7+5*len(str(count)), 0), textcoords='offset points',
                         va='center', fontsize=NOTE, color=MUTED)
-    ax.set(xlim=(0, 96), xticks=[])
+    ax.set(xlim=(0, 71), xticks=[])
     ax.invert_yaxis()
     ax.spines[:].set_visible(False)
     ax.tick_params(length=0, labelsize=TICK, labelcolor=INK)
@@ -606,7 +614,8 @@ def audit_figures():
         matches = {r['Report ID'] for r in staged if r['Patient information design'] == design}
         actions = {r['Report ID'] for r in clinical_action if r['Patient information design'] == design}
         count_matrix[i] = len(matches - actions), len(actions)
-    assert count_matrix.tolist() == [[3, 0], [5, 4], [1, 1]]
+    print('Action matrix', count_matrix.tolist())
+    assert count_matrix.sum() == counts[2] and count_matrix[:, 1].sum() == counts[3]
     fig, ax = plt.subplots(figsize=(COL, 1.28))
     fig.subplots_adjust(left=.30, right=.99, top=.80, bottom=.24)
     designs = ['Staged inputs', 'Simulated interaction', 'Real interaction']
@@ -619,7 +628,7 @@ def audit_figures():
         ax.text(with_+without/2, i, without, ha='center', va='center', color=INK, fontweight='bold',
                 fontsize=LABEL)
         ax.text(with_+without+.15, i, f'{with_} of {with_+without}', va='center', fontsize=NOTE, color=MUTED)
-    ax.set(xlim=(0, 10.6), xticks=range(0, 11, 2), xlabel='Reports (14 staged or interactive)')
+    ax.set(xlim=(0, 10.6), xticks=range(0, 11, 2), xlabel=f'Reports ({counts[2]} staged or interactive)')
     ax.invert_yaxis()
     paper_axes(ax)
     ax.tick_params(axis='y', labelcolor=INK)
@@ -672,23 +681,27 @@ def audit_figures():
     status_labels = ['Linked joint counts', 'Tighter bounds', 'Separate totals',
                      'Paired direction', 'No aligned binary result', 'No qualifying contrast']
     observed = Counter(r['evidence_status'] for r in errors)
-    assert [observed[key] for key in statuses] == [9, 7, 18, 9, 36, 6]
-    assert (sum(bool(r['both_wrong_min']) for r in errors),
-            sum(r['both_wrong_min'] != '' and r['both_wrong_min'] == r['both_wrong_max']
-                and r['alternative_only_correct_min'] == r['alternative_only_correct_max']
-                for r in errors)) == (34, 10)
+    print('Shared-error statuses', [observed[key] for key in statuses])
+    recoverable = sum(bool(r['both_wrong_min']) for r in errors)
+    exact = sum(r['both_wrong_min'] != '' and r['both_wrong_min'] == r['both_wrong_max']
+                and r['alternative_only_correct_min'] == r['alternative_only_correct_max'] for r in errors)
+    assert (recoverable, exact) == (26, 7), (recoverable, exact)
+    nsel = sum(r['corpus_group'] == 'selected 40' for r in errors)
+    noth = len(errors) - nsel
     fig, ax = plt.subplots(figsize=(7.16, 2.37), layout='constrained')
-    for j, (group, name) in enumerate([('selected 40', 'Selected 40'), ('other retained 45', 'Other 45')]):
+    for j, (group, name) in enumerate([('selected 40', f'Selected {nsel}'), ('other retained 45', f'Other {noth}')]):
         counter = Counter(r['evidence_status'] for r in errors if r['corpus_group'] == group)
         left = 0
         for i, (key, label, color) in enumerate(zip(
                 statuses, status_labels, [TEAL, '#47708f', '#a1cdc9', '#a58058', '#e1e9ef', '#f2e7da'])):
             value = counter[key]
             ax.barh(j, value, left=left, color=color, height=.48, label=label if j == 0 else None)
-            ax.text(left+value/2, j, value, ha='center', va='center',
-                    color='white' if i in (0,1) else INK, fontweight='bold')
+            if value:
+                ax.text(left+value/2, j, value, ha='center', va='center',
+                        color='white' if i in (0,1) else INK, fontweight='bold')
             left += value
-    ax.set(yticks=[0, 1], yticklabels=['Selected 40', 'Other 45'], xlim=(0, 45), xlabel='Reports')
+    ax.set(yticks=[0, 1], yticklabels=[f'Selected {nsel}', f'Other {noth}'], xlim=(0, max(nsel, noth)+1),
+           xlabel='Reports')
     ax.invert_yaxis()
     ax.spines[['right', 'top', 'left']].set_visible(False)
     ax.tick_params(length=0)
@@ -700,7 +713,7 @@ def audit_figures():
     fig.subplots_adjust(left=.20, right=.995, top=.86, bottom=.20, wspace=.07)
     # Concordant cells stay neutral; the agent-wrong/alternative-right cell carries the colour.
     cell_colors = [['#e3ecef', '#f3f6f7'], [TEAL, '#d9dfe3']]
-    for ax, ident, title in zip(axes, ('P18', 'P90'), ('A  Headache (n = 90)', 'B  ADAM run 01 (n = 30)')):
+    for ax, ident, title in zip(axes, ('P18', 'P79'), ('A  Headache (n = 90)', 'B  MedQA (n = 214)')):
         data = np.array([int(by_id[ident][key+'_observed']) for key in
                          ('both_right', 'agent_only_correct', 'alternative_only_correct', 'both_wrong')]).reshape(2,2)
         assert data.sum() == int(by_id[ident]['n_common'])
@@ -719,8 +732,8 @@ def audit_figures():
     fig, ax = plt.subplots(figsize=(COL, 1.78))
     fig.subplots_adjust(left=.31, right=.97, top=.98, bottom=.22)
     for y, (ident, label) in enumerate([
-        ('P12','Delirium risk'), ('P18','Headache red flags'), ('P38','Evidence responses'),
-        ('P79','Simulated diagnosis'), ('P90','ADAM run 01')]):
+        ('P12','Delirium risk'), ('P21','Preoperative frailty'), ('P18','Headache red flags'),
+        ('P79','Simulated diagnosis'), ('P17','Hematology planning')]):
         row = by_id[ident]
         n = int(row['agent_errors'])
         lo, hi = (int(row[key]) for key in ('alternative_only_correct_min','alternative_only_correct_max'))
@@ -731,8 +744,8 @@ def audit_figures():
         ax.text(hi/n*100+3 if hi<n else 96.5, y, fraction, color=color, va='center', fontsize=NOTE,
                 fontweight='bold', ha='left' if hi<n else 'right')
     ax.set(xlim=(-2, 102), ylim=(4.5, -.5), yticks=range(5),
-           yticklabels=['Delirium risk (range)', 'Headache red flags', 'Evidence responses',
-                        'Simulated diagnosis', 'ADAM run 01'],
+           yticklabels=['Delirium risk (range)', 'Frailty (range)', 'Headache red flags',
+                        'Simulated diagnosis', 'Hematology planning'],
            xticks=[0, 25, 50, 75, 100], xlabel='Agent errors the alternative got right (%)')
     paper_axes(ax)
     ax.tick_params(axis='y', labelcolor=INK)
@@ -766,6 +779,324 @@ def frailty_pairs(rows):
     save(fig, 'frailty-pairs')
 
 
+TREE_PALETTE = [TEAL, BLUE, ORANGE, '#80568d', '#9a681a', '#667b39']
+TREE_LIGHT = {TEAL: '#e3f2f0', BLUE: '#e6ebf5', ORANGE: '#f7e9e2', '#80568d': '#efe7f2',
+              '#9a681a': '#f6eedf', '#667b39': '#edf1e4'}
+
+
+def overview_tree(root, branches, filename, width=WIDE, leaf_size=7.0):
+    """Overview tree placed directly above a table: dark root, one coloured branch per group, counted leaves."""
+    n = len(branches)
+    step = width / n
+    has_count = any(c is not None for _, _, leaves in branches for _, c in leaves)
+    wrap = max(10, int((step - .30 - (.30 if has_count else 0)) / (.050 * leaf_size / 7)))
+    wrap_branch = max(10, int((step - .22) / .068))
+    leaves = [[(textwrap.fill(t, wrap, break_long_words=False), c) for t, c in group] for _, _, group in branches]
+    labels = [textwrap.fill(name, wrap_branch, break_long_words=False) + (f' ({count})' if count is not None else '')
+              for name, count, _ in branches]
+    line, gap = .112, .07
+    heights = [.24 + .115*label.count('\n') for label in labels]
+    need = [sum((t.count('\n')+1)*line + gap for t, _ in group) for group in leaves]
+    height = .10 + .28 + .36 + max(heights) + .10 + max(need) + .04
+    fig, ax = flow_canvas(width, height)
+    root_y = height - .10 - .14
+    box(ax, width/2, root_y, min(width*.7, .7 + len(root)*.068), .28, root, fc=INK, color='white',
+        size=8.2, weight='bold')
+    xs = [(i+.5)*step for i in range(n)]
+    mid = root_y - .14 - .17
+    branch_y = root_y - .14 - .36 - max(heights)/2
+    ax.plot([width/2, width/2], [root_y-.14, mid], color='#8198a8', lw=.8)
+    ax.plot([xs[0], xs[-1]], [mid, mid], color='#8198a8', lw=.8)
+    for i, (x, label, h, group) in enumerate(zip(xs, labels, heights, leaves)):
+        color = TREE_PALETTE[i % len(TREE_PALETTE)]
+        ax.plot([x, x], [mid, branch_y+h/2], color='#8198a8', lw=.8)
+        box(ax, x, branch_y, step-.10, h, label, fc=TREE_LIGHT[color], ec=color, size=7.2, weight='bold')
+        stem, y, ys = x-step/2+.12, branch_y-h/2-.10, []
+        for text, count in group:
+            lines = text.count('\n')+1
+            yy = y - lines*line/2
+            ax.plot([stem, stem+.09], [yy, yy], color=color, lw=.8)
+            ax.text(stem+.13, yy, text, va='center', fontsize=leaf_size, color=INK, linespacing=1.1)
+            if count is not None:
+                ax.add_patch(plt.Circle((x+step/2-.17, yy), .075, color=color, zorder=3))
+                ax.text(x+step/2-.17, yy, str(count), ha='center', va='center', color='white', fontsize=6.6,
+                        fontweight='bold', zorder=4)
+            ys.append(yy)
+            y -= lines*line + gap
+        ax.plot([stem, stem], [branch_y-h/2, ys[-1]], color=color, lw=.8)
+    save(fig, filename)
+
+
+PROBLEMS = [
+    ('Diagnostic reasoning', 'Diagnosis from a fixed record', ['P9', 'P10', 'P14', 'P18']),
+    ('Diagnostic reasoning', 'Diagnostic workup with information gathering', ['P31', 'P41', 'P50', 'P67', 'P69']),
+    ('Treatment recommendation', 'Management questions with an answer key', ['P15', 'P22', 'P24']),
+    ('Treatment recommendation', 'Expert-rated treatment plans', ['P8', 'P17', 'P20', 'P30', 'P33']),
+    ('Documentation and report quality', 'Report generation', ['P7', 'P13', 'P29']),
+    ('Documentation and report quality', 'Summarising patient records', ['P6', 'P25']),
+    ('Risk and clinical prediction', 'Risk prediction', ['P11', 'P12', 'P21', 'P68']),
+    ('Patient education and support', 'Patient communication', ['P16', 'P45', 'P57']),
+    ('Clinical queries and calculations', 'Clinical question answering', ['P23', 'P83']),
+]
+SYSTEMS = {
+    'P9': 'Aortic dissection agent', 'P10': 'CPS-Net, next diagnosis', 'P14': 'AgentEYE, ophthalmology',
+    'P18': 'Headache red-flag team', 'P31': 'SpAgents, spondyloarthritis', 'P41': 'Vestibular history agent',
+    'P50': 'MIRA-v2, added critic', 'P67': 'DxDirector-7B', 'P69': 'WiseMind, psychiatry',
+    'P15': 'Stroke treatment team', 'P22': 'Cholangitis neuro-symbolic', 'P24': 'Critical-care cross-check',
+    'P8': 'CDTD-Agent, diabetes', 'P17': 'HemaGuide, hematology', 'P20': 'AMIE, ambulatory care',
+    'P30': 'MAI-DxO, dialysis', 'P33': 'Oncology MDT team', 'P7': 'Audiology skill',
+    'P13': 'Chest X-ray, added stages', 'P29': 'UltraReporter, ultrasound', 'P6': 'Myeloma record agent',
+    'P25': 'Discharge summaries', 'P11': 'Neurologic risk team', 'P12': 'Delirium agents',
+    'P21': 'Frailty team', 'P68': 'Lung-cancer model selection', 'P16': 'Pre-procedure voice agent',
+    'P45': 'Consultation and triage', 'P57': 'Transplant self-care', 'P23': 'DR. INFO, point of care',
+    'P83': 'Hepatology graph RAG',
+}
+NO_GAIN = {'P31': 'clinician reference only', 'P41': 'clinician reference only', 'P69': 'no comparator',
+           'P8': 'rating scale', 'P17': 'rating scale (+1.01 of 5)', 'P29': 'rating scale', 'P30': 'score ranges',
+           'P33': 'text similarity only', 'P25': 'no comparator', 'P16': 'no comparator',
+           'P45': 'no shared numbers', 'P57': 'no comparator', 'P23': 'no comparator', 'P83': 'no comparator'}
+COMPARATORS = [('Same LLM without the workflow', TEAL), ('Other LLM', BLUE), ('Classical model', ORANGE),
+               ('Clinicians', '#80568d')]
+SHORT_PROBLEMS = {
+    'Diagnosis from a fixed record': 'Diagnosis from a fixed record',
+    'Diagnostic workup with information gathering': 'Workup with information gathering',
+    'Management questions with an answer key': 'Questions with an answer key',
+    'Expert-rated treatment plans': 'Expert-rated plans', 'Report generation': 'Report generation',
+    'Summarising patient records': 'Summarising records', 'Risk prediction': 'Risk prediction',
+    'Patient communication': 'Patient communication', 'Clinical question answering': 'Question answering',
+}
+CLINICIAN_COMPARISON = {'P8', 'P9', 'P15', 'P20', 'P22', 'P24', 'P29', 'P30', 'P31', 'P33', 'P41'}
+
+
+def cross_paper_benchmark(reports):
+    """Rows: benchmarked reports grouped by clinical problem. Left: agent minus the authors' comparator.
+    Right: which evaluation safeguards each report had (coded taxonomy plus clinician comparison)."""
+    rows = records(HERE / 'cross_paper_benchmark.csv')
+    by_report = {}
+    for row in rows:
+        by_report.setdefault(row['report'], []).append(row)
+    coded = {r['Paper ID']: r for r in reports}
+    ordered = [p for _, _, ids in PROBLEMS for p in ids]
+    assert len(ordered) == len(set(ordered)) == 31 and set(ordered) == set(by_report) <= set(coded)
+    criteria = [
+        ('Same-model\ncontrol', lambda r: r['D10'] == 'Same-model baseline or ablation'),
+        ('Backbone\nswap', lambda r: r['D11'] == 'Same system run on several LLMs'),
+        ('Compared with\nclinicians', lambda r: r['Paper ID'] in CLINICIAN_COMPARISON),
+        ('Real patient\ndata only', lambda r: r['D7'] == 'Real clinical sources'),
+        ('Prospective or\nin practice', lambda r: r['D6'] in ('Prospective silent evaluation', 'Clinical practice')),
+        ('Measured safety\nor errors', lambda r: r['D9'] == 'Safety or error outcomes measured'),
+    ]
+    layout, y = [], 0
+    for _, problem, ids in PROBLEMS:
+        layout.append(('head', problem, y))
+        y += 1
+        for ident in ids:
+            layout.append(('row', ident, y))
+            y += 1
+        y += .25
+    total = y
+    fig = plt.figure(figsize=(WIDE, 5.25))
+    left, gain_w, gap, matrix_w = .245, .43, .035, .275
+    top, bottom = .91, .135
+    gain_ax = fig.add_axes([left, bottom, gain_w, top-bottom])
+    mat_ax = fig.add_axes([left+gain_w+gap, bottom, matrix_w, top-bottom])
+    for ax in (gain_ax, mat_ax):
+        ax.set_ylim(total-.4, -.6)
+        ax.tick_params(length=0)
+        ax.spines[:].set_visible(False)
+    gain_ax.set_xlim(-6, 40)
+    gain_ax.axvline(0, color=MUTED, lw=.7)
+    for x in (10, 20, 30):
+        gain_ax.axvline(x, color=GRID, lw=.6, zorder=0)
+    gain_ax.set_xticks([0, 10, 20, 30], ['0', '+10', '+20', '+30'], fontsize=TICK, color=MUTED)
+    gain_ax.set_xlabel('Agent minus the authors’ comparator (percentage points, own metric)', fontsize=LABEL)
+    gain_ax.set_yticks([])
+    colors = dict(COMPARATORS)
+    for kind, ident, yy in layout:
+        if kind == 'head':
+            # Problem headings start at the figure edge and run into the empty shaded band.
+            heading = mpl.transforms.blended_transform_factory(fig.transFigure, gain_ax.transData)
+            gain_ax.text(.006, yy, ident, transform=heading, ha='left', va='center',
+                         fontsize=6.9, fontweight='bold', color=INK)
+            for ax in (gain_ax, mat_ax):
+                ax.axhspan(yy-.5, yy+.5, color='#f1f5f7', zorder=0, lw=0)
+            continue
+        gain_ax.text(-.012, yy, SYSTEMS[ident], transform=gain_ax.get_yaxis_transform(), ha='right', va='center',
+                     fontsize=6.6, color=INK)
+        numeric = [r for r in by_report[ident] if r['gain']]
+        if not numeric:
+            gain_ax.text(.9, yy, NO_GAIN[ident], va='center', fontsize=6.0, color=MUTED, style='italic')
+        numeric.sort(key=lambda r: float(r['gain']))
+        for k, r in enumerate(numeric):
+            color = colors[r['comparator_type']]
+            gain = float(r['gain'])
+            if r['gain_low']:
+                lo, hi = float(r['gain_low']), float(r['gain_high'])
+                gain_ax.plot([lo, hi], [yy]*2, color=color, lw=1.6, alpha=.55, solid_capstyle='round')
+            gain_ax.scatter(gain, yy, s=17, color=color, zorder=3, edgecolors='white', linewidths=.4)
+            text = f'{gain:+.1f}'.replace('-', '−')
+            # With two comparators on one row, the lower value is labelled on its left.
+            right = gain >= 0 and not (len(numeric) > 1 and k == 0)
+            gain_ax.text(gain+(.9 if right else -.9), yy, text, va='center', ha='left' if right else 'right',
+                         fontsize=5.9, color=color, fontweight='bold')
+    handles = [plt.Line2D([], [], marker='o', ls='', color=c, markersize=4.2, label=l) for l, c in COMPARATORS]
+    handles.append(plt.Line2D([], [], color=MUTED, lw=1.6, alpha=.55, label='Range over backbones or comparators'))
+    fig.legend(handles=handles, loc='upper left', bbox_to_anchor=(left-.01, .995), ncol=5, frameon=False,
+               fontsize=6.2, handletextpad=.25, columnspacing=.9, handlelength=1.4)
+    gain_ax.text(.0, 1.006, 'A  Gain over each report’s own comparator', transform=gain_ax.transAxes,
+                 fontsize=TITLE-.4, fontweight='bold', color=INK, va='bottom')
+    mat_ax.text(.0, 1.006, 'B  What the evaluation established', transform=mat_ax.transAxes,
+                fontsize=TITLE-.4, fontweight='bold', color=INK, va='bottom')
+    mat_ax.set_xlim(-.5, len(criteria)-.5)
+    mat_ax.set_xticks(range(len(criteria)), [c[0].replace('\n', ' ') for c in criteria], fontsize=6.0,
+                      color=INK, rotation=38, ha='right', rotation_mode='anchor')
+    mat_ax.xaxis.tick_bottom()
+    mat_ax.set_yticks([])
+    totals = Counter()
+    for kind, ident, yy in layout:
+        if kind != 'row':
+            continue
+        for j, (_, test) in enumerate(criteria):
+            yes = test(coded[ident])
+            totals[j] += yes
+            mat_ax.scatter(j, yy, s=22 if yes else 14, color=TEAL if yes else 'white',
+                           edgecolors=TEAL if yes else '#b4c9d3', linewidths=.7, zorder=3)
+    print('Cross-paper safeguards:', [totals[j] for j in range(len(criteria))])
+    save(fig, 'cross-paper-benchmark')
+    cross_paper_gains_slide(by_report)
+
+
+def cross_paper_gains_slide(by_report):
+    """Slide-only version of panel A: reports with a numeric gain, in type large enough to project."""
+    if SLIDE_ASSETS is None:
+        return
+    layout, y = [], 0
+    for _, problem, ids in PROBLEMS:
+        shown = [p for p in ids if any(r['gain'] for r in by_report[p])]
+        if not shown:
+            continue
+        layout.append(('head', problem, y))
+        y += 1
+        for ident in shown:
+            layout.append(('row', ident, y))
+            y += 1
+        y += .2
+    fig = plt.figure(figsize=(7.4, 5.0))
+    ax = fig.add_axes([.33, .1, .64, .82])
+    ax.set_ylim(y-.3, -.6)
+    ax.set_xlim(-6, 41)
+    ax.tick_params(length=0)
+    ax.spines[:].set_visible(False)
+    ax.axvline(0, color=MUTED, lw=.8)
+    for x in (10, 20, 30):
+        ax.axvline(x, color=GRID, lw=.7, zorder=0)
+    ax.set_xticks([0, 10, 20, 30], ['0', '+10', '+20', '+30'], fontsize=9, color=MUTED)
+    ax.set_xlabel('Agent minus the authors’ comparator (points, own metric)', fontsize=9.5)
+    ax.set_yticks([])
+    colors = dict(COMPARATORS)
+    heading = mpl.transforms.blended_transform_factory(fig.transFigure, ax.transData)
+    for kind, ident, yy in layout:
+        if kind == 'head':
+            ax.text(.01, yy, ident, transform=heading, ha='left', va='center', fontsize=9.2, fontweight='bold',
+                    color=INK)
+            ax.axhspan(yy-.5, yy+.5, color='#f1f5f7', zorder=0, lw=0)
+            continue
+        ax.text(-.015, yy, SYSTEMS[ident], transform=ax.get_yaxis_transform(), ha='right', va='center',
+                fontsize=8.8, color=INK)
+        numeric = sorted((r for r in by_report[ident] if r['gain']), key=lambda r: float(r['gain']))
+        for k, r in enumerate(numeric):
+            color, gain = colors[r['comparator_type']], float(r['gain'])
+            if r['gain_low']:
+                ax.plot([float(r['gain_low']), float(r['gain_high'])], [yy]*2, color=color, lw=2.4, alpha=.5,
+                        solid_capstyle='round')
+            ax.scatter(gain, yy, s=42, color=color, zorder=3, edgecolors='white', linewidths=.6)
+            right = gain >= 0 and not (len(numeric) > 1 and k == 0)
+            ax.text(gain+(1 if right else -1), yy, f'{gain:+.1f}'.replace('-', '−'), va='center',
+                    ha='left' if right else 'right', fontsize=8.4, color=color, fontweight='bold')
+    handles = [plt.Line2D([], [], marker='o', ls='', color=c, markersize=6, label=l) for l, c in COMPARATORS]
+    fig.legend(handles=handles, loc='upper left', bbox_to_anchor=(.005, 1.0), ncol=4, frameon=False, fontsize=8.6,
+               handletextpad=.2, columnspacing=1.0)
+    fig.savefig(SLIDE_ASSETS / 'cross-paper-gains.svg', format='svg')
+    if WORD_ASSETS is not None:
+        fig.savefig(WORD_ASSETS / 'cross-paper-gains.png', dpi=300)
+    plt.close(fig)
+
+
+def table_trees(reports):
+    """Overview trees placed above the tables of the paper and the supplement."""
+    n = len(reports)
+    overview_tree('Four research questions', [
+        ('RQ1 Point of decision', None, [('Patient information available at the decision', None),
+                                         ('Action or outcome that was scored', None)]),
+        ('RQ2 Shared errors', None, [('Same inputs and endpoint for both arms', None),
+                                     ('Errors both arms share, or only one', None)]),
+        ('RQ3 Cross-paper benchmark', None, [('Approaches to the same clinical problem', None),
+                                             ('Model controls and comparator access', None)]),
+        ('RQ4 Safety and replication', None, [('Safety and oversight evidence', None),
+                                              ('Hosting, model choice and settings', None)]),
+    ], 'tree-research-questions')
+    overview_tree('Related reviews and methods', [
+        ('Clinical use and outcomes', None, [('Artsi et al.: stage of use', None),
+                                             ('Shool et al.: outcomes by setting', None)]),
+        ('Agent versus LLM', None, [('Gorenshtein et al.: what changed between arms', None)]),
+        ('Design and governance', None, [('Mugambiwa and Ndlovu: other agent designs', None),
+                                         ('Prakash et al.: report-level audit', None)]),
+        ('Evaluation methods', None, [('El Arab et al., Ren et al.: point of decision', None),
+                                      ('Chow and Li, Amoei et al.: paired errors', None)]),
+    ], 'tree-prior-reviews')
+    outcome_names = {'Technical correctness': 'Technical correctness',
+                     'Human-rated quality and technical metrics': 'Human rating + technical',
+                     'Workflow, usability or engagement': 'Workflow or usability',
+                     'Mixed technical and clinical-process endpoints': 'Technical + clinical process'}
+    stages = [('Retrospective evaluation', 'Retrospective'), ('Clinician case evaluation', 'Clinician case'),
+              ('Prospective silent evaluation', 'Prospective silent'), ('Clinical practice', 'Clinical practice')]
+    branches = []
+    for full, short in stages:
+        counts = Counter(outcome_names[r['D8']] for r in reports if r['D6'] == full)
+        branches.append((short, sum(counts.values()), sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))))
+    assert sum(b[1] for b in branches) == n
+    overview_tree(f'Selected reports ({n})', branches, 'tree-setting-outcomes')
+    topics = []
+    for topic in dict.fromkeys(t for t, _, _ in PROBLEMS):
+        groups = [(SHORT_PROBLEMS[p], len(ids)) for t, p, ids in PROBLEMS if t == topic]
+        topics.append((TASKS[topic], sum(c for _, c in groups), groups))
+    overview_tree(f'Benchmarked reports ({sum(t[1] for t in topics)})', topics, 'tree-benchmark', leaf_size=6.6)
+    count = lambda d, *values: sum(r[d] in values for r in reports)
+    practice = [r for r in reports if r['D6'] == 'Clinical practice']
+    early = count('D6', 'Retrospective evaluation', 'Clinician case evaluation')
+    no_fixed = n - count('D10', 'Same-model baseline or ablation')
+    safe = sum(r['D9'] == 'Safety or error outcomes measured' for r in practice)
+    overview_tree('Ten evidence gaps', [
+        ('Decision and errors (63-report audits)', None, [('Point of decision: 4 of 50 scored an action', None),
+                                                          ('Shared errors: 7 of 58 exact, 19 ranges', None),
+                                                          ('Paired uncertainty: 1 of 5 gains clear of zero', None)]),
+        ('Comparator design', None, [(f'Workflow effects: {no_fixed} of {n} without a fixed-model comparison', None),
+                                     (f"Transfer: {count('D11', 'Same system run on several LLMs')} of {n} swapped the backbone", None),
+                                     ('Benchmarks: no shared test set in 9 problems', None)]),
+        ('Stage and safety', None, [(f'Stage: {early} of {n} retrospective or clinician case', None),
+                                    (f'Safety: {safe} of {len(practice)} in practice measured it', None)]),
+        ('Reporting and access', None, [(f"Deployment: {count('D12', 'Not Reported')} of {n} gave no host", None),
+                                        ('Access: 21 of 34 restricted data', None)]),
+    ], 'tree-gaps')
+    settings = {'Retrospective evaluation': 'Retrospective', 'Clinician case evaluation': 'Clinician case',
+                'Prospective silent evaluation': 'Prospective silent', 'Clinical practice': 'Clinical practice'}
+    coded = {r['Paper ID']: r for r in reports}
+    for number, topic in enumerate(dict.fromkeys(t for t, _, _ in PROBLEMS), 1):
+        groups = [(problem, ids) for t, problem, ids in PROBLEMS if t == topic]
+        if len(groups) > 1:
+            # Several clinical problems: one branch per problem, leaves count the evaluation settings.
+            branches = [(problem, len(ids), sorted(Counter(settings[coded[i]['D6']] for i in ids).items(),
+                                                   key=lambda kv: (-kv[1], kv[0]))) for problem, ids in groups]
+        else:
+            # One clinical problem: one branch per evaluation setting, leaves name the systems.
+            ids = groups[0][1]
+            order = [s for s in settings.values() if any(settings[coded[i]['D6']] == s for i in ids)]
+            branches = [(s, sum(settings[coded[i]['D6']] == s for i in ids),
+                         [(SYSTEMS[i], None) for i in ids if settings[coded[i]['D6']] == s]) for s in order]
+        total = sum(b[1] for b in branches)
+        overview_tree(f'{TASKS[topic]} ({total} reports)', branches, f'tree-bench{number}')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--word-assets',type=Path,help='Also export 300 dpi PNG files for the editable Word manuscript')
@@ -776,14 +1107,16 @@ if __name__ == '__main__':
         if destination is not None:
             destination.mkdir(parents=True, exist_ok=True)
     FIGURES.mkdir(exist_ok=True)
-    reports = records(ROOT / 'docs/research/Selected_Reports_40.csv')
-    assert len({r['Paper ID'] for r in reports}) == len(reports) == 40
+    reports = records(ROOT / 'docs/research/Selected_Reports_34.csv')
+    assert len({r['Paper ID'] for r in reports}) == len(reports) == 34 and {r['Paper ID'] for r in reports} <= WINDOW
     selection_flow()
     tree(reports, [('Clinical purpose and inputs', ['D1','D2']),('Output and model', ['D3','D4']),('Agent design and use', ['D5','D6'])], 'taxonomy-clinical', 3.65)
     tree(reports, [('Evaluation and safety', ['D7','D8','D9']),('Comparators', ['D10','D11']),('Deployment reporting', ['D12','D13'])], 'taxonomy-evidence', 3.02)
     task_chart(reports)
-    trend(reports, records(HERE / 'publication_dates_2026.csv'))
+    trend(reports)
     evidence_profiles(reports)
+    cross_paper_benchmark(reports)
+    table_trees(reports)
     myeloma()
     headache_contrasts(records(HERE / 'headache_benchmark.csv'))
     comparison_tree()

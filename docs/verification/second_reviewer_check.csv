@@ -1,0 +1,205 @@
+﻿Paper ID,Field,Value in workbook,Value in PDF (with page),Match yes/no,Suggested fix
+P6,Task group,Documentation and report quality,Longitudinal clinical record synthesis for myeloma (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D1,Documentation and report quality,Longitudinal evidence synthesis from clinical records (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D2,Clinical text and tables,Clinical documents parsed to structured sections and metadata (pp. 5–7),Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D3,"Evidence answer, query or calculation","Question answering, temporal synthesis and calculation (pp. 1–2, 9–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D4,LLM workflow,"Open-weight LLM with skill library, retrieval and tools (pp. 2, 8–11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D5,Single tool-using agent,"Runtime-selected skills and iterative tool execution with one agent (pp. 2, 8–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D6,Retrospective evaluation,"Retrospective expert-adjudicated evaluation (pp. 2, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D7,Real clinical sources,Institutional and MIMIC-IV patient records (pp. 5–7),Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D8,Mixed technical and clinical-process endpoints,"Expert concordance, error severity and resource use (pp. 2, 4, 10–11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D9,Safety or error outcomes measured,115 divergences categorized by clinical significance (p. 4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D10,Same-model baseline or ablation,"Same local backbone across systems; skill ablation (pp. 2, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D11,Same system run on several LLMs,"Five model backbones evaluated (pp. 3, 8, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D12,Local / on-premise,Locally deployed on NVIDIA H200 with vLLM (p. 11),Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,D13,Rationale and configuration reported,"Privacy rationale and decoding/model settings (pp. 5, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,Sample size,811 source patients; 100 TUM patients / 469 question pairs; 20 MIMIC-IV patients / 89 question pairs,"811 institutional source patients; 100/469 primary patients/questions; 20/89 exploratory external patients/questions (pp. 1–2, 7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,Models,gpt-oss-120b primary; five local open-weight backbones,"gpt-oss-120b primary and five open-weight backbones (pp. 3, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P6,Main result,"Concordance with expert consensus (469 questions): skill-guided agent 80.1% (95% CI 77.0-83.1); full context 75.8%; iterative RAG 75.7%; simple RAG 71.5%. Agent +4.3 points vs full context (p = 0.004). Across five backbones the agent was best for three; with gemma-4-31B-it iterative RAG was higher (82.4% vs 81.6%).
+Source: P06, PDF p. 1-2.","80.1% concordance vs full context 75.8%, iterative RAG 75.7%, simple RAG 71.5%; skill-augmented RAG 79.0%, not significantly different from agent (pp. 2–3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,Task group,Diagnostic reasoning,Acute aortic dissection pre-imaging diagnostic screening (pp. 2–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D1,Diagnostic reasoning,AAD diagnosis and triage (pp. 2–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D2,Structured clinical data,"Clinical and laboratory indicators (pp. 2, 16)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D3,Diagnostic or management decision,"Diagnostic risk stratification/rule-out (pp. 2, 4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D4,LLM plus specialized models,"ML ensemble and LLM conditional assessment (pp. 4, 16)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D5,Single tool-using agent,"LLM-assisted conditional risk assessment and ML model (pp. 4, 16)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D6,Retrospective evaluation,"Retrospective multicenter cohorts (pp. 2, 14)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D7,Real clinical sources,"Five Chinese hospital cohorts (pp. 2, 14)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D8,Technical correctness,"Accuracy, F1, sensitivity, specificity and AUC (pp. 2, 6–7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D9,Safeguards described,"Safety-oriented rule-out and explicit limits on replacing CTA (pp. 2, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D10,No baseline without the agent design,"ML ensemble comparator and alternative LLMs; same-model nonagent arm not found (pp. 4, 6–7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D11,Same system run on several LLMs,Multiple AAD-Agent LLM configurations (pp. 6–7),Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D12,Cloud API,Commercial/public model APIs through LangChain (p. 16),Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,D13,Configuration only,Dated versions; temperature 0 (p. 16),Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,Sample size,"869 source patients (695 training, 174 internal validation); 200 external cases; physician comparison on 50 cases","869 development (695/174), 200 external, 50 physician-comparison cases (pp. 4, 11, 14)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,Models,"DeepSeek-R1, GPT-3.5, GPT-4o and other backbone comparisons; multilayer conditional assessment","DeepSeek-R1, GPT-3.5, GPT-4o, Claude-3.5 and other tested variants (pp. 6–7, 16)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P9,Main result,"External validation (200 patients): DeepSeek-R1 accuracy 0.715 / F1 0.820; GPT-3.5 0.715 / 0.825; GPT-4o 0.710 / 0.803; ML ensemble fell from 0.948 internal to 0.540 external. Vs 18 physicians on 50 cases: physicians missed 19.6% and misdiagnosed 53.3%; Claude-3.5 and DeepSeek-R1 (English) had the lowest miss rate (4.0%); GPT-4o was most balanced (8.0% miss, 4.0% false positive).
+Source: P09, PDF p. 2, 7.","External accuracy/F1 .715/.820 DeepSeek-R1; .715/.825 GPT-3.5; .710/.803 GPT-4o; ML .948 internal vs .540 external; physician rates 19.6% and 53.3%; GPT-4o 8% FN, 4% FP (pp. 2, 6–7, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,Task group,Risk and clinical prediction,Delirium risk prediction in emergency critically ill patients (p. 2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D1,Risk and clinical prediction,Risk prediction for delirium (p. 2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D2,Clinical text and tables,"EHR clinical characteristics and structured variables (pp. 3, 5–9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D3,Risk score or classification,Final delirium risk assessment and classification (pp. 11–12),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D4,LLM plus specialized models,"CatBoost plus RAG-enabled LLM clinical agents (pp. 10–12, 21)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D5,Role-staged team,Multidisciplinary specialist agents and synthesis (pp. 10–12),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D6,Retrospective evaluation,Retrospective derivation and validation across cohorts (pp. 3–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D7,Real clinical sources,"MIMIC-IV, PKU and eICU clinical cohorts (pp. 3–4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D8,Technical correctness,"Accuracy/sensitivity/specificity and agreement (pp. 2, 10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D9,Safeguards described,Clinical limitations and false-alert implications discussed (pp. 16–17),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D10,Same-model baseline or ablation,Component-removal ablation (p. 10),Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D11,Same system run on several LLMs,"Qwen3.5 alternate backbone on PKU (pp. 10, 21, 24)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,D12,Not Reported,Cloud APIs: VolcEngine and Alibaba Cloud (p. 10),No,Change to Cloud API; do not confuse future local deployment with actual hosting.
+P12,D13,Rationale only,Dated DeepSeek-R1-0528 and Qwen3.5-35B-A3B model IDs (p. 21); rationale described (p. 17),No,Review as Rationale and configuration reported under the dated-version rule.
+P12,Sample size,Cohort-specific samples and exclusions in source passages; do not use the entire source database as the test sample,"4,429 MIMIC-IV: 3,100 derivation and 1,329 validation; 1,054 PKU; 5,151 eICU (p. 3)",No,Replace nonnumeric summary with these separate cohort sizes.
+P12,Models,DeepSeek-R1-0528 plus CatBoost and RAG; Qwen3.5-35B-A3B sensitivity analysis,"DeepSeek-R1-0528, CatBoost and Qwen3.5-35B-A3B sensitivity analysis (pp. 10, 21)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P12,Main result,"Accuracy / sensitivity / specificity: MIMIC-IV 0.749 / 0.762 / 0.747; PKU cohort 0.731 / 0.708 / 0.736; eICU-CRD 0.670 / 0.708 / 0.665. DeepSeek-R1 version outperformed the Qwen3.5 version on PKU; both outperformed the best ML model. Repeat-run agreement kappa 0.950.
+Source: P12, PDF p. 2, 10.","Accuracy/sensitivity/specificity .749/.762/.747, .731/.708/.736, .670/.708/.665; repeated kappa .950 (pp. 2, 10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,Task group,Patient education and support,Telephone preparation before cardiac catheterization (p. 1),Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D1,Patient education and support,"Patient education and procedural preparation (pp. 1, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D2,Voice and clinical text,Speech and clinical patient information (pp. 5–6),Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D3,Clinical dialogue,Interactive calls and structured updates (pp. 5–6),Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D4,LLM workflow,"Customized medical-knowledge LLM with voice interface (pp. 1, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D5,Single conversational agent,"Single conversational assistant Sofiya (pp. 1, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D6,Clinical practice,Stabilization followed by routine clinical use (pp. 1–3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D7,Real clinical sources,Live patient calls (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D8,"Workflow, usability or engagement",Call completion and satisfaction (pp. 1–3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D9,Safety or error outcomes measured,"Technical errors, hallucinations and escalation tracked (p. 2)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D10,No baseline without the agent design,"Sequential phases, not matched nonagent baseline (pp. 1–2)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D11,Single LLM,"One unnamed customized model; alternative system not found (pp. 1, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,D12,Not Reported,not found (pp. 5–8; hosting not specified),Yes,Absence not proof of absence; retain not reported pending supplement check.
+P16,D13,Not Reported,not found (pp. 5–8; model version/selection rationale not stated),Yes,Absence not proof of absence; retain not reported pending supplement check.
+P16,Sample size,"1,431 patients; 1,606 calls; 806 stabilization calls and 800 routine-use calls","1,431 patients; 1,606 calls (806 and 800 by phase) (pp. 1–2)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,Models,Sofiya customized LLM; base model and version Not Reported,"Customized medical LLM, base model not found (pp. 1, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P16,Main result,"1,431 patients, 1,606 calls. Call completion 86.4% (Phase I) and 87.9% (Phase II); AI system errors in 6.0% and 2.6% of calls. Overall patient satisfaction 94.6% and 98.1%. No comparison with another model.
+Source: P16, PDF p. 1, 3.","Completion 86.4%, 87.9%; satisfaction 94.6%, 98.1%; abstract 24 (2.6%) but Table 1 24/800 = 3.0%; 2.6% is technical errors 21/800 (pp. 1–3)",No,Use 3.0% total Phase II reliability issues; explicitly note abstract inconsistency.
+P17,Task group,Treatment recommendation,Hematological malignancy treatment decision support (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D1,Treatment recommendation,Tumor-board treatment recommendations (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D2,Clinical text and tables,"Clinical histories, lab and molecular data, evidence corpus (pp. 2–3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D3,Diagnostic or management decision,Case-grounded diagnostic/treatment recommendations (pp. 1–3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D4,LLM workflow,"LLM agent with retrieved cases, guidelines and molecular tools (pp. 2–3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D5,Single tool-using agent,"Modular agent and tools selected for clinical queries (pp. 2–3, 12–13)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D6,Prospective silent evaluation,"64-case prospective silent evaluation in addition to retrospective and simulated study (pp. 1, 8–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D7,Real clinical sources,"Clinical tumor-board records and validation cases (pp. 1, 6–8)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D8,Mixed technical and clinical-process endpoints,"Expert ratings, concordance, resource measures and hallucinations (pp. 4, 8–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D9,Safety or error outcomes measured,"Hallucinations measured; 2/664 (pp. 1, 8–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D10,Same-model baseline or ablation,Six LLMs plain vs HemaGuide and layered ablation (pp. 3–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D11,Same system run on several LLMs,Six backbone configurations in same system (pp. 3–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D12,Local / on-premise,"Local deployment for institutional workflow; proprietary test models separate (pp. 10, 12)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,D13,Rationale and configuration reported,"Local privacy rationale; temperature .1 (pp. 10, 12–13)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,Sample size,45 complex benchmark cases; 70 variants; 555 external cases; 64 silent prospective cases,"45 complex cases, 70 variants, 555 external, 64 prospective silent cases (pp. 1, 4, 6–8, 15)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,Models,"gpt-oss-120b, gpt-oss-20b, qwen3-next-80b, qwen3-32b, gpt-5-mini, gpt-5-nano","Six named models: gpt-oss-120b/20b, qwen3-next-80b, qwen3-32b, gpt-5-mini/nano (p. 3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P17,Main result,"45 complex cases, expert-rated: gpt-oss-120b in HemaGuide 4.22 ± 0.06 vs plain 3.21 ± 0.39 (P = 0.0015); smaller open models gained most. External validation (555 cases): 81.8% concordance; prospective silent trial (64 cases): 82.8%; hallucinations 2/664 (0.3%). Proprietary models benefited less from the agent than open-weight models.
+Source: P17, PDF p. 1, 4, 10.","4.22 vs 3.21 plain gpt-oss-120b; 81.8% external, 82.8% silent, 2/664 hallucinations (pp. 1, 4, 8–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,Task group,Treatment recommendation,Longitudinal disease management and treatment decisions (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D1,Treatment recommendation,Clinical management reasoning (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D2,Clinical text,"Text dialogue, guidelines and drug formularies (pp. 2, 9–12)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D3,Diagnostic or management decision,"Management plans and dialogue (pp. 2, 9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D4,LLM workflow,"Gemini with guideline-retrieval and management reasoning (pp. 2, 9–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D5,Role-staged team,"Dialogue agent and specialized management agent (pp. 2, 9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D6,Clinician case evaluation,"Randomized crossover simulated OSCE evaluated by specialist physicians (pp. 1, 4, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D7,Real and constructed sources,"Constructed multivisit scenarios and drug formulary QA, not real patient intervention (pp. 7, 11–12)",No,Review D7 as clinician-evaluated constructed cases; distinguish guideline sources.
+P20,D8,Technical correctness,"Management quality, guideline alignment and accuracy on RxQA (pp. 2, 4–7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D9,Safeguards described,Clinical safety limitations and simulated evaluation discussed (pp. 6–8),Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D10,Same-model baseline or ablation,"Same-system model/agent ablations are described (pp. 5, 9–10; Supplementary Information not attached)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D11,Same system run on several LLMs,Newer Gemini and other model comparisons (p. 7); same-system swaps in Supplementary Information discussed,Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,D12,Not Reported,not found (pp. 9–12; actual deployment host not specified),Yes,Absence not proof of absence; retain not reported pending supplement check.
+P20,D13,Rationale only,Model choice explained; Gemini 1.5 Flash named (p. 9); dated access or decoding settings not found in main PDF,Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,Sample size,100 multivisit scenarios; 21 primary-care physicians; RxQA is a separate medication benchmark,"100 scenarios; 21 PCPs and 21 actors; RxQA separate (pp. 1, 4, 11–12)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,Models,AMIE using Gemini 1.5 Flash; dialogue and management reasoning agents with long-context guidelines,"Gemini 1.5 Flash, dialogue and management agent (pp. 2, 9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P20,Main result,"100 multivisit scenarios: AMIE was non-inferior to PCPs in management reasoning (specialist ratings) and scored better on preciseness of treatment and investigations and on guideline alignment. RxQA: both benefited from drug-information access; AMIE outperformed PCPs on the harder questions.
+Source: P20, PDF p. 1-2.","AMIE noninferior to PCPs; better precision and guideline alignment; RxQA harder questions advantage (pp. 1–2, 6–7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,Task group,Risk and clinical prediction,Preoperative frailty risk scoring (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D1,Risk and clinical prediction,Frailty classification and RAI risk scores (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D2,Clinical text,"Clinical EHR records (pp. 2, 4–5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D3,Risk score or classification,Binary frailty and RAI score (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D4,LLM plus specialized models,Several LLM calls extract component scores and aggregate; independent specialized prediction model not found (pp. 4–5),No,Consider LLM workflow rather than LLM plus specialized models; confirm taxonomy treatment of deterministic arithmetic.
+P21,D5,Role-staged team,Role-staged subsections and aggregation (p. 5),Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D6,Retrospective evaluation,"Offline evaluation of previously collected clinical data (pp. 2, 4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D7,Real clinical sources,"204 cancer surgery patients with RAI reference (pp. 2, 4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D8,Technical correctness,"Accuracy, RMSE, Spearman correlation and failure rate (pp. 2–5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D9,Not Reported,"Failure to generate scores measured; clinical misclassification risk discussed (pp. 2, 4)",No,Decide whether D9 error outcomes includes failed scores; if so code Safety or error outcomes measured.
+P21,D10,Same-model baseline or ablation,"Same six LLMs in single versus agent workflows (pp. 2, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D11,Same system run on several LLMs,"Six models tested across both workflows (pp. 2, 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,D12,Not Reported,not found (pp. 4–5; actual host not established),Yes,Absence not proof of absence; retain not reported pending supplement check.
+P21,D13,Rationale only,Choice covers model types and parameter sizes (p. 5); dated access/decoding not found,Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,Sample size,204 patients; six models under two workflows,204 patients; 6 LLMs × 2 workflows (p. 2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,Models,Open-weight models including Llama-3.1-8B and Qwen2.5-7B/72B; section-specific RAI extraction and aggregation,"Llama 3.1 8b, Llama 3.3 70b, Qwen2.5 7b/72b, Qwen3 30b, Mistral-Small 3.1 24b (p. 5)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P21,Main result,"204 patients: the agentic system beat the single LLM in 4 of 6 models for binary frailty classification and 5 of 6 models for RAI score generation; largest gains in the small models (Llama 3.1 8b, Qwen 2.5 7b). Five model-workflow pairs failed on some patients; worst was Llama 3.1 8b single (41/204, 20.1% failures).
+Source: P21, PDF p. 1-2.","4/6 better binary classification, 5/6 better RAI; Llama3.1 8b single failed 41/204 (20.1%) (pp. 1–2)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,Task group,Documentation and report quality,Hospital discharge summary generation (pp. 1–3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D1,Documentation and report quality,Documentation quality and safety (pp. 1–3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D2,Clinical text,Free-text EHR notes (p. 3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D3,Clinical report or summary,Draft hospital course summaries (pp. 1–3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D4,LLM workflow,LLM-powered iterative workflow (p. 3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D5,Role-staged team,Three-stage drafting and verification (p. 3),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D6,Clinical practice,Prospective in-practice quality improvement (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D7,Real clinical sources,Real hospital discharges and clinician feedback (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D8,Mixed technical and clinical-process endpoints,"Safety, use, burnout and time (pp. 1, 4–7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D9,Safety or error outcomes measured,"Physician-rated errors and harm potential (pp. 1, 4, 6)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D10,No baseline without the agent design,"Historical prepilot comparison, no same-model comparator (pp. 1–3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D11,Single LLM,"One Gemini 2.5 Pro model (pp. 1, 3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,D12,Cloud API,Secure Stanford infrastructure; remote cloud API not explicitly established (p. 3),No,Verify hosting from implementation supplement; otherwise Not Reported.
+P25,D13,Configuration only,"Gemini 2.5 Pro, dated usage August–October 2025 (p. 3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,Sample size,"384 discharges; 1,274 summaries; feedback on 100 summaries","384 discharges; 1,274 summaries; 100 rated (pp. 1, 5–6)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,Models,Gemini 2.5 Pro; iterative draft-building and verification on secure institutional infrastructure,"Gemini 2.5 Pro; iterative pipeline (pp. 1, 3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P25,Main result,"384 discharges, 1,274 summaries; AI content used in 57.0%. In 100 reviewed summaries: omissions 25%, inaccuracies 20%, hallucinations 2%; 88% judged no harm potential, 1% moderate harm, none severe. Burnout fell 1.75 to 1.20 (P = .03); documentation time 10.7 to 7.8 min (P = .13, not significant). No comparison with another model.
+Source: P25, PDF p. 1.","57% incorporation; 25% omissions, 20% inaccuracies, 2% hallucinations, 88% no harm, 1% moderate, none severe; burnout 1.75→1.20 p=.03, time 10.7→7.8 p=.13 (pp. 1, 5–7)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,Task group,Diagnostic reasoning,Early axSpA diagnostic support in primary care (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D1,Diagnostic reasoning,Diagnostic reasoning for axSpA (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D2,Images and clinical text,"Clinical features, labs and imaging (pp. 5, 9–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D3,Diagnostic or management decision,axSpA/non-axSpA/unsure decision (p. 10),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D4,LLM plus specialized models,LLM agents with imaging recognition models (pp. 9–10),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D5,Dynamic team,"PlannerAgent, DataAgent, ToolAgent and DoctorAgent; planning and tool invocation (pp. 2, 9–10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D6,Retrospective evaluation,Retrospective cohorts and clinician comparison (pp. 1–5),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D7,Real clinical sources,596 patients in real multisite cohorts (p. 1),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D8,Technical correctness,"Sensitivity, specificity, accuracy, F1 (pp. 1–4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D9,Safeguards described,"Uncertainty class and clinical limits discussed (pp. 4, 8, 10)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D10,Same-model baseline or ablation,Ablation by input stages and configuration (pp. 2–5),Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D11,Same system run on several LLMs,"Multiple DoctorAgent LLM variants (pp. 2–3, 11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,D12,Not Reported,not found (pp. 9–11; host not specified),Yes,Absence not proof of absence; retain not reported pending supplement check.
+P31,D13,Rationale only,"Model role selection based on speed/performance (pp. 5, 10–11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,Sample size,359 training; 186 validation; 51 external test patients,"359 derivation, 186 validation, 51 external test (p. 1)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,Models,DeepSeek-Chat planner/data/tools; DeepSeek-Reasoner DoctorAgent; imaging models,"DeepSeek-Chat and DeepSeek-Reasoner; image recognition models; other tested DoctorAgent models (pp. 2–3, 9–11)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P31,Main result,"DeepSeek-Chat + DeepSeek-Reasoner was the best combination (training: sensitivity 0.923, accuracy 0.908, F1 0.937). SpAgents validation sensitivity 0.862 / specificity 0.800; test cohort (51) 0.938 / 0.737. Higher sensitivity (0.940) and accuracy (0.860) than PCPs and junior rheumatologists; equivalent to senior rheumatologists.
+Source: P31, PDF p. 1-2.","Best training sensitivity .9228, accuracy .9083, F1 .9373; validation .862/.800, test .938/.737; physician comparison .940 sensitivity and .860 accuracy (pp. 1–2, 4–6)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,Task group,Diagnostic reasoning,Vestibular disorder diagnosis in outpatient clinics (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D1,Diagnostic reasoning,Diagnostic reasoning via history taking (pp. 1–2),Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D2,Clinical text,History text and dialogue (pp. 1–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D3,Diagnostic or management decision,Ranked diagnosis with interactive history taking (pp. 1–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D4,LLM workflow,"Conversational DeepSeek-R1 agent (pp. 1, 3–4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D5,Single conversational agent,"Single nurse-assisted dialogue agent (pp. 1, 3–4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D6,Clinical practice,"Prospective outpatient evaluation but attending clinicians blinded to agent output (pp. 1, 4)",No,Code Prospective silent evaluation rather than Clinical practice if integration means outputs influence care.
+P41,D7,Real and constructed sources,"138 real and 89 simulated histories, 176 real clinical patients (pp. 1, 6)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D8,Mixed technical and clinical-process endpoints,"Diagnostic concordance and workflow feasibility, disease-specific accuracy (pp. 1, 8–9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D9,Not Reported,"Discordant cases categorized by potential clinical safety consequence; diagnostic error patterns (pp. 5, 9–10, 12)",No,Change to Safety or error outcomes measured; distinguish potential consequences from observed harm.
+P41,D10,No baseline without the agent design,"History benchmark and prospective workflow are not matched agent-versus-nonagent comparisons (pp. 2, 9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D11,"Several LLMs, not swapped within one system","10 separate static-history models vs one live DeepSeek-R1 agent (pp. 1, 3)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D12,Local / on-premise,Locally deployed institutional server for prospective agent (p. 4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,D13,Rationale and configuration reported,Reason for DeepSeek-R1 selection and temperature/top-p settings (pp. 3–4),Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,Sample size,"227 histories (138 real, 89 simulated); 176 prospective patients","227 histories (138 real/89 simulated); 176 prospective patients (pp. 1, 6)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,Models,Ten benchmark LLMs; locally deployed DeepSeek-R1 adaptive history-taking agent,"10 benchmark LLMs; DeepSeek-R1 local prospective agent (pp. 1, 3–4)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P41,Main result,"Benchmark (227 histories): Gemini-2.5-pro and o1 had the highest top-1 accuracy (69.6% each); no LLM significantly beat the specialist majority vote (63.9%). Prospective (176 outpatients, 5 centres): DeepSeek-R1 agent matched the reference diagnosis in 79.6%; BPPV 97.7%, Meniere disease 90.0%, vestibular migraine 71.1%, PPPD 67.9%.
+Source: P41, PDF p. 1.","Gemini-2.5-pro and o1 top-1 69.6%; specialist majority 63.9%, no significant difference; prospective 140/176 = 79.55%, BPPV 43/44, Ménière 27/30 = 90.0%, vestibular migraine 32/45, PPPD 67.9% (pp. 1, 8–9)",Yes,None; task/dimension is reviewer interpretation where applicable.
+P7,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P8,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P10,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P11,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P13,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P14,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P15,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P18,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P22,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P23,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P24,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P26,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P29,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P30,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P33,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P43,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P45,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P50,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P56,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P57,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P67,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P68,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P69,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.
+P83,All requested fields,Registry and taxonomy present,not found (primary PDF not attached),No,Supply primary PDF; no independent comparison possible.

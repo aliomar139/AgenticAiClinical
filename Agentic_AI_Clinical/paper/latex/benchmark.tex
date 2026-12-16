@@ -1,16 +1,21 @@
 \subsection{Diagnosis}
-The diagnostic reports in Table~\ref{tab:bench1} range from detection of a single condition to differential diagnosis after an interview. The vestibular agent's reference agreement uses prospective encounters. The psychiatric accuracy shown in the table uses simulated interviews, with actor sessions forming a separate assessment tier.
+The diagnostic reports in Table~\ref{tab:bench1} range from detection of a single condition to differential diagnosis after an interview. The first block supplies the full case at the start; in the second, the agent gathers information during the workup. The vestibular agent's reference agreement uses prospective encounters. The psychiatric accuracy shown in the table uses simulated interviews, with actor sessions forming a separate assessment tier.
 
 \begin{table*}[!htbp]
 \centering
+\includegraphics[width=\textwidth]{figures/tree-bench1.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 9 reports of Table~\ref{tab:bench1} by clinical problem and evaluation setting.}\par\medskip
 \caption{Diagnostic reasoning (9 reports). Tests range from single-condition detection to complete diagnostic workups.}\label{tab:bench1}
-{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}\rowcolors{3}{white}{pale!42}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}
 \begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
 \toprule\benchmarkhead
+\multicolumn{4}{@{}l}{\textit{Diagnosis from a fixed record}}\\
 \cite{P9} Acute aortic dissection & 200 external cases & Accuracy \winner{.715} for both DeepSeek-R1 and GPT-3.5, .710 for GPT-4o. F1 .820, \winner{.825}, .803, respectively. & Backbone variants, PDF pp. 4, 7.\\
 \cite{P10} Next diagnosis & 3,000 held-out EHR cases & Top-1 accuracy \winner{48.8\%} CPS-Net vs 44.2\% strongest listed baseline. Top-5 \winner{77.76\%} vs 52.67\%. & Different pipelines, Table 1 and ablation analysis.\\
 \cite{P14} Ophthalmic diagnosis & 302-case benchmark & Correctness \winner{71.9} AgentEYE vs 36.5 LLM-only. Completeness \winner{75.6} vs 48.6. & Author scores. Workflow and evidence access change, PDF pp. 2, 4.\\
 \cite{P18} Headache red flags & 90 expert-validated cases & F1 \winner{.605} multi-agent vs .495 single-agent for Qwen-30B under guideline prompting. & Same backbone, Table 3.\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Diagnostic workup with information gathering}}\\
 \cite{P31} Axial spondyloarthritis & 51 external test patients & Sensitivity .938 and specificity .737 for SpAgents. & Held-out cohort. The clinician-assistance experiment is separate, PDF pp. 1--2, 5.\\
 \cite{P41} Vestibular diagnosis & 176 prospective outpatients & 79.6\% reference concordance with the DeepSeek-R1 agent. & Prospective result. Static-history model benchmark is separate, PDF p. 1.\\
 \cite{P50} Diagnostic critic & MIRA-v2 critic ablation & Accuracy \winner{88.4\%} without vs 87.1\% with critic. & Same-system ablation, Extended Data Figure 2.\\
@@ -22,23 +27,27 @@ The diagnostic reports in Table~\ref{tab:bench1} range from detection of a singl
 \FloatBarrier
 
 \subsection{Treatment}
-Table~\ref{tab:bench2} distinguishes agreement with clinical experts from judged appropriateness and the quality of an evidence search. A design can support a favorable comparison on one of these outcomes even when evidence on the other outcomes is unavailable.
+Table~\ref{tab:bench2} separates decisions scored against an answer key from plans judged by experts. A design can support a favorable comparison on one of these outcomes even when evidence on the other is unavailable.
 
 \begin{table*}[!htbp]
 \centering
-\caption{Treatment recommendation (9 reports). Each row retains the study's decision unit and scoring method.}\label{tab:bench2}
-{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}\rowcolors{3}{white}{pale!42}
+\includegraphics[width=\textwidth]{figures/tree-bench2.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 8 reports of Table~\ref{tab:bench2} by clinical problem and evaluation setting.}\par\medskip
+\caption{Treatment recommendation (8 reports). Each row retains the study's decision unit and scoring method.}\label{tab:bench2}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}
 \begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
 \toprule\benchmarkhead
-\cite{P8} Integrated diabetes care & One case rated by 30 experts & Western-medicine appropriateness \winner{4.07/5} for CDTD-Agent vs 1.37--1.60 for three general LLMs. & Single-case ratings, complete systems, PDF pp. 1, 7.\\
+\multicolumn{4}{@{}l}{\textit{Management questions with an answer key}}\\
 \cite{P15} Stroke treatment & Prospective physician comparison & Recommendation accuracy \winner{88.6\%} with support vs 73.1\% without (odds ratio 2.86). & Physician-decision unit, PDF pp. 1, 5--6.\\
-\cite{P17} Hematology planning & 45 benchmark cases & Expert rating \winner{4.22} with HemaGuide vs 3.21 for plain gpt-oss-120b. & Same backbone, PDF p. 4.\\
-\cite{P20} Ambulatory management & 100 multivisit scenarios & Visit 1 plan appropriateness \winner{95\%} AMIE vs 72\% primary-care physicians. & Specialist-rated virtual OSCE, Figure 4.\\
 \cite{P22} Cholangitis management & 30 board-style questions & Accuracy \winner{100\%} neuro-symbolic system vs 90.0\% Claude 4.5 Sonnet, the highest standalone LLM. & Three runs, question-level scoring, PDF pp. 1, 4--5.\\
 \cite{P24} Critical-care decisions & 20 acid-base vignettes & Accuracy \winner{91.0\%} GPT-5.0 + Gemini vs 78.0\% GPT-4o. & Complete configurations, PDF pp. 1, 8--9.\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Expert-rated treatment plans}}\\
+\cite{P8} Integrated diabetes care & One case rated by 30 experts & Western-medicine appropriateness \winner{4.07/5} for CDTD-Agent vs 1.37--1.60 for three general LLMs. & Single-case ratings, complete systems, PDF pp. 1, 7.\\
+\cite{P17} Hematology planning & 45 benchmark cases & Expert rating \winner{4.22} with HemaGuide vs 3.21 for plain gpt-oss-120b. & Same backbone, PDF p. 4.\\
+\cite{P20} Ambulatory management & 100 multivisit scenarios & Visit 1 plan appropriateness \winner{95\%} AMIE vs 72\% primary-care physicians. & Specialist-rated virtual OSCE, Figure 4.\\
 \cite{P30} Dialysis decisions & Four scenarios & Expert scores ranged 84.5--91.2 for MAI-DxO, 75.4--80.8 for ChatGPT-4 and 63.1--76.4 for nurses (scale 0--100). & Scenario ranges retained, PDF pp. 1, 5.\\
 \cite{P33} Oncology planning & Four cancer cohorts & BERTScore 0.62--0.68 vs expert plans. & Range across distinct evaluations, PDF pp. 1, 10--11.\\
-\cite{P98} Multimodal oncology & 20 cases, 109 expected statements & Statement completeness \winner{87.2\%} with the agent vs 30.3\% GPT-4 alone. & Complete workflow with data and tools, PDF pp. 1, 3--5.\\
 \bottomrule
 \end{tabularx}}
 \end{table*}
@@ -49,47 +58,34 @@ The endpoints in Table~\ref{tab:bench3} reflect different uses of clinical text.
 
 \begin{table*}[!htbp]
 \centering
-\caption{Documentation and report quality (6 reports). Studies measure agreement, errors, time or text quality.}\label{tab:bench3}
-{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}\rowcolors{3}{white}{pale!42}
+\includegraphics[width=\textwidth]{figures/tree-bench3.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 5 reports of Table~\ref{tab:bench3} by clinical problem and evaluation setting.}\par\medskip
+\caption{Documentation and report quality (5 reports). Studies measure agreement, errors, time or text quality.}\label{tab:bench3}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}
 \begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
 \toprule\benchmarkhead
-\cite{P6} Myeloma synthesis & 469 patient-question pairs & Expert concordance \winner{80.1\%} agent vs 79.0\% skill RAG and 75.8\% full context. & Same backbone, PDF pp. 1--2.\\
+\multicolumn{4}{@{}l}{\textit{Report generation}}\\
 \cite{P7} Audiometry reporting & DeepSeek direct-API transcription & Hearing-loss-type agreement \winner{70.3\%} with locked skill vs 37.6\% schema-only. & Same API model, PDF pp. 3--5.\\
 \cite{P13} Chest X-ray reporting & 321 IU X-Ray test samples & One vs three stages. CheXpert-F1 \winner{.715} vs .704, Clinical-F1 \winner{.548} vs .540, BLEU-4 .0567 vs \winner{.0628}. & Matched stage comparison, PDF pp. 4--5, 7.\\
-\cite{P25} Discharge summaries & 100 of 1,274 summaries reviewed & 25\% omissions, 20\% inaccuracies, 2\% hallucinations. Mean documentation time 7.8 vs 10.7 min (historical, \textit{p}=.13). & Selected feedback subset and separate historical time estimate, PDF pp. 1, 3--4.\\
 \cite{P29} Ultrasound reports & 1,311 gold-standard cases & UltraReporter scored \winner{4.82/5} for accuracy vs GPT-4.1 4.66. BLEU-4 \winner{89.42} vs Claude-Sonnet-4 20.81. & Highest scoring alternative shown per metric, Table 2.\\
-\cite{P37} EMG reporting & 200 patients, 100 per randomised arm & Report quality tied at \winner{.94} (assisted and physician-only, \textit{p}=.32). & AIGERS on a 0--1 scale, Table 2.\\
-\bottomrule
-\end{tabularx}}
-\end{table*}
-\FloatBarrier
-
-\subsection{Patient support}
-Table~\ref{tab:bench4} distinguishes performance on fixed questions from reliability in delivered telephone calls. The denominator for a call failure is a call, and the gastritis safety score is a reviewer rating.
-
-\begin{table*}[!htbp]
-\centering
-\caption{Patient education and support (5 reports). Response quality, safety and satisfaction use separate measures.}\label{tab:bench4}
-{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}\rowcolors{3}{white}{pale!42}
-\begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
-\toprule\benchmarkhead
-\cite{P16} Preprocedural calls & 806 calls in Phase I, 800 in Phase II & Completion 86.4\% and 87.9\%. Reliability issues 48/806 (6.0\%) and 24/800 (3.0\%). & Sequential phases. Table 1 gives the reliability counts.\\
-\cite{P35} Myopia education & 150 examination questions & Scores \winner{80.00} ChatMyopia, 78.67 specialist and 67.87 general eye-care professional. & Specialist contrast \textit{p}=.664, PDF pp. 2--4.\\
-\cite{P36} Gastritis questions & 63 chronic gastritis questions in the state-of-the-art model comparison & Median embedding score \winner{88.574} for Agent 72B vs 86.887 for MedGemma-27B. Agent 72B safety rating 4.98/5. & Separate similarity and physician safety measures, Tables 3--4.\\
-\cite{P45} Triage and consultation & 30 safety cases (10 urgent) & 100\% sensitivity and specificity on that triage test. & Constructed safety cases, PDF pp. 9, 12--14.\\
-\cite{P57} Transplant self-care & 152 survey participants & 63.8\% reported satisfaction. 48\% said suggestions would inform further hospital treatment. & Survey responses, PDF pp. 5--6.\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Summarising patient records}}\\
+\cite{P6} Myeloma synthesis & 469 patient-question pairs & Expert concordance \winner{80.1\%} agent vs 79.0\% skill RAG and 75.8\% full context. & Same backbone, PDF pp. 1--2.\\
+\cite{P25} Discharge summaries & 100 of 1,274 summaries reviewed & 25\% omissions, 20\% inaccuracies, 2\% hallucinations. Mean documentation time 7.8 vs 10.7 min (historical, \textit{p}=.13). & Selected feedback subset and separate historical time estimate, PDF pp. 1, 3--4.\\
 \bottomrule
 \end{tabularx}}
 \end{table*}
 \FloatBarrier
 
 \subsection{Risk prediction}
-Table~\ref{tab:bench5} separates discrimination, classification accuracy and comparisons across cohorts. The methods in the lung cancer study have different access to local source information. The postoperative risk comparison reports uncertainty for an internal validation set.
+Table~\ref{tab:bench4} separates discrimination, classification accuracy and comparisons across cohorts. The methods in the lung cancer study have different access to local source information. The postoperative risk comparison reports uncertainty for an internal validation set.
 
 \begin{table*}[!htbp]
 \centering
-\caption{Risk and clinical prediction (4 reports). Each result refers to the cohort in its row.}\label{tab:bench5}
-{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}\rowcolors{3}{white}{pale!42}
+\includegraphics[width=\textwidth]{figures/tree-bench4.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 4 reports of Table~\ref{tab:bench4} by clinical problem and evaluation setting.}\par\medskip
+\caption{Risk and clinical prediction (4 reports). Each result refers to the cohort in its row.}\label{tab:bench4}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}
 \begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
 \toprule\benchmarkhead
 \cite{P11} Postoperative neurologic risk & 230 internal validation patients & AUC \winner{.842} GPT-5 + team + in-context learning vs .786 random forest (\textit{p}=.18). & Best observed values, uncertain difference, PDF pp. 1, 3--4.\\
@@ -101,8 +97,45 @@ Table~\ref{tab:bench5} separates discrimination, classification accuracy and com
 \end{table*}
 \FloatBarrier
 
+\subsection{Patient support}
+Table~\ref{tab:bench5} distinguishes performance on constructed cases from reliability in delivered telephone calls and from survey responses. The denominator for a call failure is a call.
+
+\begin{table*}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/tree-bench5.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 3 reports of Table~\ref{tab:bench5} by clinical problem and evaluation setting.}\par\medskip
+\caption{Patient education and support (3 reports). Response quality, safety and satisfaction use separate measures.}\label{tab:bench5}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
+\toprule\benchmarkhead
+\cite{P16} Preprocedural calls & 806 calls in Phase I, 800 in Phase II & Completion 86.4\% and 87.9\%. Reliability issues 48/806 (6.0\%) and 24/800 (3.0\%). & Sequential phases. Table 1 gives the reliability counts.\\
+\cite{P45} Triage and consultation & 30 safety cases (10 urgent) & 100\% sensitivity and specificity on that triage test. & Constructed safety cases, PDF pp. 9, 12--14.\\
+\cite{P57} Transplant self-care & 152 survey participants & 63.8\% reported satisfaction. 48\% said suggestions would inform further hospital treatment. & Survey responses, PDF pp. 5--6.\\
+\bottomrule
+\end{tabularx}}
+\end{table*}
+\FloatBarrier
+
+\subsection{Clinical queries}
+Table~\ref{tab:bench6} pairs a prospective pilot of perceived value with reference-based answer metrics on a fixed question set. The two reports share no outcome.
+
+\begin{table*}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/tree-bench6.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 2 reports of Table~\ref{tab:bench6} by clinical problem and evaluation setting.}\par\medskip
+\caption{Clinical queries and calculations (2 reports). Perceived value in use and answer-quality metrics are reported separately.}\label{tab:bench6}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\linewidth}{@{}P{30mm}P{32mm}YP{40mm}@{}}
+\toprule\benchmarkhead
+\cite{P23} Point-of-care questions & 29 physicians over five working days; 16 completers & Perceived time saving 4.27/5 and decision support 4.16/5. Net promoter score 81.2. & Prospective single-arm pilot without a concurrent control, PDF pp. 1--2.\\
+\cite{P83} Hepatology questions & 30 clinician-validated questions & Faithfulness 0.94, context recall 0.92 and answer relevancy 0.91. & Reference-dependent QA metrics, not decision accuracy, PDF pp. 1, 9--10.\\
+\bottomrule
+\end{tabularx}}
+\end{table*}
+\FloatBarrier
+
 \subsection{Matched workflow scores}
-Tables~\ref{tab:factorial} and~\ref{tab:frailty} give the arm scores behind the figures in the main paper's benchmark reanalysis. The headache comparison reports macro F1 within two prompt regimes. The frailty comparison reports imputed accuracy and observed missing outputs.
+Tables~\ref{tab:factorial} and~\ref{tab:frailty} give the arm scores behind the figures in the main paper's reanalysis of single-study benchmarks. The headache comparison reports macro F1 within two prompt regimes. The frailty comparison reports imputed accuracy and observed missing outputs.
 
 \begin{table*}[!htbp]
 \centering

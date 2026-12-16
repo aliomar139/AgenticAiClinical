@@ -1,0 +1,86 @@
+report,group,first_date,in_window,note
+P6,Selected 40,2026-10-14,yes,Crossref/PubMed earliest date
+P7,Selected 40,2026-10-1,yes,Crossref/PubMed earliest date
+P8,Selected 40,2026-9-16,yes,Crossref/PubMed earliest date
+P9,Selected 40,2026-10,yes,Crossref/PubMed earliest date
+P10,Selected 40,2026-9-15,yes,Crossref/PubMed earliest date
+P11,Selected 40,2026-8-18,yes,Crossref/PubMed earliest date
+P12,Selected 40,2026-9,yes,Crossref/PubMed earliest date
+P13,Selected 40,2026-7-28,yes,Crossref/PubMed earliest date
+P14,Selected 40,2026-8,yes,Crossref/PubMed earliest date
+P15,Selected 40,2026-7-30,yes,Crossref/PubMed earliest date
+P16,Selected 40,2026-7-4,yes,Crossref/PubMed earliest date
+P17,Selected 40,2026-6-30,yes,Crossref/PubMed earliest date
+P18,Selected 40,2026-6-27,yes,Crossref/PubMed earliest date
+P20,Selected 40,2026-6-17,yes,Crossref/PubMed earliest date
+P21,Selected 40,2026-6-3,yes,Crossref/PubMed earliest date
+P22,Selected 40,2026-6-1,yes,Crossref/PubMed earliest date
+P23,Selected 40,2026-4-21,yes,Crossref/PubMed earliest date
+P24,Selected 40,2026-5-8,yes,Crossref/PubMed earliest date
+P25,Selected 40,2026-5-8,yes,Crossref/PubMed earliest date
+P26,Selected 40,2026-6,yes,Crossref/PubMed earliest date
+P29,Selected 40,2026-3-16,yes,Crossref/PubMed earliest date
+P30,Selected 40,2026-1-31,yes,Crossref/PubMed earliest date
+P31,Selected 40,2026-1-22,yes,Crossref/PubMed earliest date
+P33,Selected 40,2026-1-7,yes,Crossref/PubMed earliest date
+P35,Selected 40,2025-11,no,Crossref gives Nov 2025 only
+P36,Selected 40,2025-11-13,no,Crossref/PubMed earliest date
+P37,Selected 40,2025-8-22,no,Crossref/PubMed earliest date
+P38,Selected 40,2025-5,no,Crossref/PubMed earliest date
+P41,Selected 40,2026-8-7,yes,Crossref/PubMed earliest date
+P43,Selected 40,2026-9-17,yes,Crossref/PubMed earliest date
+P45,Selected 40,2026-11-12,yes,Crossref/PubMed earliest date
+P50,Selected 40,2026-9-15,yes,Crossref/PubMed earliest date
+P56,Selected 40,2026-7-15,yes,Crossref/PubMed earliest date
+P57,Selected 40,2026-7-1,yes,Crossref/PubMed earliest date
+P67,Selected 40,2026-4-23,yes,Crossref/PubMed earliest date
+P68,Selected 40,2026-4-2,yes,Crossref/PubMed earliest date
+P69,Selected 40,2026-3-25,yes,Crossref/PubMed earliest date
+P83,Selected 40,2025-12-16,yes,Crossref/PubMed earliest date
+P92,Selected 40,2025-9-23,no,Crossref/PubMed earliest date
+P98,Selected 40,2025-6-6,no,Crossref/PubMed earliest date
+P49,Other retained 45,2026-9-20,yes,Crossref/PubMed earliest date
+P52,Other retained 45,2026-9-2,yes,Crossref/PubMed earliest date
+P53,Other retained 45,2026-9-2,yes,Crossref/PubMed earliest date
+P54,Other retained 45,2026-3-9,yes,Crossref/PubMed earliest date
+P55,Other retained 45,2026-6-1,yes,Crossref/PubMed earliest date
+P58,Other retained 45,2026-6-1,yes,Crossref/PubMed earliest date
+P59,Other retained 45,2026-6-1,yes,Crossref/PubMed earliest date
+P60,Other retained 45,2026-6-18,yes,Crossref/PubMed earliest date
+P61,Other retained 45,2026-6-12,yes,Crossref/PubMed earliest date
+P64,Other retained 45,2026-5-5,yes,Crossref/PubMed earliest date
+P65,Other retained 45,2026-2,yes,Crossref/PubMed earliest date
+P66,Other retained 45,2026-4-27,yes,Crossref/PubMed earliest date
+P70,Other retained 45,2026-3-9,yes,Crossref/PubMed earliest date
+P71,Other retained 45,2026-3-18,yes,Crossref/PubMed earliest date
+P72,Other retained 45,2026-2-25,yes,Crossref/PubMed earliest date
+P73,Other retained 45,2026-3-13,yes,Crossref/PubMed earliest date
+P74,Other retained 45,2026-1-6,yes,Crossref/PubMed earliest date
+P76,Other retained 45,2025-5-22,no,Crossref/PubMed earliest date
+P77,Other retained 45,2025-5-22,no,Crossref/PubMed earliest date
+P78,Other retained 45,2026-2-18,yes,Crossref/PubMed earliest date
+P79,Other retained 45,2026-2-18,yes,Crossref/PubMed earliest date
+P80,Other retained 45,2025-11-1,no,Crossref/PubMed earliest date
+P82,Other retained 45,2026-1-7,yes,Crossref/PubMed earliest date
+P84,Other retained 45,2025-12,yes,Crossref/PubMed earliest date
+P85,Other retained 45,2025-12-9,yes,Crossref/PubMed earliest date
+P86,Other retained 45,2025-11,no,EMNLP 2025 Findings (Nov 2025)
+P87,Other retained 45,2025-12-16,yes,Crossref/PubMed earliest date
+P88,Other retained 45,2025-12-4,yes,Crossref/PubMed earliest date
+P89,Other retained 45,2025-11-5,no,Crossref/PubMed earliest date
+P90,Other retained 45,2025-8,no,"IEEE Access 2025 (DOI series 2025.35xxxxx, ~Aug 2025)"
+P91,Other retained 45,2025-9-24,no,Crossref/PubMed earliest date
+P93,Other retained 45,2025-2-5,no,Crossref/PubMed earliest date
+P95,Other retained 45,2025-8-24,no,Crossref/PubMed earliest date
+P97,Other retained 45,2025-7,no,Crossref/PubMed earliest date
+P99,Other retained 45,2025-3-17,no,Crossref/PubMed earliest date
+P100,Other retained 45,2025-3-13,no,Crossref/PubMed earliest date
+P101,Other retained 45,2024-11,no,EMNLP 2024
+P102,Other retained 45,2024-11-19,no,Crossref/PubMed earliest date
+P104,Other retained 45,2024-4-1,no,Crossref/PubMed earliest date
+P105,Other retained 45,2025-5-22,no,Crossref/PubMed earliest date
+P106,Other retained 45,2025-12-9,yes,Crossref/PubMed earliest date
+P107,Other retained 45,2026-2-12,yes,Crossref/PubMed earliest date
+P108,Other retained 45,2026-7-31,yes,Crossref/PubMed earliest date
+P109,Other retained 45,2026,yes,IEEE Access 2026 (year only)
+P110,Other retained 45,2026,yes,IEEE Access 2026 (year only)

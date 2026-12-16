@@ -32,6 +32,8 @@ Review coverage was screened by keyword search of the 27 review PDFs (reference 
 | | | Not Reported | 2 | Mixed hosting | 2 | Not Reported | 13 |
 | | | | | Not Reported | 14 | | |
 
+In the 34 reports of the 12-month window, after the 16 December coding check: D10 21 / 6 / 7; D11 14 / 9 / 9 / 2; D12 local 11, cloud API 9, mixed 2, Not Reported 12; D13 rationale and configuration 11, rationale only 6, configuration only 8, Not Reported 9. The table above gives the counts at adoption, over 40 reports. The current registry is [Selected_Reports_34.csv](Selected_Reports_34.csv).
+
 Report-level codes, evidence and PDF pages are in the [full taxonomy](../../Agentic_AI_Clinical/Full_taxonomy.xlsx) (rows 29–36) and the [Yes/No form](../../Agentic_AI_Clinical/Full_taxonomy_Form.xlsx) (rows 83–99). The registry is [Selected_Reports_40.csv](Selected_Reports_40.csv).
 
 ## Coding rules
@@ -49,4 +51,4 @@ Report-level codes, evidence and PDF pages are in the [full taxonomy](../../Agen
 
 ## Status
 
-Single-coder extraction from the PDF text. Independent second coding of D10–D13 is pending, as for D1–D9. The workbooks before this change are kept in [archive/2026-11-27_before_new_dimensions](../../archive/2026-11-27_before_new_dimensions/).
+Single-coder extraction from the PDF text. On 16 December 2026 a second-reviewer check covered ten reports in full and the other 24 on error-prone codes; the resulting corrections are listed in [coding_corrections_2026-12-16.csv](../verification/coding_corrections_2026-12-16.csv). Full independent second coding remains pending. The workbooks before this change are kept in [archive/2026-11-27_before_new_dimensions](../../archive/2026-11-27_before_new_dimensions/).

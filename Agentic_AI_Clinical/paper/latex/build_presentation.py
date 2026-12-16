@@ -1,18 +1,17 @@
-"""Build the review presentation as a standalone HTML deck and a PowerPoint file with notes.
+"""Build the review presentation as a PowerPoint file with speaker notes.
 
-Both files come from one slide list, so they share the same order, wording and layout.
+build_html_deck.py builds the standalone HTML deck from the same slide order, parts and notes.
 Every slide belongs to one of eight parts, shown as a progress tracker at the top:
 main idea -> gap -> prior work -> our approach -> the field -> measures -> findings -> what next.
 
 Usage:
     python build_figures.py --slide-assets ASSETS/svg --word-assets ASSETS/png
     python build_presentation.py --assets ASSETS
+    python build_html_deck.py --assets ASSETS
 """
 
 import argparse
-import base64
 import csv
-import html
 import re
 from collections import Counter
 from pathlib import Path
@@ -239,12 +238,12 @@ def figure_split(s, name, blocks, *, img_w=700, y=TOP, h=430, size=19, take=None
 
 # --------------------------------------------------------------------------- data
 def taxonomy_counts():
-    rows = list(csv.DictReader(open(ROOT / 'docs/research/Selected_Reports_40.csv', encoding='utf-8-sig')))
-    assert len(rows) == 40
+    rows = list(csv.DictReader(open(ROOT / 'docs/research/Selected_Reports_34.csv', encoding='utf-8-sig')))
+    assert len(rows) == 34
     top = {}
     for d in [f'D{i}' for i in range(1, 14)]:
         counts = Counter(r[d] for r in rows)
-        assert sum(counts.values()) == 40
+        assert sum(counts.values()) == 34
         top[d] = counts
     return top
 
@@ -275,7 +274,9 @@ def build_slides():
         'Open with the practical question behind the review: what can a published clinical-agent score tell '
         'a clinician who has to act before the workup is complete? The talk follows eight steps: the idea, '
         'the gap, earlier reviews, our approach, the field, how we measured it, the findings and what should '
-        'change. We retained 85 reports and classified 40 in detail.'))
+        'change. We retained 85 reports, kept the 63 first published in the 12 months before the search, and '
+        'classified 34 in detail. Where several of them tackle the same clinical problem, we compare their '
+        'approaches.'))
     s.rect(0, 0, W, H, '#f0f6f5')
     s.rect(0, 0, W, 8, TEAL)
     s.text(96, 150, 1000, 160, 'Clinical Large Language Model Agents', size=64, font=SERIF, bold=True, lh=1.05)
@@ -285,8 +286,8 @@ def build_slides():
     s.text(96, 420, 1000, 30, 'Ali Omar  ·  Abdallah Mestrah  ·  Hazar Kais  ·  Nada Aljajieh', size=22, bold=True)
     s.text(96, 458, 1000, 60, ['Lebanese University', 'Supervisor Dr. Hussein Hazimeh'], size=19, color=MUTED, gap=2)
     s.line(96, 650, W - 96, 650, LINE, 1)
-    s.text(96, 662, 1000, 24, 'PubMed and IEEE Xplore  ·  search cutoff 13 November 2026  ·  85 retained reports  ·  '
-           '40 classified in detail', size=14, color=MUTED)
+    s.text(96, 662, 1000, 24, 'PubMed and IEEE Xplore  ·  December 2025 to 13 November 2026  ·  63 reports in the '
+           'window  ·  34 classified in detail', size=14, color=MUTED)
 
     # ---- roadmap
     s = new('Main idea', 'How this talk is organised', kicker='ROADMAP', notes=(
@@ -299,7 +300,7 @@ def build_slides():
              ('Our approach', 'What did we ask, search and select?'),
              ('The field', 'Which agents were built, and how do we classify them?'),
              ('Measures', 'How did we measure timing, shared errors and comparisons?'),
-             ('Findings', 'What did the reports show for each question?'),
+             ('Findings', 'What did the reports show, and which approach did best?'),
              ('What next', 'What should the next evaluation record?')]
     cw, chh = (CW - 24) / 2, 112
     for i, (name, q) in enumerate(steps):
@@ -379,8 +380,8 @@ def build_slides():
                    'Manuscript, Table I', notes=(
         'Earlier reviews looked at workflows, agent versus LLM comparisons, multi-agent RAG and deployment '
         'readiness. Methods papers proposed interactive benchmarks and pairwise failure measurement. The ideas '
-        'exist, but none applied timing and shared-error checks to a defined clinical-agent corpus. The right '
-        'column is what we add, and it previews our method.'))
+        'exist, but none applied timing and shared-error checks to a defined clinical-agent corpus, and none '
+        'compared agents that address the same clinical problem. The right column is what we add.'))
     y = table(s, TOP + 2, ['Review', 'What it examined', 'What we add'], [
         ('Artsi et al.', 'LLMs in real clinical workflows', 'Stage of use: practice versus retrospective, case and silent tests'),
         ('Shool et al.', 'Clinical LLM evaluations across system types', 'Which outcomes are measured at each stage'),
@@ -390,23 +391,23 @@ def build_slides():
         ('El Arab; Ren et al.', 'Agency attribution; fixed vs interactive tests', '[[Point of decision:]] input timing and the outcome graded'),
         ('Chow, Li; Amoei et al.', 'Pairwise failures; clinician–model overlap', '[[Recoverable paired evidence]] across clinical-agent reports'),
     ], row_h=56, widths=[230, 400, 522])
-    takeaway(s, y + 18, 'The building blocks existed separately. We apply both checks to one clinical-agent corpus.', h=40)
+    takeaway(s, y + 18, 'Earlier work had the pieces. We apply both checks and compare agents on the same problem.', h=40)
 
     # ---- 5 RQs
     s = new('Our approach', 'Four research questions, each answered by its own instrument',
             source='Manuscript, Section II-A', notes=(
-        'RQ1 and RQ2 are the two questions from the opening, and each gets a corpus-wide audit of all 85 '
-        'retained reports. RQ3 and RQ4 give context: they use the 13-dimension taxonomy of the 40 selected '
-        'reports, plus a reanalysis of published benchmarks. That is our contribution: a report-level audit of '
-        'two properties, located in a map of the field.'))
+        'RQ1 and RQ2 are the two questions from the opening, and each gets an audit of all 63 retained '
+        'reports in the 12-month window. RQ3 asks which approach did best when several reports tackle the same '
+        'clinical problem; it uses the cross-paper benchmark of 31 reports plus a reanalysis of three single-study '
+        'benchmarks. RQ4 uses the 13-dimension taxonomy of the 34 selected reports.'))
     rq = [('RQ1', 'Point of decision', 'What can evaluations establish, given the information available when the agent acted?',
-           'Decision-time audit  ·  85 reports'),
+           'Decision-time audit  ·  63 reports'),
           ('RQ2', 'Shared errors', 'How often can readers recover shared errors and cases only one arm got right?',
-           'Shared-error audit  ·  85 reports'),
-          ('RQ3', 'Comparison design', 'How do task, model controls and comparator access change the reading of a result?',
-           'Taxonomy (40) + benchmark reanalysis'),
+           'Shared-error audit  ·  63 reports'),
+          ('RQ3', 'Same problem', 'Which approaches gain most over their comparators, and how do controls change that reading?',
+           'Cross-paper benchmark (31) + reanalysis'),
           ('RQ4', 'Safety and repetition', 'What safety, hosting and configuration evidence do reports give?',
-           'Taxonomy D6, D9, D12–D13  ·  40 reports')]
+           'Taxonomy D6, D9, D12–D13  ·  34 reports')]
     w4 = (CW - 3 * 20) / 4
     for i, (code, name, q, inst) in enumerate(rq):
         x = X0 + i * (w4 + 20)
@@ -417,29 +418,32 @@ def build_slides():
         s.text(x + 18, TOP + 120, w4 - 36, 190, q, size=19)
         s.rect(x + 18, TOP + 324, w4 - 36, 64, WHITE, radius=4)
         s.text(x + 28, TOP + 324, w4 - 56, 64, inst, size=16, bold=True, color=INK, valign='middle')
-    takeaway(s, TOP + 392, '**Contribution:** a report-level audit of two properties (RQ1, RQ2), set in a '
-             'taxonomy of the field (RQ3, RQ4).', h=56)
+    takeaway(s, TOP + 392, '**Contribution:** a report-level audit of two properties (RQ1, RQ2) and a benchmark '
+             'of agents on the same problem (RQ3), set in a taxonomy (RQ4).', h=56)
 
     # ---- 6 PRISMA
-    s = new('Our approach', 'From 542 records to 85 retained and 40 classified in detail',
+    s = new('Our approach', 'From 542 records to 63 in the window and 34 classified',
             source='PubMed and IEEE Xplore, 2023–2026  ·  search cutoff 13 November 2026  ·  PRISMA 2020  ·  Prisma.pdf',
             notes=(
         'Trace the flow from left to right. 542 records, 133 full texts assessed, 85 retained. Of the 48 '
         'assessment exclusions, 20 had a criterion-based reason and 28 were unresolved at administrative '
-        'closure. The 85 feed both audits. Forty went into the detailed comparison: 31 from an earlier set of '
-        '38 and nine chosen for fuller method descriptions, so the 40 may overstate reporting quality. We also '
-        'removed the prospective-design requirement after screening began; that is disclosed in the paper.'))
+        'closure. Following our supervisor, we kept only the reports first published in the 12 months before '
+        'the search, December 2025 to November 2026: 22 earlier reports drop out and 63 remain for both audits. '
+        'Thirty-four went into the detailed comparison: 27 from an earlier set of 38 and seven chosen for fuller '
+        'method descriptions, so the 34 may overstate reporting quality. We also removed the prospective-design '
+        'requirement after screening began; that is disclosed in the paper.'))
     main = [('542', 'Records identified', 'PubMed 339\nIEEE Xplore 203'), ('539', 'Screened by title', ''),
             ('262', 'Screened by abstract', ''), ('237', 'Sought for retrieval', ''),
-            ('133', 'Assessed in full', ''), ('85', 'Retained', 'Both audits'), ('40', 'Detailed comparison', 'Taxonomy and benchmarks')]
+            ('133', 'Assessed in full', ''), ('85', 'Retained', ''), ('63', 'In the window', 'Both audits'),
+            ('34', 'Detailed comparison', 'Taxonomy and benchmark')]
     side = ['3 duplicates', '277 excluded at title', '25 excluded at abstract', '104 not retrieved',
-            '48 excluded: 20 by criterion, 28 unresolved', '45 used in audits only']
-    gap = 22
-    bw = (CW - gap * 6) / 7
+            '48 excluded: 20 by criterion, 28 unresolved', '22 before Dec 2025', '29 in audits only']
+    gap = 18
+    bw = (CW - gap * 7) / 8
     by, bh = TOP + 6, 134
     for i, (n, label, sub) in enumerate(main):
         x = X0 + i * (bw + gap)
-        final = i >= 5
+        final = i >= 6
         s.rect(x, by, bw, bh, TEAL if final else PALE, radius=6)
         col = WHITE if final else INK
         paras = [(n, dict(size=32, font=SERIF, bold=True, color=col)), (label, dict(size=15, bold=True, color=col))]
@@ -448,7 +452,7 @@ def build_slides():
         s.text(x + 8, by + 8, bw - 16, bh - 12, paras, align='center', gap=2, lh=1.15)
         if i:
             s.line(x - gap + 2, by + bh / 2, x - 3, by + bh / 2, TEAL, 2, arrow=True)
-        if i < 6:
+        if i < 7:
             cx = x + bw + gap / 2
             ex, ew, ey = cx - bw / 2, bw, by + bh + 40
             eh = 80
@@ -458,27 +462,28 @@ def build_slides():
     py = by + bh + 150
     pw = (CW - 24) / 2
     for i, (head, body) in enumerate([
-            ('85 retained reports  →  both audits', 'Decision-time audit (RQ1) and shared-error audit (RQ2) '
-             'cover every retained report.'),
-            ('40 selected reports  →  taxonomy and benchmarks', '31 came from an earlier set of 38; nine were '
+            ('63 reports in the window  →  both audits', 'First published December 2025 to November 2026. The '
+             'decision-time (RQ1) and shared-error (RQ2) audits cover all of them.'),
+            ('34 selected reports  →  taxonomy and benchmark', '27 came from an earlier set of 38; seven were '
              'added for fuller descriptions of data, tools, oversight and safety (RQ3, RQ4).')]):
         x = X0 + i * (pw + 24)
         s.rect(x, py, pw, 128, MINT, radius=6)
         s.text(x + 20, py + 12, pw - 40, 108, [(head, dict(size=20, bold=True)), (body, dict(size=18))], gap=6)
-    takeaway(s, py + 132, 'Selection favoured fuller reporting, so the 40 may overstate reporting completeness.', h=40)
+    takeaway(s, py + 132, 'Selection favoured fuller reporting, so the 34 may overstate reporting completeness.', h=40)
 
     # ---- 7 field: tasks + trend
-    s = new('The field', 'What the 40 agents were built to do, and when they appeared',
-            source='Selected-report registry, D1  ·  publication-date audit, search cutoff 13 November 2026', notes=(
+    s = new('The field', 'What the 34 agents were built to do, and when they appeared',
+            source='Selected-report registry, D1  ·  12-month window, December 2025 to 13 November 2026', notes=(
         'Before the categories, show the field itself. Left: one primary clinical topic per report. Diagnosis '
-        'and treatment recommendation lead with nine each. The five topics with at least four reports were '
-        'benchmarked. Right: 33 of the 40 appeared in 2026, by month and topic. November is only observed to '
-        'the 13th, and December lies beyond the search.'))
+        'leads with nine, then treatment recommendation with eight. The six topics with at least two reports, '
+        '31 reports in all, enter the cross-paper benchmark. Right: the 12-month window by month and topic. One '
+        'report appeared in December 2025 and 33 in 2026, with a peak of six in June. November is only observed '
+        'to the 13th.'))
     hw = (CW - 40) / 2
     s.image(X0, TOP - 4, hw, 450, 'clinical-tasks')
     s.image(X0 + hw + 40, TOP - 4, hw, 450, 'publication-trend')
-    takeaway(s, TOP + 420, 'Diagnosis and treatment advice lead with nine reports each; 33 of the 40 appeared '
-             'in 2026. Five topics had enough reports to benchmark.', h=60)
+    takeaway(s, TOP + 420, 'Diagnosis leads with nine reports and treatment advice follows with eight. Six topics, '
+             '31 reports, had at least two reports to benchmark.', h=60)
 
     # ---- 8 taxonomy overview
     def top_of(d, k=1):
@@ -495,7 +500,7 @@ def build_slides():
                                 ('D12', 'Hosting', top_of('D12')), ('D13', 'Model settings', top_of('D13'))]),
     ]
     s = new('The field', 'We classified every report on 13 dimensions in four groups',
-            source='Selected-report registry, 40 reports  ·  most common category and its count shown under each dimension',
+            source='Selected-report registry, 34 reports  ·  most common category and its count shown under each dimension',
             notes=(
         'This is the map we use for the rest of the talk. Clinical task: what the agent is for, what it reads '
         'and what it produces. System and use: the model, the agent design and where it was tested. Evaluation: '
@@ -517,43 +522,45 @@ def build_slides():
 
     # ---- 9 taxonomy D1-D6
     s = new('The field', 'Clinical context and system design (D1–D6)',
-            source='Selected-report registry, 40 reports  ·  counts sum to 40 within each dimension', notes=(
+            source='Selected-report registry, 34 reports  ·  counts sum to 34 within each dimension', notes=(
         'Read each column top to bottom. The clinical task is mostly diagnosis or treatment advice from '
-        'clinical text, producing a decision. Most systems are LLM workflows; role-staged teams and single '
-        'tool-using agents are the two common designs. Only 10 of 40 were tested in clinical practice.'))
+        'clinical text, producing a decision. Twenty-one of the systems are built only from LLMs; fixed-role teams '
+        'and single tool-using agents are the two common designs. Only 5 of 34 were tested in clinical practice.'))
     s.image(X0, TOP - 6, CW, 470, 'taxonomy-clinical')
-    takeaway(s, TOP + 478, 'Role-staged teams (13) and single tool-using agents (12) dominate; 10 of 40 were '
+    takeaway(s, TOP + 478, 'Fixed-role teams (13) and single tool-using agents (8) dominate; 5 of 34 were '
              'tested in clinical practice.', h=50)
 
     # ---- 10 taxonomy D7-D13
     s = new('The field', 'Evaluation, safety and model reporting (D7–D13)',
-            source='Selected-report registry, 40 reports  ·  “Not reported” means the extraction found no qualifying detail',
+            source='Selected-report registry, 34 reports  ·  “Not reported” means the extraction found no qualifying detail',
             notes=(
-        'Most reports used real clinical data. Half measured a safety or error outcome; ten only described '
-        'safeguards and ten reported nothing. 23 had a same-model baseline. 14 never named where the model ran '
-        'and 13 gave neither the reason for the model choice nor its settings.'))
+        'Most reports used real clinical data: 23 of 34. Eighteen measured a safety or error outcome; ten only '
+        'described safeguards and six reported nothing. 21 had a same-model baseline and 14 repeated the '
+        'workflow on another backbone. 12 never named where the model ran and nine gave neither the reason for '
+        'the model choice nor its settings.'))
     s.image(X0, TOP, CW, 455, 'taxonomy-evidence')
-    takeaway(s, TOP + 462, 'Half measured safety or errors. 14 named no host and 13 gave neither model rationale '
+    takeaway(s, TOP + 462, '18 of 34 measured safety or errors. 12 named no host and 9 gave neither model rationale '
              'nor settings.', h=50)
 
     # ---- 11 measures: coding
     s = new('Measures', 'How each report was extracted, coded and counted',
-            source='Manuscript, Sections II-C and II-D  ·  SWiM reporting guideline', notes=(
+            source='Manuscript, Section II-C  ·  SWiM reporting guideline', notes=(
         'Four steps, applied to every report. Extraction keeps the original unit, denominator and page. Coding '
         'gives one primary category per dimension, or NR when the paper does not establish it. D1 to D9 came '
         'from the primary studies and background reviews; D10 to D13 from a term search of 27 background '
-        'reviews. We count reports, not patients, because shared cohorts are not yet linked.'))
+        'reviews. We count reports, not patients, because shared cohorts are not yet linked. A second check against the '
+        'PDFs corrected 12 codes in seven reports.'))
     step_flow(s, TOP + 6, 330, [
         ('Extract', 'Objective, methods, dataset, setting and results, with the original unit, denominator and page.'),
         ('Code', 'One primary category per dimension with a supporting passage. NR if the paper does not say.'),
         ('Derive', 'D1–D9 from the primary studies and reviews; D10–D13 from a term search of 27 reviews.'),
         ('Count', 'The unit is a report. Results stay in original units, grouped by clinical topic.')], body=21)
-    takeaway(s, TOP + 310, 'Single-reviewer extraction; independent re-coding and risk-of-bias appraisal are '
-             'still pending.', h=50)
+    takeaway(s, TOP + 310, 'One reviewer extracted; a second check corrected 12 codes in 7 reports. Full re-coding '
+             'and risk-of-bias appraisal are still pending.', h=50)
 
     # ---- 12 measures: decision time
     s = new('Measures', 'Measuring decision time: four nested checks per report', kicker='RQ1',
-            source='Decision-time audit of 85 reports  ·  Manuscript, Section II-E', notes=(
+            source='Decision-time audit of 63 reports  ·  Manuscript, Section II-D', notes=(
         'Each check sits inside the previous one. First, the evaluation must score a case-specific diagnosis, '
         'risk, action or care plan. Then we ask whether it stated a timing rule, whether patient information '
         'arrived in stages or had to be requested, and finally whether the action itself was scored in that '
@@ -578,7 +585,7 @@ def build_slides():
 
     # ---- 13 measures: shared errors
     s = new('Measures', 'Measuring shared errors: the four paired outcomes', kicker='RQ2',
-            source='Shared-error audit of 85 reports  ·  one selected contrast per report  ·  Manuscript, Section II-F',
+            source='Shared-error audit of 63 reports  ·  one selected contrast per report  ·  Manuscript, Section II-E',
             notes=(
         'Put the agent and the alternative on the same cases. Every case lands in one of four cells. The '
         'highlighted cell is the one a second opinion needs: the agent was wrong and the alternative was right. '
@@ -614,41 +621,56 @@ def build_slides():
 
     # ---- 14 measures: comparison
     s = new('Measures', 'Measuring a fair comparison: what must be held fixed', kicker='RQ3 · RQ4',
-            source='Manuscript, Section II-D  ·  SWiM: synthesis without meta-analysis', notes=(
+            source='Manuscript, Section II-F  ·  SWiM: synthesis without meta-analysis', notes=(
         'Use the tree from the top. A workflow comparison is only about the workflow if both arms saw the same '
         'cases, used the same endpoint and kept the backbone and the sources fixed. If the backbone or the '
-        'sources change, it compares whole systems. Results stay in their own units and are grouped by topic; '
-        'we do not rank across papers. For RQ4 we read the setting against safety and the hosting and settings '
-        'fields.'))
+        'sources change, it compares whole systems. Results stay in their own units. Across papers we compare '
+        'gains over each report\'s own comparator, never absolute scores, because no two reports share a test '
+        'set. For RQ4 we read the setting against safety and the hosting and settings fields.'))
     figure_split(s, 'comparison-tree', [
         ('Unit of comparison', 'Two arms on the same cases, with the same endpoint and scoring.'),
         ('Whole-system comparison', 'If the backbone or the sources change, the result compares whole systems, '
          'not the workflow alone.'),
-        ('Synthesis', 'Grouped by clinical topic and kept in original units (SWiM). No cross-paper ranking.'),
+        ('Synthesis', 'Grouped by clinical problem, in original units (SWiM). Gains are compared, not absolute scores.'),
         ('RQ4', 'Setting (D6) is read against safety (D9); hosting and settings come from D12–D13.')],
         img_w=640, size=18, take='A gain is credited to the workflow only when cases, endpoint, backbone and sources '
         'are all held fixed.')
 
-    # ---- findings RQ1
-    s = new('Findings', 'Only five reports scored an action while information changed', kicker='RQ1',
-            source='85-report decision-time audit  ·  21 outside scope, 3 unresolved', notes=(
-        'Walk down the funnel: 85 retained, 61 with an eligible decision evaluation, 14 with staged or '
-        'interactive inputs, and 5 that also scored an action. Separately, 19 of the 61 stated an explicit '
-        'timing rule. Counting the three unresolved reports as eligible gives 14 to 17 of 64.'))
-    s.image(X0 + 40, TOP, CW - 80, 420, 'decision-audit-flow')
-    takeaway(s, TOP + 370, '19 of 61 eligible reports stated a timing rule; 14 used staged or interactive '
-             'inputs; **5 scored the action.**', h=56)
+    s = new('Measures', 'Measuring across papers: agents that tackle the same problem', kicker='RQ3',
+            source='Manuscript, Section II-F  ·  cross_paper_benchmark.csv', notes=(
+        'This is the benchmark our supervisor asked for. We grouped the 34 reports by the clinical problem they '
+        'address and kept every problem with at least two reports: nine problems, 31 reports. No two of them '
+        'used the same test set, so we cannot rank their raw scores. Instead, each agent is read against the '
+        'comparator its own authors chose, as a gain in points of its own metric, and we record the kind of '
+        'comparator and how strong the evaluation was.'))
+    figure_split(s, 'tree-benchmark', [
+        ('Group', 'By clinical problem: 9 problems with at least two reports, 31 reports.'),
+        ('Gain', 'Points over the comparator chosen by the authors, in each report\'s own metric.'),
+        ('Comparator', 'Same LLM without the workflow, another LLM, a classical model or clinicians.'),
+        ('Strength', 'Same-model control, backbone swap, real data, clinicians, prospective use, safety.')],
+        img_w=700, size=17, take='No two reports shared a test set, so we compare gains over comparators, not '
+        'absolute scores.')
 
-    s = new('Findings', 'Where the five action scores came from', kicker='RQ1',
+    # ---- findings RQ1
+    s = new('Findings', 'Only four reports scored an action while information changed', kicker='RQ1',
+            source='63-report decision-time audit  ·  12 outside scope, 1 unresolved', notes=(
+        'Walk down the funnel: 63 retained reports in the window, 50 with an eligible decision evaluation, 12 '
+        'with staged or interactive inputs, and 4 that also scored an action. Separately, 17 of the 50 stated an '
+        'explicit timing rule. Counting the unresolved report as eligible gives 12 or 13 of 51.'))
+    s.image(X0 + 40, TOP, CW - 80, 420, 'decision-audit-flow')
+    takeaway(s, TOP + 370, '17 of 50 eligible reports stated a timing rule; 12 used staged or interactive '
+             'inputs; **4 scored the action.**', h=56)
+
+    s = new('Findings', 'Where the four action scores came from', kicker='RQ1',
             source='Decision-time evidence ledger  ·  P16 pre-procedure calls  ·  P41 vestibular history-taking', notes=(
-        'Read the bars by design. None of the three staged reports scored an action. Four of nine simulated '
+        'Read the bars by design. Neither of the two staged reports scored an action. Three of eight simulated '
         'interactions did. Only two used real patients, and one of those scored an action. A patient actor '
         'or simulator is not a clinical encounter.'))
     figure_split(s, 'decision-action-matrix', [
-        ('Staged inputs', '3 reports, none scored an action.'),
-        ('Simulated interaction', '9 reports, 4 scored an action.'),
-        ('Real interaction', '2 reports, 1 scored an action: pre-procedure calls and vestibular history-taking.')],
-        img_w=640, take='Four of the five action scores come from simulation; only one comes from real patients.')
+        ('Staged inputs', '2 reports, neither scored an action.'),
+        ('Simulated interaction', '8 reports, 3 scored an action.'),
+        ('Real interaction', '2 reports, 1 scored an action: pre-procedure calls. Vestibular history-taking did not.')],
+        img_w=640, take='Three of the four action scores come from simulation; only one comes from real patients.')
 
     s = new('Findings', 'Example: a high diagnosis score can cover few assigned cases', kicker='RQ1',
             source='Ji et al., SpAgents, Table 5  ·  doi:10.1038/s41746-026-02372-4', notes=(
@@ -662,7 +684,7 @@ def build_slides():
 
     s = new('Findings', 'Example: the full workup changed how often it answered', kicker='RQ1',
             source='Decision-time audit by corpus group  ·  Ji et al., Table 5', notes=(
-        'Panel A splits the audit into the 40 selected and the 45 other retained reports: the pattern is the '
+        'Panel A splits the audit into the 34 selected and the 29 other reports in the window: the pattern is the '
         'same in both. Panel B shows SpAgents by stage: the unsure share collapses once HLA-B27 and MRI arrive. '
         'The study scored diagnostic yield; it did not grade whether asking for a test or deferring was '
         'appropriate.'))
@@ -687,28 +709,29 @@ def build_slides():
              'evidence.', h=50)
 
     # ---- findings RQ2
-    s = new('Findings', 'Only 10 of 79 comparisons give an exact paired result', kicker='RQ2',
-            source='85-report shared-error audit  ·  one selected contrast per report', notes=(
-        'Of the 85, 79 had a comparison on shared inputs. Ten were exact: nine linked joint counts plus one '
-        'with a zero-error margin. Twenty-four supported a range: seven tighter than the simple margins and '
-        'seventeen margin-only. The rest gave direction only or no aligned yes/no result. Selected and other '
-        'retained reports look alike.'))
+    s = new('Findings', 'Only 7 of 58 comparisons give an exact paired result', kicker='RQ2',
+            source='63-report shared-error audit  ·  one selected contrast per report', notes=(
+        'Of the 63, 58 had a comparison on shared inputs. Seven were exact: six linked joint counts plus one '
+        'with a zero-error margin. Nineteen supported a range: five tighter than the simple margins and '
+        'fourteen margin-only. The other 32 gave direction only or no aligned yes/no result. Selected and other '
+        'reports look alike.'))
     s.image(X0, TOP, CW, 420, 'shared-error-coverage')
-    takeaway(s, TOP + 384, 'Of 79 shared-input comparisons, **10 were exact** and **24 gave a range**. 45 could '
+    takeaway(s, TOP + 384, 'Of 58 shared-input comparisons, **7 were exact** and **19 gave a range**. 32 could '
              'not identify shared errors.', h=56)
 
     s = new('Findings', 'Example: paired tables show what the averages hide', kicker='RQ2',
-            source='Wu et al., headache benchmark  ·  Huang et al., released ADAM run 01', notes=(
+            source='Wu et al., headache benchmark  ·  Liu et al., linked AgentClinic–MedQA runs, 214 scenarios', notes=(
         'Rows are agent correctness, columns are the alternative. The highlighted cell counts agent errors the '
-        'alternative got right. Headache: 11 of the agent’s 57 misses, with 46 missed by both. ADAM: XGBoost got '
-        'all eight ADAM misses right. A checking policy still needs a rule for disagreements.'))
+        'alternative got right. Headache: 11 of the agent’s 57 misses, with 46 missed by both. MedQA: Llama-4 '
+        'got 24 of the tool-enabled arm’s 85 misses right; 61 were shared. The tool arm still gained more than '
+        'it lost, 43 against 24. A checking policy needs a rule for disagreements.'))
     figure_split(s, 'shared-error-matrices', [
         ('Headache red flags', 'The alternative got 11 of the agent’s 57 misses right; 46 were missed by both.'),
-        ('ADAM', 'XGBoost got all 8 ADAM misses right; ADAM got the one XGBoost miss right.')],
+        ('MedQA', 'Llama-4 got 24 of the tool-enabled arm’s 85 misses right; 61 were missed by both.')],
         img_w=640, take='Complementary errors help only if a rule decides which answer wins when the two disagree.')
 
     s = new('Findings', 'Example: separate totals can still bound the overlap', kicker='RQ2',
-            source='Delirium, headache, evidence responses, simulated diagnosis, ADAM  ·  different endpoints and cohorts',
+            source='Delirium, frailty, headache, MedQA, hematology planning  ·  different endpoints and cohorts',
             notes=(
         'Each line is one study, in its own units. A point is an exact count; a bar is the range left by the '
         'published totals. For delirium, CatBoost may have handled anywhere from 0 to 20 of the agent’s 334 '
@@ -718,7 +741,42 @@ def build_slides():
         ('Delirium risk', 'CatBoost got between 0 and 20 of the agent’s 334 errors right.')],
         img_w=640, take='Each study keeps its own denominator, so these results cannot be ranked across tasks.')
 
-    # ---- findings RQ3
+    # ---- findings RQ3: cross-paper benchmark
+    s = new('Findings', 'Nine problems, 31 reports: where each approach gained', kicker='RQ3',
+            source='Cross-paper benchmark  ·  gains over each report\'s own comparator  ·  no shared test set',
+            notes=(
+        'Each dot is one agent against the comparator its authors chose, in points of its own metric. Colour '
+        'gives the comparator type; the 14 reports without a numeric gain are in the paper figure. The three largest gains, '
+        '36 points for CPS-Net, 35 for AgentEYE and 33 for the audiology skill, came where the workflow brought '
+        'evidence, specialist models or task knowledge the comparator lacked. Risk agents beat classical models '
+        'by only 1 to 6 points. None of the three largest gains came from a prospective or in-practice test.'))
+    figure_split(s, 'cross-paper-gains', [
+        ('Largest gains', '+36 CPS-Net, +35 AgentEYE, +33 audiology skill: evidence, specialists or task knowledge.'),
+        ('Small gains', 'Risk agents beat classical models by 1 to 6 points.'),
+        ('No gain', 'An added critic or verifier lowered the clinical score by 1.1 to 1.3 points.'),
+        ('Strength', '19 of 31 had a same-model control; 7 ran prospectively or in practice; 14 gave no numeric gain.')],
+        img_w=690, y=TOP - 8, h=468, size=17, take='Gains were largest where the comparator lacked the evidence the agent had, and '
+        'none of the largest came from practice.')
+
+    s = new('Findings', 'Where one approach excelled and where the evidence fell short', kicker='RQ3',
+            source='Manuscript, Table III  ·  gains in points over the authors\' own comparator', notes=(
+        'One line per clinical problem. Read across: which approach led and what limits that reading. In '
+        'diagnosis, the specialist network and the evidence-grounded eye agent gained most, but both on single '
+        'institutions. For answer-key management questions all three beat a standalone LLM, yet two changed the '
+        'model with the workflow. HemaGuide is the most complete evaluation even though its gain is modest.'))
+    table(s, TOP - 4, ['Problem', 'Where an approach excelled', 'Where the evidence fell short'], [
+        ('Diagnosis, fixed record (4)', '[[+36.1]] CPS-Net, [[+35.4]] AgentEYE over the same LLM', 'Single-institution tests; headache gain depended on the prompt'),
+        ('Diagnostic workup (5)', 'DxDirector-7B [[+16.2]]; vestibular agent 79.6% on 176 patients', 'An added critic lowered accuracy; no same-model control'),
+        ('Answer-key questions (3)', 'All three beat a standalone LLM by [[10–13]] points', 'Two changed the model too; two used 30 or 45 items'),
+        ('Treatment plans (5)', 'HemaGuide: same-model gain, 555 external cases, silent test', 'Large margins rest on one case or four scenarios'),
+        ('Report generation (3)', 'Audiology skill [[+32.7]] on the same model', 'Added stages lowered CheXpert-F1 by 1.1 points'),
+        ('Record summaries (2)', 'Myeloma agent [[+4.3]] over full context', 'Only 1.1 points against matched skills'),
+        ('Risk prediction (4)', '[[+1.1 to +5.6]] over classical models', 'One tested difference, p = 0.18'),
+        ('Patient communication (3)', 'Voice agent counted errors in 800 real calls', 'No shared outcome or comparator'),
+        ('Clinical questions (2)', 'Faithfulness 0.94 on 30 questions', 'No control; no shared outcome'),
+    ], size=14, head=15, row_h=47, widths=[250, 452, 450])
+
+    # ---- findings RQ3: single-study reanalyses
     s = new('Findings', 'A stronger comparator narrowed the myeloma gain', kicker='RQ3',
             source='Moll et al., 469 adjudicated patient-question pairs  ·  doi:10.1038/s41698-026-01733-2', notes=(
         'Same model, same questions. The arms differ in access to the skill library and in retrieval. Against '
@@ -762,33 +820,33 @@ def build_slides():
     s = new('Findings', 'Few reports separate the workflow effect from the model', kicker='RQ3',
             source='Selected-report taxonomy, D10 against D11', notes=(
         'To credit the workflow, keep the model fixed; to know whether it transfers, repeat it on other models. '
-        '23 reports had a same-model baseline or ablation, and 15 of those also swapped the backbone. 17 had no '
+        '21 reports had a same-model baseline or ablation, and 13 of those also swapped the backbone. 13 had no '
         'qualifying fixed-model comparison.'))
     figure_split(s, 'comparator-coverage-tree', [
-        ('Fixed-model comparison', '23 of 40 had a same-model baseline or ablation.'),
-        ('Both checks', '15 of those also ran the workflow on another backbone.')],
-        img_w=640, take='17 of 40 had no qualifying fixed-model comparison, so their gains cannot be credited to the workflow.')
+        ('Fixed-model comparison', '21 of 34 had a same-model baseline or ablation.'),
+        ('Both checks', '13 of those also ran the workflow on another backbone.')],
+        img_w=640, take='13 of 34 had no qualifying fixed-model comparison, so their gains cannot be credited to the workflow.')
 
     # ---- findings RQ4
     s = new('Findings', 'The setting decides which safety outcomes can be observed', kicker='RQ4',
-            source='Selected-report taxonomy, D6 and D9, 40 reports', notes=(
+            source='Selected-report taxonomy, D6 and D9, 34 reports', notes=(
         'Retrospective tests can only detect disagreement. Silent prospective tests run alongside care '
         'without showing the output. Only practice can observe whether a clinician detected or corrected an '
-        'error. Five of the ten practice reports measured safety or errors, two only described safeguards and '
-        'three reported neither.'))
+        'error. Three of the five practice reports measured safety or errors, one only described safeguards and '
+        'one reported neither.'))
     s.image(X0, TOP, CW, 410, 'clinical-safety-tree')
-    takeaway(s, TOP + 370, 'Of 10 clinical-practice reports, **5 measured safety or errors**, 2 described '
-             'safeguards only and 3 reported neither.', h=56)
+    takeaway(s, TOP + 370, 'Of 5 clinical-practice reports, **3 measured safety or errors**, 1 described '
+             'safeguards only and 1 reported neither.', h=56)
 
     s = new('Findings', 'Details needed to repeat a study were often missing', kicker='RQ4',
-            source='Selected-report taxonomy, D7, D12 and D13, 40 reports', notes=(
-        'To repeat a study, another team needs the host, the model and its settings, and access to data. 26 '
-        'named a host: 12 local, 11 cloud API, two mixed and one web chat. Only 12 gave both the reason for the '
-        'model choice and its settings; six gave none of the three fields. 24 used restricted institutional data.'))
+            source='Selected-report taxonomy, D7, D12 and D13, 34 reports', notes=(
+        'To repeat a study, another team needs the host, the model and its settings, and access to data. 22 '
+        'named a host: 11 local, nine cloud API and two mixed. Only 11 gave both the reason for the model '
+        'choice and its settings; five gave none of the three fields. 21 used restricted institutional data.'))
     stats(s, TOP + 4, 330, [
-        ('26 / 40', 'Named a host', '12 local, 11 cloud API, 2 mixed, 1 web chat.'),
-        ('12 / 40', 'Gave model rationale and settings', 'Six reports gave none of host, rationale or settings.'),
-        ('24 / 40', 'Used restricted institutional data', 'Replication outside the original site depends on access.')])
+        ('22 / 34', 'Named a host', '11 local, 9 cloud API, 2 mixed.'),
+        ('11 / 34', 'Gave model rationale and settings', 'Five reports gave none of host, rationale or settings.'),
+        ('21 / 34', 'Used restricted institutional data', 'Replication outside the original site depends on access.')])
     takeaway(s, TOP + 330, 'Reporting the host, versions, prompts and settings is cheap, and missing in over a '
              'third of reports.', h=50)
 
@@ -796,15 +854,16 @@ def build_slides():
     s = new('What next', 'Each finding points to a change in study design',
             source='Manuscript, Table IV  ·  counts refer to reports', notes=(
         'This brings the talk back to the gap. Each row is a finding and a concrete change. The first two rows '
-        'come from the audits of all 85; the rest from the 40-report taxonomy.'))
+        'come from the audits of all 63 reports in the window; the rest from the 34 selected reports.'))
     y = table(s, TOP + 2, ['Gap', 'What we found', 'What would address it'], [
-        ('Point of decision', '[[5/61]] scored an action with changing information', 'State the information available; score the next action and the diagnosis separately'),
-        ('Shared errors', '[[10/79]] exact; 24 ranges', 'Give the four paired counts and how failures and deferrals were handled'),
-        ('Workflow effects', '[[17/40]] lacked a fixed-model comparison', 'Hold the backbone, cases and scoring fixed; vary one component'),
-        ('Transfer between models', '[[16/40]] ran one workflow on several LLMs', 'Repeat each variant on each model and report paired differences'),
-        ('Safety in practice', '[[5/10]] practice reports measured safety', 'Count and grade errors; record detection, correction and escalation'),
-        ('Deployment', '[[14/40]] named no host', 'Report host, model and tool versions, prompts, settings and timeouts'),
-    ], row_h=70, widths=[230, 380, 542])
+        ('Point of decision', '[[4/50]] scored an action with changing information', 'State the information available; score the next action and the diagnosis separately'),
+        ('Shared errors', '[[7/58]] exact; 19 ranges', 'Give the four paired counts and how failures and deferrals were handled'),
+        ('Workflow effects', '[[13/34]] lacked a fixed-model comparison', 'Hold the backbone, cases and scoring fixed; vary one component'),
+        ('Transfer between models', '[[14/34]] ran one workflow on several LLMs', 'Repeat each variant on each model and report paired differences'),
+        ('Safety in practice', '[[3/5]] practice reports measured safety', 'Count and grade errors; record detection, correction and escalation'),
+        ('Shared benchmarks', '[[9]] problems, [[0]] with a shared test set', 'Share fixed cases, allowed inputs and scoring so agents can be ranked'),
+        ('Deployment', '[[12/34]] named no host', 'Report host, model and tool versions, prompts, settings and timeouts'),
+    ], row_h=60, widths=[230, 380, 542])
 
     s = new('What next', 'A proposed decision-time evaluation',
             source='Proposed future work  ·  Manuscript, Discussion  ·  not yet tested prospectively', notes=(
@@ -821,28 +880,31 @@ def build_slides():
 
     s = new('What next', 'Limitations of this review',
             source='Manuscript, Discussion: strengths and limitations', notes=(
-        'Be open about these; reviewers will ask. Two databases and English only. 104 reports could not be '
-        'retrieved and 28 were unresolved at closure. The eligibility rule changed after screening began, and '
-        'the 40 were chosen for fuller reporting. One reviewer extracted; independent re-coding and risk-of-bias '
-        'assessment are pending. Counts are per report, not per patient.'))
+        'Be open about these; reviewers will ask. Two databases, English only, and a 12-month window. 104 '
+        'reports could not be retrieved and 28 were unresolved at closure. The eligibility rule changed after '
+        'screening began, and the 34 were chosen for fuller reporting. One reviewer extracted; a second reviewer checked '
+        'ten reports in full and the error-prone codes in the rest, which corrected 12 codes. Full re-coding and '
+        'risk-of-bias assessment are pending. The cross-paper benchmark compares gains over '
+        'comparators the authors chose, because no two reports shared a test set.'))
     cards(s, TOP + 6, 210, [
-        ('Search', 'Two databases, English only. 104 reports not retrieved; 28 unresolved at closure.'),
-        ('Selection', 'Eligibility changed after screening began; the 40 favour fuller reporting.'),
-        ('Extraction', 'Single reviewer. Independent re-coding and risk-of-bias appraisal are pending.'),
-        ('Synthesis', 'Post hoc, report-level counts; shared cohorts are not linked across reports.')],
+        ('Search', 'Two databases, English only, last 12 months. 104 reports not retrieved; 28 unresolved.'),
+        ('Selection', 'Eligibility changed after screening began; the 34 favour fuller reporting.'),
+        ('Extraction', 'Single reviewer with a targeted second check. Full re-coding and risk-of-bias appraisal are pending.'),
+        ('Synthesis', 'Report-level counts. Cross-paper gains rest on each author\'s comparator, not a shared test set.')],
         cols=2, fill=PALE, head=23, body=21)
 
     s = new('What next', 'A score needs its decision point and its paired denominator',
-            source='85 retained reports  ·  40 in the detailed taxonomy  ·  post hoc report-level audits', notes=(
-        'Return to the two questions from the start and give their answers. Timing: only five of the 14 staged '
-        'or interactive evaluations scored the action. Shared errors: 10 exact and 24 ranges out of 79. Then the '
-        'one-line message.'))
+            source='63 reports in the 12-month window  ·  34 in the detailed taxonomy  ·  post hoc report-level audits', notes=(
+        'Return to the two questions from the start and give their answers. Timing: only four of the 12 staged '
+        'or interactive evaluations scored the action. Shared errors: 7 exact and 19 ranges out of 58. Across '
+        'papers, the largest gains came where the agent had evidence its comparator lacked. Then the one-line '
+        'message.'))
     qw = (CW - 24) / 2
     for i, (tag, big, text) in enumerate([
-            ('Question 1  ·  Timing', '5 of 14', 'staged or interactive evaluations scored the clinical action '
+            ('Question 1  ·  Timing', '4 of 12', 'staged or interactive evaluations scored the clinical action '
              'while information changed.'),
-            ('Question 2  ·  Shared errors', '10 of 79', 'shared-input comparisons gave exact paired outcomes; '
-             '24 more gave a range.')]):
+            ('Question 2  ·  Shared errors', '7 of 58', 'shared-input comparisons gave exact paired outcomes; '
+             '19 more gave a range.')]):
         x = X0 + i * (qw + 24)
         s.rect(x, TOP + 6, qw, 330, PALE, radius=6)
         s.rect(x, TOP + 6, qw, 5, TEAL)
@@ -854,137 +916,16 @@ def build_slides():
 
     s = new('What next', 'Which evaluation would change a clinical decision?', kicker='QUESTIONS',
             source='Paper, source summaries and report-level evidence ledgers are available', notes=(
-        'Be ready to explain why the unit is the report, how one contrast was chosen per report, and why one '
-        'of the 10 exact results came from a zero-error margin. Prior methods already measure shared errors; our '
-        'novelty is applying recoverability and decision-time checks systematically to a defined corpus.'))
+        'Be ready to explain why the unit is the report, how one contrast was chosen per report, why one of the '
+        'seven exact results came from a zero-error margin, and why the cross-paper benchmark compares gains '
+        'rather than raw scores. Prior methods already measure shared errors; our novelty is applying '
+        'recoverability and decision-time checks to a defined corpus and comparing agents on the same problem.'))
     cards(s, TOP + 20, 240, [
         ('Timing', 'What would we accept as evidence that a next action was appropriate?'),
         ('Paired errors', 'How would a clinician decide which answer to trust when the two disagree?')],
         fill=PALE, head=26, body=25)
     s.text(X0, TOP + 330, CW, 60, 'Thank you.', size=40, font=SERIF, bold=True, color=TEAL)
     return S
-
-
-# --------------------------------------------------------------------------- HTML
-def html_render(slides):
-    svg_cache = {}
-
-    def svg_uri(name):
-        if name not in svg_cache:
-            data = (ASSETS / 'svg' / f'{name}.svg').read_bytes()
-            svg_cache[name] = 'data:image/svg+xml;base64,' + base64.b64encode(data).decode()
-        return svg_cache[name]
-
-    def fmt(text):
-        out = []
-        for t, b, a in runs(text):
-            t = html.escape(t).replace('\n', '<br>')
-            out.append(f'<b class="ac">{t}</b>' if a else (f'<b>{t}</b>' if b else t))
-        return ''.join(out)
-
-    body = []
-    for n, s in enumerate(slides, 1):
-        els, lines = [], []
-        for it in s.items:
-            k = it['kind']
-            if k == 'rect':
-                st = f'left:{it["x"]:.1f}px;top:{it["y"]:.1f}px;width:{it["w"]:.1f}px;height:{it["h"]:.1f}px;background:{it["fill"]}'
-                if it['stroke']:
-                    st += f';border:1px solid {it["stroke"]}'
-                if it['radius']:
-                    st += f';border-radius:{it["radius"]}px'
-                els.append(f'<div class="r" style="{st}"></div>')
-            elif k == 'text':
-                ps = []
-                for i, (t, style) in enumerate(it['paras']):
-                    size = style.get('size', it['size'])
-                    css = [f'font-size:{size}px']
-                    if style.get('bold', it['bold']):
-                        css.append('font-weight:700')
-                    if style.get('font', it['font']) != it['font']:
-                        css.append(f'font-family:{style["font"]},serif')
-                    if style.get('color', it['color']) != it['color']:
-                        css.append(f'color:{style["color"]}')
-                    mt = (it['gap'] if i else 0) + style.get('before', 0)
-                    if mt:
-                        css.append(f'margin-top:{mt}px')
-                    ps.append(f'<p style="{";".join(css)}">{fmt(t)}</p>')
-                fam = f"{it['font']},{'serif' if it['font'] == SERIF else 'Arial,sans-serif'}"
-                jc = {'top': 'flex-start', 'middle': 'center', 'bottom': 'flex-end'}[it['valign']]
-                st = (f'left:{it["x"]:.1f}px;top:{it["y"]:.1f}px;width:{it["w"]:.1f}px;height:{it["h"]:.1f}px;'
-                      f'font-family:{fam};color:{it["color"]};text-align:{it["align"]};justify-content:{jc};'
-                      f'line-height:{it["lh"]}')
-                tag = 'h1' if (s.cover and it['size'] >= 60) else ('h2' if (it['font'] == SERIF and it['size'] == 33) else 'div')
-                els.append(f'<{tag} class="t" style="{st}">{"".join(ps)}</{tag}>')
-            elif k == 'img':
-                alt = html.escape(s.title)
-                els.append(f'<img class="i" alt="Chart: {alt}" src="{svg_uri(it["name"])}" style="left:{it["x"]:.1f}px;'
-                           f'top:{it["y"]:.1f}px;width:{it["w"]:.1f}px;height:{it["h"]:.1f}px">')
-            elif k == 'line':
-                extra = ' marker-end="url(#ah)"' if it['arrow'] else ''
-                if it['dash']:
-                    extra += ' stroke-dasharray="4 4"'
-                lines.append(f'<line x1="{it["x1"]:.1f}" y1="{it["y1"]:.1f}" x2="{it["x2"]:.1f}" y2="{it["y2"]:.1f}" '
-                             f'stroke="{it["color"]}" stroke-width="{it["width"]}"{extra} style="color:{it["color"]}"/>')
-        svg = ('<svg class="l" viewBox="0 0 1280 720" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" '
-               'refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" '
-               f'fill="{TEAL}"/></marker></defs>{"".join(lines)}</svg>')
-        notes = f'<aside class="notes"><b>Speaker notes.</b> {html.escape(s.notes)}</aside>'
-        body.append(f'<section class="slide" id="slide-{n}" aria-label="Slide {n}: {html.escape(s.title)}">'
-                    f'<div class="canvas">{"".join(els)}{svg}</div>{notes}</section>')
-
-    return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clinical Large Language Model Agents | Review presentation</title>
-<style>
-*{{box-sizing:border-box}}html,body{{margin:0;background:#122536}}
-.slide{{position:relative;margin:0 auto 12px;width:1280px}}
-.canvas{{position:relative;width:1280px;height:720px;background:#fff;overflow:hidden;transform-origin:0 0}}
-.r,.t,.i,.l{{position:absolute}}.l{{left:0;top:0;width:1280px;height:720px;pointer-events:none}}
-.t{{display:flex;flex-direction:column;margin:0;font-weight:400}}.t p{{margin:0}}.ac{{color:{TEAL}}}
-h1.t,h2.t{{font-weight:700}}
-.notes{{display:none;width:1280px;background:#f4f7f9;color:#163047;font:15px/1.45 'Segoe UI',Arial,sans-serif;padding:14px 22px}}
-.show-notes .notes{{display:block}}
-nav{{display:none}}.js nav{{display:flex;gap:12px;justify-content:center;align-items:center;padding:8px;color:#fff;
-font:14px 'Segoe UI',Arial,sans-serif}}
-nav button{{border:1px solid #8cafbb;border-radius:3px;background:transparent;color:#fff;padding:5px 14px;font:inherit;cursor:pointer}}
-nav button:disabled{{opacity:.45;cursor:default}}
-.js .slide[hidden]{{display:none}}.js .slide{{margin:0 auto}}
-@page{{size:1280px 720px;margin:0}}
-@media print{{html,body{{background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-.slide,.js .slide[hidden]{{display:block;margin:0;break-after:page;width:1280px}}.canvas{{transform:none!important}}
-.js .slide{{width:1280px!important;height:720px!important}}nav,.notes,.show-notes .notes{{display:none!important}}}}
-</style></head><body><main>
-{chr(10).join(body)}
-</main>
-<nav aria-label="Slide navigation"><button id="back" type="button">Previous</button><span id="position" aria-live="polite"></span>
-<button id="next" type="button">Next</button><button id="notes" type="button" aria-pressed="false">Notes (N)</button></nav>
-<script>
-document.documentElement.classList.add('js');
-const slides=[...document.querySelectorAll('.slide')];
-const back=document.getElementById('back'),next=document.getElementById('next'),notes=document.getElementById('notes');
-const position=document.getElementById('position');let active=0;
-function fit(){{const navH=46,noteH=document.body.classList.contains('show-notes')?150:0;
-const s=Math.min(innerWidth/1280,(innerHeight-navH-noteH)/720);
-slides.forEach(sl=>{{sl.style.width=1280*s+'px';sl.style.height=720*s+'px';sl.querySelector('.canvas').style.transform=`scale(${{s}})`;
-const n=sl.querySelector('.notes');n.style.width=1280*s+'px';}});}}
-function show(i){{active=Math.min(slides.length-1,Math.max(0,i));slides.forEach((s,k)=>{{s.hidden=k!==active}});
-back.disabled=active===0;next.disabled=active===slides.length-1;position.textContent=`Slide ${{active+1}} of ${{slides.length}}`;
-history.replaceState(null,'','#slide-'+(active+1));}}
-function toggleNotes(){{const on=document.body.classList.toggle('show-notes');notes.setAttribute('aria-pressed',on);fit();}}
-back.onclick=()=>show(active-1);next.onclick=()=>show(active+1);notes.onclick=toggleNotes;
-addEventListener('resize',fit);
-addEventListener('hashchange',()=>show(Number(location.hash.slice(7))-1||0));
-document.addEventListener('keydown',e=>{{if(e.altKey||e.ctrlKey||e.metaKey)return;
-if(e.target instanceof Element&&e.target.closest('input,button,select,textarea,a'))return;
-if(e.key==='n'||e.key==='N'){{toggleNotes();return;}}
-const d={{ArrowRight:active+1,PageDown:active+1,' ':active+1,ArrowLeft:active-1,PageUp:active-1,Home:0,End:slides.length-1}}[e.key];
-if(d===undefined)return;e.preventDefault();show(d);}});
-addEventListener('beforeprint',()=>slides.forEach(s=>{{s.hidden=false}}));
-addEventListener('afterprint',()=>show(active));
-fit();show(Number(location.hash.slice(7))-1||0);
-</script></body></html>
-'''
 
 
 # --------------------------------------------------------------------------- PPTX
@@ -1079,9 +1020,8 @@ def main():
         raise SystemExit('Text may overflow:\n  ' + '\n  '.join(OVERFLOWS))
     order = [PARTS.index(s.part) for s in slides]
     assert order == sorted(order), 'Slides must follow the eight-part order'
-    args.out.with_suffix('.html').write_text(html_render(slides), encoding='utf-8')
     pptx_render(slides, args.out.with_suffix('.pptx'))
-    print(f'{len(slides)} slides ->', args.out.with_suffix('.html').name, 'and', args.out.with_suffix('.pptx').name)
+    print(f'{len(slides)} slides ->', args.out.with_suffix('.pptx').name)
     for part in PARTS:
         print(f'  {part:13s} {sum(1 for s in slides if s.part == part)}')
 

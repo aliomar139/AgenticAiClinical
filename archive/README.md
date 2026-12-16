@@ -9,6 +9,7 @@ The active work is in [Agentic_AI_Clinical](../Agentic_AI_Clinical/README.md). T
 - [2026-11-28_build_assets](2026-11-28_build_assets/README.md): manuscript and taxonomy-document builders, chart PNGs and supporting map data.
 - `2026-12-02_before_ieee_reflow/`: local copies of the four Word drafts from before the synchronized IEEE manuscript.
 - [2026-11-27_before_new_dimensions](2026-11-27_before_new_dimensions/): the full taxonomy and Yes/No form immediately before D10–D14 were replaced by D10–D13. Checksums are in [Dimension_Update.json](../docs/research/Dimension_Update.json).
+- [2026-12-16_before_12_month_window](2026-12-16_before_12_month_window/): the 40-report taxonomy companion and the 2026 publication-date list, replaced when the review was restricted to reports first published from December 2025 to November 2026.
 - `local_snapshots/`: the earlier `AgenticAiClinical_Archive` and `version_pre_edit` folders, relocated intact. These large local checkpoints remain ignored by Git.
 - [Move_Manifest.csv](Move_Manifest.csv): old and new locations, file sizes, SHA-256 checksums, and recorded junctions.
 - [reorganization_state.json](reorganization_state.json): completed move plan and source-copy records.

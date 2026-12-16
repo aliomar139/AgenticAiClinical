@@ -207,7 +207,7 @@ def word_table(doc, rows, widths, cite, labels, numeric=False):
     return table
 
 
-BLOCK = re.compile(r'(\\section\{[^}]+\}(?:\\label\{sec:[^}]+\})?|\\subsection\{[^}]+\}|\\figure(?:wide|panel)\{[^}]+\}\{[^\n]+\}\{fig:[^}]+\}|\\begin\{table\*\}.*?\\end\{table\*\}|\\begin\{tabularx\}[^\n]*\n.*?\\end\{tabularx\}|\\begin\{itemize\}.*?\\end\{itemize\})',re.S)
+BLOCK = re.compile(r'(\\section\{[^}]+\}(?:\\label\{sec:[^}]+\})?|\\subsection\{[^}]+\}|\\figure(?:wide|panel)(?:\[[^\]]*\])?\{[^}]+\}\{[^\n]+\}\{fig:[^}]+\}|\\begin\{table\*\}.*?\\end\{table\*\}|\\begin\{tabularx\}[^\n]*\n.*?\\end\{tabularx\}|\\begin\{itemize\}.*?\\end\{itemize\})',re.S)
 
 
 def build(output, images):
@@ -224,7 +224,7 @@ def build(output, images):
     body = re.sub(r'\\input\{([^}]+)\}',lambda m:(HERE/m[1]).read_text(encoding='utf-8-sig'),body)
     body = body.replace(r'\noindent','').replace(r'\FloatBarrier','')
     labels={}
-    for i,key in enumerate(re.findall(r'\\figure(?:wide|panel)\{[^}]+\}\{[^\n]+\}\{(fig:[^}]+)\}',body),1):
+    for i,key in enumerate(re.findall(r'\\figure(?:wide|panel)(?:\[[^\]]*\])?\{[^}]+\}\{[^\n]+\}\{(fig:[^}]+)\}',body),1):
         labels[key]=str(i)
     for i,key in enumerate(re.findall(r'\\label\{(tab:[^}]+)\}',body),1):
         labels[key]=roman(i)
@@ -305,12 +305,14 @@ def build(output, images):
             sub_n+=1
             doc.add_paragraph(f'{chr(64+sub_n)}. '+plain(value[12:-1]),'Heading 2')
         elif value.startswith(r'\figure'):
-            m=re.fullmatch(r'\\figure(wide|panel)\{([^}]+)\}\{(.*)\}\{(fig:[^}]+)\}',value)
-            wide=m[1]=='wide'
+            m=re.fullmatch(r'\\figure(wide|panel)(?:\[([^\]]*)\])?\{([^}]+)\}\{(.*)\}\{(fig:[^}]+)\}',value)
+            # Same scale as the LaTeX macro: optional width factor, default 0.9.
+            wide,scale=m[1]=='wide',float(m[2] or 0.9)
+            m=(m[0],m[1],m[3],m[4],m[5])
             cols(1 if wide else 2)
             par=doc.add_paragraph(style='IEEE Image')
             img=images/(m[2]+'.png')
-            picture=par.add_run().add_picture(str(img),width=Mm(FULL if wide else COLUMN))
+            picture=par.add_run().add_picture(str(img),width=Mm(scale*(FULL if wide else COLUMN)))
             picture._inline.docPr.set('descr',plain(INLINE.sub(lambda tag: tag[2] if tag[1]!='cite' else '',m[3])))
             par=doc.add_paragraph(style='IEEE Figure')
             bookmark(par,m[4].replace(':','_'),200+int(labels[m[4]]))
@@ -318,6 +320,12 @@ def build(output, images):
             runs(par,m[3],cite,labels)
         elif value.startswith(r'\begin{table*}'):
             cols(1)
+            tree=re.search(r'\\includegraphics\[width=([\d.]*)\\textwidth\]\{figures/([^}]+)\.pdf\}.*?\{\\footnotesize\\itshape (.*?)\}\\par',value,re.S)
+            if tree:
+                # Overview tree drawn above the table, as in the LaTeX float.
+                par=doc.add_paragraph(style='IEEE Image')
+                par.add_run().add_picture(str(images/(tree[2]+'.png')),width=Mm(float(tree[1] or 1)*FULL))
+                runs(doc.add_paragraph(style='IEEE Note'),tree[3],cite,labels)
             cap=re.search(r'\\caption\{(.*?)\}\\label\{(tab:[^}]+)\}',value,re.S)
             key=cap[2]
             p=doc.add_paragraph(style='IEEE Table Caption')

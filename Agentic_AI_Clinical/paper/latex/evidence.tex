@@ -1,9 +1,11 @@
-In this section, we examine what the selected reports measured at each stage of evaluation. Table~\ref{tab:setting} classifies the outcomes by setting, which separates technical tests from evaluations of how people use an agent. Technical correctness was the only primary outcome in eight of the 15 retrospective reports. In contrast, all ten clinical-practice reports included workflow, usability or clinical-process outcomes, and five of them also measured safety or errors. The two prospective silent studies ran the agent alongside care without showing its output to clinicians.
+In this section, we examine what the selected reports measured at each stage of evaluation. Table~\ref{tab:setting} classifies the outcomes by setting, which separates technical tests from evaluations of how people use an agent. Technical correctness was the only primary outcome in eight of the 14 retrospective reports. In contrast, all five clinical-practice reports included workflow, usability or clinical-process outcomes, and three of them also measured safety or errors. The three prospective silent studies ran the agent alongside care without showing its output to clinicians.
 
 \begin{table*}[!t]
 \centering
+\includegraphics[width=0.8\textwidth]{figures/tree-setting-outcomes.pdf}\par\smallskip
+{\footnotesize\itshape Overview tree. The 34 selected reports by evaluation setting and primary outcome category. The table adds safety and oversight.}\par\medskip
 \caption{What studies measured at each stage of evaluation. Each block classifies the same reports and sums to the row's report count. Shaded cells identify the contrasts discussed in the text.}\label{tab:setting}
-{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.28}
+{\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.12}
 \begin{tabularx}{\linewidth}{@{}Yr*{7}{c}@{}}
 \toprule
  & & \multicolumn{4}{c}{\textbf{Primary outcome category}} & \multicolumn{3}{c}{\textbf{Safety and oversight}}\\
@@ -13,23 +15,23 @@ In this section, we examine what the selected reports measured at each stage of 
 \shortstack{Technical +\\clinical process} & \shortstack{Safety/error\\measured} &
 \shortstack{Safeguards\\only} & \shortstack{None\\reported}\\
 \midrule
-Retrospective & 15 & \tablekey{8} & 0 & 0 & 7 & 7 & 5 & 3\\
-Clinician case & 13 & 2 & 6 & 0 & 5 & 7 & 3 & 3\\
-Prospective silent & 2 & 1 & 0 & 0 & 1 & 1 & 0 & 1\\
-\textbf{Clinical practice} & 10 & 0 & 0 & \tablekey{3} & \tablekey{7} & \tablekey{5} & 2 & 3\\
+Retrospective & 14 & \tablekey{8} & 0 & 0 & 6 & 7 & 5 & 2\\
+Clinician case & 12 & 1 & 6 & 0 & 5 & 6 & 4 & 2\\
+Prospective silent & 3 & 1 & 0 & 0 & 2 & 2 & 0 & 1\\
+\textbf{Clinical practice} & 5 & 0 & 0 & \tablekey{3} & \tablekey{2} & \tablekey{3} & 1 & 1\\
 \midrule
-\textbf{Total} & 40 & 11 & 6 & 3 & 20 & 20 & 10 & 10\\
+\textbf{Total} & 34 & 10 & 6 & 3 & 15 & 18 & 10 & 6\\
 \bottomrule
 \end{tabularx}}
 \end{table*}
 
 \subsection{Workflow attribution and model portability}
-A reported gain can be credited to the workflow only if the comparison holds the model fixed. We therefore counted reports with a same-model baseline or ablation and checked which of them also repeated the workflow on another backbone (Fig.~\ref{fig:coverage}). Fifteen of the 23 reports with a same-model comparison did both. The remaining 17 reports comprised eight whose baseline used a different or unreported model and nine with no baseline free of the agent design, one of which swapped the backbone. Hence, 17 of the 40 reports (43\%; 95\% CI 29--58\%) offer no qualifying fixed-model comparison, and the gains they report cannot be separated from the choice of model.
+A reported gain can be credited to the workflow only if the comparison holds the model fixed. We therefore counted reports with a same-model baseline or ablation and checked which of them also repeated the workflow on another backbone (Fig.~\ref{fig:coverage}); 13 of the 21 did both. The other 13 reports comprised six whose baseline used a different or unreported model and seven with no baseline free of the agent design, one of which swapped the backbone. Hence, 13 of the 34 reports (38\%; 95\% CI 24--55\%) offer no qualifying fixed-model comparison, and their gains cannot be separated from the choice of model.
 
-\figurepanel{comparator-coverage-tree}{How fixed-model comparisons and backbone swaps overlap in the 40 selected reports (D10 against D11). No swap shown groups reports that used one model, used several without swapping them inside the workflow, or gave insufficient detail.}{fig:coverage}
+\figurepanel{comparator-coverage-tree}{Fixed-model comparisons against backbone swaps in the 34 selected reports (D10 against D11). No swap shown covers one model, several models not swapped inside the workflow, or insufficient detail.}{fig:coverage}
 
 \subsection{Deployment and reproducibility}
-We examined the host, the rationale for the model and its configuration together, because a team that wants to repeat an evaluation needs all three. Twenty-six reports named a host: 12 ran locally, 11 through a cloud API, two on mixed infrastructure and one through a web chat interface. Twelve reports gave both the model rationale and the configuration, and 11 of those also named the host. At the other end, six reports supplied none of the three details.
+We examined the host, the rationale for the model and its configuration together, because a team that wants to repeat an evaluation needs all three. Twenty-two reports named a host: 11 ran locally, nine through a cloud API and two on mixed infrastructure. Eleven reports gave both the model rationale and the configuration, and ten of those also named the host. At the other end, five reports supplied none of the three details.
 
 \subsection{What counts as an error}
-The meaning of an error rate depends on the event counted and on its denominator. In the retrospective myeloma study, the unit was a patient-question pair, and 33 of 469 pairs had an incorrect answer that could alter a clinical decision \cite{P6}. In the pre-procedure voice-assistant study, the unit was a call \cite{P16}. The same study also shows how easily two units can be mixed. Its abstract attributes 2.6\% to 24 events in Phase II, whereas its Table 1 separates 24 reliability issues in 800 calls (3.0\%) from 21 technical errors (2.6\%). The \emph{Benchmark Supplement} uses the count and rate for reliability issues.
+The meaning of an error rate depends on the event counted and on its denominator. In the retrospective myeloma study, the unit was a patient-question pair, and 33 of 469 pairs had an incorrect answer that could alter a clinical decision \cite{P6}. In the pre-procedure voice-assistant study, the unit was a call \cite{P16}, and the study also shows how easily two units can be mixed: its abstract attributes 2.6\% to 24 events in Phase II, whereas its Table 1 separates 24 reliability issues in 800 calls (3.0\%) from 21 technical errors (2.6\%). The \emph{Benchmark Supplement} uses the count and rate for reliability issues.

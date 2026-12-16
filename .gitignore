@@ -75,3 +75,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 [Dd]esktop.ini
+
+# Colleague's parallel 34-report bundle, kept locally as a source only.
+/AgenticAiClinical_Clean_34_reports/
+
+# Personal tool lists.
+/skills.txt

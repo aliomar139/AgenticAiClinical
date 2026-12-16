@@ -1,0 +1,182 @@
+﻿Chart,Category,Secondary category,Count
+data_access,Restricted institutional data,,21
+data_access,Mixed access,,5
+data_access,Open research data,,4
+data_access,not found,,3
+data_access,Credentialed clinical data,,1
+dataset_size,<100,,9
+dataset_size,100–999,,13
+dataset_size,"1,000–9,999",,11
+dataset_size,"≥10,000",,1
+data_country,China,,11
+data_country,USA,,7
+data_country,not found,,3
+data_country,USA; other not found,,2
+data_country,Germany; USA,,1
+data_country,USA; China,,1
+data_country,USA (IU X-Ray),,1
+data_country,China; Poland,,1
+data_country,Germany,,1
+data_country,India; Canada (OSCE participants),,1
+data_country,USA (exam source),,1
+data_country,Portugal,,1
+data_country,Turkey,,1
+data_country,Israel,,1
+data_country,Mixed; China,,1
+data_source,Clinical records / EHR,,11
+data_source,Constructed or expert-reviewed cases,,5
+data_source,Simulated or exam benchmark,,3
+data_source,Clinical imaging & records,,2
+data_source,Live patient communication,,2
+data_source,Public imaging dataset,,1
+data_source,Clinical records & literature cases,,1
+data_source,Clinical user pilot,,1
+data_source,Clinical reports,,1
+data_source,Clinical records & QA benchmarks,,1
+data_source,Clinical histories & live patient evaluation,,1
+data_source,EHR-derived & independent benchmarks,,1
+data_source,Clinical imaging & treatment plans,,1
+data_source,Clinical cases & QA benchmarks,,1
+data_source,Clinical cohort datasets,,1
+data_source,Simulated & real conversations,,1
+model_reason,not found,,17
+model_reason,Privacy / local deployment,,6
+model_reason,Performance / model coverage,,2
+model_reason,Clinical relevance / representativeness,,1
+model_reason,Context capacity / latency,,1
+model_reason,Performance / cross-verification,,1
+model_reason,Domain specialization (partial),,1
+model_reason,Speed / performance,,1
+model_reason,Cost / efficiency,,1
+model_reason,Language / complementary roles,,1
+model_reason,Operational suitability / privacy,,1
+model_reason,Performance / reasoning,,1
+models,Qwen,,14
+models,DeepSeek,,12
+models,GPT-5,,9
+models,GPT-4o,,7
+models,Claude,,6
+models,not found (backbone),,6
+models,Gemini,,6
+models,GPT-OSS,,4
+models,Llama,,4
+models,GPT-4,,4
+models,Doubao,,3
+models,Mistral,,2
+models,Gemma,,1
+models,GPT-3.5,,1
+models,Baichuan,,1
+models,GPT (unspecified),,1
+models,GPT-4.1,,1
+models,HuatuoGPT,,1
+models,Med-PaLM,,1
+models,o1,,1
+models,Grok,,1
+models,GLM,,1
+models,MedGemma,,1
+models,TinyLlama,,1
+metric_families,Classification / agreement,,23
+metric_families,Human-rated quality,,11
+metric_families,Safety / error outcomes,,10
+metric_families,Operational / user experience,,9
+metric_families,Text / retrieval quality,,5
+metric_families,Treatment / plan quality,,2
+setting_people,Clinical QA (setting not found),Clinicians,1
+setting_people,Clinical QA (setting not found),Clinicians + simulated patient actors,0
+setting_people,Clinical QA (setting not found),Clinicians + trainees,0
+setting_people,Clinical QA (setting not found),Nurses + expert raters,0
+setting_people,Clinical QA (setting not found),Patients,0
+setting_people,Clinical QA (setting not found),Patients (RAI survey),0
+setting_people,Clinical QA (setting not found),Patients + clinicians/nurses,0
+setting_people,Clinical QA (setting not found),Simulated users + clinicians,0
+setting_people,Clinical QA (setting not found),not found,0
+setting_people,Diagnostic evaluation / multiple settings,Clinicians,0
+setting_people,Diagnostic evaluation / multiple settings,Clinicians + simulated patient actors,0
+setting_people,Diagnostic evaluation / multiple settings,Clinicians + trainees,0
+setting_people,Diagnostic evaluation / multiple settings,Nurses + expert raters,0
+setting_people,Diagnostic evaluation / multiple settings,Patients,0
+setting_people,Diagnostic evaluation / multiple settings,Patients (RAI survey),0
+setting_people,Diagnostic evaluation / multiple settings,Patients + clinicians/nurses,0
+setting_people,Diagnostic evaluation / multiple settings,Simulated users + clinicians,0
+setting_people,Diagnostic evaluation / multiple settings,not found,3
+setting_people,Emergency / prehospital,Clinicians,3
+setting_people,Emergency / prehospital,Clinicians + simulated patient actors,0
+setting_people,Emergency / prehospital,Clinicians + trainees,0
+setting_people,Emergency / prehospital,Nurses + expert raters,0
+setting_people,Emergency / prehospital,Patients,0
+setting_people,Emergency / prehospital,Patients (RAI survey),0
+setting_people,Emergency / prehospital,Patients + clinicians/nurses,0
+setting_people,Emergency / prehospital,Simulated users + clinicians,0
+setting_people,Emergency / prehospital,not found,0
+setting_people,Home / remote,Clinicians,1
+setting_people,Home / remote,Clinicians + simulated patient actors,0
+setting_people,Home / remote,Clinicians + trainees,0
+setting_people,Home / remote,Nurses + expert raters,0
+setting_people,Home / remote,Patients,1
+setting_people,Home / remote,Patients (RAI survey),0
+setting_people,Home / remote,Patients + clinicians/nurses,0
+setting_people,Home / remote,Simulated users + clinicians,0
+setting_people,Home / remote,not found,0
+setting_people,Inpatient hospital,Clinicians,7
+setting_people,Inpatient hospital,Clinicians + simulated patient actors,0
+setting_people,Inpatient hospital,Clinicians + trainees,1
+setting_people,Inpatient hospital,Nurses + expert raters,1
+setting_people,Inpatient hospital,Patients,0
+setting_people,Inpatient hospital,Patients (RAI survey),0
+setting_people,Inpatient hospital,Patients + clinicians/nurses,0
+setting_people,Inpatient hospital,Simulated users + clinicians,0
+setting_people,Inpatient hospital,not found,1
+setting_people,Intensive care,Clinicians,1
+setting_people,Intensive care,Clinicians + simulated patient actors,0
+setting_people,Intensive care,Clinicians + trainees,0
+setting_people,Intensive care,Nurses + expert raters,0
+setting_people,Intensive care,Patients,0
+setting_people,Intensive care,Patients (RAI survey),0
+setting_people,Intensive care,Patients + clinicians/nurses,0
+setting_people,Intensive care,Simulated users + clinicians,0
+setting_people,Intensive care,not found,1
+setting_people,Lung screening / diagnostic evaluation,Clinicians,0
+setting_people,Lung screening / diagnostic evaluation,Clinicians + simulated patient actors,0
+setting_people,Lung screening / diagnostic evaluation,Clinicians + trainees,0
+setting_people,Lung screening / diagnostic evaluation,Nurses + expert raters,0
+setting_people,Lung screening / diagnostic evaluation,Patients,0
+setting_people,Lung screening / diagnostic evaluation,Patients (RAI survey),0
+setting_people,Lung screening / diagnostic evaluation,Patients + clinicians/nurses,0
+setting_people,Lung screening / diagnostic evaluation,Simulated users + clinicians,0
+setting_people,Lung screening / diagnostic evaluation,not found,1
+setting_people,Outpatient / primary care,Clinicians,4
+setting_people,Outpatient / primary care,Clinicians + simulated patient actors,1
+setting_people,Outpatient / primary care,Clinicians + trainees,0
+setting_people,Outpatient / primary care,Nurses + expert raters,0
+setting_people,Outpatient / primary care,Patients,0
+setting_people,Outpatient / primary care,Patients (RAI survey),0
+setting_people,Outpatient / primary care,Patients + clinicians/nurses,1
+setting_people,Outpatient / primary care,Simulated users + clinicians,0
+setting_people,Outpatient / primary care,not found,1
+setting_people,Perioperative,Clinicians,0
+setting_people,Perioperative,Clinicians + simulated patient actors,0
+setting_people,Perioperative,Clinicians + trainees,0
+setting_people,Perioperative,Nurses + expert raters,0
+setting_people,Perioperative,Patients,0
+setting_people,Perioperative,Patients (RAI survey),1
+setting_people,Perioperative,Patients + clinicians/nurses,1
+setting_people,Perioperative,Simulated users + clinicians,0
+setting_people,Perioperative,not found,1
+setting_people,Psychiatric assessment (setting not found),Clinicians,0
+setting_people,Psychiatric assessment (setting not found),Clinicians + simulated patient actors,0
+setting_people,Psychiatric assessment (setting not found),Clinicians + trainees,0
+setting_people,Psychiatric assessment (setting not found),Nurses + expert raters,0
+setting_people,Psychiatric assessment (setting not found),Patients,0
+setting_people,Psychiatric assessment (setting not found),Patients (RAI survey),0
+setting_people,Psychiatric assessment (setting not found),Patients + clinicians/nurses,0
+setting_people,Psychiatric assessment (setting not found),Simulated users + clinicians,1
+setting_people,Psychiatric assessment (setting not found),not found,0
+setting_people,Radiotherapy planning,Clinicians,0
+setting_people,Radiotherapy planning,Clinicians + simulated patient actors,0
+setting_people,Radiotherapy planning,Clinicians + trainees,0
+setting_people,Radiotherapy planning,Nurses + expert raters,0
+setting_people,Radiotherapy planning,Patients,0
+setting_people,Radiotherapy planning,Patients (RAI survey),0
+setting_people,Radiotherapy planning,Patients + clinicians/nurses,0
+setting_people,Radiotherapy planning,Simulated users + clinicians,0
+setting_people,Radiotherapy planning,not found,1

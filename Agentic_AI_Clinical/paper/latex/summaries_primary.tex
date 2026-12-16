@@ -263,50 +263,6 @@
 {Source PDF pages for extraction --- 1,3,4,10,11. Results locator --- 1,3,4,10,11.}
 
 \record
-{P35}
-{ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings}
-{Yue Wu, Xiaolan Chen, Weiyi Zhang, Shunming Liu, Wing Man Rita Sum, Xinyuan Wu, Xianwen Shang, Chea-Su Kee, Mingguang He, Danli Shi. \href{https://doi.org/10.1016/j.isci.2025.113768}{ChatMyopia: An AI agent for myopia-related consultation in primary eye care settings}. iScience 28(11), 113768 (2025).}
-{Evaluate a multimodal myopia consultation and patient-education agent.}
-{\item Integrate a myopia classifier and evidence retrieval  \item Compare with LLMs and clinicians on examination and open questions  \item Evaluate an education intervention against leaflets. }
-{MMAC; HPMI; ZOC cases; myopia questions and patient trial. 150 examination questions; 85 open questions; image and patient-trial denominators kept separate in source passages. Images and clinical text. Mixed: public MMAC (Zenodo DOI 10.5281/zenodo.11025749) and HPMI (Figshare DOI 10.6084/m9.figshare.24800232.v2); ZOC cohort is private.}
-{Mistral-123B; image classifier and RAG; GPT-4 and eye-care professional comparisons. Hosting NR. Hardware details NR in this extraction.}
-{Myopic maculopathy grading: AUROC 0.967, accuracy 0.934. Exam (150 questions): ChatMyopia 80.00 vs general ECPs 67.87 (p = 0.003) and specialists 78.67 (p = 0.664). 85 open questions: higher manual scores than GPT-4 (p \textless{} 0.001), comparable to ECPs; GPT-4 had the most clinically significant omissions (5.89\%). RCT: higher patient satisfaction than leaflets (p = 0.018).}
-{Source PDF pages for extraction --- 2,3,4,11,12,13,14. Results locator --- 2,3,4,11,12,13,14.}
-
-\record
-{P36}
-{Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study}
-{Shurui Wang, Qing Ye. \href{https://doi.org/10.2196/73857}{Enhancing Large Language Models With AI Agents for Chronic Gastritis Management: Comprehensive Comparative Study}. JMIR medical informatics 13, e73857 (2025).}
-{Assess an LLM agent for chronic-gastritis questions.}
-{\item Add retrieval and search to Qwen backbones  \item Generate answers on patient questions of varying complexity  \item Compare text similarity and collect clinician ratings on sampled responses. }
-{Real chronic-gastritis patient questions. Difficulty/task strata and repeated-run samples differ; full sample in source passages. Clinical text. Public: core data and code at \url{https://github.com/472404420/JMI-codes} (repository cited by the paper).}
-{Qwen2 instruct 1.5B/7B/72B with retrieval and search; medical/general model comparisons. Local / on-premise. Hardware details NR in this extraction.}
-{On 63 chronic gastritis questions, Agent 72B had a median embedding score of 88.574 versus 86.887 for MedGemma-27B (Table 3). The 72B agent had a physician safety rating of 4.98/5 (SD 0.15, Table 4). Performance varied with backbone size.}
-{Source PDF pages for extraction --- 1,3,4,8,9,10. Results locator --- 1,3,4,8,9,10.}
-
-\record
-{P37}
-{AI-Based EMG Reporting: A Randomized Controlled Trial}
-{Alon Gorenshtein, Yana Weisblat, Mohamed Khateb, Gilad Kenan, Irina Tsirkin, Galina Fayn, Semion Geller, Shahar Shelly. \href{https://doi.org/10.1007/s00415-025-13261-3}{AI-Based EMG Reporting: A Randomized Controlled Trial}. Journal of neurology 272(9), 586 (2025).}
-{Test whether an agent improves clinical EMG and nerve conduction reporting.}
-{\item Integrate the reporting assistant into the physician workflow  \item Randomise eligible patients to assisted or usual reporting  \item Score report quality and collect clinician experience ratings. }
-{INSPIRE prospective EDX randomized trial. 200 patients: 100 physician-AI and 100 physician-only; 3 physicians. Clinical text and tables. Private: anonymized study data are available from the corresponding author on reasonable request.}
-{Same GPT-4o-class backbone via Azure; AutoGen SelectorGroupChat speaker selection and iterative retrieval. Cloud API. Hardware details NR in this extraction.}
-{Mean report quality on the AIGERS scale was 0.94 for assisted physicians and 0.94 for physicians alone (p = .32). The separate AI-only outputs averaged 0.70. Physicians rated efficiency 2.0/5 and workload reduction 1.7/5.}
-{Source PDF pages for extraction --- 1,3,4,5,9. Results locator --- 1,3,4,5,9.}
-
-\record
-{P38}
-{Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems}
-{Yen Sia Low, Michael L Jackson, Rebecca J Hyde, Robert E Brown, Neil M Sanghavi, Julian D Baldwin, C William Pike, Jananee Muralidharan, Gavin Hui, Natasha Alexander, Hadeel Hassan, Rahul V Nene, Morgan Pike, Courtney J Pokrzywa, Shivam Vedak, Adam Paul Yan, Dong-Han Yao, Amy R Zipursky, Christina Dinh, Philip Ballentine, Dan C Derieg, Vladimir Polony, Rehan N Chawdry, Jordan Davies, Brigham B Hyde, Nigam H Shah, Saurabh Gombar. \href{https://doi.org/10.1177/20552076251348850}{Answering real-world clinical questions using large language model, retrieval-augmented generation, and agentic systems}. Digital health 11, 20552076251348850 (2025).}
-{Compare evidence-backed answers from an agent querying real-world data with other LLM systems.}
-{\item Assemble 50 clinical questions  \item Query an agent with licensed data, a literature-backed system and general LLMs  \item Have physicians judge relevance and actionability. }
-{50 clinical questions; licensed Eversana real-world database. 50 questions; 5 systems; 9 physician raters. Clinical text. Private: Eversana data are used under license and are not public; author request requires Eversana permission.}
-{ChatRWD data extraction/analysis agent; OpenEvidence RAG; ChatGPT-4, Claude 3 Opus, Gemini 1.5 Pro. Web chat interface. Hardware details NR in this extraction.}
-{50 clinical questions: general-purpose LLMs gave relevant, evidence-based answers for 2-10\% of questions; OpenEvidence 24\%; ChatRWD 58\%. Actionable answers where literature existed: OpenEvidence 48\%, ChatRWD 37\%, general LLMs \textless{} 5\%. Where no literature existed: ChatRWD 52\% vs \textless{} 10\% for the others.}
-{Source PDF pages for extraction --- 1,2,3,4,5. Results locator --- 1,2,3,4,5.}
-
-\record
 {P41}
 {Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study}
 {Chongkai Lu, Ruiqi Zhang, Huaili Jiang, Yanping Yu, Sulin Zhang, Qin Lin, Peixia Wu, Huawei Li. \href{https://doi.org/10.2196/100442}{Conversational Large Language Models for Vestibular Diagnosis in Outpatient Clinics: Prospective Multicenter Diagnostic Accuracy Study}. Journal of medical Internet research 28, e100442 (2026).}
@@ -416,24 +372,3 @@
 {Reported faithfulness 0.94, context recall 0.92 and answer relevancy 0.91 on the custom 30-question set. These reference-dependent QA metrics are not clinical decision accuracy.}
 {Source PDF pages for extraction --- 1,4,5,6,7. Results locator --- 1,9,10.}
 
-\record
-{P92}
-{Optimizing Order Sets With a Large Language Model--Powered Multiagent System}
-{Siru Liu, Sean S Huang, Allison B McCoy, Aileen P Wright, Sara Horst, Adam Wright. \href{https://doi.org/10.1001/jamanetworkopen.2025.33277}{Optimizing Order Sets With a Large Language Model--Powered Multiagent System}. JAMA network open 8(9), e2533277 (2025).}
-{Identify candidates for improvement in electronic clinical order sets.}
-{\item Review historical usage and propose changes  \item Retrieve and verify supporting evidence through specialist agents  \item Have clinicians assess the suggestions. }
-{VUMC order sets and historical ordering data. 71 order sets; 735 suggestions; 3 physicians; nine sets double/multirated, 62 single-rated. Clinical text and tables. The study directs readers to Supplement 2 for its data-sharing statement. The evaluated historical order data are institutional.}
-{GPT-4o critique, dynamic search, retrieval, medication verification and summarization agents. Cloud API. Hardware details NR in this extraction.}
-{122/639 suggestions (19\%) useful in the larger evaluation. Aligned LLM judge kappa improved 0.06 to 0.41; filtering removed 29\% of suggestions while retaining 92\% of useful ones. Suggestion usefulness is not a measured patient outcome.}
-{Source PDF pages for extraction --- 1,2,3,4,5,6. Results locator --- 1,4,5,6,7.}
-
-\record
-{P98}
-{Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology}
-{Dyke Ferber, Omar S M El Nahhas, Georg Wölflein, Isabella C Wiest, Jan Clusmann, Marie-Elisabeth Leßmann, Sebastian Foersch, Jacqueline Lammert, Maximilian Tschochohei, Dirk Jäger, Manuel Salto-Tellez, Nikolaus Schultz, Daniel Truhn, Jakob Nikolas Kather. \href{https://doi.org/10.1038/s43018-025-00991-6}{Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology}. Nature cancer 6(8), 1337-1349 (2025).}
-{Evaluate an autonomous agent for multimodal oncology decision support.}
-{\item Give a GPT-4 agent access to imaging, pathology and knowledge tools  \item Run it on realistic oncology cases  \item Score tool choice, expected clinical statements and conclusions. }
-{Realistic multimodal oncology cases. 20 realistic multimodal cases; 64 required tool invocations; 109 expected clinical statements. Tool-use accuracy, statement completeness and conclusion correctness have different units. Images and clinical text. The authors link radiology images in the Supplement. Histopathology data use the TCGA Research Network (\url{https://www.cancer.gov/tcga}). The paper provides source data.}
-{GPT-4/GPT-4-Vision agent with pathology vision transformers, MedSAM, OncoKB, PubMed and Google tools. Cloud API. Hardware details NR in this extraction.}
-{56/64 required tools invoked correctly (87.5\%); expected clinical statements 87.2\% versus GPT-4 alone 30.3\%; clinical conclusions 91.0\%; guideline citation correctness 75.5\%. These have different scoring units.}
-{Source PDF pages for extraction --- 1,2,3,4,5,6. Results locator --- 1,3,4,5.}
