@@ -1066,10 +1066,9 @@ def table_trees(reports):
     early = count('D6', 'Retrospective evaluation', 'Clinician case evaluation')
     no_fixed = n - count('D10', 'Same-model baseline or ablation')
     safe = sum(r['D9'] == 'Safety or error outcomes measured' for r in practice)
-    overview_tree('Ten evidence gaps', [
+    overview_tree('Nine evidence gaps', [
         ('Decision and errors (63-report audits)', None, [('Point of decision: 4 of 50 scored an action', None),
-                                                          ('Shared errors: 7 of 58 exact, 19 ranges', None),
-                                                          ('Paired uncertainty: 1 of 5 gains clear of zero', None)]),
+                                                          ('Shared errors: 7 of 58 exact, 19 ranges', None)]),
         ('Comparator design', None, [(f'Workflow effects: {no_fixed} of {n} without a fixed-model comparison', None),
                                      (f"Transfer: {count('D11', 'Same system run on several LLMs')} of {n} swapped the backbone", None),
                                      ('Benchmarks: no shared test set in 9 problems', None)]),
