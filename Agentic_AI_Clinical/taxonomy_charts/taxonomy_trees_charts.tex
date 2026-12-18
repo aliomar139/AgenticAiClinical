@@ -1,0 +1,126 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage[margin=18mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array}
+\usepackage[table]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\definecolor{teal}{HTML}{0B7A72}
+\definecolor{ink}{HTML}{1D2430}
+\definecolor{pale}{HTML}{EDF5F5}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\newcommand{\fig}[4][1]{\begin{figure}[!htb]\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\caption{#3}\label{#4}\end{figure}}
+\hypersetup{pdftitle={Taxonomy of Clinical LLM Agents in Trees and Charts}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3ex plus -1ex}{1.2ex}{\large\bfseries\color{ink}}}
+\makeatother
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{ink} Taxonomy of Clinical LLM Agents in Trees and Charts}\\[4pt]
+{\large Companion to the systematic review: 34 reports first published from December 2025 to November 2026}\\[8pt]
+Ali Omar, Abdallah Mestrah, Hazar Kais and Nada Aljajieh \textperiodcentered{} Lebanese University\\
+Supervisor Dr.\ Hussein Hazimeh \textperiodcentered{} 18 December 2026
+\end{center}
+\vspace{2pt}
+{\color{teal}\rule{\linewidth}{0.8pt}}
+
+\section{Purpose and sources}
+In this document, we redraw the taxonomy workbooks of the review as trees and charts. Each tree shows a category, its subcategories, the number of reports in each subcategory and the report IDs, so a reader can go from any count back to the reports behind it.
+
+The charts draw on three sources. The counts for dimensions D1 to D13 come from the registry of the 34 selected reports (\texttt{Selected\_Reports\_34.csv}), the same source as \texttt{Full\_taxonomy.xlsx} and \texttt{Taxonomy\_By\_Category.xlsx}. The publication months come from the earliest online or issue date recorded by Crossref or PubMed. The dataset, model, metric and setting charts in Section~\ref{sec:new} come from \texttt{New\_Dimensions\_Data\_Models\_Metrics\_34\_12months.xlsx}.
+
+The unit is a report. In D1 to D13, each report has one primary category per dimension, so the counts of a dimension add up to 34. The charts in Section~\ref{sec:new} are multi-label where stated, so their counts can add up to more than 34. ``Not reported'' and ``not found'' mark details that the extraction could not establish; they do not mean that the authors did not do something. A second reviewer checked selected codes, and 12 codes in seven reports were corrected; independent screening, a full second extraction and a formal risk-of-bias assessment remain pending.
+
+\section{The taxonomy as trees}
+Fig.~\ref{fig:overview} shows the whole taxonomy. The 13 dimensions fall into four groups: the clinical task (D1--D3), the system design and its use (D4--D6), the evaluation and its safety outcomes (D7--D9), and the comparison and deployment details (D10--D13). All 34 reports could be classified in nine dimensions. The gaps lie in the reporting dimensions: 12 of 34 reports gave no host (D12), nine gave neither a model rationale nor settings (D13), six gave no safety information (D9) and two gave too little detail to classify backbone comparison (D11).
+
+\fig{f01-overview-tree}{Overview tree of the taxonomy: four groups and 13 dimensions. The bar shows the share of the 34 reports with a classifiable category; the last column gives the number of categories.}{fig:overview}
+
+Figs.~\ref{fig:tree1} to~\ref{fig:tree4} expand each group down to its subcategories. In the clinical task tree, diagnostic reasoning (9 of 34) and treatment recommendation (8 of 34) are the largest topics, clinical text alone is the most common input (15 of 34), and a diagnostic or management decision is the most common output (18 of 34). In the system tree, 21 of 34 reports build the agent from LLMs alone, 13 organise it as a role-staged team, and 26 were evaluated retrospectively or on clinician cases, against five in clinical practice and three in a prospective silent evaluation.
+
+\fig{f02-tree-clinical}{Clinical task tree (D1--D3). Each leaf gives the subcategory, the number of reports and their IDs.}{fig:tree1}
+
+\fig{f03-tree-system}{System design and use tree (D4--D6).}{fig:tree2}
+
+The evaluation tree shows that 23 of 34 reports used only real clinical sources and that 18 measured safety or error outcomes; ten described safeguards without measuring them. In the comparison tree, 21 of 34 reports compared the agent with the same model without the workflow, and 14 ran the same system on several LLMs.
+
+\fig{f04-tree-evaluation}{Evaluation and safety tree (D7--D9). Grey leaves mark reports for which the detail was not reported.}{fig:tree3}
+
+\fig{f05-tree-comparison}{Comparison and deployment tree (D10--D13).}{fig:tree4}
+
+\clearpage
+\section{Evidence profiles: spider charts}
+In this section, we summarise how strong the evaluations are within each group of reports. Each spider chart has seven axes, defined in Table~\ref{tab:axes}; the value on an axis is the share of the group's reports that meet the condition. The dashed grey line repeats the profile of all 34 reports, so a point outside it means the group does better than the corpus on that axis.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Axes of the spider charts and their values for the 34 reports.}\label{tab:axes}
+\begin{tabularx}{\linewidth}{@{}p{38mm}Yr@{}}
+\toprule
+\rowcolor{pale}\textbf{Axis} & \textbf{Condition, from the taxonomy} & \textbf{All 34}\\
+\midrule
+Real clinical data only & D7 is ``Real clinical sources'' & 23/34\\
+Prospective or in practice & D6 is ``Clinical practice'' or ``Prospective silent evaluation'' & 8/34\\
+Safety or errors measured & D9 is ``Safety or error outcomes measured'' & 18/34\\
+Same-model baseline & D10 is ``Same-model baseline or ablation'' & 21/34\\
+Backbone swap & D11 is ``Same system run on several LLMs'' & 14/34\\
+Hosting stated & D12 names a host (local, cloud or mixed) & 22/34\\
+Rationale and configuration & D13 is ``Rationale and configuration reported'' & 11/34\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Fig.~\ref{fig:spider-topic} gives the profile of the six research topics with at least two reports. No topic has a strong profile on every axis. Diagnostic reasoning has the largest number of backbone swaps (6 of 9) and stated hosts (7 of 9). Documentation stated a host in all five reports, and risk prediction used only real clinical data in all four. Patient support has the most prospective or in-practice evaluations (2 of 3) but no backbone swap. In every topic, at most two reports ran prospectively or in practice.
+
+\fig[0.97]{f06-spider-topics}{Evidence profile by research topic (D1), for the six topics with at least two reports. Groups of two to nine reports are small, so one report moves a point by 11 to 50 percentage points.}{fig:spider-topic}
+
+Fig.~\ref{fig:spider-design} gives the same profile for the four agent designs (D5) with at least four reports. Single tool-using agents stated a host in all eight reports, and role-staged teams compared against the same model in 10 of 13. Dynamic teams fall inside the corpus profile on most axes: none of the five stated a host and one ran a backbone swap.
+
+\fig[0.86]{f07-spider-designs}{Evidence profile by agent design (D5), for the four designs with at least four reports.}{fig:spider-design}
+
+\clearpage
+\section{Publication trend in 2026}
+Fig.~\ref{fig:trend} shows the selected reports by month of first publication in 2026, with one line per research topic. The six topics with at least two reports have their own line; clinical trial matching, medication safety and radiotherapy planning, one report each, share the line ``Other topics''. The dashed line marks the data cutoff on 13 November 2026, so the November count is partial and December has no data. One report (P83) was first published in December 2025, inside the review window but before this axis, so the 2026 lines count 33 reports.
+
+Publication peaked in June (6 reports), and every month from January to the cutoff except February added at least one report. Panel~B shows that treatment recommendation led until September, when diagnostic reasoning drew level at eight reports, and that diagnostic reasoning moved ahead in October.
+
+\fig{f08-publication-trend}{Reports first published per month in 2026, by research topic (A), and the cumulative count (B). Grey bars give the monthly total of all topics. The shaded area lies after the data cutoff.}{fig:trend}
+
+\clearpage
+\section{How the dimensions combine}
+In this section, we cross two dimensions at a time. Fig.~\ref{fig:heat} crosses the research topic with the agent design and with the stage of clinical use. Treatment recommendation was evaluated on clinician cases in seven of eight reports, whereas diagnostic reasoning was evaluated retrospectively in six of nine. Clinical practice appears in three of the six topics: documentation (1 report), patient support (2) and clinical queries (1).
+
+\fig[0.93]{f09-heatmaps}{Research topic (D1) against agent design (D5) and against stage of clinical use (D6), for the six topics with at least two reports. Cells give report counts; blank cells are zero.}{fig:heat}
+
+Fig.~\ref{fig:sun} nests agent design (D5) inside the model and knowledge category (D4). All four neuro-symbolic workflows are hybrid symbolic teams, while the 21 LLM-only workflows spread over five designs, led by role-staged teams (9).
+
+\fig[0.8]{f10-sunburst-model-design}{Sunburst of model and knowledge (D4, inner ring) and agent design (D5, outer ring). Numbers give report counts.}{fig:sun}
+
+\clearpage
+\section{Data, models and outcomes}\label{sec:new}
+In this section, we chart the dataset, model, metric and setting sheets of the workbook. Fig.~\ref{fig:data} summarises the evaluation data. The evaluation set held fewer than 100 units in 9 of 34 reports, and units differ between reports (cases, patients, calls, questions), so sizes are grouped rather than summed. Restricted institutional data were used in 21 of 34 reports and open research data in four. Data came most often from China (14) and the USA (13); a report with data from two countries counts under both.
+
+\fig{f11-datasets}{Evaluation data of the 34 reports: size of the largest separately reported evaluation set (A), access (B), country of the data (C, multi-label) and data origin (D).}{fig:data}
+
+Fig.~\ref{fig:fam} groups the model families named in each report into closed and open-weight models. GPT and o-series models appear in 19 of 34 reports, Qwen in 14 and DeepSeek in 12. Six reports did not name the backbone of at least one evaluated component. Fig.~\ref{fig:rat} shows why authors chose their model: 14 of 34 stated a reason, most often privacy or local deployment (6), three gave a partial reason and 17 gave none that the extraction found.
+
+\fig[0.92]{f12-model-families-tree}{Named model families, grouped into closed and open-weight models. A report counts once per family it names (multi-label). GPT and o-series includes GPT-3.5, GPT-4, GPT-4o, GPT-4.1, GPT-5 and o1; Llama includes TinyLlama; Gemma includes MedGemma.}{fig:fam}
+
+\fig[0.92]{f13-rationale-tree}{Author-reported rationale for the choice of LLM, by status and reason.}{fig:rat}
+
+Fig.~\ref{fig:met} shows the outcome metrics, the care setting and the people who took part. Classification or agreement metrics appear in 23 of 34 reports and safety or error outcomes in ten. Inpatient hospital care was the most common setting (10 of 34), and only clinical staff, without patients, took part in 19 reports.
+
+\fig{f14-metrics-setting}{Outcome metric families (A, multi-label), care setting of the evaluated task (B) and people who took part in the evaluation (C). Grey bars mark details not found.}{fig:met}
+
+\section{Notes for reading the charts}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Counts describe what the reports state, not how well the agents perform. A high share on a spider axis means the evaluations are better documented or designed, not that the agents are better.
+\item Groups in the spider charts and heatmaps hold two to 13 reports, so a single report changes a share by a large amount.
+\item The dataset, model and metric charts use multi-label codes from summarised extractions; model counts may be incomplete when a report abbreviates its model description.
+\item The free-text fields of \texttt{Full\_taxonomy.xlsx} (adaptation, planning, memory, tools, collaboration and human control) are not coded into categories, so they are not charted here.
+\end{itemize}
+
+\end{document}

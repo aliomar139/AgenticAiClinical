@@ -83,4 +83,4 @@ Definitions, coding rules and the review-coverage screen are in [New_Dimensions.
 
 - [Full workbook](../../Agentic_AI_Clinical/Full_taxonomy.xlsx): Full taxonomy F11:AS36 and Definitions A6:G18.
 - [Dimension coverage](Dimension_Coverage.csv), [D1–D3 cross-tab](D1_D3_Cross_Tab.csv), and [audit calculations](taxonomy_audit.json).
-- Run `python tools/review_taxonomy.py` from the repository root to regenerate the baseline descriptive tables. The separately maintained source pilot is not overwritten.
+- Run `python tools/review_taxonomy.py` from the repository root to regenerate the baseline descriptive tables. The separately maintained source pilot is not overwritten. (Script removed on 17 December 2026; it is in commit `20c401d`.)

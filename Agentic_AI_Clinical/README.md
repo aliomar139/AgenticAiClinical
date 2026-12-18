@@ -12,6 +12,6 @@ The project retained 85 reports, of which 63 were first published in the 12 mont
 | [Full taxonomy](Full_taxonomy.xlsx) | 34-report extraction |
 | [Taxonomy form](Full_taxonomy_Form.xlsx) | Corresponding 34-report Yes/No form |
 | [Taxonomy by category](Taxonomy_By_Category.xlsx) | Selected reports grouped in 13 dimension sheets |
-| [New dimensions workbook](New_Dimensions_Data_Models_Metrics_34_12months.xlsx) | Data, models and metrics for the 34 reports, checked against the PDFs (supplementary; charts rebuilt by `tools/build_dimension_charts.py`) |
+| [New dimensions workbook](New_Dimensions_Data_Models_Metrics_34_12months.xlsx) | Data, models and metrics for the 34 reports, checked against the PDFs (supplementary) |
 | [Chart counts](charts_34/chart_counts.csv) | Counts behind the 34-report charts |
 | [Supporting documents](../docs/README.md) | Questions, evidence ledgers, scope notes and report registry |
